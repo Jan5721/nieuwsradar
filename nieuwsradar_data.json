@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "29-11-2026 00:24",
+ "bijgewerkt": "29-11-2026 00:43",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64953/de-mooiste-lezersfotos-van-deze-week": {
    "titel": "De mooiste lezersfoto’s van deze week",
@@ -4104,7 +4104,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 00:13"
@@ -4839,6 +4839,40 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126003901a1helmondrit142226": {
+   "titel": "A1 Helmond Rit: 142226",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126003901a1helmondrit142226",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-11-29T00:39:01+01:00",
+   "eerst_gezien": "2026-11-28T23:40:10.500733+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "29-11 00:39"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126002812a1helmondrit142221": {
+   "titel": "A1 Helmond Rit: 142221",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126002812a1helmondrit142221",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-29T00:28:12+01:00",
+   "eerst_gezien": "2026-11-28T23:40:10.500733+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "29-11 00:28"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#291126000415a2helmondrit142216": {
    "titel": "A2 Helmond Rit: 142216",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126000415a2helmondrit142216",
@@ -4851,7 +4885,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "29-11 00:04"
@@ -17252,7 +17286,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 27,
+   "aantal": 29,
    "fout": ""
   },
   "112Brabant": {
@@ -19584,9 +19618,9 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4998": {
+  "ECLI:NL:RVS:2026:4191": {
    "gem": [],
-   "datum": "2026-08-26"
+   "datum": "2026-07-16"
   },
   "ECLI:NL:RVS:2026:4225": {
    "gem": [],
@@ -19600,15 +19634,19 @@
    "gem": [],
    "datum": "2026-08-26"
   },
+  "ECLI:NL:RVS:2026:5006": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
   "ECLI:NL:RVS:2026:5008": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5013": {
+  "ECLI:NL:RVS:2026:5010": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5015": {
+  "ECLI:NL:RVS:2026:5013": {
    "gem": [],
    "datum": "2026-08-26"
   },
