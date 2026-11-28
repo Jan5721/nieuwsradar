@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "28-11-2026 21:56",
+ "bijgewerkt": "28-11-2026 22:14",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64953/de-mooiste-lezersfotos-van-deze-week": {
    "titel": "De mooiste lezersfoto’s van deze week",
@@ -4857,22 +4857,22 @@
    "dagen": 7,
    "prio": false
   },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#281126215611a2helmondrit142183": {
+   "titel": "A2 Helmond Rit: 142183",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281126215611a2helmondrit142183",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-28T21:56:11+01:00",
+   "eerst_gezien": "2026-11-28T21:11:52.664660+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
    "gemeenten": [
-    "Someren"
+    "Helmond"
    ],
-   "soort": "Raad van State",
+   "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
+   "nieuw": true,
+   "dagen": 2,
    "prio": false,
-   "tijd": "18-11 01:00"
+   "tijd": "28-11 21:56"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#281126204340a2lieroprit142169": {
    "titel": "A2 Lierop Rit: 142169",
@@ -5417,6 +5417,23 @@
    "dagen": 2,
    "prio": false,
    "tijd": "28-11 01:48"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#281126004710a2deurnerit141827": {
    "titel": "A2 Deurne Rit: 141827",
@@ -7454,23 +7471,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "26-11 22:18"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#261126221005a1astenrit141358": {
-   "titel": "A1 Asten Rit: 141358",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#261126221005a1astenrit141358",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-26T22:10:05+01:00",
-   "eerst_gezien": "2026-11-26T21:40:39.466945+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "26-11 22:10"
   },
   "https://www.ed.nl/asten/borstkankeronderzoek-vrouwen-uit-asten-doen-vaker-mee-dan-in-de-meeste-gemeenten~a691838c/": {
    "titel": "Borstkankeronderzoek: vrouwen uit Asten doen vaker mee dan in de meeste gemeenten",
@@ -12206,13 +12206,15 @@
    "eerst_gezien": "2026-11-21T22:22:00.910847+00:00",
    "bron": "Drimble Someren",
    "gemeenten": [
+    "Helmond",
     "Someren"
    ],
    "soort": "verzamelsite",
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "21-11 23:12"
   },
   "https://www.ed.nl/helmond/stroomstoring-op-brouwhuissedijk-in-helmond-opgelost~af7d26d3/": {
    "titel": "Stroomstoring op Brouwhuissedijk in Helmond opgelost",
@@ -16045,24 +16047,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.ed.nl/someren/tim-dn-urste-zwaait-scepter-over-somerens-carnaval-samen-met-zijn-prinses-manon~a90f4eefb/": {
-   "titel": "Tim d’n Urste zwaait scepter over Somerens carnaval, samen met zijn prinses Manon",
-   "link": "https://www.ed.nl/someren/tim-dn-urste-zwaait-scepter-over-somerens-carnaval-samen-met-zijn-prinses-manon~a90f4eefb/",
-   "tekst": "Carnavalsvereniging De Pompers uit Someren presenteert vol trots haar 42ste regent. Prins Tim d’n Urste heet in het dagelijks leven Tim van Dongen (34) en is getrouwd met prinses Manon (33).",
-   "datum": "2026-11-21T21:00:12+00:00",
-   "eerst_gezien": "2026-11-21T21:01:46.634053+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond",
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "21-11 22:00"
-  },
   "https://www.omroepbrabant.nl/nieuws/6035733/urenlang-problemen-op-het-spoor-rond-eindhoven-door-seinstoring": {
    "titel": "Urenlang problemen op het spoor rond Eindhoven door seinstoring",
    "link": "https://www.omroepbrabant.nl/nieuws/6035733/urenlang-problemen-op-het-spoor-rond-eindhoven-door-seinstoring",
@@ -16278,23 +16262,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.ed.nl/someren/geheime-documenten-over-centrumplan-someren-openbaar-gemaakt~adf5d16b/": {
-   "titel": "Geheime documenten over centrumplan Someren openbaar gemaakt",
-   "link": "https://www.ed.nl/someren/geheime-documenten-over-centrumplan-someren-openbaar-gemaakt~adf5d16b/",
-   "tekst": "Het was al een publiek besluit, nu is het ook in de praktijk uitgevoerd. Inwoners van Someren die nieuwsgierig zijn naar alle documenten over het centrumplan kunnen die bekijken.",
-   "datum": "2026-11-21T21:00:00+00:00",
-   "eerst_gezien": "2026-11-20T20:24:23.036818+00:00",
-   "bron": "ED Asten",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "21-11 22:00"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108684098/treinverkeer-eindhoven-ontregeld-door-seinstoring.html": {
    "titel": "Treinverkeer Eindhoven ontregeld door seinstoring",
@@ -17373,23 +17340,6 @@
    "prio": false,
    "tijd": "22-11 08:01"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108672379/nuenen-breekt-met-slechte-reeks-en-wint-bij-wnc-waren-we-echt-naar-op-zoek.html": {
-   "titel": "Nuenen breekt met slechte reeks en wint bij WNC: `Waren we echt naar op zoek`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108672379/nuenen-breekt-met-slechte-reeks-en-wint-bij-wnc-waren-we-echt-naar-op-zoek.html",
-   "tekst": "",
-   "datum": "2026-11-21T21:01:04+00:00",
-   "eerst_gezien": "2026-11-21T21:01:46.634053+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "21-11 22:01"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108675739/waar-komt-die-pakjesboot-dan-aan-een-mogelijke-landelijke-sintocht-in-helmond-heeft-een-groot-probleem.html": {
    "titel": "Wáár komt die pakjesboot dan aan' Een mogelijke landelijke Sintocht in Helmond heeft één groot probleem",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108675739/waar-komt-die-pakjesboot-dan-aan-een-mogelijke-landelijke-sintocht-in-helmond-heeft-een-groot-probleem.html",
@@ -17525,7 +17475,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 33,
    "fout": ""
   },
   "112Brabant": {
@@ -19473,13 +19423,13 @@
    "gem": [],
    "datum": "2026-08-19"
   },
-  "ECLI:NL:RVS:2026:1840": {
-   "gem": [],
-   "datum": "2026-04-01"
-  },
   "ECLI:NL:RVS:2026:5777": {
    "gem": [],
    "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:1840": {
+   "gem": [],
+   "datum": "2026-04-01"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -19853,23 +19803,11 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4191": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4998": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
   "ECLI:NL:RVS:2026:4999": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5006": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5008": {
+  "ECLI:NL:RVS:2026:5005": {
    "gem": [],
    "datum": "2026-08-26"
   },
@@ -19881,7 +19819,11 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5014": {
+  "ECLI:NL:RVS:2026:5015": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5023": {
    "gem": [],
    "datum": "2026-08-26"
   }
