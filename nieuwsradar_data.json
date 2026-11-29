@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "29-11-2026 08:11",
+ "bijgewerkt": "29-11-2026 08:30",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64953/de-mooiste-lezersfotos-van-deze-week": {
    "titel": "De mooiste lezersfoto’s van deze week",
@@ -4172,7 +4172,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 07:59"
@@ -4189,7 +4189,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 07:58"
@@ -4206,7 +4206,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 07:49"
@@ -7309,23 +7309,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#271126082011a2astenrit141454": {
-   "titel": "A2 Asten Rit: 141454",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271126082011a2astenrit141454",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-27T08:20:11+01:00",
-   "eerst_gezien": "2026-11-27T07:33:26.467266+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "27-11 08:20"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108733720/de-flying-pins-kunnen-blijven-staan-of-komen-ze-terug.html": {
    "titel": "De Flying Pins kunnen blijven staan of komen ze terug'",
@@ -17356,23 +17339,6 @@
    "prio": false,
    "tijd": "22-11 09:19"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108675991/van-stress-tot-krom-staan-en-zwaar-tillen-wat-maakt-een-baan-zwaar-genoeg-voor-vervroegd-pensioen.html": {
-   "titel": "Van stress tot krom staan en zwaar tillen: wat maakt een baan zwaar genoeg voor vervroegd pensioen'",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108675991/van-stress-tot-krom-staan-en-zwaar-tillen-wat-maakt-een-baan-zwaar-genoeg-voor-vervroegd-pensioen.html",
-   "tekst": "",
-   "datum": "2026-11-22T07:13:25+00:00",
-   "eerst_gezien": "2026-11-22T07:27:46.404594+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "22-11 08:13"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108677305/honderd-sterren-voor-sinterklaas-die-in-kasteel-geldrop-en-heeze-heel-veel-kinderen-ontvangt.html": {
    "titel": "Honderd sterren voor Sinterklaas, die in Kasteel Geldrop en Heeze heel veel kinderen ontvangt",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108677305/honderd-sterren-voor-sinterklaas-die-in-kasteel-geldrop-en-heeze-heel-veel-kinderen-ontvangt.html",
@@ -19530,13 +19496,13 @@
    "gem": [],
    "datum": "2026-08-19"
   },
-  "ECLI:NL:RVS:2026:5777": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
   "ECLI:NL:RVS:2026:1840": {
    "gem": [],
    "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -19906,23 +19872,11 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4190": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
   "ECLI:NL:RVS:2026:4191": {
    "gem": [],
    "datum": "2026-07-16"
   },
   "ECLI:NL:RVS:2026:4998": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:4225": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4999": {
    "gem": [],
    "datum": "2026-08-26"
   },
@@ -19934,7 +19888,19 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5013": {
+  "ECLI:NL:RVS:2026:5010": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5015": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5018": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5021": {
    "gem": [],
    "datum": "2026-08-26"
   }
