@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "29-11-2026 15:57",
+ "bijgewerkt": "29-11-2026 16:16",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64956/film-over-filosoof-spinoza-te-zien-in-het-cultuurcentrum": {
    "titel": "Film over filosoof Spinoza te zien in het Cultuurcentrum",
@@ -4140,7 +4140,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4156,7 +4156,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 15:49"
@@ -4856,6 +4856,40 @@
    "dagen": 7,
    "prio": false
   },
+  "https://112brabant.nl/2026/11/29/brandweer-rukt-uit-voor-industriebrand-bij-van-rooi-meat/": {
+   "titel": "Brandweer rukt uit voor industriebrand bij Van Rooi Meat",
+   "link": "https://112brabant.nl/2026/11/29/brandweer-rukt-uit-voor-industriebrand-bij-van-rooi-meat/",
+   "tekst": "HELMOND - Bij vleesverwerkingsbedrijf Van Rooi Meat aan de Roggedijk in Helmond heeft een brand gewoed. Vanuit het bedrijfspand was rookontwikkeling zichtbaar.",
+   "datum": "2026-11-29T06:39:02+00:00",
+   "eerst_gezien": "2026-11-29T06:49:25.018953+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-11 07:39"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#291126150058p2intrekkenalarmbrwbrwoningscheerderhofhelmond": {
    "titel": "P 2 (Intrekken Alarm Brw) BR woning Scheerderhof Helmond",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126150058p2intrekkenalarmbrwbrwoningscheerderhofhelmond",
@@ -5484,40 +5518,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "29-11 00:04"
-  },
-  "https://112brabant.nl/2026/11/29/brandweer-rukt-uit-voor-industriebrand-bij-van-rooi-meat/": {
-   "titel": "Brandweer rukt uit voor industriebrand bij Van Rooi Meat",
-   "link": "https://112brabant.nl/2026/11/29/brandweer-rukt-uit-voor-industriebrand-bij-van-rooi-meat/",
-   "tekst": "HELMOND - Bij vleesverwerkingsbedrijf Van Rooi Meat aan de Roggedijk in Helmond heeft een brand gewoed. Vanuit het bedrijfspand was rookontwikkeling zichtbaar.",
-   "datum": "2026-11-29T06:39:02+00:00",
-   "eerst_gezien": "2026-11-29T06:49:25.018953+00:00",
-   "bron": "112Brabant",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112-nieuws",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-11 07:39"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "18-11 01:00"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108748145/finn-27-deelt-online-alles-over-zijn-weg-van-meisje-naar-jongen-ik-hoop-dat-mensen-zien-dat-je-schijt-moet-hebben.html": {
    "titel": "Finn (27) deelt online alles over zijn weg van meisje naar jongen: `Ik hoop dat mensen zien dat je schijt moet hebben`",
@@ -10304,23 +10304,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "23-11 11:48"
-  },
-  "https://www.helmondnu.nl/algemeen/algemeen/20558/zwijgen-is-ook-een-keuze": {
-   "titel": "Zwijgen is ook een keuze",
-   "link": "https://www.helmondnu.nl/algemeen/algemeen/20558/zwijgen-is-ook-een-keuze",
-   "tekst": "Van 25 november tot en met 10 december kleurt Helmond oranje. Je ziet vlaggen. Gebouwen kleuren oranje. Er zijn bijeenkomsten en gesprekken. Op sociale media verschijnen berichten. Maar waar gaat het nu werkelijk om?",
-   "datum": "2026-11-22T14:54:00+00:00",
-   "eerst_gezien": "2026-11-26T21:08:17.549243+00:00",
-   "bron": "De Loop (HelmondNu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "lokale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "22-11 15:54"
   },
   "https://www.ed.nl/deurne/eerste-schooldag-in-someren-komt-dichtbij-voor-280-getroffen-kinderen-uit-deurne-iedereen-staat-voor-elkaar-klaar~a408ed2f/": {
    "titel": "Eerste schooldag in Someren komt dichtbij voor 280 getroffen kinderen uit Deurne: ‘Iedereen staat voor elkaar klaar’",
@@ -17806,7 +17789,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 37,
+   "aantal": 0,
    "fout": ""
   },
   "112Brabant": {
@@ -19842,13 +19825,13 @@
    "gem": [],
    "datum": "2026-08-19"
   },
-  "ECLI:NL:RVS:2026:1840": {
-   "gem": [],
-   "datum": "2026-04-01"
-  },
   "ECLI:NL:RVS:2026:5777": {
    "gem": [],
    "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:1840": {
+   "gem": [],
+   "datum": "2026-04-01"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -20238,6 +20221,10 @@
    "gem": [],
    "datum": "2026-08-26"
   },
+  "ECLI:NL:RVS:2026:5005": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
   "ECLI:NL:RVS:2026:5006": {
    "gem": [],
    "datum": "2026-08-26"
@@ -20245,6 +20232,94 @@
   "ECLI:NL:RVS:2026:5008": {
    "gem": [],
    "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5010": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5015": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5022": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5023": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5027": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5324": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:4569": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:5810": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5894": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5793": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:1808": {
+   "gem": [],
+   "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:1942": {
+   "gem": [],
+   "datum": "2026-04-08"
+  },
+  "ECLI:NL:RVS:2026:6252": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:6025": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:4608": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:4102": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4178": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4193": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:6474": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:5373": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5134": {
+   "gem": [],
+   "datum": "2026-09-03"
+  },
+  "ECLI:NL:RVS:2026:5912": {
+   "gem": [],
+   "datum": "2026-10-07"
   }
  }
 }
