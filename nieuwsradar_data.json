@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "29-11-2026 01:22",
+ "bijgewerkt": "29-11-2026 02:00",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64953/de-mooiste-lezersfotos-van-deze-week": {
    "titel": "De mooiste lezersfoto’s van deze week",
@@ -4839,22 +4839,90 @@
    "dagen": 7,
    "prio": false
   },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126015237a2helmondrit142250": {
+   "titel": "A2 Helmond Rit: 142250",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126015237a2helmondrit142250",
+   "tekst": "Ambulance 22-110 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-29T01:52:37+01:00",
+   "eerst_gezien": "2026-11-29T00:56:48.911059+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "29-11 01:52"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126014950a2somerenrit142248": {
+   "titel": "A2 Someren Rit: 142248",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126014950a2somerenrit142248",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-11-29T01:49:50+01:00",
+   "eerst_gezien": "2026-11-29T00:56:48.911059+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
    "gemeenten": [
     "Someren"
    ],
-   "soort": "Raad van State",
+   "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
+   "nieuw": true,
+   "dagen": 2,
    "prio": false,
-   "tijd": "18-11 01:00"
+   "tijd": "29-11 01:49"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126012457a2vwshelmondrit142240": {
+   "titel": "A2 VWS Helmond Rit: 142240",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126012457a2vwshelmondrit142240",
+   "tekst": "Ambulance 22-101 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-29T01:24:57+01:00",
+   "eerst_gezien": "2026-11-29T00:56:48.911059+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "29-11 01:24"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126012437a2helmondrit142238": {
+   "titel": "A2 Helmond Rit: 142238",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126012437a2helmondrit142238",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-11-29T01:24:37+01:00",
+   "eerst_gezien": "2026-11-29T00:56:48.911059+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "29-11 01:24"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126012333p1bob01reanimatieschutsboomhelmond223231": {
+   "titel": "P 1 BOB-01 Reanimatie Schutsboom Helmond 223231",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126012333p1bob01reanimatieschutsboomhelmond223231",
+   "tekst": "Centrum monitorcode Brandweer Helmond BrabantZuidOost",
+   "datum": "2026-11-29T01:23:33+01:00",
+   "eerst_gezien": "2026-11-29T00:56:48.911059+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 brandweer",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "29-11 01:23"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#291126003901a1helmondrit142226": {
    "titel": "A1 Helmond Rit: 142226",
@@ -5331,6 +5399,23 @@
    "dagen": 2,
    "prio": true,
    "tijd": "28-11 09:34"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#281126081757a2astenrit141896": {
    "titel": "A2 Asten Rit: 141896",
@@ -7107,23 +7192,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "27-11 02:18"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#271126011955a2helmondrit141407": {
-   "titel": "A2 Helmond Rit: 141407",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271126011955a2helmondrit141407",
-   "tekst": "Ambulance 22-114 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-27T01:19:55+01:00",
-   "eerst_gezien": "2026-11-27T00:53:06.671295+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "27-11 01:19"
   },
   "https://www.ed.nl/helmond/kippenvel-na-overlijden-henk-van-dijk-1946-2026-straaljagers-vliegen-over-helmond-als-soort-eerbetoon~a344fa71/": {
    "titel": "Kippenvel na overlijden Henk van Dijk (1946-2026): straaljagers vliegen over Helmond als soort eerbetoon",
@@ -13679,23 +13747,6 @@
    "prio": false,
    "tijd": "22-11 13:28"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108675278/door-brand-getroffen-school-deurne-waarschijnlijk-nog-maanden-dicht.html": {
-   "titel": "Door brand getroffen school Deurne waarschijnlijk nog maanden dicht",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108675278/door-brand-getroffen-school-deurne-waarschijnlijk-nog-maanden-dicht.html",
-   "tekst": "De school in Deurne waar gisteravond een brand uitbrak blijft waarschijnlijk nog maanden dicht, zegt directeur Pleun van Genugten tegen...",
-   "datum": "2026-11-22T00:30:10+00:00",
-   "eerst_gezien": "2026-11-22T00:30:36.003392+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "22-11 01:30"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108697413/eerste-sneeuw-van-winterseizoen-gevallen-in-brabant.html": {
    "titel": "Eerste sneeuw van winterseizoen gevallen in Brabant",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108697413/eerste-sneeuw-van-winterseizoen-gevallen-in-brabant.html",
@@ -17269,7 +17320,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 33,
    "fout": ""
   },
   "112Brabant": {
@@ -19245,13 +19296,13 @@
    "gem": [],
    "datum": "2026-08-19"
   },
-  "ECLI:NL:RVS:2026:5777": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
   "ECLI:NL:RVS:2026:1840": {
    "gem": [],
    "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -19637,21 +19688,93 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4999": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
   "ECLI:NL:RVS:2026:5005": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5006": {
+  "ECLI:NL:RVS:2026:5008": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5014": {
+  "ECLI:NL:RVS:2026:5013": {
    "gem": [],
    "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5018": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5022": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5497": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5925": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:1379": {
+   "gem": [],
+   "datum": "2026-03-11"
+  },
+  "ECLI:NL:RVS:2026:5804": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5811": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5894": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5955": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:1932": {
+   "gem": [],
+   "datum": "2026-04-08"
+  },
+  "ECLI:NL:RVS:2026:1941": {
+   "gem": [],
+   "datum": "2026-04-08"
+  },
+  "ECLI:NL:RVS:2026:6088": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:461": {
+   "gem": [],
+   "datum": "2026-01-28"
+  },
+  "ECLI:NL:RVS:2026:478": {
+   "gem": [],
+   "datum": "2026-01-28"
+  },
+  "ECLI:NL:RVS:2026:4181": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4186": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4264": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:4272": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:5639": {
+   "gem": [],
+   "datum": "2026-09-23"
   }
  }
 }
