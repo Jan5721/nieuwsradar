@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "29-11-2026 20:37",
+ "bijgewerkt": "29-11-2026 20:55",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64956/film-over-filosoof-spinoza-te-zien-in-het-cultuurcentrum": {
    "titel": "Film over filosoof Spinoza te zien in het Cultuurcentrum",
@@ -824,24 +824,6 @@
    "prio": false,
    "tijd": "28-11 11:00"
   },
-  "https://www.ed.nl/asten/albanees-22-vervoerde-drugs-vanuit-belgie-voor-vier-keer-zijn-maandsalaris-forse-celstraf-dreigt~a1b099dba/": {
-   "titel": "Albanees (22) vervoerde drugs vanuit België voor vier keer zijn maandsalaris; forse celstraf dreigt",
-   "link": "https://www.ed.nl/asten/albanees-22-vervoerde-drugs-vanuit-belgie-voor-vier-keer-zijn-maandsalaris-forse-celstraf-dreigt~a1b099dba/",
-   "tekst": "Om zijn moeder en twee zusjes in Albanië een financiële buffer te geven, gaat S.L. (22) akkoord met het voorstel van een vriend om een drugstransport van België naar Nederland te doen. Hij werd bij Asten gepakt en dreigt nu jarenlang de cel in te gaan.",
-   "datum": "2026-11-28T10:00:15+00:00",
-   "eerst_gezien": "2026-11-28T10:13:19.764329+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Asten",
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "28-11 11:00"
-  },
   "https://www.ed.nl/deurne/restafvalberg-gemiddelde-inwoner-deurne-in-tien-jaar-tijd-20-kilo-kleiner~ac2a17ce/": {
    "titel": "Restafvalberg gemiddelde inwoner Deurne in tien jaar tijd 20 kilo kleiner",
    "link": "https://www.ed.nl/deurne/restafvalberg-gemiddelde-inwoner-deurne-in-tien-jaar-tijd-20-kilo-kleiner~ac2a17ce/",
@@ -875,6 +857,24 @@
    "dagen": 7,
    "prio": false,
    "tijd": "28-11 15:04"
+  },
+  "https://www.ed.nl/asten/albanees-22-vervoerde-drugs-vanuit-belgie-voor-vier-keer-zijn-maandsalaris-forse-celstraf-dreigt~a1b099dba/": {
+   "titel": "Albanees (22) vervoerde drugs vanuit België voor vier keer zijn maandsalaris; forse celstraf dreigt",
+   "link": "https://www.ed.nl/asten/albanees-22-vervoerde-drugs-vanuit-belgie-voor-vier-keer-zijn-maandsalaris-forse-celstraf-dreigt~a1b099dba/",
+   "tekst": "Om zijn moeder en twee zusjes in Albanië een financiële buffer te geven, gaat S.L. (22) akkoord met het voorstel van een vriend om een drugstransport van België naar Nederland te doen. Hij werd bij Asten gepakt en dreigt nu jarenlang de cel in te gaan.",
+   "datum": "2026-11-28T10:00:15+00:00",
+   "eerst_gezien": "2026-11-28T10:13:19.764329+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Asten",
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "28-11 11:00"
   },
   "https://www.ed.nl/helmond/24-x-een-verrassing-hier-in-helmond-koop-je-een-adventskalender~a9e949d4/": {
    "titel": "24 x een verrassing: hier in Helmond koop je een adventskalender",
@@ -4095,12 +4095,12 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108751309/fanfare-wilhelmina-in-de-prijzen-op-bbm-concours.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/108751393/fanfare-wilhelmina-in-de-prijzen-op-bbm-concours.html": {
    "titel": "Fanfare Wilhelmina in de prijzen op BBM-concours",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108751309/fanfare-wilhelmina-in-de-prijzen-op-bbm-concours.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108751393/fanfare-wilhelmina-in-de-prijzen-op-bbm-concours.html",
    "tekst": "",
-   "datum": "2026-11-29T19:31:03+00:00",
-   "eerst_gezien": "2026-11-29T19:34:24.281420+00:00",
+   "datum": "2026-11-29T19:49:08+00:00",
+   "eerst_gezien": "2026-11-29T19:53:10.900764+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -4110,7 +4110,7 @@
    "nieuw": true,
    "dagen": 7,
    "prio": false,
-   "tijd": "29-11 20:31"
+   "tijd": "29-11 20:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108751239/bij-rabauw-ruik-je-ineens-mout-en-hop-even-verderop-loop-je-door-een-kerk-eindhoven-had-weer-een-knotsgek-parcours.html": {
    "titel": "Bij Rabauw ruik je ineens mout en hop, even verderop loop je door een kerk: Eindhoven had weer een knotsgek parcours",
@@ -4124,7 +4124,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 20:19"
@@ -4678,23 +4678,6 @@
    "prio": false,
    "tijd": "23-11 19:53"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108680025/loek-sonnemans-30-springt-in-het-diepe-als-componist-het-voelt-helemaal-niet-als-werken.html": {
-   "titel": "Loek Sonnemans (30) springt in het diepe als componist: `Het voelt helemaal niet als werken`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108680025/loek-sonnemans-30-springt-in-het-diepe-als-componist-het-voelt-helemaal-niet-als-werken.html",
-   "tekst": "",
-   "datum": "2026-11-22T19:49:08+00:00",
-   "eerst_gezien": "2026-11-22T20:02:58.652551+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "22-11 20:49"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108750923/sse-wint-duel-om-derde-plek-glansrijk-een-fantastische-overwinning.html": {
    "titel": "SSE wint duel om derde plek glansrijk: `Een fantastische overwinning`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108750923/sse-wint-duel-om-derde-plek-glansrijk-een-fantastische-overwinning.html",
@@ -4894,107 +4877,39 @@
    "dagen": 7,
    "prio": false
   },
-  "https://112brabant.nl/2026/11/29/brandweer-rukt-uit-voor-industriebrand-bij-van-rooi-meat/": {
-   "titel": "Brandweer rukt uit voor industriebrand bij Van Rooi Meat",
-   "link": "https://112brabant.nl/2026/11/29/brandweer-rukt-uit-voor-industriebrand-bij-van-rooi-meat/",
-   "tekst": "HELMOND - Bij vleesverwerkingsbedrijf Van Rooi Meat aan de Roggedijk in Helmond heeft een brand gewoed. Vanuit het bedrijfspand was rookontwikkeling zichtbaar.",
-   "datum": "2026-11-29T06:39:02+00:00",
-   "eerst_gezien": "2026-11-29T06:49:25.018953+00:00",
-   "bron": "112Brabant",
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126203358a2liesselrit142558": {
+   "titel": "A2 Liessel Rit: 142558",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126203358a2liesselrit142558",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-11-29T20:33:58+01:00",
+   "eerst_gezien": "2026-11-29T19:53:10.900764+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
    "gemeenten": [
-    "Helmond"
+    "Deurne"
    ],
-   "soort": "112-nieuws",
+   "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
+   "nieuw": true,
+   "dagen": 2,
    "prio": false,
-   "tijd": "29-11 07:39"
+   "tijd": "29-11 20:33"
   },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126203105ongevalwegvervoerletselbiezendreefloonliessel": {
+   "titel": "Ongeval wegvervoer letsel Biezendreef Loon Liessel",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126203105ongevalwegvervoerletselbiezendreefloonliessel",
+   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
+   "datum": "2026-11-29T20:31:05+01:00",
+   "eerst_gezien": "2026-11-29T19:53:10.900764+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
    "gemeenten": [
-    "Someren"
+    "Deurne"
    ],
-   "soort": "Raad van State",
+   "soort": "112 politie",
    "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
+   "nieuw": true,
+   "dagen": 2,
    "prio": false,
-   "tijd": "18-11 01:00"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6655": {
-   "titel": "Bij besluit van 26 juli 2022 heeft het college van burgemeester en wethouders van Someren een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante] is eigenaar van het …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6655",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6655",
-   "datum": "2026-11-11T00:00:00+00:00",
-   "eerst_gezien": "2026-11-29T16:08:31.315664+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "11-11 01:00"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108751219/bij-rabauw-ruik-je-ineens-mout-en-hop-even-verderop-loop-je-door-een-kerk-eindhoven-had-weer-een-knotsgek-parcours.html": {
-   "titel": "Bij Rabauw ruik je ineens mout en hop, even verderop loop je door een kerk: Eindhoven had weer een knotsgek parcours",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108751219/bij-rabauw-ruik-je-ineens-mout-en-hop-even-verderop-loop-je-door-een-kerk-eindhoven-had-weer-een-knotsgek-parcours.html",
-   "tekst": "",
-   "datum": "2026-11-29T19:13:26+00:00",
-   "eerst_gezien": "2026-11-29T19:16:22.851306+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-11 20:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108748895/intertoys-medewerker-mick-ziet-de-hit-van-dit-jaar-over-de-toonbank-vliegen-400-toetsenborden-in-een-dag-uitverkocht.html": {
-   "titel": "Intertoys-medewerker Mick ziet de hit van dit jaar over de toonbank vliegen: 400 toetsenborden in één dag uitverkocht",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108748895/intertoys-medewerker-mick-ziet-de-hit-van-dit-jaar-over-de-toonbank-vliegen-400-toetsenborden-in-een-dag-uitverkocht.html",
-   "tekst": "",
-   "datum": "2026-11-29T12:49:07+00:00",
-   "eerst_gezien": "2026-11-29T13:03:38.765899+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-11 13:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108748894/kou-muziek-en-polonaise-bjorn-loopt-24-uur-lang-rond-de-molen-en-zamelt-duizenden-euros-in-voor-kika.html": {
-   "titel": "Kou, muziek en polonaise: Björn loopt 24 uur lang rond de molen en zamelt duizenden euro`s in voor KiKa",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108748894/kou-muziek-en-polonaise-bjorn-loopt-24-uur-lang-rond-de-molen-en-zamelt-duizenden-euros-in-voor-kika.html",
-   "tekst": "",
-   "datum": "2026-11-29T12:49:07+00:00",
-   "eerst_gezien": "2026-11-29T13:03:38.765899+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-11 13:49"
+   "tijd": "29-11 20:31"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#291126193615a1lieroprit142546": {
    "titel": "A1 Lierop Rit: 142546",
@@ -5556,6 +5471,125 @@
    "dagen": 2,
    "prio": false,
    "tijd": "29-11 04:25"
+  },
+  "https://112brabant.nl/2026/11/29/brandweer-rukt-uit-voor-industriebrand-bij-van-rooi-meat/": {
+   "titel": "Brandweer rukt uit voor industriebrand bij Van Rooi Meat",
+   "link": "https://112brabant.nl/2026/11/29/brandweer-rukt-uit-voor-industriebrand-bij-van-rooi-meat/",
+   "tekst": "HELMOND - Bij vleesverwerkingsbedrijf Van Rooi Meat aan de Roggedijk in Helmond heeft een brand gewoed. Vanuit het bedrijfspand was rookontwikkeling zichtbaar.",
+   "datum": "2026-11-29T06:39:02+00:00",
+   "eerst_gezien": "2026-11-29T06:49:25.018953+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-11 07:39"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6655": {
+   "titel": "Bij besluit van 26 juli 2022 heeft het college van burgemeester en wethouders van Someren een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante] is eigenaar van het …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6655",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6655",
+   "datum": "2026-11-11T00:00:00+00:00",
+   "eerst_gezien": "2026-11-29T16:08:31.315664+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "11-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108751309/fanfare-wilhelmina-in-de-prijzen-op-bbm-concours.html": {
+   "titel": "Fanfare Wilhelmina in de prijzen op BBM-concours",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108751309/fanfare-wilhelmina-in-de-prijzen-op-bbm-concours.html",
+   "tekst": "",
+   "datum": "2026-11-29T19:31:03+00:00",
+   "eerst_gezien": "2026-11-29T19:34:24.281420+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-11 20:31"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108751219/bij-rabauw-ruik-je-ineens-mout-en-hop-even-verderop-loop-je-door-een-kerk-eindhoven-had-weer-een-knotsgek-parcours.html": {
+   "titel": "Bij Rabauw ruik je ineens mout en hop, even verderop loop je door een kerk: Eindhoven had weer een knotsgek parcours",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108751219/bij-rabauw-ruik-je-ineens-mout-en-hop-even-verderop-loop-je-door-een-kerk-eindhoven-had-weer-een-knotsgek-parcours.html",
+   "tekst": "",
+   "datum": "2026-11-29T19:13:26+00:00",
+   "eerst_gezien": "2026-11-29T19:16:22.851306+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-11 20:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108748895/intertoys-medewerker-mick-ziet-de-hit-van-dit-jaar-over-de-toonbank-vliegen-400-toetsenborden-in-een-dag-uitverkocht.html": {
+   "titel": "Intertoys-medewerker Mick ziet de hit van dit jaar over de toonbank vliegen: 400 toetsenborden in één dag uitverkocht",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108748895/intertoys-medewerker-mick-ziet-de-hit-van-dit-jaar-over-de-toonbank-vliegen-400-toetsenborden-in-een-dag-uitverkocht.html",
+   "tekst": "",
+   "datum": "2026-11-29T12:49:07+00:00",
+   "eerst_gezien": "2026-11-29T13:03:38.765899+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-11 13:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108748894/kou-muziek-en-polonaise-bjorn-loopt-24-uur-lang-rond-de-molen-en-zamelt-duizenden-euros-in-voor-kika.html": {
+   "titel": "Kou, muziek en polonaise: Björn loopt 24 uur lang rond de molen en zamelt duizenden euro`s in voor KiKa",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108748894/kou-muziek-en-polonaise-bjorn-loopt-24-uur-lang-rond-de-molen-en-zamelt-duizenden-euros-in-voor-kika.html",
+   "tekst": "",
+   "datum": "2026-11-29T12:49:07+00:00",
+   "eerst_gezien": "2026-11-29T13:03:38.765899+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-11 13:49"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#291126030701a2astenrit142268": {
    "titel": "A2 Asten Rit: 142268",
@@ -7444,40 +7478,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "28-11 11:43"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#271126204813a2helmondrit141770": {
-   "titel": "A2 Helmond Rit: 141770",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271126204813a2helmondrit141770",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-11-27T20:48:13+01:00",
-   "eerst_gezien": "2026-11-27T20:18:29.968216+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "27-11 20:48"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#271126203612a2helmondrit141764": {
-   "titel": "A2 Helmond Rit: 141764",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271126203612a2helmondrit141764",
-   "tekst": "Ambulance 22-111 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-27T20:36:12+01:00",
-   "eerst_gezien": "2026-11-27T20:18:29.968216+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "27-11 20:36"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108740180/lara-12-belde-112-nadat-haar-moeder-lelijk-was-gevallen-en-voorkwam-erger-nu-wordt-ze-beloond.html": {
    "titel": "Lara (12) belde 112 nadat haar moeder lelijk was gevallen en voorkwam erger: nu wordt ze beloond",
@@ -17688,12 +17688,12 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 9,
+   "aantal": 8,
    "fout": ""
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 5,
+   "aantal": 6,
    "fout": ""
   },
   "ED Asten": {
@@ -17783,7 +17783,7 @@
   },
   "Drimble Asten": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 13,
    "fout": ""
   },
   "Drimble Someren": {
@@ -17793,7 +17793,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 35,
    "fout": ""
   },
   "112Brabant": {
@@ -19853,6 +19853,26 @@
    "gem": [],
    "datum": "2026-10-30"
   },
+  "ECLI:NL:RVS:2026:6456": {
+   "gem": [],
+   "datum": "2026-11-05"
+  },
+  "ECLI:NL:RVS:2026:6444": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:6268": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6260": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6491": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
   "ECLI:NL:RVS:2026:5489": {
    "gem": [],
    "datum": "2026-09-16"
@@ -20213,14 +20233,6 @@
    "gem": [],
    "datum": "2026-07-15"
   },
-  "ECLI:NL:RVS:2026:4076": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4092": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
   "ECLI:NL:RVS:2026:4190": {
    "gem": [],
    "datum": "2026-07-16"
@@ -20229,11 +20241,23 @@
    "gem": [],
    "datum": "2026-07-16"
   },
+  "ECLI:NL:RVS:2026:4998": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
   "ECLI:NL:RVS:2026:4999": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5008": {
+  "ECLI:NL:RVS:2026:5005": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5006": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5013": {
    "gem": [],
    "datum": "2026-08-26"
   },
@@ -20241,85 +20265,21 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5022": {
+  "ECLI:NL:RVS:2026:5015": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5026": {
+  "ECLI:NL:RVS:2026:5018": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5027": {
+  "ECLI:NL:RVS:2026:5019": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5903": {
+  "ECLI:NL:RVS:2026:5021": {
    "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2025:5683": {
-   "gem": [],
-   "datum": "2025-12-03"
-  },
-  "ECLI:NL:RVS:2026:4628": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:629": {
-   "gem": [],
-   "datum": "2026-02-04"
-  },
-  "ECLI:NL:RVS:2024:3150": {
-   "gem": [],
-   "datum": "2024-08-02"
-  },
-  "ECLI:NL:RVS:2026:4227": {
-   "gem": [],
-   "datum": "2026-07-20"
-  },
-  "ECLI:NL:RVS:2026:4255": {
-   "gem": [],
-   "datum": "2026-07-20"
-  },
-  "ECLI:NL:RVS:2026:4301": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:6456": {
-   "gem": [],
-   "datum": "2026-11-05"
-  },
-  "ECLI:NL:RVS:2026:6444": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:4577": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:4920": {
-   "gem": [],
-   "datum": "2026-08-25"
-  },
-  "ECLI:NL:RVS:2026:6268": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6260": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6491": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:5904": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5515": {
-   "gem": [],
-   "datum": "2026-09-16"
+   "datum": "2026-08-26"
   }
  }
 }
