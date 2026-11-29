@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "29-11-2026 20:55",
+ "bijgewerkt": "29-11-2026 21:13",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64956/film-over-filosoof-spinoza-te-zien-in-het-cultuurcentrum": {
    "titel": "Film over filosoof Spinoza te zien in het Cultuurcentrum",
@@ -4095,6 +4095,23 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108751473/heet-van-de-herdgang-poll-staat-psv-eerste-bij-het-ingaan-van-de-winterstop.html": {
+   "titel": "Heet van de Herdgang | Poll: Staat PSV eerste bij het ingaan van de winterstop'",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108751473/heet-van-de-herdgang-poll-staat-psv-eerste-bij-het-ingaan-van-de-winterstop.html",
+   "tekst": "",
+   "datum": "2026-11-29T20:01:05+00:00",
+   "eerst_gezien": "2026-11-29T20:11:18.293033+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-11 21:01"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108751393/fanfare-wilhelmina-in-de-prijzen-op-bbm-concours.html": {
    "titel": "Fanfare Wilhelmina in de prijzen op BBM-concours",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108751393/fanfare-wilhelmina-in-de-prijzen-op-bbm-concours.html",
@@ -4107,7 +4124,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 20:49"
@@ -4295,38 +4312,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 15:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108749485/dennis-geraerts-uit-someren-strijdt-tegen-japanse-duizendknoop-elke-dag-is-het-een-ander-feest.html": {
-   "titel": "Dennis Geraerts uit Someren strijdt tegen Japanse duizendknoop: `Elke dag is het een ander feest`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108749485/dennis-geraerts-uit-someren-strijdt-tegen-japanse-duizendknoop-elke-dag-is-het-een-ander-feest.html",
-   "tekst": "",
-   "datum": "2026-11-29T14:31:03+00:00",
-   "eerst_gezien": "2026-11-29T14:34:31.584288+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108749384/vrijwilligerspenning-voor-henk-vaes-mede-dankzij-hem-gingen-300-mensen-in-helmond-volleyen.html": {
-   "titel": "Vrijwilligerspenning voor Henk Vaes: `Mede dankzij hem gingen 300 mensen in Helmond volleyen`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108749384/vrijwilligerspenning-voor-henk-vaes-mede-dankzij-hem-gingen-300-mensen-in-helmond-volleyen.html",
-   "tekst": "",
-   "datum": "2026-11-29T14:13:25+00:00",
-   "eerst_gezien": "2026-11-29T14:16:24.691187+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108741013/van-buurtsuper-naar-supermarkt-van-1500-vierkante-meter-zeilberg-krijgt-er-heel-wat-nieuws-bij.html": {
    "titel": "Van buurtsuper naar supermarkt van 1500 vierkante meter: Zeilberg krijgt er heel wat nieuws bij",
@@ -4877,6 +4862,40 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126210202a2deurnerit142567": {
+   "titel": "A2 Deurne Rit: 142567",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126210202a2deurnerit142567",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-29T21:02:02+01:00",
+   "eerst_gezien": "2026-11-29T20:11:18.293033+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "29-11 21:02"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126205736a2helmondrit142566": {
+   "titel": "A2 Helmond Rit: 142566",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126205736a2helmondrit142566",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-11-29T20:57:36+01:00",
+   "eerst_gezien": "2026-11-29T20:11:18.293033+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "29-11 20:57"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#291126203358a2liesselrit142558": {
    "titel": "A2 Liessel Rit: 142558",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126203358a2liesselrit142558",
@@ -4889,7 +4908,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "29-11 20:33"
@@ -4906,7 +4925,7 @@
    ],
    "soort": "112 politie",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "29-11 20:31"
@@ -5522,6 +5541,38 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108749485/dennis-geraerts-uit-someren-strijdt-tegen-japanse-duizendknoop-elke-dag-is-het-een-ander-feest.html": {
+   "titel": "Dennis Geraerts uit Someren strijdt tegen Japanse duizendknoop: `Elke dag is het een ander feest`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108749485/dennis-geraerts-uit-someren-strijdt-tegen-japanse-duizendknoop-elke-dag-is-het-een-ander-feest.html",
+   "tekst": "",
+   "datum": "2026-11-29T14:31:03+00:00",
+   "eerst_gezien": "2026-11-29T14:34:31.584288+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108749384/vrijwilligerspenning-voor-henk-vaes-mede-dankzij-hem-gingen-300-mensen-in-helmond-volleyen.html": {
+   "titel": "Vrijwilligerspenning voor Henk Vaes: `Mede dankzij hem gingen 300 mensen in Helmond volleyen`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108749384/vrijwilligerspenning-voor-henk-vaes-mede-dankzij-hem-gingen-300-mensen-in-helmond-volleyen.html",
+   "tekst": "",
+   "datum": "2026-11-29T14:13:25+00:00",
+   "eerst_gezien": "2026-11-29T14:16:24.691187+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108751309/fanfare-wilhelmina-in-de-prijzen-op-bbm-concours.html": {
    "titel": "Fanfare Wilhelmina in de prijzen op BBM-concours",
@@ -7393,40 +7444,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "27-11 21:22"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#271126210441a2astenrit141780": {
-   "titel": "A2 Asten Rit: 141780",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271126210441a2astenrit141780",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-27T21:04:41+01:00",
-   "eerst_gezien": "2026-11-27T20:18:29.968216+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "27-11 21:04"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#271126210254a2somerenrit141778": {
-   "titel": "A2 Someren Rit: 141778",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271126210254a2somerenrit141778",
-   "tekst": "Ambulance 22-119 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-27T21:02:54+01:00",
-   "eerst_gezien": "2026-11-27T20:18:29.968216+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "27-11 21:02"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108742555/vrienden-en-collegas-vragen-in-den-haag-aandacht-en-actie-om-asmler-omar-elshal-34-naar-huis-te-halen.html": {
    "titel": "Vrienden en collega`s vragen in Den Haag aandacht en actie om ASML`er Omar Elshal (34) naar huis te halen",
@@ -13861,7 +13878,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "22-11 21:19"
   },
   "https://www.ed.nl/someren/man-steelt-voor-ruim-2500-euro-aan-cosmetica-bij-kruidvat-in-someren~aa4c8a03/": {
    "titel": "Man steelt voor ruim 2500 euro aan cosmetica bij Kruidvat in Someren",
@@ -16078,23 +16096,6 @@
    "prio": false,
    "tijd": "24-11 06:49"
   },
-  "https://www.ed.nl/deurne/deurnese-horecabazen-geven-het-nieuwe-stappen-een-impuls-de-kroeg-in-op-zondagmiddag~af209b0d/": {
-   "titel": "Deurnese horecabazen geven het nieuwe stappen een impuls: ‘De kroeg in op zondagmiddag’",
-   "link": "https://www.ed.nl/deurne/deurnese-horecabazen-geven-het-nieuwe-stappen-een-impuls-de-kroeg-in-op-zondagmiddag~af209b0d/",
-   "tekst": "Zes cafés, zeven livebands. In Deurnese horecazaken rond de Markt klinken zondag meezingers, rocknummers, oude en nieuwe hits en Elvis-liedjes. Als je wil, kun je overal binnenlopen en van elk optreden iets meepikken.",
-   "datum": "2026-11-22T20:00:00+00:00",
-   "eerst_gezien": "2026-11-22T20:02:58.652551+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "22-11 21:00"
-  },
   "https://www.omroepbrabant.nl/nieuws/6035886/enorme-drukte-op-brabantse-snelwegen-meerdere-lange-files": {
    "titel": "Enorme drukte op Brabantse snelwegen: meerdere lange files",
    "link": "https://www.omroepbrabant.nl/nieuws/6035886/enorme-drukte-op-brabantse-snelwegen-meerdere-lange-files",
@@ -17773,7 +17774,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 13,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -17793,7 +17794,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 35,
+   "aantal": 37,
    "fout": ""
   },
   "112Brabant": {
@@ -20233,17 +20234,33 @@
    "gem": [],
    "datum": "2026-07-15"
   },
-  "ECLI:NL:RVS:2026:4190": {
+  "ECLI:NL:RVS:2026:4099": {
+   "gem": [],
+   "datum": "2026-07-15"
+  },
+  "ECLI:NL:RVS:2026:4996": {
+   "gem": [
+    "Helmond"
+   ],
+   "titel": "Bij besluit van 17 oktober 2023 heeft het college van burgemeester en wethouders van Beverwijk aan RSB Brothers B.V. (RSB) een omgevingsvergunning verleend voor de realisatie van een …",
+   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:4996",
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4081": {
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4191": {
+  "ECLI:NL:RVS:2026:4092": {
    "gem": [],
    "datum": "2026-07-16"
   },
   "ECLI:NL:RVS:2026:4998": {
    "gem": [],
    "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4225": {
+   "gem": [],
+   "datum": "2026-07-16"
   },
   "ECLI:NL:RVS:2026:4999": {
    "gem": [],
@@ -20257,27 +20274,11 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5013": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
   "ECLI:NL:RVS:2026:5014": {
    "gem": [],
    "datum": "2026-08-26"
   },
   "ECLI:NL:RVS:2026:5015": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5018": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5019": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5021": {
    "gem": [],
    "datum": "2026-08-26"
   }
