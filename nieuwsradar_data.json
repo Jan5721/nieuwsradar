@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "29-11-2026 05:43",
+ "bijgewerkt": "29-11-2026 06:01",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64953/de-mooiste-lezersfotos-van-deze-week": {
    "titel": "De mooiste lezersfoto’s van deze week",
@@ -1009,10 +1009,27 @@
    "prio": false,
    "tijd": "27-11 15:25"
   },
+  "https://www.omroepbrabant.nl/nieuws/6036638/brandmelding-bij-van-rooi-meat-in-helmond": {
+   "titel": "Brandmelding bij Van Rooi Meat in Helmond",
+   "link": "https://www.omroepbrabant.nl/nieuws/6036638/brandmelding-bij-van-rooi-meat-in-helmond",
+   "tekst": "",
+   "datum": "2026-11-29T04:58:22.594229+00:00",
+   "eerst_gezien": "2026-11-29T04:58:22.594229+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-11 05:58"
+  },
   "https://www.omroepbrabant.nl/nieuws/6036605/waterstoring-rond-de-binnen-parallelweg-in-helmond": {
    "titel": "Waterstoring rond de Binnen Parallelweg in Helmond",
    "link": "https://www.omroepbrabant.nl/nieuws/6036605/waterstoring-rond-de-binnen-parallelweg-in-helmond",
-   "tekst": "",
+   "tekst": "De waterstoring rond de Binnen Parallelweg in Helmond is verholpen. Door een lekkage hadden bewoners zaterdagmiddag last van geen water, bruin water of lage waterdruk.",
    "datum": "2026-11-28T14:18:45.243924+00:00",
    "eerst_gezien": "2026-11-28T14:18:45.243924+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -1046,7 +1063,7 @@
   "https://www.omroepbrabant.nl/nieuws/6036490/helmond-stelt-nieuwe-subsidieregels-sociale-woningbouw-vast": {
    "titel": "Helmond stelt nieuwe subsidieregels sociale woningbouw vast",
    "link": "https://www.omroepbrabant.nl/nieuws/6036490/helmond-stelt-nieuwe-subsidieregels-sociale-woningbouw-vast",
-   "tekst": "Het college van burgemeester en wethouders van Helmond heeft de Nadere regels subsidie stimuleringsfonds sociale woningbouw Helmond 2027 vastgesteld. Deze regeling treedt op 1 januari 2027 in werking.",
+   "tekst": "vrijdag Het college van burgemeester en wethouders van Helmond heeft de Nadere regels subsidie stimuleringsfonds sociale woningbouw Helmond 2027 vastgesteld. Deze regeling treedt op 1 januari 2027 in werking.",
    "datum": "2026-11-27T09:26:03.763400+00:00",
    "eerst_gezien": "2026-11-27T09:26:03.763400+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -1503,23 +1520,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "24-11 16:07"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6035055/stroomstoring-in-helmond-herstel-verwacht-rond-half-drie": {
-   "titel": "Stroomstoring in Helmond: herstel verwacht rond half drie",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035055/stroomstoring-in-helmond-herstel-verwacht-rond-half-drie",
-   "tekst": "17 november 2026 De stroomstoring in Helmond is opgelost. Minder dan 25 adressen zaten sinds half elf vanochtend zonder stroom. De storing duurde tot elf uur zevenenveertig.",
-   "datum": "2026-11-24T10:35:18.745886+00:00",
-   "eerst_gezien": "2026-11-24T10:35:18.745886+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 11:35"
   },
   "https://www.omroepbrabant.nl/nieuws/6036542/haal-de-schaatsen-maar-uit-het-vet-hier-gaan-ze-al-het-ijs-op": {
    "titel": "Haal de schaatsen maar uit het vet, hier gaan ze al het ijs op",
@@ -4855,6 +4855,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6035055/stroomstoring-in-helmond-herstel-verwacht-rond-half-drie": {
+   "titel": "Stroomstoring in Helmond: herstel verwacht rond half drie",
+   "link": "https://www.omroepbrabant.nl/nieuws/6035055/stroomstoring-in-helmond-herstel-verwacht-rond-half-drie",
+   "tekst": "17 november 2026 De stroomstoring in Helmond is opgelost. Minder dan 25 adressen zaten sinds half elf vanochtend zonder stroom. De storing duurde tot elf uur zevenenveertig.",
+   "datum": "2026-11-24T10:35:18.745886+00:00",
+   "eerst_gezien": "2026-11-24T10:35:18.745886+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "24-11 11:35"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#291126042554a2helmondrit142276": {
    "titel": "A2 Helmond Rit: 142276",
@@ -19368,13 +19385,13 @@
    "gem": [],
    "datum": "2026-08-19"
   },
-  "ECLI:NL:RVS:2026:1840": {
-   "gem": [],
-   "datum": "2026-04-01"
-  },
   "ECLI:NL:RVS:2026:5777": {
    "gem": [],
    "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:1840": {
+   "gem": [],
+   "datum": "2026-04-01"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -19732,10 +19749,6 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4076": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
   "ECLI:NL:RVS:2026:4081": {
    "gem": [],
    "datum": "2026-07-16"
@@ -19748,23 +19761,11 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4191": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4998": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
   "ECLI:NL:RVS:2026:4225": {
    "gem": [],
    "datum": "2026-07-16"
   },
   "ECLI:NL:RVS:2026:4999": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5005": {
    "gem": [],
    "datum": "2026-08-26"
   },
@@ -19776,7 +19777,19 @@
    "gem": [],
    "datum": "2026-08-26"
   },
+  "ECLI:NL:RVS:2026:5010": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5014": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
   "ECLI:NL:RVS:2026:5015": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5022": {
    "gem": [],
    "datum": "2026-08-26"
   }
