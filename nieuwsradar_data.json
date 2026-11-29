@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "29-11-2026 12:12",
+ "bijgewerkt": "29-11-2026 12:32",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64953/de-mooiste-lezersfotos-van-deze-week": {
    "titel": "De mooiste lezersfoto’s van deze week",
@@ -4059,6 +4059,23 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108748306/in-de-ban-van-black-friday-de-laatste-sinterklaascadeautjes-inslaan-ik-word-hebberig-van-al-die-kortingen.html": {
+   "titel": "In de ban van Black Friday de laatste sinterklaascadeautjes inslaan: `Ik word hebberig van al die kortingen`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108748306/in-de-ban-van-black-friday-de-laatste-sinterklaascadeautjes-inslaan-ik-word-hebberig-van-al-die-kortingen.html",
+   "tekst": "",
+   "datum": "2026-11-29T11:19:03+00:00",
+   "eerst_gezien": "2026-11-29T11:28:19.131949+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-11 12:19"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108748145/finn-27-deelt-online-alles-over-zijn-weg-van-meisje-naar-jongen-ik-hoop-dat-mensen-zien-dat-je-schijt-moet-hebben.html": {
    "titel": "Finn (27) deelt online alles over zijn weg van meisje naar jongen: `Ik hoop dat mensen zien dat je schijt moet hebben`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108748145/finn-27-deelt-online-alles-over-zijn-weg-van-meisje-naar-jongen-ik-hoop-dat-mensen-zien-dat-je-schijt-moet-hebben.html",
@@ -4261,22 +4278,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 06:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108746712/restafvalberg-gemiddelde-inwoner-helmond-in-tien-jaar-tijd-103-kilo-kleiner.html": {
-   "titel": "Restafvalberg gemiddelde inwoner Helmond in tien jaar tijd 103 kilo kleiner",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108746712/restafvalberg-gemiddelde-inwoner-helmond-in-tien-jaar-tijd-103-kilo-kleiner.html",
-   "tekst": "",
-   "datum": "2026-11-29T05:19:01+00:00",
-   "eerst_gezien": "2026-11-29T05:34:57.092368+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108741013/van-buurtsuper-naar-supermarkt-van-1500-vierkante-meter-zeilberg-krijgt-er-heel-wat-nieuws-bij.html": {
    "titel": "Van buurtsuper naar supermarkt van 1500 vierkante meter: Zeilberg krijgt er heel wat nieuws bij",
@@ -4826,6 +4827,40 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126122500a2helmondrit142418": {
+   "titel": "A2 Helmond Rit: 142418",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126122500a2helmondrit142418",
+   "tekst": "Ambulance 22-121 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-29T12:25:00+01:00",
+   "eerst_gezien": "2026-11-29T11:28:19.131949+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "29-11 12:25"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126122337a1helmondrit142416": {
+   "titel": "A1 Helmond Rit: 142416",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126122337a1helmondrit142416",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-29T12:23:37+01:00",
+   "eerst_gezien": "2026-11-29T11:28:19.131949+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "29-11 12:23"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#291126120418a1deurnerit142407": {
    "titel": "A1 Deurne Rit: 142407",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126120418a1deurnerit142407",
@@ -4838,7 +4873,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "29-11 12:04"
@@ -5438,40 +5473,6 @@
    "prio": false,
    "tijd": "28-11 18:24"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#281126172646a2helmondrit142119": {
-   "titel": "A2 Helmond Rit: 142119",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281126172646a2helmondrit142119",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-28T17:26:46+01:00",
-   "eerst_gezien": "2026-11-28T17:45:12.392434+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "28-11 17:26"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#281126171144a2helmondrit142113": {
-   "titel": "A2 Helmond Rit: 142113",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281126171144a2helmondrit142113",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-28T17:11:44+01:00",
-   "eerst_gezien": "2026-11-28T17:45:12.392434+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "28-11 17:11"
-  },
   "https://112brabant.nl/2026/11/29/brandweer-rukt-uit-voor-industriebrand-bij-van-rooi-meat/": {
    "titel": "Brandweer rukt uit voor industriebrand bij Van Rooi Meat",
    "link": "https://112brabant.nl/2026/11/29/brandweer-rukt-uit-voor-industriebrand-bij-van-rooi-meat/",
@@ -5505,6 +5506,56 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108746712/restafvalberg-gemiddelde-inwoner-helmond-in-tien-jaar-tijd-103-kilo-kleiner.html": {
+   "titel": "Restafvalberg gemiddelde inwoner Helmond in tien jaar tijd 103 kilo kleiner",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108746712/restafvalberg-gemiddelde-inwoner-helmond-in-tien-jaar-tijd-103-kilo-kleiner.html",
+   "tekst": "",
+   "datum": "2026-11-29T05:19:01+00:00",
+   "eerst_gezien": "2026-11-29T05:34:57.092368+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#281126172646a2helmondrit142119": {
+   "titel": "A2 Helmond Rit: 142119",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281126172646a2helmondrit142119",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-28T17:26:46+01:00",
+   "eerst_gezien": "2026-11-28T17:45:12.392434+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "28-11 17:26"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#281126171144a2helmondrit142113": {
+   "titel": "A2 Helmond Rit: 142113",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281126171144a2helmondrit142113",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-28T17:11:44+01:00",
+   "eerst_gezien": "2026-11-28T17:45:12.392434+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "28-11 17:11"
   },
   "https://www.ed.nl/helmond/cel-dreigt-voor-hardleerse-scooterrijder-22-die-geen-rijbewijs-heeft-maar-wel-coke-bij-zich-heeft-en-een-ongeluk-veroorzaakt~a3a0e7b8/": {
    "titel": "Cel dreigt voor hardleerse scooterrijder (22) die geen rijbewijs heeft, maar wel coke bij zich heeft en een ongeluk veroorzaakt",
@@ -17483,72 +17534,6 @@
    "prio": false,
    "tijd": "22-11 12:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108677176/in-dit-veghelse-clubhuis-krijgt-iedereen-de-code-zodat-niemand-zich-buitengesloten-voelt-het-gaat-bij-ons-vooral-om-de-gezelligheid.html": {
-   "titel": "In dit Veghelse clubhuis krijgt iedereen de code, zodat niemand zich buitengesloten voelt: `Het gaat bij ons vooral om de gezelligheid`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108677176/in-dit-veghelse-clubhuis-krijgt-iedereen-de-code-zodat-niemand-zich-buitengesloten-voelt-het-gaat-bij-ons-vooral-om-de-gezelligheid.html",
-   "tekst": "",
-   "datum": "2026-11-22T11:19:03+00:00",
-   "eerst_gezien": "2026-11-22T11:29:24.674616+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "22-11 12:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108677175/jazz-cafe-mierlo-heeft-het-programma-voor-volgend-jaar-rond.html": {
-   "titel": "Jazz Café Mierlo heeft het programma voor volgend jaar rond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108677175/jazz-cafe-mierlo-heeft-het-programma-voor-volgend-jaar-rond.html",
-   "tekst": "",
-   "datum": "2026-11-22T11:19:02+00:00",
-   "eerst_gezien": "2026-11-22T11:29:24.674616+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "22-11 12:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108677141/in-dit-veghelse-clubhuis-krijgt-iedereen-de-code-zodat-niemand-zich-buitengesloten-voelt-het-gaat-bij-ons-vooral-om-de-gezelligheid.html": {
-   "titel": "In dit Veghelse clubhuis krijgt iedereen de code, zodat niemand zich buitengesloten voelt: `Het gaat bij ons vooral om de gezelligheid`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108677141/in-dit-veghelse-clubhuis-krijgt-iedereen-de-code-zodat-niemand-zich-buitengesloten-voelt-het-gaat-bij-ons-vooral-om-de-gezelligheid.html",
-   "tekst": "",
-   "datum": "2026-11-22T11:13:25+00:00",
-   "eerst_gezien": "2026-11-22T11:29:24.674616+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108677140/jazz-cafe-mierlo-heeft-het-programma-voor-volgend-jaar-rond.html": {
-   "titel": "Jazz Café Mierlo heeft het programma voor volgend jaar rond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108677140/jazz-cafe-mierlo-heeft-het-programma-voor-volgend-jaar-rond.html",
-   "tekst": "",
-   "datum": "2026-11-22T11:13:25+00:00",
-   "eerst_gezien": "2026-11-22T11:29:24.674616+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108678570/heet-van-de-herdgang-zeg-kovar-oei-oei-oei-geef-hem-eens-een-loei.html": {
    "titel": "Heet van de Herdgang | `Zeg Kovar: oei, oei, oei: geef hem eens een loei!`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108678570/heet-van-de-herdgang-zeg-kovar-oei-oei-oei-geef-hem-eens-een-loei.html",
@@ -19718,13 +19703,13 @@
    "gem": [],
    "datum": "2026-08-19"
   },
-  "ECLI:NL:RVS:2026:1840": {
-   "gem": [],
-   "datum": "2026-04-01"
-  },
   "ECLI:NL:RVS:2026:5777": {
    "gem": [],
    "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:1840": {
+   "gem": [],
+   "datum": "2026-04-01"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -20102,21 +20087,89 @@
    "gem": [],
    "datum": "2026-07-16"
   },
+  "ECLI:NL:RVS:2026:4998": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
   "ECLI:NL:RVS:2026:4225": {
    "gem": [],
    "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4999": {
+   "gem": [],
+   "datum": "2026-08-26"
   },
   "ECLI:NL:RVS:2026:5005": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5008": {
+  "ECLI:NL:RVS:2026:5013": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5014": {
+  "ECLI:NL:RVS:2026:5015": {
    "gem": [],
    "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5019": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5022": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5025": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5026": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5925": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:1379": {
+   "gem": [],
+   "datum": "2026-03-11"
+  },
+  "ECLI:NL:RVS:2026:5903": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5793": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2025:5683": {
+   "gem": [],
+   "datum": "2025-12-03"
+  },
+  "ECLI:NL:RVS:2026:4628": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2026:6252": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:5477": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:6088": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:4178": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4180": {
+   "gem": [],
+   "datum": "2026-07-17"
   }
  }
 }
