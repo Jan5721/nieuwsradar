@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "29-11-2026 13:10",
+ "bijgewerkt": "29-11-2026 13:30",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64953/de-mooiste-lezersfotos-van-deze-week": {
    "titel": "De mooiste lezersfoto’s van deze week",
@@ -4071,7 +4071,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 12:49"
@@ -4845,56 +4845,22 @@
    "dagen": 7,
    "prio": false
   },
-  "https://112brabant.nl/2026/11/29/brandweer-rukt-uit-voor-industriebrand-bij-van-rooi-meat/": {
-   "titel": "Brandweer rukt uit voor industriebrand bij Van Rooi Meat",
-   "link": "https://112brabant.nl/2026/11/29/brandweer-rukt-uit-voor-industriebrand-bij-van-rooi-meat/",
-   "tekst": "HELMOND - Bij vleesverwerkingsbedrijf Van Rooi Meat aan de Roggedijk in Helmond heeft een brand gewoed. Vanuit het bedrijfspand was rookontwikkeling zichtbaar.",
-   "datum": "2026-11-29T06:39:02+00:00",
-   "eerst_gezien": "2026-11-29T06:49:25.018953+00:00",
-   "bron": "112Brabant",
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126123852a2helmondrit142421": {
+   "titel": "A2 Helmond Rit: 142421",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126123852a2helmondrit142421",
+   "tekst": "Ambulance 22-121 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-29T12:38:52+01:00",
+   "eerst_gezien": "2026-11-29T12:26:09.279339+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
    "gemeenten": [
     "Helmond"
    ],
-   "soort": "112-nieuws",
+   "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
+   "nieuw": true,
+   "dagen": 2,
    "prio": false,
-   "tijd": "29-11 07:39"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "18-11 01:00"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108748306/in-de-ban-van-black-friday-de-laatste-sinterklaascadeautjes-inslaan-ik-word-hebberig-van-al-die-kortingen.html": {
-   "titel": "In de ban van Black Friday de laatste sinterklaascadeautjes inslaan: `Ik word hebberig van al die kortingen`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108748306/in-de-ban-van-black-friday-de-laatste-sinterklaascadeautjes-inslaan-ik-word-hebberig-van-al-die-kortingen.html",
-   "tekst": "",
-   "datum": "2026-11-29T11:19:03+00:00",
-   "eerst_gezien": "2026-11-29T11:28:19.131949+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-11 12:19"
+   "tijd": "29-11 12:38"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#291126122500a2helmondrit142418": {
    "titel": "A2 Helmond Rit: 142418",
@@ -5524,6 +5490,57 @@
    "dagen": 2,
    "prio": false,
    "tijd": "28-11 19:17"
+  },
+  "https://112brabant.nl/2026/11/29/brandweer-rukt-uit-voor-industriebrand-bij-van-rooi-meat/": {
+   "titel": "Brandweer rukt uit voor industriebrand bij Van Rooi Meat",
+   "link": "https://112brabant.nl/2026/11/29/brandweer-rukt-uit-voor-industriebrand-bij-van-rooi-meat/",
+   "tekst": "HELMOND - Bij vleesverwerkingsbedrijf Van Rooi Meat aan de Roggedijk in Helmond heeft een brand gewoed. Vanuit het bedrijfspand was rookontwikkeling zichtbaar.",
+   "datum": "2026-11-29T06:39:02+00:00",
+   "eerst_gezien": "2026-11-29T06:49:25.018953+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-11 07:39"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108748306/in-de-ban-van-black-friday-de-laatste-sinterklaascadeautjes-inslaan-ik-word-hebberig-van-al-die-kortingen.html": {
+   "titel": "In de ban van Black Friday de laatste sinterklaascadeautjes inslaan: `Ik word hebberig van al die kortingen`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108748306/in-de-ban-van-black-friday-de-laatste-sinterklaascadeautjes-inslaan-ik-word-hebberig-van-al-die-kortingen.html",
+   "tekst": "",
+   "datum": "2026-11-29T11:19:03+00:00",
+   "eerst_gezien": "2026-11-29T11:28:19.131949+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-11 12:19"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#281126182449a2helmondrit142128": {
    "titel": "A2 Helmond Rit: 142128",
@@ -17687,7 +17704,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 38,
    "fout": ""
   },
   "112Brabant": {
@@ -19687,6 +19704,22 @@
    "gem": [],
    "datum": "2026-11-11"
   },
+  "ECLI:NL:RVS:2026:6327": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6522": {
+   "gem": [],
+   "datum": "2026-11-05"
+  },
+  "ECLI:NL:RVS:2026:6359": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6405": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
   "ECLI:NL:RVS:2026:5489": {
    "gem": [],
    "datum": "2026-09-16"
@@ -20083,7 +20116,27 @@
    "gem": [],
    "datum": "2026-07-16"
   },
+  "ECLI:NL:RVS:2026:4998": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4225": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
   "ECLI:NL:RVS:2026:4999": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5005": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5006": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5008": {
    "gem": [],
    "datum": "2026-08-26"
   },
@@ -20091,7 +20144,27 @@
    "gem": [],
    "datum": "2026-08-26"
   },
+  "ECLI:NL:RVS:2026:5013": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
   "ECLI:NL:RVS:2026:5014": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5015": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5018": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5019": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5021": {
    "gem": [],
    "datum": "2026-08-26"
   },
@@ -20103,57 +20176,73 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5894": {
+  "ECLI:NL:RVS:2026:5025": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5324": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5925": {
    "gem": [],
    "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:4569": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:5475": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5811": {
+   "gem": [],
+   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2026:5793": {
    "gem": [],
    "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:5955": {
+  "ECLI:NL:RVS:2026:1942": {
    "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-04-08"
+  },
+  "ECLI:NL:RVS:2026:1941": {
+   "gem": [],
+   "datum": "2026-04-08"
   },
   "ECLI:NL:RVS:2026:4608": {
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6327": {
+  "ECLI:NL:RVS:2026:461": {
    "gem": [],
-   "datum": "2026-10-28"
+   "datum": "2026-01-28"
   },
-  "ECLI:NL:RVS:2026:4178": {
+  "ECLI:NL:RVS:2026:4180": {
    "gem": [],
    "datum": "2026-07-17"
   },
-  "ECLI:NL:RVS:2026:4265": {
+  "ECLI:NL:RVS:2026:4193": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4277": {
    "gem": [],
    "datum": "2026-07-22"
   },
-  "ECLI:NL:RVS:2026:4307": {
+  "ECLI:NL:RVS:2026:4285": {
    "gem": [],
    "datum": "2026-07-22"
   },
-  "ECLI:NL:RVS:2026:6522": {
+  "ECLI:NL:RVS:2026:5639": {
    "gem": [],
-   "datum": "2026-11-05"
+   "datum": "2026-09-23"
   },
-  "ECLI:NL:RVS:2026:6359": {
+  "ECLI:NL:RVS:2026:6289": {
    "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6405": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:5837": {
-   "gem": [],
-   "datum": "2026-10-05"
-  },
-  "ECLI:NL:RVS:2026:5954": {
-   "gem": [],
-   "datum": "2026-10-09"
+   "datum": "2026-10-29"
   }
  }
 }
