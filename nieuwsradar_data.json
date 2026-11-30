@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "30-11-2026 20:44",
+ "bijgewerkt": "30-11-2026 21:02",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64981/tim-jansen-verlengt-contract-als-hoofdtrainer-sjvv": {
    "titel": "Tim Jansen verlengt contract als hoofdtrainer van SJVV",
@@ -684,7 +684,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 19:30"
@@ -3975,12 +3975,29 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108761304/ronald-52-is-derde-generatie-bij-100-jarige-kapsalon-in-helmond-een-week-voor-zn-dood-stond-vader-nog-te-knippen.html": {
-   "titel": "Ronald (52) is derde generatie bij 100-jarige kapsalon in Helmond: `Een week voor z`n dood stond vader nog te knippen`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108761304/ronald-52-is-derde-generatie-bij-100-jarige-kapsalon-in-helmond-een-week-voor-zn-dood-stond-vader-nog-te-knippen.html",
+  "https://drimble.nl/regio/noord-brabant/helmond/108761386/marietje-105-heeft-een-verjaardagswens-blijven-zoals-ik-nu-ben.html": {
+   "titel": "Marietje (105) heeft één verjaardagswens : `Blijven zoals ik nu ben`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108761386/marietje-105-heeft-een-verjaardagswens-blijven-zoals-ik-nu-ben.html",
    "tekst": "",
-   "datum": "2026-11-30T19:33:02+00:00",
-   "eerst_gezien": "2026-11-30T19:41:06.155759+00:00",
+   "datum": "2026-11-30T19:49:12+00:00",
+   "eerst_gezien": "2026-11-30T19:59:58.416238+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 20:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108761384/ronald-52-is-derde-generatie-bij-100-jarige-kapsalon-in-helmond-een-week-voor-zn-dood-stond-vader-nog-te-knippen.html": {
+   "titel": "Ronald (52) is derde generatie bij 100-jarige kapsalon in Helmond: `Een week voor z`n dood stond vader nog te knippen`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108761384/ronald-52-is-derde-generatie-bij-100-jarige-kapsalon-in-helmond-een-week-voor-zn-dood-stond-vader-nog-te-knippen.html",
+   "tekst": "",
+   "datum": "2026-11-30T19:49:08+00:00",
+   "eerst_gezien": "2026-11-30T19:59:58.416238+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -4140,39 +4157,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 18:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108760539/liesbeth-68-hoort-al-22-jaar-dezelfde-smoesjes-bij-het-afgeven-van-konijnen-nu-is-ze-de-mensen-beu.html": {
-   "titel": "Liesbeth (68) hoort al 22 jaar dezelfde smoesjes bij het afgeven van konijnen, nu is ze de mensen beu",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108760539/liesbeth-68-hoort-al-22-jaar-dezelfde-smoesjes-bij-het-afgeven-van-konijnen-nu-is-ze-de-mensen-beu.html",
-   "tekst": "",
-   "datum": "2026-11-30T17:13:25+00:00",
-   "eerst_gezien": "2026-11-30T17:31:13.346841+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 18:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108760537/eindhovenaar-wilde-er-een-bietje-bijhoren-om-ziet-het-anders-en-eist-lange-celstraf-voor-handel-in-cocaine.html": {
-   "titel": "Eindhovenaar `wilde er een bietje bijhoren`, OM ziet het anders en eist lange celstraf voor handel in cocaïne",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108760537/eindhovenaar-wilde-er-een-bietje-bijhoren-om-ziet-het-anders-en-eist-lange-celstraf-voor-handel-in-cocaine.html",
-   "tekst": "",
-   "datum": "2026-11-30T17:13:25+00:00",
-   "eerst_gezien": "2026-11-30T17:31:13.346841+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108760202/video-aandacht-voor-sing-with-me-ster-lotte-en-campagne-orange-the-world-in-week-uit-de-streek.html": {
    "titel": "[VIDEO] Aandacht voor Sing with Me-ster Lotte en campagne Orange the World in Week uit de Streek",
@@ -4707,6 +4691,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "27-11 17:59"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126205755a2somerenrit143054": {
+   "titel": "A2 Someren Rit: 143054",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126205755a2somerenrit143054",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-30T20:57:55+01:00",
+   "eerst_gezien": "2026-11-30T19:59:58.416238+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "30-11 20:57"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#301126201622a2helmondrit143035": {
    "titel": "A2 Helmond Rit: 143035",
@@ -5354,6 +5355,55 @@
    "dagen": 21,
    "prio": false,
    "tijd": "30-11 00:01"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108761304/ronald-52-is-derde-generatie-bij-100-jarige-kapsalon-in-helmond-een-week-voor-zn-dood-stond-vader-nog-te-knippen.html": {
+   "titel": "Ronald (52) is derde generatie bij 100-jarige kapsalon in Helmond: `Een week voor z`n dood stond vader nog te knippen`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108761304/ronald-52-is-derde-generatie-bij-100-jarige-kapsalon-in-helmond-een-week-voor-zn-dood-stond-vader-nog-te-knippen.html",
+   "tekst": "",
+   "datum": "2026-11-30T19:33:02+00:00",
+   "eerst_gezien": "2026-11-30T19:41:06.155759+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108760539/liesbeth-68-hoort-al-22-jaar-dezelfde-smoesjes-bij-het-afgeven-van-konijnen-nu-is-ze-de-mensen-beu.html": {
+   "titel": "Liesbeth (68) hoort al 22 jaar dezelfde smoesjes bij het afgeven van konijnen, nu is ze de mensen beu",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108760539/liesbeth-68-hoort-al-22-jaar-dezelfde-smoesjes-bij-het-afgeven-van-konijnen-nu-is-ze-de-mensen-beu.html",
+   "tekst": "",
+   "datum": "2026-11-30T17:13:25+00:00",
+   "eerst_gezien": "2026-11-30T17:31:13.346841+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 18:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108760537/eindhovenaar-wilde-er-een-bietje-bijhoren-om-ziet-het-anders-en-eist-lange-celstraf-voor-handel-in-cocaine.html": {
+   "titel": "Eindhovenaar `wilde er een bietje bijhoren`, OM ziet het anders en eist lange celstraf voor handel in cocaïne",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108760537/eindhovenaar-wilde-er-een-bietje-bijhoren-om-ziet-het-anders-en-eist-lange-celstraf-voor-handel-in-cocaine.html",
+   "tekst": "",
+   "datum": "2026-11-30T17:13:25+00:00",
+   "eerst_gezien": "2026-11-30T17:31:13.346841+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.ed.nl/helmond/een-week-voor-zn-dood-stond-vader-nog-te-knippen-ronald-52-is-derde-generatie-bij-100-jarige-kapsalon~ac06f51f/": {
    "titel": "‘Een week voor z’n dood stond vader nog te knippen’: Ronald (52) is derde generatie bij 100-jarige kapsalon",
@@ -8589,23 +8639,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 09:13"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#281126204340a2lieroprit142169": {
-   "titel": "A2 Lierop Rit: 142169",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281126204340a2lieroprit142169",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-28T20:43:40+01:00",
-   "eerst_gezien": "2026-11-28T20:34:37.112424+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "28-11 20:43"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108747279/oranjebuurtbewoners-bakel-moeten-toch-afscheid-nemen-van-oude-bomen.html": {
    "titel": "Oranjebuurtbewoners Bakel moeten toch afscheid nemen van oude bomen",
@@ -17311,40 +17344,6 @@
    "prio": false,
    "tijd": "23-11 21:31"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108690129/vier-fans-blikken-terug-op-wish-outdoor-het-was-altijd-bijzonder-groot-gewoon-bij-ons-in-de-buurt.html": {
-   "titel": "Vier fans blikken terug op Wish Outdoor: `Het was altijd bijzonder groot, gewoon bij ons in de buurt`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108690129/vier-fans-blikken-terug-op-wish-outdoor-het-was-altijd-bijzonder-groot-gewoon-bij-ons-in-de-buurt.html",
-   "tekst": "",
-   "datum": "2026-11-23T19:49:08+00:00",
-   "eerst_gezien": "2026-11-23T19:55:17.695041+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 20:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108690127/spektakelgarantie-mourinho-houdt-het-netjes-richting-real-madrid-psv-op-een-steekje-onder-water-na.html": {
-   "titel": "`Spektakelgarantie` Mourinho houdt het netjes richting Real Madrid - PSV (op één steekje onder water na)",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108690127/spektakelgarantie-mourinho-houdt-het-netjes-richting-real-madrid-psv-op-een-steekje-onder-water-na.html",
-   "tekst": "",
-   "datum": "2026-11-23T19:49:06+00:00",
-   "eerst_gezien": "2026-11-23T19:55:17.695041+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 20:49"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108694829/na-slepende-rechtszaak-trekt-ennatuurlijk-eindelijk-de-portemonnee-klanten-in-meerhoven-krijgen-aansluitkosten-terug.html": {
    "titel": "Na slepende rechtszaak trekt Ennatuurlijk eindelijk de portemonnee: klanten in Meerhoven krijgen aansluitkosten terug",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108694829/na-slepende-rechtszaak-trekt-ennatuurlijk-eindelijk-de-portemonnee-klanten-in-meerhoven-krijgen-aansluitkosten-terug.html",
@@ -17477,7 +17476,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 11,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -17497,7 +17496,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 34,
+   "aantal": 35,
    "fout": ""
   },
   "112Brabant": {
@@ -19685,6 +19684,10 @@
    "gem": [],
    "datum": "2026-11-04"
   },
+  "ECLI:NL:RVS:2026:6324": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
   "ECLI:NL:RVS:2026:528": {
    "gem": [],
    "datum": "2026-02-02"
@@ -20037,11 +20040,23 @@
    "gem": [],
    "datum": "2026-08-26"
   },
+  "ECLI:NL:RVS:2026:4066": {
+   "gem": [],
+   "datum": "2026-07-15"
+  },
   "ECLI:NL:RVS:2026:4994": {
    "gem": [],
    "datum": "2026-08-26"
   },
   "ECLI:NL:RVS:2026:4067": {
+   "gem": [],
+   "datum": "2026-07-15"
+  },
+  "ECLI:NL:RVS:2026:4098": {
+   "gem": [],
+   "datum": "2026-07-15"
+  },
+  "ECLI:NL:RVS:2026:4099": {
    "gem": [],
    "datum": "2026-07-15"
   },
@@ -20053,89 +20068,29 @@
    "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:4996",
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:4074": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4076": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
   "ECLI:NL:RVS:2026:4081": {
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4191": {
+  "ECLI:NL:RVS:2026:4092": {
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:5008": {
+  "ECLI:NL:RVS:2026:4998": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5013": {
+  "ECLI:NL:RVS:2026:4225": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4999": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5015": {
+  "ECLI:NL:RVS:2026:5005": {
    "gem": [],
    "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5019": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5025": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:4569": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:1379": {
-   "gem": [],
-   "datum": "2026-03-11"
-  },
-  "ECLI:NL:RVS:2026:5793": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:3195": {
-   "gem": [],
-   "datum": "2026-06-03"
-  },
-  "ECLI:NL:RVS:2026:4628": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:629": {
-   "gem": [],
-   "datum": "2026-02-04"
-  },
-  "ECLI:NL:RVS:2026:4102": {
-   "gem": [],
-   "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:4263": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:4273": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:4304": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:6324": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:5897": {
-   "gem": [],
-   "datum": "2026-10-07"
   }
  }
 }
