@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "30-11-2026 21:57",
+ "bijgewerkt": "30-11-2026 22:16",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64981/tim-jansen-verlengt-contract-als-hoofdtrainer-sjvv": {
    "titel": "Tim Jansen verlengt contract als hoofdtrainer van SJVV",
@@ -808,23 +808,6 @@
    "prio": false,
    "tijd": "30-11 08:05"
   },
-  "https://www.ed.nl/helmond/brandevoortse-fotografe-wint-prijs-met-natuurfoto-waarvoor-ze-niet-ver-hoefde-te-reizen~abbe79bf/": {
-   "titel": "Brandevoortse fotografe wint prijs met natuurfoto waarvoor ze niet ver hoefde te reizen",
-   "link": "https://www.ed.nl/helmond/brandevoortse-fotografe-wint-prijs-met-natuurfoto-waarvoor-ze-niet-ver-hoefde-te-reizen~abbe79bf/",
-   "tekst": "Natuurfotografe Liesbeth Ploeg uit Brandevoort heeft een prestigieuze prijs gewonnen tijdens de Lowland Photo Contest. Haar foto van een natuurverschijnsel op de Strabrechtse Heide won in de categorie ‘abstract, compositie en vormen’.",
-   "datum": "2026-11-30T06:32:00+00:00",
-   "eerst_gezien": "2026-11-29T12:45:39.360167+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 07:32"
-  },
   "https://www.ed.nl/deurne/kinderen-kunnen-kerstwandeling-maken-langs-vijf-locaties-in-deurne~ac135b03/": {
    "titel": "Kinderen kunnen kerstwandeling maken langs vijf locaties in Deurne",
    "link": "https://www.ed.nl/deurne/kinderen-kunnen-kerstwandeling-maken-langs-vijf-locaties-in-deurne~ac135b03/",
@@ -841,6 +824,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 15:38"
+  },
+  "https://www.ed.nl/helmond/brandevoortse-fotografe-wint-prijs-met-natuurfoto-waarvoor-ze-niet-ver-hoefde-te-reizen~abbe79bf/": {
+   "titel": "Brandevoortse fotografe wint prijs met natuurfoto waarvoor ze niet ver hoefde te reizen",
+   "link": "https://www.ed.nl/helmond/brandevoortse-fotografe-wint-prijs-met-natuurfoto-waarvoor-ze-niet-ver-hoefde-te-reizen~abbe79bf/",
+   "tekst": "Natuurfotografe Liesbeth Ploeg uit Brandevoort heeft een prestigieuze prijs gewonnen tijdens de Lowland Photo Contest. Haar foto van een natuurverschijnsel op de Strabrechtse Heide won in de categorie ‘abstract, compositie en vormen’.",
+   "datum": "2026-11-30T06:32:00+00:00",
+   "eerst_gezien": "2026-11-29T12:45:39.360167+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 07:32"
   },
   "https://www.ed.nl/helmond/helmond-kan-nieuw-pand-voor-verwarde-mensen-niet-op-tijd-openen-door-gebrek-aan-specialisten~aa3c34aa/": {
    "titel": "Helmond kan nieuw pand voor verwarde mensen niet op tijd openen door gebrek aan specialisten",
@@ -4687,7 +4687,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "30-11 21:52"
@@ -4704,7 +4704,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "30-11 21:51"
@@ -8656,23 +8656,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#281126215611a2helmondrit142183": {
-   "titel": "A2 Helmond Rit: 142183",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281126215611a2helmondrit142183",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-28T21:56:11+01:00",
-   "eerst_gezien": "2026-11-28T21:11:52.664660+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "28-11 21:56"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108747527/jeanne-93-verloor-alle-drie-haar-kinderen-ik-voel-me-soms-heel-leeg.html": {
    "titel": "Jeanne (93) verloor alle drie haar kinderen: `Ik voel me soms heel leeg`",
@@ -17344,12 +17327,12 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 9,
+   "aantal": 8,
    "fout": ""
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 2,
+   "aantal": 3,
    "fout": ""
   },
   "ED Asten": {
@@ -20025,23 +20008,19 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4076": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4081": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
   "ECLI:NL:RVS:2026:4092": {
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4191": {
+  "ECLI:NL:RVS:2026:4225": {
    "gem": [],
    "datum": "2026-07-16"
   },
   "ECLI:NL:RVS:2026:4999": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5005": {
    "gem": [],
    "datum": "2026-08-26"
   },
@@ -20053,9 +20032,65 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5013": {
+  "ECLI:NL:RVS:2026:5019": {
    "gem": [],
    "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5025": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5026": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5925": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5810": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5894": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2025:5683": {
+   "gem": [],
+   "datum": "2025-12-03"
+  },
+  "ECLI:NL:RVS:2026:1941": {
+   "gem": [],
+   "datum": "2026-04-08"
+  },
+  "ECLI:NL:RVS:2026:6088": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:4169": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4216": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4281": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:4300": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:6560": {
+   "gem": [],
+   "datum": "2026-11-11"
+  },
+  "ECLI:NL:RVS:2026:5812": {
+   "gem": [],
+   "datum": "2026-09-30"
   }
  }
 }
