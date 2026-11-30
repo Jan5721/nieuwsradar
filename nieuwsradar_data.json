@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "30-11-2026 13:55",
+ "bijgewerkt": "30-11-2026 14:13",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64966/dzt62-pakt-dertien-medailles-op-brabants-kampioenschap": {
    "titel": "DZT’62 pakt dertien medailles op Brabants kampioenschap",
@@ -442,7 +442,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 13:51"
@@ -933,24 +933,6 @@
    "eerst_gezien": "2026-11-28T10:13:19.764329+00:00",
    "bron": "ED Deurne",
    "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "28-11 11:00"
-  },
-  "https://www.ed.nl/asten/albanees-22-vervoerde-drugs-vanuit-belgie-voor-vier-keer-zijn-maandsalaris-forse-celstraf-dreigt~a1b099dba/": {
-   "titel": "Albanees (22) vervoerde drugs vanuit België voor vier keer zijn maandsalaris; forse celstraf dreigt",
-   "link": "https://www.ed.nl/asten/albanees-22-vervoerde-drugs-vanuit-belgie-voor-vier-keer-zijn-maandsalaris-forse-celstraf-dreigt~a1b099dba/",
-   "tekst": "Om zijn moeder en twee zusjes in Albanië een financiële buffer te geven, gaat S.L. (22) akkoord met het voorstel van een vriend om een drugstransport van België naar Nederland te doen. Hij werd bij Asten gepakt en dreigt nu jarenlang de cel in te gaan.",
-   "datum": "2026-11-28T10:00:15+00:00",
-   "eerst_gezien": "2026-11-28T10:13:19.764329+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Asten",
     "Helmond"
    ],
    "soort": "regionale pers",
@@ -2034,25 +2016,6 @@
    "prio": false,
    "tijd": "23-11 17:26"
   },
-  "https://www.omroepbrabant.nl/nieuws/6034899/deurne-wint-nk-tegelwippen": {
-   "titel": "Deurne wint NK Tegelwippen",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034899/deurne-wint-nk-tegelwippen",
-   "tekst": "16 november 2026 Deurne heeft de poule Brabantse Peeldorpen gewonnen in het NK Tegelwippen. In totaal zijn 22.262 tegels vervangen door groen, waarmee de gemeente boven Gemert-Bakel, Someren, Laarbeek en Asten eindigt.",
-   "datum": "2026-11-23T16:10:11.320091+00:00",
-   "eerst_gezien": "2026-11-23T16:10:11.320091+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne",
-    "Asten",
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 17:10"
-  },
   "https://www.omroepbrabant.nl/nieuws/6036426/stroomstoring-in-asten-herstel-verwacht-rond-kwart-over-twaalf": {
    "titel": "Stroomstoring in Asten: herstel verwacht rond kwart over twaalf",
    "link": "https://www.omroepbrabant.nl/nieuws/6036426/stroomstoring-in-asten-herstel-verwacht-rond-kwart-over-twaalf",
@@ -2563,6 +2526,40 @@
    "dagen": 7,
    "prio": false,
    "tijd": "23-11 17:26"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/november/denk-mee-over-de-toekomstige-verkeersstructuur-van-helmond": {
+   "titel": "Denk mee over de toekomstige verkeersstructuur van Helmond",
+   "link": "https://www.helmond.nl/1/nieuws/2026/november/denk-mee-over-de-toekomstige-verkeersstructuur-van-helmond",
+   "tekst": "Hoe blijft Helmond ook in de toekomst goed bereikbaar, gezond en prettig om in te wonen, werken en ondernemen? Daar werkt de gemeente aan met studie toekomstige verkeersstructuur Helmond. We nodigen wijkraden, ondernemersverenigingen, belangengroepen en andere organisaties uit …",
+   "datum": "2026-11-26T08:35:50+00:00",
+   "eerst_gezien": "2026-11-26T09:04:21.460437+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "26-11 09:35"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/aangepaste-openingstijden-milieustraat-in-december": {
+   "titel": "Aangepaste openingstijden milieustraat in december",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/aangepaste-openingstijden-milieustraat-in-december",
+   "tekst": "Gaat u in de decembermaand afval wegbrengen naar de milieustraat? Houd dan rekening met aangepaste openingstijden rondom de feestdagen.",
+   "datum": "2026-11-25T10:20:02+00:00",
+   "eerst_gezien": "2026-11-25T09:53:55.901824+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "25-11 11:20"
   },
   "https://www.deurne.nl/nieuws/ons-dorp-in-de-schijnwerpers-van-start": {
    "titel": "‘Ons dorp in de schijnwerpers’ feestelijk van start in Vlierden",
@@ -4111,6 +4108,23 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108758432/voedselverwerker-krijgt-100000-euro-boete-om-dodelijk-ongeluk.html": {
+   "titel": "Voedselverwerker krijgt 100.000 euro boete om dodelijk ongeluk",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108758432/voedselverwerker-krijgt-100000-euro-boete-om-dodelijk-ongeluk.html",
+   "tekst": "Het Openbaar Ministerie (OM) heeft een boete van 100.000 euro opgelegd aan een voedselverwerkingsbedrijf in Helmond, nadat een werknemer...",
+   "datum": "2026-11-30T12:58:03+00:00",
+   "eerst_gezien": "2026-11-30T13:11:10.669012+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 13:58"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108758329/frans-en-corrine-runnen-al-zestien-jaar-hun-frietzaak-maar-zien-de-omgeving-veranderen-parkeerplaatsen-geliefde-plek-voor.html": {
    "titel": "Frans en Corrine runnen al zestien jaar hun frietzaak, maar zien de omgeving veranderen: parkeerplaatsen geliefde plek voor...",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108758329/frans-en-corrine-runnen-al-zestien-jaar-hun-frietzaak-maar-zien-de-omgeving-veranderen-parkeerplaatsen-geliefde-plek-voor.html",
@@ -4123,7 +4137,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 13:49"
@@ -4348,39 +4362,6 @@
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108757237/marjan-berger-scoorde-mysterieuze-hit-met-frank-mirella-we-weten-nog-altijd-niet-hoe-het-afloopt.html",
    "tekst": "",
    "datum": "2026-11-30T10:49:07+00:00",
-   "eerst_gezien": "2026-11-30T10:59:57.827797+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108757235/wat-jammer-dat-zon-prachtig-bedrijf-vertrekt-weemoed-over-vertrek-maison-van-den-boer-uit-veghel.html": {
-   "titel": "`Wat jammer dat zo`n prachtig bedrijf vertrekt`, weemoed over vertrek Maison van den Boer uit Veghel",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108757235/wat-jammer-dat-zon-prachtig-bedrijf-vertrekt-weemoed-over-vertrek-maison-van-den-boer-uit-veghel.html",
-   "tekst": "",
-   "datum": "2026-11-30T10:49:07+00:00",
-   "eerst_gezien": "2026-11-30T10:59:57.827797+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 11:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108757175/marjan-berger-scoorde-mysterieuze-hit-met-frank-mirella-we-weten-nog-altijd-niet-hoe-het-afloopt.html": {
-   "titel": "Marjan Berger scoorde mysterieuze hit met Frank & Mirella: `We weten nog altijd niet hoe het afloopt`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108757175/marjan-berger-scoorde-mysterieuze-hit-met-frank-mirella-we-weten-nog-altijd-niet-hoe-het-afloopt.html",
-   "tekst": "",
-   "datum": "2026-11-30T10:41:08+00:00",
    "eerst_gezien": "2026-11-30T10:59:57.827797+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
@@ -4918,7 +4899,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "30-11 13:43"
@@ -4935,7 +4916,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "30-11 13:42"
@@ -5569,39 +5550,75 @@
    "prio": false,
    "tijd": "30-11 00:01"
   },
-  "https://www.helmond.nl/1/nieuws/2026/november/denk-mee-over-de-toekomstige-verkeersstructuur-van-helmond": {
-   "titel": "Denk mee over de toekomstige verkeersstructuur van Helmond",
-   "link": "https://www.helmond.nl/1/nieuws/2026/november/denk-mee-over-de-toekomstige-verkeersstructuur-van-helmond",
-   "tekst": "Hoe blijft Helmond ook in de toekomst goed bereikbaar, gezond en prettig om in te wonen, werken en ondernemen? Daar werkt de gemeente aan met studie toekomstige verkeersstructuur Helmond. We nodigen wijkraden, ondernemersverenigingen, belangengroepen en andere organisaties uit …",
-   "datum": "2026-11-26T08:35:50+00:00",
-   "eerst_gezien": "2026-11-26T09:04:21.460437+00:00",
-   "bron": "Gemeente Helmond",
+  "https://www.ed.nl/asten/albanees-22-vervoerde-drugs-vanuit-belgie-voor-vier-keer-zijn-maandsalaris-forse-celstraf-dreigt~a1b099dba/": {
+   "titel": "Albanees (22) vervoerde drugs vanuit België voor vier keer zijn maandsalaris; forse celstraf dreigt",
+   "link": "https://www.ed.nl/asten/albanees-22-vervoerde-drugs-vanuit-belgie-voor-vier-keer-zijn-maandsalaris-forse-celstraf-dreigt~a1b099dba/",
+   "tekst": "Om zijn moeder en twee zusjes in Albanië een financiële buffer te geven, gaat S.L. (22) akkoord met het voorstel van een vriend om een drugstransport van België naar Nederland te doen. Hij werd bij Asten gepakt en dreigt nu jarenlang de cel in te gaan.",
+   "datum": "2026-11-28T10:00:15+00:00",
+   "eerst_gezien": "2026-11-28T10:13:19.764329+00:00",
+   "bron": "ED Deurne",
    "gemeenten": [
+    "Asten",
     "Helmond"
    ],
-   "soort": "gemeente",
-   "betaald": false,
+   "soort": "regionale pers",
+   "betaald": true,
    "nieuw": false,
    "dagen": 7,
    "prio": false,
-   "tijd": "26-11 09:35"
+   "tijd": "28-11 11:00"
   },
-  "https://www.helmond.nl/1/nieuws/2026/december/aangepaste-openingstijden-milieustraat-in-december": {
-   "titel": "Aangepaste openingstijden milieustraat in december",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/aangepaste-openingstijden-milieustraat-in-december",
-   "tekst": "Gaat u in de decembermaand afval wegbrengen naar de milieustraat? Houd dan rekening met aangepaste openingstijden rondom de feestdagen.",
-   "datum": "2026-11-25T10:20:02+00:00",
-   "eerst_gezien": "2026-11-25T09:53:55.901824+00:00",
-   "bron": "Gemeente Helmond",
+  "https://www.omroepbrabant.nl/nieuws/6034899/deurne-wint-nk-tegelwippen": {
+   "titel": "Deurne wint NK Tegelwippen",
+   "link": "https://www.omroepbrabant.nl/nieuws/6034899/deurne-wint-nk-tegelwippen",
+   "tekst": "16 november 2026 Deurne heeft de poule Brabantse Peeldorpen gewonnen in het NK Tegelwippen. In totaal zijn 22.262 tegels vervangen door groen, waarmee de gemeente boven Gemert-Bakel, Someren, Laarbeek en Asten eindigt.",
+   "datum": "2026-11-23T16:10:11.320091+00:00",
+   "eerst_gezien": "2026-11-23T16:10:11.320091+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
    "gemeenten": [
-    "Helmond"
+    "Deurne",
+    "Asten",
+    "Someren"
    ],
-   "soort": "gemeente",
+   "soort": "regionale omroep",
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
    "prio": false,
-   "tijd": "25-11 11:20"
+   "tijd": "23-11 17:10"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108757235/wat-jammer-dat-zon-prachtig-bedrijf-vertrekt-weemoed-over-vertrek-maison-van-den-boer-uit-veghel.html": {
+   "titel": "`Wat jammer dat zo`n prachtig bedrijf vertrekt`, weemoed over vertrek Maison van den Boer uit Veghel",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108757235/wat-jammer-dat-zon-prachtig-bedrijf-vertrekt-weemoed-over-vertrek-maison-van-den-boer-uit-veghel.html",
+   "tekst": "",
+   "datum": "2026-11-30T10:49:07+00:00",
+   "eerst_gezien": "2026-11-30T10:59:57.827797+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 11:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108757175/marjan-berger-scoorde-mysterieuze-hit-met-frank-mirella-we-weten-nog-altijd-niet-hoe-het-afloopt.html": {
+   "titel": "Marjan Berger scoorde mysterieuze hit met Frank & Mirella: `We weten nog altijd niet hoe het afloopt`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108757175/marjan-berger-scoorde-mysterieuze-hit-met-frank-mirella-we-weten-nog-altijd-niet-hoe-het-afloopt.html",
+   "tekst": "",
+   "datum": "2026-11-30T10:41:08+00:00",
+   "eerst_gezien": "2026-11-30T10:59:57.827797+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#291126150058p2intrekkenalarmbrwbrwoningscheerderhofhelmond": {
    "titel": "P 2 (Intrekken Alarm Brw) BR woning Scheerderhof Helmond",
@@ -6250,23 +6267,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "23-11 16:54"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034876/prachtparenmiddag-voor-bruidsparen-in-someren": {
-   "titel": "Prachtparenmiddag voor bruidsparen in Someren",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034876/prachtparenmiddag-voor-bruidsparen-in-someren",
-   "tekst": "16 november 2026 In theater De Ruchte in Someren hebben 68 bruidsparen deelgenomen aan een feestelijke middag vol muziek en dans.",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
   },
   "https://www.omroepbrabant.nl/nieuws/6035124/stroomstoring-in-helmond-herstel-verwacht-rond-half-negen": {
    "titel": "Stroomstoring in Helmond, herstel verwacht rond half negen",
@@ -8588,23 +8588,6 @@
    "prio": false,
    "tijd": "27-11 12:15"
   },
-  "https://www.omroepbrabant.nl/nieuws/6034845/twee-autos-zwaar-beschadigd-bij-botsing-in-helmond": {
-   "titel": "Twee auto’s zwaar beschadigd bij botsing in Helmond",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034845/twee-autos-zwaar-beschadigd-bij-botsing-in-helmond",
-   "tekst": "15 november 2026 Twee auto's zijn zondagochtend op elkaar gebotst in de Maaslaan in Helmond. Beide auto’s liepen veel schade op.",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108740992/van-buurtsuper-naar-supermarkt-van-1500-vierkante-meter-zeilberg-krijgt-er-heel-wat-nieuws-bij.html": {
    "titel": "Van buurtsuper naar supermarkt van 1500 vierkante meter: Zeilberg krijgt er heel wat nieuws bij",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108740992/van-buurtsuper-naar-supermarkt-van-1500-vierkante-meter-zeilberg-krijgt-er-heel-wat-nieuws-bij.html",
@@ -9115,23 +9098,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "27-11 20:31"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034774/prins-koen-i-en-prinses-karlijn-leiden-carnaval-in-someren-eind": {
-   "titel": "Prins Koen I en Prinses Karlijn leiden carnaval in Someren-Eind",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034774/prins-koen-i-en-prinses-karlijn-leiden-carnaval-in-someren-eind",
-   "tekst": "14 november 2026 Koen Wijnen en Karlijn Swinkels zijn uitgeroepen tot het 69e Prinsenpaar van Carnavalsvereniging De Plattevonder in Someren-Eind.",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108734161/helmondse-senna-scoort-met-hey-poes-maar-in-zuid-afrika-heeft-dat-nummer-een-heel-andere-betekenis.html": {
    "titel": "Helmondse Senna scoort met `Hey Poes`, maar in Zuid-Afrika heeft dat nummer een héél andere betekenis",
@@ -9833,23 +9799,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "26-11 17:30"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034836/helmond-sport-verliest-met-6-1-van-almere-city-fc": {
-   "titel": "Helmond Sport verliest met 6-1 van Almere City FC",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034836/helmond-sport-verliest-met-6-1-van-almere-city-fc",
-   "tekst": "15 november 2026 Helmond Sport heeft zaterdagavond met 6-1 verloren van Almere City FC. De ploeg uit Helmond stond bij rust al met 3-0 achter in het Yanmar Stadion en kon het tij niet meer keren. Mauro Lenaerts scoorde in de slotfase, maar …",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108731356/eerste-bewoners-krijgen-sleutel-van-de-eikenhof-tien-sociale-huurwoningen-erbij-in-nederwetten.html": {
    "titel": "Eerste bewoners krijgen sleutel van De Eikenhof: tien sociale huurwoningen erbij in Nederwetten",
@@ -10983,40 +10932,6 @@
    "prio": false,
    "tijd": "25-11 20:30"
   },
-  "https://www.omroepbrabant.nl/nieuws/6034818/vuurwerk-gegooid-naar-boas-in-helmond-ouders-kijk-waar-je-kind-uithangt": {
-   "titel": "Vuurwerk gegooid naar boa's in Helmond: 'Ouders kijk waar je kind uithangt'",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034818/vuurwerk-gegooid-naar-boas-in-helmond-ouders-kijk-waar-je-kind-uithangt",
-   "tekst": "14 november 2026 Jongeren hebben vrijdagavond vuurwerk en voorwerpen gegooid naar boa's bij Sportpark De Braak in Helmond. Dat meldt de politie in Helmond zaterdag. Een 15-jarige jongen is aangehouden omdat hij met vuurwerk zou hebben …",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034675/someren-verbiedt-eigen-straatnaamborden-en-huisnummerborden": {
-   "titel": "Someren verbiedt eigen straatnaamborden en huisnummerborden",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034675/someren-verbiedt-eigen-straatnaamborden-en-huisnummerborden",
-   "tekst": "13 november 2026 De gemeente Someren heeft besloten dat eigen straatnaamborden en huisnummerborden niet langer mogen worden opgehangen zonder toestemming van het college. Vanaf de inwerkingtreding van de nieuwe regels mogen borden niet …",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108724594/paul-nuijten-gelooft-nog-in-kentering-crisis-is-het-pas-als-je-het-echt-niet-meer-weet.html": {
    "titel": "Paul Nuijten gelooft nog in kentering: `Crisis is het pas als je het echt niet meer weet`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108724594/paul-nuijten-gelooft-nog-in-kentering-crisis-is-het-pas-als-je-het-echt-niet-meer-weet.html",
@@ -11050,24 +10965,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "25-11 20:00"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034653/vispassage-gepland-in-asten-en-deurne": {
-   "titel": "Vispassage gepland in Asten en Deurne",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034653/vispassage-gepland-in-asten-en-deurne",
-   "tekst": "13 november 2026 De gemeenten Asten en Deurne hebben een vergunning verleend voor het aanleggen van een vispassage. Het gaat om percelen die kadastraal bekend zijn in beide plaatsen.",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Deurne",
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108724479/kippenvel-na-overlijden-henk-van-dijk-1946-2026-straaljagers-vliegen-over-helmond-als-soort-eerbetoon.html": {
    "titel": "Kippenvel na overlijden Henk van Dijk (1946-2026): straaljagers vliegen over Helmond als soort eerbetoon",
@@ -11757,23 +11654,6 @@
    "prio": false,
    "tijd": "25-11 17:17"
   },
-  "https://www.omroepbrabant.nl/nieuws/6034619/huiskamerproject-de-einder-bestaat-twintig-jaar": {
-   "titel": "Huiskamerproject De Einder bestaat twintig jaar",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034619/huiskamerproject-de-einder-bestaat-twintig-jaar",
-   "tekst": "12 november 2026 Het huiskamerproject De Einder in Someren-Eind bestaat twintig jaar. Het initiatief begon in 2006 met vijftien deelnemers en is uitgegroeid tot een vertrouwde ontmoetingsplek. De bijeenkomsten worden vanaf het nieuwe jaar …",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108722887/eerste-schooldag-in-someren-komt-dichtbij-voor-getroffen-jeugd-uit-zeilberg-iedereen-staat-voor-elkaar-klaar.html": {
    "titel": "Eerste schooldag in Someren komt dichtbij voor getroffen jeugd uit Zeilberg: `Iedereen staat voor elkaar klaar`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108722887/eerste-schooldag-in-someren-komt-dichtbij-voor-getroffen-jeugd-uit-zeilberg-iedereen-staat-voor-elkaar-klaar.html",
@@ -12290,23 +12170,6 @@
    "prio": false,
    "tijd": "26-11 15:31"
   },
-  "https://www.omroepbrabant.nl/nieuws/6034608/wegversmalling-meijelseweg-in-heusden-wordt-aangepast": {
-   "titel": "Wegversmalling Meijelseweg in Heusden wordt aangepast",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034608/wegversmalling-meijelseweg-in-heusden-wordt-aangepast",
-   "tekst": "12 november 2026 De wegversmalling bij de Meijelseweg in Heusden wordt aangepast om fietsers meer ruimte te geven.",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108720054/maak-een-teru-teru-bozu-bij-bibliotheek-helmond-op-manga-maandag.html": {
    "titel": "Maak een Teru Teru Bozu bij Bibliotheek Helmond op ´Manga Maandag´",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108720054/maak-een-teru-teru-bozu-bij-bibliotheek-helmond-op-manga-maandag.html",
@@ -12790,23 +12653,6 @@
    "prio": false,
    "tijd": "25-11 11:15"
   },
-  "https://www.omroepbrabant.nl/nieuws/6034577/nieuw-vorstenpaar-geinstalleerd-bij-cv-de-plattevonder": {
-   "titel": "Nieuw vorstenpaar geïnstalleerd bij CV de Plattevonder",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034577/nieuw-vorstenpaar-geinstalleerd-bij-cv-de-plattevonder",
-   "tekst": "12 november 2026 CV de Plattevonder heeft vrijdag 6 november afscheid genomen van Vorst Ruud en Vorstin Dieuwer. Het nieuwe vorstenpaar, Vorst Rob en Vorstin Nicole, is geïnstalleerd. Ook zijn er wijzigingen in de Raad van Elf en het …",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
-  },
   "https://www.ed.nl/helmond/helmond-eert-rolstoeltennisser-niels-vink-na-behalen-calendar-slam~adfc0da4/": {
    "titel": "Helmond eert rolstoeltennisser Niels Vink na behalen Calendar Slam",
    "link": "https://www.ed.nl/helmond/helmond-eert-rolstoeltennisser-niels-vink-na-behalen-calendar-slam~adfc0da4/",
@@ -13158,23 +13004,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.omroepbrabant.nl/nieuws/6034541/evenement-op-bivakweg-in-deurne-krijgt-vergunning": {
-   "titel": "Evenement op Bivakweg in Deurne krijgt vergunning",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034541/evenement-op-bivakweg-in-deurne-krijgt-vergunning",
-   "tekst": "12 november 2026 De gemeente Deurne heeft toestemming gegeven voor een evenement op de Bivakweg. Het besluit werd op 10 november genomen en de vergunning is verleend.",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108713144/al-vier-jaar-dezelfde-burenruzie-in-helmond-de-rechter-is-er-klaar-mee-hier-word-je-echt-niet-gelukkiger-van.html": {
    "titel": "Al vier jaar dezelfde burenruzie in Helmond, de rechter is er klaar mee: `Hier word je echt niet gelukkiger van`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108713144/al-vier-jaar-dezelfde-burenruzie-in-helmond-de-rechter-is-er-klaar-mee-hier-word-je-echt-niet-gelukkiger-van.html",
@@ -13207,23 +13036,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "25-11 21:25"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034530/nieuwe-luifel-en-scheidingswand-bij-gebouw-in-asten": {
-   "titel": "Nieuwe luifel en scheidingswand bij gebouw in Asten",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034530/nieuwe-luifel-en-scheidingswand-bij-gebouw-in-asten",
-   "tekst": "12 november 2026 Bij een pand aan de Nobisweg in Asten is een vergunning verleend voor het plaatsen van een nieuwe luifel en scheidingswand aan de achterzijde.",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108717681/groen-hoogbouw-en-een-buslijn-naar-eindhoven-zo-moet-de-run-eruit-gaan-zien.html": {
    "titel": "Groen, hoogbouw en een buslijn naar Eindhoven: zo moet De Run eruit gaan zien",
@@ -14274,23 +14086,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.omroepbrabant.nl/nieuws/6034445/grip-wagen-komt-naar-someren-voor-laatste-inzamelronde": {
-   "titel": "GRIP-wagen komt naar Someren voor laatste inzamelronde",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034445/grip-wagen-komt-naar-someren-voor-laatste-inzamelronde",
-   "tekst": "11 november 2026 Op donderdag 19 en vrijdag 20 november staat de GRIP-wagen in Someren. Inwoners kunnen gratis kapotte en overbodige spullen inleveren. Het is de laatste inzamelronde van dit jaar.",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108708217/helmond-eert-rolstoeltennisser-niels-vink-na-behalen-calendar-slam.html": {
    "titel": "Helmond eert rolstoeltennisser Niels Vink na behalen Calendar Slam",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108708217/helmond-eert-rolstoeltennisser-niels-vink-na-behalen-calendar-slam.html",
@@ -14422,23 +14217,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "24-11 16:00"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034790/sinterklaasintocht-in-2028-in-helmond-deze-politieke-partij-hoopt-het": {
-   "titel": "Sinterklaasintocht in 2028 in Helmond? Deze politieke partij hoopt het",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034790/sinterklaasintocht-in-2028-in-helmond-deze-politieke-partij-hoopt-het",
-   "tekst": "14 november 2026 Sinterklaas is pas net aangemeerd in Grave, maar een stuk verderop in de provincie wordt al druk gesolliciteerd naar de rol van gaststad voor de landelijke Sinterklaasintocht. Helder Helmond, de grootste partij in de …",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108707626/de-bouwkraan-draait-weer-asml-zet-alles-op-alles-om-stroom-aan-orders-bij-te-benen.html": {
    "titel": "De bouwkraan draait weer: ASML zet alles op alles om stroom aan orders bij te benen",
@@ -14706,75 +14484,6 @@
    "prio": false,
    "tijd": "23-11 21:39"
   },
-  "https://www.omroepbrabant.nl/nieuws/6034410/gemeenten-asten-en-someren-werken-samen-aan-asielopvang": {
-   "titel": "Gemeenten Asten en Someren werken samen aan asielopvang",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034410/gemeenten-asten-en-someren-werken-samen-aan-asielopvang",
-   "tekst": "11 november 2026 De gemeenten Asten en Someren gaan samenwerken bij de opvang van asielzoekers. In Asten wordt een tijdelijke opvanglocatie voor maximaal 204 asielzoekers aan de Kanaalweg ingericht, die nog dit jaar in gebruik wordt …",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034409/gratis-bijeenkomst-over-valpreventie-in-asten": {
-   "titel": "Gratis bijeenkomst over valpreventie in Asten",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034409/gratis-bijeenkomst-over-valpreventie-in-asten",
-   "tekst": "11 november 2026 Gemeente Asten organiseert op donderdag 26 november een gratis bijeenkomst over valpreventie voor inwoners van 65 jaar en ouder. De bijeenkomst vindt plaats in gemeenschapshuis ’t Kwartier en duurt van half drie tot half …",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034408/gemeenten-asten-en-someren-werken-samen-aan-asielopvang": {
-   "titel": "Gemeenten Asten en Someren werken samen aan asielopvang",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034408/gemeenten-asten-en-someren-werken-samen-aan-asielopvang",
-   "tekst": "11 november 2026 De gemeenten Asten en Someren gaan samenwerken bij de opvang van asielzoekers. Asten opent een tijdelijke locatie aan de Kanaalweg voor maximaal 204 asielzoekers. De opvang richt zich op gezinnen en alleenstaanden. De …",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034406/prinsenbal-cv-de-plattevonder-onthult-nieuwe-prins-en-prinses": {
-   "titel": "Prinsenbal CV De Plattevonder onthult nieuwe prins en prinses",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034406/prinsenbal-cv-de-plattevonder-onthult-nieuwe-prins-en-prinses",
-   "tekst": "11 november 2026 Op vrijdag 13 november organiseert CV De Plattevonder haar prinsenbal in Someren. Tijdens deze avond, die om acht uur ’s avonds begint, wordt de nieuwe prins en prinses van de vereniging bekendgemaakt.",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108708149/helmond-eert-rolstoeltennisser-niels-vink-na-behalen-calendar-slam.html": {
    "titel": "Helmond eert rolstoeltennisser Niels Vink na behalen Calendar Slam",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108708149/helmond-eert-rolstoeltennisser-niels-vink-na-behalen-calendar-slam.html",
@@ -15023,40 +14732,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.omroepbrabant.nl/nieuws/6034359/gehandicaptenparkeerplaats-ingesteld-bij-kolgans-33-in-deurne": {
-   "titel": "Gehandicaptenparkeerplaats ingesteld bij Kolgans 33 in Deurne",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034359/gehandicaptenparkeerplaats-ingesteld-bij-kolgans-33-in-deurne",
-   "tekst": "11 november 2026 De gemeente Deurne heeft een gehandicaptenparkeerplaats toegewezen bij Kolgans 33. Het gaat om een plek die gekoppeld is aan het kenteken van de auto van de aanvrager.",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034358/vergunning-verleend-voor-woningen-aan-peelraand-in-deurne": {
-   "titel": "Vergunning verleend voor woningen aan Peelraand in Deurne",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034358/vergunning-verleend-voor-woningen-aan-peelraand-in-deurne",
-   "tekst": "11 november 2026 De gemeente Deurne heeft besloten dat de woningen aan Peelraand 14 en 16 mogen worden verschoven. De omgevingsvergunning is op 4 november verleend.",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108706896/nationaal-theaterweekend-hier-in-helmond-kun-je-lekker-goedkoop-naar-een-voorstelling.html": {
    "titel": "Nationaal Theaterweekend: hier in Helmond kun je lekker goedkoop naar een voorstelling",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108706896/nationaal-theaterweekend-hier-in-helmond-kun-je-lekker-goedkoop-naar-een-voorstelling.html",
@@ -15171,23 +14846,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "24-11 22:49"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034317/erica-en-wilhelmien-benoemd-tot-erelid-turnvereniging-someren": {
-   "titel": "Erica en Wilhelmien benoemd tot erelid turnvereniging Someren",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034317/erica-en-wilhelmien-benoemd-tot-erelid-turnvereniging-someren",
-   "tekst": "11 november 2026 Erica van den Boogaart en Wilhelmien Verdeuzeldonk zijn benoemd tot erelid van Turnvereniging Someren. Dit gebeurde afgelopen zondag tijdens een grote uitvoering in Someren-Eind.",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108706087/automobilist-gooit-zakken-met-joints-uit-raam-tijdens-politiecontrole-in-helmond.html": {
    "titel": "Automobilist gooit zakken met joints uit raam tijdens politiecontrole in Helmond",
@@ -15306,23 +14964,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.omroepbrabant.nl/nieuws/6034768/ruim-honderd-processen-verbaal-tijdens-verkeerscontrole-in-helmond": {
-   "titel": "Ruim honderd processen-verbaal tijdens verkeerscontrole in Helmond",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034768/ruim-honderd-processen-verbaal-tijdens-verkeerscontrole-in-helmond",
-   "tekst": "14 november 2026 Bij een verkeerscontrole die donderdag plaatsvond op de Helmondsingel in Helmond zijn 101 processen-verbaal uitgeschreven. Dat maakte de politie vrijdagnacht bekend. Een vreemdeling werd aangehouden omdat die geen …",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108705711/psv-implodeert-na-rust-tegen-real-madrid-we-werden-overlopen-en-toen-was-het-klaar.html": {
    "titel": "PSV implodeert na rust tegen Real Madrid: `We werden overlopen en toen was het klaar`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108705711/psv-implodeert-na-rust-tegen-real-madrid-we-werden-overlopen-en-toen-was-het-klaar.html",
@@ -15373,23 +15014,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "24-11 07:32"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034765/explosie-verwoest-auto-op-oprit-bij-huis-in-helmond-buurt-schrikt-van-knal": {
-   "titel": "Explosie verwoest auto op oprit bij huis in Helmond, buurt schrikt van knal",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034765/explosie-verwoest-auto-op-oprit-bij-huis-in-helmond-buurt-schrikt-van-knal",
-   "tekst": "VIDEO 14 november 2026 Een geparkeerde auto is vrijdagnacht verwoest aan het Nemerlaerhof in Helmond. De politie gaat ervan uit dat de schade is veroorzaakt door een explosief. De auto stond op de oprit van een huis.",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108700513/live-psv-trainer-bosz-maakt-bekend-wie-mauro-junior-vervangt-tegen-real-madrid-bekijk-hier-de-hele-opstelling.html": {
    "titel": "LIVE | PSV-trainer Bosz maakt bekend wie Mauro Júnior vervangt tegen Real Madrid: bekijk hier de hele opstelling",
@@ -15856,23 +15480,6 @@
    "prio": false,
    "tijd": "24-11 15:00"
   },
-  "https://www.omroepbrabant.nl/nieuws/6034279/dorpsraden-in-someren-versterken-leefbaarheid": {
-   "titel": "Dorpsraden in Someren versterken leefbaarheid",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034279/dorpsraden-in-someren-versterken-leefbaarheid",
-   "tekst": "10 november 2026 In Someren zetten drie dorpsraden zich in voor de leefbaarheid van hun dorpen. De dorpsraden vormen een belangrijke schakel tussen inwoners en de gemeente.",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108699042/damiaan-jongerengroep-houdt-derde-churchescape-in-helmond.html": {
    "titel": "Damiaan jongerengroep houdt derde Churchescape in Helmond",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108699042/damiaan-jongerengroep-houdt-derde-churchescape-in-helmond.html",
@@ -16021,23 +15628,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "24-11 11:49"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034762/stroomstoring-in-helmond-herstel-verwacht-rond-kwart-over-acht": {
-   "titel": "Stroomstoring in Helmond: herstel verwacht rond kwart over acht",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034762/stroomstoring-in-helmond-herstel-verwacht-rond-kwart-over-acht",
-   "tekst": "14 november 2026 De stroomstoring in Helmond is opgelost. Minder dan 100 adressen zaten sinds vanochtend vroeg zonder stroom. De storing begon rond vier uur en was verholpen om kwart voor zes.",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108696758/hoe-mensen-met-dementie-toch-vrij-kunnen-bewegen-het-kompas-wijst-altijd-de-weg-naar-huis.html": {
    "titel": "Hoe mensen met dementie toch vrij kunnen bewegen: Het Kompas wijst altijd de weg naar huis",
@@ -16204,23 +15794,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "24-11 11:19"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034257/lezing-over-heggen-en-hagen-in-asten-heusden": {
-   "titel": "Lezing over heggen en hagen in Asten-Heusden",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034257/lezing-over-heggen-en-hagen-in-asten-heusden",
-   "tekst": "10 november 2026 Op donderdag 3 december vindt in gemeenschapshuis Hart van Heuze in Asten-Heusden een lezing plaats over aanleg en beheer van heggen en hagen. Het programma begint om acht uur ’s avonds en staat in het teken van …",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108697882/de-molen-van-milheeze-wordt-tijdelijk-een-pietenhuis.html": {
    "titel": "De Molen van Milheeze wordt tijdelijk een pietenhuis",
@@ -16537,23 +16110,6 @@
    "prio": false,
    "tijd": "24-11 09:19"
   },
-  "https://www.omroepbrabant.nl/nieuws/6034751/stroomstoring-in-helmond-herstel-verwacht-rond-half-negen": {
-   "titel": "Stroomstoring in Helmond: herstel verwacht rond half negen",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034751/stroomstoring-in-helmond-herstel-verwacht-rond-half-negen",
-   "tekst": "13 november 2026 De stroomstoring in Helmond is opgelost. Minder dan 25 adressen zaten sinds gisteravond zonder stroom. De storing begon om half zeven en werd vannacht om vijf over half twaalf verholpen.",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108695452/gewonde-bij-steekpartij-in-eindhoven-politie-druk-bezig-met-aanhouding.html": {
    "titel": "Gewonde bij steekpartij in Eindhoven, politie druk bezig met aanhouding",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108695452/gewonde-bij-steekpartij-in-eindhoven-politie-druk-bezig-met-aanhouding.html",
@@ -16668,23 +16224,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034211/woning-op-nastreek-in-deurne-krijgt-verbouwvergunning": {
-   "titel": "Woning op Nastreek in Deurne krijgt verbouwvergunning",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034211/woning-op-nastreek-in-deurne-krijgt-verbouwvergunning",
-   "tekst": "10 november 2026 De gemeente Deurne heeft een vergunning verleend voor het verbouwen van een woning aan de Nastreek.",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108695140/walter-65-en-monique-59-weigeren-hun-waardigheid-in-te-leveren-voor-een-huis-het-is-de-gemeente-die-ons-dakloos-maakt.html": {
    "titel": "Walter (65) en Monique (59) weigeren hun waardigheid in te leveren voor een huis: `Het is de gemeente die ons dakloos maakt`",
@@ -17102,23 +16641,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "23-11 19:49"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034750/auto-belandt-in-sloot-in-helmond-man-met-verwondingen-naar-ziekenhuis": {
-   "titel": "Auto belandt in sloot in Helmond, man met verwondingen naar ziekenhuis",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034750/auto-belandt-in-sloot-in-helmond-man-met-verwondingen-naar-ziekenhuis",
-   "tekst": "VIDEO 13 november 2026 Een auto is vrijdagavond van de weg geraakt en in een sloot beland aan de Lieshoutseweg in Helmond. Een oudere man die in de auto zat, kon pas worden bevrijd nadat de brandweer de auto uit de sloot had getrokken. Een …",
-   "datum": "2026-11-23T12:57:19.109671+00:00",
-   "eerst_gezien": "2026-11-23T12:57:19.109671+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 13:57"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108693316/treinverkeer-eindhoven-ontregeld-door-seinstoring.html": {
    "titel": "Treinverkeer Eindhoven ontregeld door seinstoring",
@@ -17788,7 +17310,7 @@
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 5,
+   "aantal": 4,
    "fout": ""
   },
   "ED Asten": {
@@ -17813,7 +17335,7 @@
   },
   "Omroep Brabant lokaal Deurne": {
    "ok": true,
-   "aantal": 30,
+   "aantal": 29,
    "fout": ""
   },
   "Omroep Brabant lokaal Asten": {
@@ -17827,9 +17349,9 @@
    "fout": ""
   },
   "Gemeente Helmond": {
-   "ok": false,
-   "aantal": 0,
-   "fout": "HTTPError: HTTP Error 500: Internal server error"
+   "ok": true,
+   "aantal": 2,
+   "fout": ""
   },
   "Gemeente Deurne": {
    "ok": true,
@@ -17868,7 +17390,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 17,
+   "aantal": 16,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -20412,217 +19934,17 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4191": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
   "ECLI:NL:RVS:2026:4998": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:4225": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
   "ECLI:NL:RVS:2026:4999": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5005": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5006": {
    "gem": [],
    "datum": "2026-08-26"
   },
   "ECLI:NL:RVS:2026:5008": {
    "gem": [],
    "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5010": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5013": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5014": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5015": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5018": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5019": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5021": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5022": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5023": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5025": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5026": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5027": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5497": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5324": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5925": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:4569": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:1379": {
-   "gem": [],
-   "datum": "2026-03-11"
-  },
-  "ECLI:NL:RVS:2026:5475": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5919": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5903": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5804": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5811": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5810": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5894": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5793": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5955": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:5783": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:3195": {
-   "gem": [],
-   "datum": "2026-06-03"
-  },
-  "ECLI:NL:RVS:2026:4288": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2025:5683": {
-   "gem": [],
-   "datum": "2025-12-03"
-  },
-  "ECLI:NL:RVS:2026:4628": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:1808": {
-   "gem": [],
-   "datum": "2026-04-01"
-  },
-  "ECLI:NL:RVS:2026:5867": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5216": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:1932": {
-   "gem": [],
-   "datum": "2026-04-08"
-  },
-  "ECLI:NL:RVS:2026:1942": {
-   "gem": [],
-   "datum": "2026-04-08"
-  },
-  "ECLI:NL:RVS:2026:1951": {
-   "gem": [],
-   "datum": "2026-04-08"
-  },
-  "ECLI:NL:RVS:2026:6240": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:1941": {
-   "gem": [],
-   "datum": "2026-04-08"
-  },
-  "ECLI:NL:RVS:2026:6252": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:6025": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:4980": {
-   "gem": [],
-   "datum": "2026-08-27"
-  },
-  "ECLI:NL:RVS:2026:4608": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:6239": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:5477": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5495": {
-   "gem": [],
-   "datum": "2026-09-16"
   }
  }
 }
