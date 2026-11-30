@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "30-11-2026 17:20",
+ "bijgewerkt": "30-11-2026 17:38",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64972/vier-voertuigen-betrokken-bij-kettingbotsing-in-deurne": {
    "titel": "Vier voertuigen betrokken bij kettingbotsing in Deurne",
@@ -14,7 +14,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 17:02"
@@ -859,40 +859,6 @@
    "prio": false,
    "tijd": "29-11 15:30"
   },
-  "https://www.ed.nl/helmond/vrijwilligerspenning-voor-henk-vaes-mede-dankzij-hem-gingen-300-mensen-in-helmond-volleyen~ae2de418/": {
-   "titel": "Vrijwilligerspenning voor Henk Vaes: ‘Mede dankzij hem gingen 300 mensen in Helmond volleyen’",
-   "link": "https://www.ed.nl/helmond/vrijwilligerspenning-voor-henk-vaes-mede-dankzij-hem-gingen-300-mensen-in-helmond-volleyen~ae2de418/",
-   "tekst": "Voormalig volleyballer Henk Vaes (80) heeft zondagmiddag de Helmondse Vrijwilligerspenning ontvangen. Die kreeg hij vanwege zijn vele verdiensten voor Recreatie Volleybalclub IDEM.",
-   "datum": "2026-11-29T14:00:15+00:00",
-   "eerst_gezien": "2026-11-29T14:16:24.691187+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-11 15:00"
-  },
-  "https://www.ed.nl/opinie/ik-zie-liever-daadkracht-dan-een-oranje-vlag-op-het-gemeentehuis~a724e9a1/": {
-   "titel": "Ik zie liever daadkracht dan een oranje vlag op het gemeentehuis",
-   "link": "https://www.ed.nl/opinie/ik-zie-liever-daadkracht-dan-een-oranje-vlag-op-het-gemeentehuis~a724e9a1/",
-   "tekst": "Van 25 november tot en met 10 december kleurt de wereld weer oranje tijdens de jaarlijkse Orange the World-campagne. Maar volgens lezer Wilbert Linders uit Helmond is dit niet de oplossing om het probleem aan te pakken.",
-   "datum": "2026-11-29T12:29:17+00:00",
-   "eerst_gezien": "2026-11-29T12:45:39.360167+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-11 13:29"
-  },
   "https://www.ed.nl/asten/gratis-energiespreekuur-in-asten-over-isoleren-en-verduurzamen~a730bedf/": {
    "titel": "Gratis energiespreekuur in Asten over isoleren en verduurzamen",
    "link": "https://www.ed.nl/asten/gratis-energiespreekuur-in-asten-over-isoleren-en-verduurzamen~a730bedf/",
@@ -1439,10 +1405,28 @@
    "prio": false,
    "tijd": "24-11 18:00"
   },
+  "https://www.omroepbrabant.nl/nieuws/6036816/vrachtwagens-en-autos-botsen-op-elkaar-weg-tussen-helmond-en-deurne-dicht": {
+   "titel": "Vrachtwagens en auto's botsen op elkaar, weg tussen Helmond en Deurne dicht",
+   "link": "https://www.omroepbrabant.nl/nieuws/6036816/vrachtwagens-en-autos-botsen-op-elkaar-weg-tussen-helmond-en-deurne-dicht",
+   "tekst": "",
+   "datum": "2026-11-30T16:36:03.484868+00:00",
+   "eerst_gezien": "2026-11-30T16:36:03.484868+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
+   "gemeenten": [
+    "Helmond",
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 17:36"
+  },
   "https://www.omroepbrabant.nl/nieuws/6036717/deurne-wijst-50-parkeerplaatsen-aan-voor-elektrische-autos": {
    "titel": "Deurne wijst 50 parkeerplaatsen aan voor elektrische auto's",
    "link": "https://www.omroepbrabant.nl/nieuws/6036717/deurne-wijst-50-parkeerplaatsen-aan-voor-elektrische-autos",
-   "tekst": "",
+   "tekst": "De gemeente Deurne heeft besloten om 50 parkeerplaatsen te reserveren voor het opladen van elektrische auto's. Het besluit is op donderdag 26 november 2026 genomen.",
    "datum": "2026-11-30T08:49:11.939603+00:00",
    "eerst_gezien": "2026-11-30T08:49:11.939603+00:00",
    "bron": "Omroep Brabant lokaal Deurne",
@@ -1476,7 +1460,7 @@
   "https://www.omroepbrabant.nl/nieuws/6036542/haal-de-schaatsen-maar-uit-het-vet-hier-gaan-ze-al-het-ijs-op": {
    "titel": "Haal de schaatsen maar uit het vet, hier gaan ze al het ijs op",
    "link": "https://www.omroepbrabant.nl/nieuws/6036542/haal-de-schaatsen-maar-uit-het-vet-hier-gaan-ze-al-het-ijs-op",
-   "tekst": "Met deze koude nachten en temperaturen onder het vriespunt, kunnen de schaatsen uit het vet. In Deurne bonden ze de ijzers onder voor een rondje op het Buntven. En wie geen natuurijs in de buurt heeft, die bouwt gewoon zelf een …",
+   "tekst": "BRABANT",
    "datum": "2026-11-27T17:47:14.308577+00:00",
    "eerst_gezien": "2026-11-27T17:47:14.308577+00:00",
    "bron": "Omroep Brabant lokaal Deurne",
@@ -1626,6 +1610,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "23-11 18:46"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6035850/eerste-projectie-ons-dorp-in-de-schijnwerpers-in-vlierden": {
+   "titel": "Eerste projectie 'Ons dorp in de schijnwerpers' in Vlierden",
+   "link": "https://www.omroepbrabant.nl/nieuws/6035850/eerste-projectie-ons-dorp-in-de-schijnwerpers-in-vlierden",
+   "tekst": "23 november 2026 Woensdagavond 25 november start het project 'Ons dorp in de schijnwerpers' in Vlierden. Om 18.30 uur wordt de eerste lichtprojectie op de Sint Willibrorduskerk onthuld. Burgemeester en kinderen geven samen het startsein.",
+   "datum": "2026-11-30T16:36:03.484868+00:00",
+   "eerst_gezien": "2026-11-30T16:36:03.484868+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 17:36"
   },
   "https://www.omroepbrabant.nl/nieuws/6035836/schoolbrand-raakt-kinderen-hard-ik-had-het-heel-leuk-op-school": {
    "titel": "Schoolbrand raakt kinderen hard: 'Ik had het heel leuk op school'",
@@ -3957,6 +3958,44 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108760202/video-aandacht-voor-sing-with-me-ster-lotte-en-campagne-orange-the-world-in-week-uit-de-streek.html": {
+   "titel": "[VIDEO] Aandacht voor Sing with Me-ster Lotte en campagne Orange the World in Week uit de Streek",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108760202/video-aandacht-voor-sing-with-me-ster-lotte-en-campagne-orange-the-world-in-week-uit-de-streek.html",
+   "tekst": "Met tv-programma Week uit de Streek brengen we wekelijks een overzicht van het nieuws uit Asten, Someren, Helmond en Deurne. Na het bekijken...",
+   "datum": "2026-11-30T16:29:07+00:00",
+   "eerst_gezien": "2026-11-30T16:36:03.484868+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Asten",
+    "Deurne",
+    "Helmond",
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 17:29"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108760201/vier-voertuigen-botsen-achterop-elkaar-weg-wordt-afgesloten.html": {
+   "titel": "Vier voertuigen botsen achterop elkaar, weg wordt afgesloten",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108760201/vier-voertuigen-botsen-achterop-elkaar-weg-wordt-afgesloten.html",
+   "tekst": "Op de Helmondsingel in Deurne, tussen Deurne en Helmond, zijn vier voertuigen met elkaar in botsing gekomen. Het gaat om twee personenauto´s,...",
+   "datum": "2026-11-30T16:29:04+00:00",
+   "eerst_gezien": "2026-11-30T16:36:03.484868+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Deurne",
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 17:29"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108760086/na-bijna-25-jaar-stopt-liesbeth-met-haar-konijnenopvang-in-stratum-ik-ga-de-konijnen-missen-maar-ben-de-mensen-beu.html": {
    "titel": "Na bijna 25 jaar stopt Liesbeth met haar konijnenopvang in Stratum: `Ik ga de konijnen missen maar ben de mensen beu`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108760086/na-bijna-25-jaar-stopt-liesbeth-met-haar-konijnenopvang-in-stratum-ik-ga-de-konijnen-missen-maar-ben-de-mensen-beu.html",
@@ -3969,7 +4008,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 17:13"
@@ -3987,7 +4026,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4003,7 +4042,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 16:49"
@@ -4020,7 +4059,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 16:49"
@@ -4271,22 +4310,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108731327/eerste-schaatsers-op-natuurijs-in-deurne-maar-enkeling-haalt-nat-pak-daar-zijn-ze-er-doorheen-gegaan.html": {
-   "titel": "Eerste schaatsers op natuurijs in Deurne, maar enkeling haalt nat pak: `Daar zijn ze er doorheen gegaan`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108731327/eerste-schaatsers-op-natuurijs-in-deurne-maar-enkeling-haalt-nat-pak-daar-zijn-ze-er-doorheen-gegaan.html",
-   "tekst": "",
-   "datum": "2026-11-27T13:11:26+00:00",
-   "eerst_gezien": "2026-11-27T13:26:18.405311+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108755825/vogelvereniging-zang-en-kleur-houdt-vogelbeurs-in-asten.html": {
    "titel": "Vogelvereniging Zang en Kleur houdt vogelbeurs in Asten",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108755825/vogelvereniging-zang-en-kleur-houdt-vogelbeurs-in-asten.html",
@@ -4454,24 +4477,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108709333/langdurige-stremmingen-zuid-willemsvaart-in-2027-twee-sluizen-elk-zestien-weken-dicht.html": {
-   "titel": "Langdurige stremmingen Zuid-Willemsvaart in 2027: twee sluizen elk zestien weken dicht",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108709333/langdurige-stremmingen-zuid-willemsvaart-in-2027-twee-sluizen-elk-zestien-weken-dicht.html",
-   "tekst": "Rijkswaterstaat voert in 2027 omvangrijke werkzaamheden uit aan sluis 10 bij Asten en sluis 12 bij Someren in de Zuid-Willemsvaart....",
-   "datum": "2026-11-25T13:38:12+00:00",
-   "eerst_gezien": "2026-11-25T13:53:52.197331+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-11 14:38"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108756602/slechte-resultaten-kosten-renee-slegers-de-kop-arsenal-ontslaat-succestrainer-uit-someren-eind.html": {
    "titel": "Slechte resultaten kosten Ren&ée Slegers de kop: Arsenal ontslaat succestrainer uit Someren-Eind",
@@ -4688,22 +4693,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "27-11 17:59"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108733014/arsenal-zet-trainster-renee-slegers-uit-someren-eind-op-straat-na-tegenvallende-resultaten.html": {
-   "titel": "Arsenal zet trainster Renée Slegers uit Someren-Eind op straat na tegenvallende resultaten",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108733014/arsenal-zet-trainster-renee-slegers-uit-someren-eind-op-straat-na-tegenvallende-resultaten.html",
-   "tekst": "",
-   "datum": "2026-11-27T16:19:03+00:00",
-   "eerst_gezien": "2026-11-27T16:41:39.583066+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#301126162337ongevalwegvervoerletseln270helmondsingel205deurn": {
    "titel": "Ongeval wegvervoer letsel N270 - Helmondsingel 20,5 Deurne",
@@ -5215,22 +5204,23 @@
    "prio": false,
    "tijd": "29-11 23:16"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126210202a2deurnerit142567": {
-   "titel": "A2 Deurne Rit: 142567",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126210202a2deurnerit142567",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-29T21:02:02+01:00",
-   "eerst_gezien": "2026-11-29T20:11:18.293033+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+  "https://112brabant.nl/2026/11/30/vier-voertuigen-botsen-achterop-elkaar-weg-wordt-afgesloten/": {
+   "titel": "Vier voertuigen botsen achterop elkaar, weg wordt afgesloten",
+   "link": "https://112brabant.nl/2026/11/30/vier-voertuigen-botsen-achterop-elkaar-weg-wordt-afgesloten/",
+   "tekst": "DEURNE - Op de Helmondsingel in Deurne, tussen Deurne en Helmond, zijn vier voertuigen met elkaar in botsing gekomen. Het gaat om twee personenauto's, waarvan één een taxi, een veewagen en een vrachtwagen. Alle voertuigen reden achter op elkaar en botsten vlakbij een …",
+   "datum": "2026-11-30T16:22:04+00:00",
+   "eerst_gezien": "2026-11-30T16:36:03.484868+00:00",
+   "bron": "112Brabant",
    "gemeenten": [
+    "Helmond",
     "Deurne"
    ],
-   "soort": "112 ambulance",
+   "soort": "112-nieuws",
    "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
+   "nieuw": true,
+   "dagen": 7,
    "prio": false,
-   "tijd": "29-11 21:02"
+   "tijd": "30-11 17:22"
   },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
    "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
@@ -5282,6 +5272,107 @@
    "dagen": 21,
    "prio": false,
    "tijd": "30-11 00:01"
+  },
+  "https://www.ed.nl/helmond/vrijwilligerspenning-voor-henk-vaes-mede-dankzij-hem-gingen-300-mensen-in-helmond-volleyen~ae2de418/": {
+   "titel": "Vrijwilligerspenning voor Henk Vaes: ‘Mede dankzij hem gingen 300 mensen in Helmond volleyen’",
+   "link": "https://www.ed.nl/helmond/vrijwilligerspenning-voor-henk-vaes-mede-dankzij-hem-gingen-300-mensen-in-helmond-volleyen~ae2de418/",
+   "tekst": "Voormalig volleyballer Henk Vaes (80) heeft zondagmiddag de Helmondse Vrijwilligerspenning ontvangen. Die kreeg hij vanwege zijn vele verdiensten voor Recreatie Volleybalclub IDEM.",
+   "datum": "2026-11-29T14:00:15+00:00",
+   "eerst_gezien": "2026-11-29T14:16:24.691187+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-11 15:00"
+  },
+  "https://www.ed.nl/opinie/ik-zie-liever-daadkracht-dan-een-oranje-vlag-op-het-gemeentehuis~a724e9a1/": {
+   "titel": "Ik zie liever daadkracht dan een oranje vlag op het gemeentehuis",
+   "link": "https://www.ed.nl/opinie/ik-zie-liever-daadkracht-dan-een-oranje-vlag-op-het-gemeentehuis~a724e9a1/",
+   "tekst": "Van 25 november tot en met 10 december kleurt de wereld weer oranje tijdens de jaarlijkse Orange the World-campagne. Maar volgens lezer Wilbert Linders uit Helmond is dit niet de oplossing om het probleem aan te pakken.",
+   "datum": "2026-11-29T12:29:17+00:00",
+   "eerst_gezien": "2026-11-29T12:45:39.360167+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-11 13:29"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108731327/eerste-schaatsers-op-natuurijs-in-deurne-maar-enkeling-haalt-nat-pak-daar-zijn-ze-er-doorheen-gegaan.html": {
+   "titel": "Eerste schaatsers op natuurijs in Deurne, maar enkeling haalt nat pak: `Daar zijn ze er doorheen gegaan`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108731327/eerste-schaatsers-op-natuurijs-in-deurne-maar-enkeling-haalt-nat-pak-daar-zijn-ze-er-doorheen-gegaan.html",
+   "tekst": "",
+   "datum": "2026-11-27T13:11:26+00:00",
+   "eerst_gezien": "2026-11-27T13:26:18.405311+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108709333/langdurige-stremmingen-zuid-willemsvaart-in-2027-twee-sluizen-elk-zestien-weken-dicht.html": {
+   "titel": "Langdurige stremmingen Zuid-Willemsvaart in 2027: twee sluizen elk zestien weken dicht",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108709333/langdurige-stremmingen-zuid-willemsvaart-in-2027-twee-sluizen-elk-zestien-weken-dicht.html",
+   "tekst": "Rijkswaterstaat voert in 2027 omvangrijke werkzaamheden uit aan sluis 10 bij Asten en sluis 12 bij Someren in de Zuid-Willemsvaart....",
+   "datum": "2026-11-25T13:38:12+00:00",
+   "eerst_gezien": "2026-11-25T13:53:52.197331+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten",
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "25-11 14:38"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108733014/arsenal-zet-trainster-renee-slegers-uit-someren-eind-op-straat-na-tegenvallende-resultaten.html": {
+   "titel": "Arsenal zet trainster Renée Slegers uit Someren-Eind op straat na tegenvallende resultaten",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108733014/arsenal-zet-trainster-renee-slegers-uit-someren-eind-op-straat-na-tegenvallende-resultaten.html",
+   "tekst": "",
+   "datum": "2026-11-27T16:19:03+00:00",
+   "eerst_gezien": "2026-11-27T16:41:39.583066+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126210202a2deurnerit142567": {
+   "titel": "A2 Deurne Rit: 142567",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126210202a2deurnerit142567",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-29T21:02:02+01:00",
+   "eerst_gezien": "2026-11-29T20:11:18.293033+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "29-11 21:02"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108759720/raadsleden-willen-opheldering-over-uitspraken-van-burgemeester-dijsselbloem-over-asml-in-buitenhof.html": {
    "titel": "Raadsleden willen opheldering over uitspraken van burgemeester Dijsselbloem over ASML in Buitenhof",
@@ -5584,40 +5675,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 06:08"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034941/reflection-day-in-deurne-zichtbaarheid-in-verkeer-centraal": {
-   "titel": "Reflection Day in Deurne: zichtbaarheid in verkeer centraal",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034941/reflection-day-in-deurne-zichtbaarheid-in-verkeer-centraal",
-   "tekst": "16 november 2026 In Deurne heeft wethouder Wouter Bulten basisschoolleerlingen bewust gemaakt van het belang van zichtbaarheid in het verkeer. Dit gebeurde tijdens Reflection Day, een campagne die al tien jaar aandacht vraagt voor …",
-   "datum": "2026-11-23T16:26:14.860464+00:00",
-   "eerst_gezien": "2026-11-23T16:26:14.860464+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 17:26"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6034938/sinterklaas-arriveert-per-boot-in-someren-eind": {
-   "titel": "Sinterklaas arriveert per boot in Someren-Eind",
-   "link": "https://www.omroepbrabant.nl/nieuws/6034938/sinterklaas-arriveert-per-boot-in-someren-eind",
-   "tekst": "16 november 2026 Sinterklaas is per boot aangekomen in Someren-Eind en feestelijk onthaald.",
-   "datum": "2026-11-23T16:26:14.860464+00:00",
-   "eerst_gezien": "2026-11-23T16:26:14.860464+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 17:26"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108758329/frans-en-corrine-runnen-al-zestien-jaar-hun-frietzaak-maar-zien-de-omgeving-veranderen-parkeerplaatsen-geliefde-plek-voor.html": {
    "titel": "Frans en Corrine runnen al zestien jaar hun frietzaak, maar zien de omgeving veranderen: parkeerplaatsen geliefde plek voor...",
@@ -8284,23 +8341,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#281126172646a2helmondrit142119": {
-   "titel": "A2 Helmond Rit: 142119",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281126172646a2helmondrit142119",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-28T17:26:46+01:00",
-   "eerst_gezien": "2026-11-28T17:45:12.392434+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "28-11 17:26"
   },
   "https://www.ed.nl/helmond/cel-dreigt-voor-hardleerse-scooterrijder-22-die-geen-rijbewijs-heeft-maar-wel-coke-bij-zich-heeft-en-een-ongeluk-veroorzaakt~a3a0e7b8/": {
    "titel": "Cel dreigt voor hardleerse scooterrijder (22) die geen rijbewijs heeft, maar wel coke bij zich heeft en een ongeluk veroorzaakt",
@@ -17107,55 +17147,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108688837/mist-boven-eindhoven-airport-vluchten-wijken-uit.html": {
-   "titel": "Mist boven Eindhoven Airport: vluchten wijken uit",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108688837/mist-boven-eindhoven-airport-vluchten-wijken-uit.html",
-   "tekst": "",
-   "datum": "2026-11-23T16:31:03+00:00",
-   "eerst_gezien": "2026-11-23T16:42:16.975539+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108688715/bob-en-henja-wilden-na-het-weekend-niet-meer-terug-naar-eindhoven-nu-runnen-ze-al-25-jaar-een-resort-zonder-personeel-in-de-ardennen.html": {
-   "titel": "Bob en Henja wilden na het weekend niet meer terug naar Eindhoven, nu runnen ze al 25 jaar een resort zonder personeel in de Ardennen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108688715/bob-en-henja-wilden-na-het-weekend-niet-meer-terug-naar-eindhoven-nu-runnen-ze-al-25-jaar-een-resort-zonder-personeel-in-de-ardennen.html",
-   "tekst": "",
-   "datum": "2026-11-23T16:19:03+00:00",
-   "eerst_gezien": "2026-11-23T16:26:14.860464+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108688713/rijkswaterstaat-opent-nieuwe-afslag-bij-knooppunt-leenderheide-en-laat-verkeer-voortaan-beter-doorstromen.html": {
-   "titel": "Rijkswaterstaat opent nieuwe afslag bij knooppunt Leenderheide en laat verkeer voortaan beter doorstromen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108688713/rijkswaterstaat-opent-nieuwe-afslag-bij-knooppunt-leenderheide-en-laat-verkeer-voortaan-beter-doorstromen.html",
-   "tekst": "",
-   "datum": "2026-11-23T16:19:03+00:00",
-   "eerst_gezien": "2026-11-23T16:26:14.860464+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 17:19"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108689303/bill-c-en-sharona-de-j-stonden-samen-terecht-voor-moord-maar-nu-wijst-zij-alleen-naar-hem.html": {
    "titel": "Bill C. en Sharona de J. stonden samen terecht voor moord, maar nu wijst zij alleen naar hem",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108689303/bill-c-en-sharona-de-j-stonden-samen-terecht-voor-moord-maar-nu-wijst-zij-alleen-naar-hem.html",
@@ -17192,7 +17183,7 @@
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 4,
+   "aantal": 2,
    "fout": ""
   },
   "ED Asten": {
@@ -17217,7 +17208,7 @@
   },
   "Omroep Brabant lokaal Deurne": {
    "ok": true,
-   "aantal": 26,
+   "aantal": 28,
    "fout": ""
   },
   "Omroep Brabant lokaal Asten": {
@@ -17272,32 +17263,32 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 13,
+   "aantal": 15,
    "fout": ""
   },
   "Drimble Deurne": {
    "ok": true,
-   "aantal": 7,
+   "aantal": 6,
    "fout": ""
   },
   "Drimble Asten": {
    "ok": true,
-   "aantal": 11,
+   "aantal": 10,
    "fout": ""
   },
   "Drimble Someren": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 13,
    "fout": ""
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 31,
+   "aantal": 30,
    "fout": ""
   },
   "112Brabant": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 1,
    "fout": ""
   },
   "Raad van State": {
@@ -19804,10 +19795,6 @@
    "gem": [],
    "datum": "2026-07-15"
   },
-  "ECLI:NL:RVS:2026:4994": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
   "ECLI:NL:RVS:2026:4067": {
    "gem": [],
    "datum": "2026-07-15"
@@ -19815,18 +19802,6 @@
   "ECLI:NL:RVS:2026:4098": {
    "gem": [],
    "datum": "2026-07-15"
-  },
-  "ECLI:NL:RVS:2026:4099": {
-   "gem": [],
-   "datum": "2026-07-15"
-  },
-  "ECLI:NL:RVS:2026:4996": {
-   "gem": [
-    "Helmond"
-   ],
-   "titel": "Bij besluit van 17 oktober 2023 heeft het college van burgemeester en wethouders van Beverwijk aan RSB Brothers B.V. (RSB) een omgevingsvergunning verleend voor de realisatie van een …",
-   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:4996",
-   "datum": "2026-08-26"
   },
   "ECLI:NL:RVS:2026:4074": {
    "gem": [],
@@ -19852,21 +19827,9 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4998": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
   "ECLI:NL:RVS:2026:4225": {
    "gem": [],
    "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4999": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5005": {
-   "gem": [],
-   "datum": "2026-08-26"
   },
   "ECLI:NL:RVS:2026:5006": {
    "gem": [],
@@ -19876,189 +19839,13 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5010": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
   "ECLI:NL:RVS:2026:5013": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5014": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5015": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5018": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5019": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5021": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5022": {
    "gem": [],
    "datum": "2026-08-26"
   },
   "ECLI:NL:RVS:2026:5023": {
    "gem": [],
    "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5025": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5026": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5027": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5497": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5324": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5925": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:4569": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:1379": {
-   "gem": [],
-   "datum": "2026-03-11"
-  },
-  "ECLI:NL:RVS:2026:5475": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5919": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5903": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5804": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5810": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5811": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5894": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5793": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5955": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:5783": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:3195": {
-   "gem": [],
-   "datum": "2026-06-03"
-  },
-  "ECLI:NL:RVS:2026:4288": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2025:5683": {
-   "gem": [],
-   "datum": "2025-12-03"
-  },
-  "ECLI:NL:RVS:2026:4628": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:1808": {
-   "gem": [],
-   "datum": "2026-04-01"
-  },
-  "ECLI:NL:RVS:2026:5867": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5216": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:1932": {
-   "gem": [],
-   "datum": "2026-04-08"
-  },
-  "ECLI:NL:RVS:2026:1942": {
-   "gem": [],
-   "datum": "2026-04-08"
-  },
-  "ECLI:NL:RVS:2026:1951": {
-   "gem": [],
-   "datum": "2026-04-08"
-  },
-  "ECLI:NL:RVS:2026:6240": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:1941": {
-   "gem": [],
-   "datum": "2026-04-08"
-  },
-  "ECLI:NL:RVS:2026:6252": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:6025": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:4980": {
-   "gem": [],
-   "datum": "2026-08-27"
-  },
-  "ECLI:NL:RVS:2026:4608": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:6239": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:5477": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5495": {
-   "gem": [],
-   "datum": "2026-09-16"
   }
  }
 }
