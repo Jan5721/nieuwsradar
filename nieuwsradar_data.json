@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-12-2026 00:23",
+ "bijgewerkt": "01-12-2026 00:42",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64981/tim-jansen-verlengt-contract-als-hoofdtrainer-sjvv": {
    "titel": "Tim Jansen verlengt contract als hoofdtrainer van SJVV",
@@ -2424,7 +2424,7 @@
    ],
    "soort": "gemeente",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 00:20"
@@ -4005,7 +4005,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 00:20"
@@ -8722,23 +8722,6 @@
    "dagen": 2,
    "prio": true,
    "tijd": "29-11 00:39"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126002812a1helmondrit142221": {
-   "titel": "A1 Helmond Rit: 142221",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126002812a1helmondrit142221",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-29T00:28:12+01:00",
-   "eerst_gezien": "2026-11-28T23:40:10.500733+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "29-11 00:28"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108748486/in-de-ban-van-black-friday-de-laatste-sinterklaascadeautjes-inslaan-ik-word-hebberig-van-al-die-kortingen.html": {
    "titel": "In de ban van Black Friday de laatste sinterklaascadeautjes inslaan: `Ik word hebberig van al die kortingen`",
@@ -20138,23 +20121,27 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4998": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
   "ECLI:NL:RVS:2026:4225": {
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:5014": {
+  "ECLI:NL:RVS:2026:5006": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5008": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5010": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5013": {
    "gem": [],
    "datum": "2026-08-26"
   },
   "ECLI:NL:RVS:2026:5015": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5021": {
    "gem": [],
    "datum": "2026-08-26"
   }
