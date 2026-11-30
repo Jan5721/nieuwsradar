@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "30-11-2026 17:38",
+ "bijgewerkt": "30-11-2026 17:57",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64972/vier-voertuigen-betrokken-bij-kettingbotsing-in-deurne": {
    "titel": "Vier voertuigen betrokken bij kettingbotsing in Deurne",
@@ -893,6 +893,24 @@
    "prio": false,
    "tijd": "30-11 14:32"
   },
+  "https://www.omroepbrabant.nl/nieuws/6036816/vrachtwagens-en-autos-botsen-op-elkaar-weg-tussen-helmond-en-deurne-dicht": {
+   "titel": "Vrachtwagens en auto's botsen op elkaar, weg tussen Helmond en Deurne dicht",
+   "link": "https://www.omroepbrabant.nl/nieuws/6036816/vrachtwagens-en-autos-botsen-op-elkaar-weg-tussen-helmond-en-deurne-dicht",
+   "tekst": "Vier voertuigen zijn maandag in de avondspits op elkaar gebotst op de Helmondsingel in Deurne. De weg tussen Deurne en Helmond is afgesloten omdat twee vrachtwagens getakeld moeten worden. Bij de aanrijding zijn twee personenauto's betrokken en twee vrachtwagens. Het ongeval …",
+   "datum": "2026-11-30T16:13:28+00:00",
+   "eerst_gezien": "2026-11-30T16:36:03.484868+00:00",
+   "bron": "Omroep Brabant",
+   "gemeenten": [
+    "Deurne",
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 17:13"
+  },
   "https://www.omroepbrabant.nl/nieuws/6036710/helmond-stelt-nieuwe-verordening-hondenbelasting-2027-vast": {
    "titel": "Helmond stelt nieuwe verordening hondenbelasting 2027 vast",
    "link": "https://www.omroepbrabant.nl/nieuws/6036710/helmond-stelt-nieuwe-verordening-hondenbelasting-2027-vast",
@@ -1405,24 +1423,6 @@
    "prio": false,
    "tijd": "24-11 18:00"
   },
-  "https://www.omroepbrabant.nl/nieuws/6036816/vrachtwagens-en-autos-botsen-op-elkaar-weg-tussen-helmond-en-deurne-dicht": {
-   "titel": "Vrachtwagens en auto's botsen op elkaar, weg tussen Helmond en Deurne dicht",
-   "link": "https://www.omroepbrabant.nl/nieuws/6036816/vrachtwagens-en-autos-botsen-op-elkaar-weg-tussen-helmond-en-deurne-dicht",
-   "tekst": "",
-   "datum": "2026-11-30T16:36:03.484868+00:00",
-   "eerst_gezien": "2026-11-30T16:36:03.484868+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Helmond",
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": true,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 17:36"
-  },
   "https://www.omroepbrabant.nl/nieuws/6036717/deurne-wijst-50-parkeerplaatsen-aan-voor-elektrische-autos": {
    "titel": "Deurne wijst 50 parkeerplaatsen aan voor elektrische auto's",
    "link": "https://www.omroepbrabant.nl/nieuws/6036717/deurne-wijst-50-parkeerplaatsen-aan-voor-elektrische-autos",
@@ -1623,7 +1623,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 17:36"
@@ -3958,6 +3958,40 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108760363/zwaar-bewolkt-met-weinig-ruimte-voor-de-zon-in-helmond-in-de-middag.html": {
+   "titel": "Zwaar bewolkt met weinig ruimte voor de zon in Helmond in de middag",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108760363/zwaar-bewolkt-met-weinig-ruimte-voor-de-zon-in-helmond-in-de-middag.html",
+   "tekst": "",
+   "datum": "2026-11-30T16:49:08+00:00",
+   "eerst_gezien": "2026-11-30T16:54:03.415045+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 17:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108760362/ik-ben-geen-fulltime-drugsbaron-zegt-eindhovenaar-die-acht-jaar-celstraf-hoort-eisen.html": {
+   "titel": "`Ik ben geen fulltime drugsbaron`, zegt Eindhovenaar die acht jaar celstraf hoort eisen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108760362/ik-ben-geen-fulltime-drugsbaron-zegt-eindhovenaar-die-acht-jaar-celstraf-hoort-eisen.html",
+   "tekst": "",
+   "datum": "2026-11-30T16:49:07+00:00",
+   "eerst_gezien": "2026-11-30T16:54:03.415045+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 17:49"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108760202/video-aandacht-voor-sing-with-me-ster-lotte-en-campagne-orange-the-world-in-week-uit-de-streek.html": {
    "titel": "[VIDEO] Aandacht voor Sing with Me-ster Lotte en campagne Orange the World in Week uit de Streek",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108760202/video-aandacht-voor-sing-with-me-ster-lotte-en-campagne-orange-the-world-in-week-uit-de-streek.html",
@@ -3973,7 +4007,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 17:29"
@@ -3991,7 +4025,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 17:29"
@@ -4197,22 +4231,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 15:21"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108759065/wagenbouwers-kunnen-dit-jaar-in-helmond-zonder-boete-naar-de-optocht-rijden-dankzij-een-nieuwe-ontheffing.html": {
-   "titel": "Wagenbouwers kunnen dit jaar in Helmond zonder boete naar de optocht rijden dankzij een nieuwe ontheffing",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108759065/wagenbouwers-kunnen-dit-jaar-in-helmond-zonder-boete-naar-de-optocht-rijden-dankzij-een-nieuwe-ontheffing.html",
-   "tekst": "",
-   "datum": "2026-11-30T14:19:03+00:00",
-   "eerst_gezien": "2026-11-30T14:27:43.953375+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108758195/deurne-maakt-zich-op-voor-42ste-editie-van-de-zandboscross.html": {
    "titel": "Deurne maakt zich op voor 42ste editie van de Zandboscross",
@@ -5217,7 +5235,7 @@
    ],
    "soort": "112-nieuws",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 17:22"
@@ -5272,6 +5290,22 @@
    "dagen": 21,
    "prio": false,
    "tijd": "30-11 00:01"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108759065/wagenbouwers-kunnen-dit-jaar-in-helmond-zonder-boete-naar-de-optocht-rijden-dankzij-een-nieuwe-ontheffing.html": {
+   "titel": "Wagenbouwers kunnen dit jaar in Helmond zonder boete naar de optocht rijden dankzij een nieuwe ontheffing",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108759065/wagenbouwers-kunnen-dit-jaar-in-helmond-zonder-boete-naar-de-optocht-rijden-dankzij-een-nieuwe-ontheffing.html",
+   "tekst": "",
+   "datum": "2026-11-30T14:19:03+00:00",
+   "eerst_gezien": "2026-11-30T14:27:43.953375+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.ed.nl/helmond/vrijwilligerspenning-voor-henk-vaes-mede-dankzij-hem-gingen-300-mensen-in-helmond-volleyen~ae2de418/": {
    "titel": "Vrijwilligerspenning voor Henk Vaes: ‘Mede dankzij hem gingen 300 mensen in Helmond volleyen’",
@@ -17047,106 +17081,6 @@
    "prio": false,
    "tijd": "23-11 18:13"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108688981/bob-en-henja-wilden-na-het-weekend-niet-meer-terug-naar-eindhoven-nu-runnen-ze-al-25-jaar-een-resort-zonder-personeel-in-de-ardennen.html": {
-   "titel": "Bob en Henja wilden na het weekend niet meer terug naar Eindhoven, nu runnen ze al 25 jaar een resort zonder personeel in de Ardennen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108688981/bob-en-henja-wilden-na-het-weekend-niet-meer-terug-naar-eindhoven-nu-runnen-ze-al-25-jaar-een-resort-zonder-personeel-in-de-ardennen.html",
-   "tekst": "",
-   "datum": "2026-11-23T16:49:07+00:00",
-   "eerst_gezien": "2026-11-23T16:58:08.572207+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 17:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108688979/mist-boven-eindhoven-airport-vluchten-wijken-uit.html": {
-   "titel": "Mist boven Eindhoven Airport: vluchten wijken uit",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108688979/mist-boven-eindhoven-airport-vluchten-wijken-uit.html",
-   "tekst": "",
-   "datum": "2026-11-23T16:49:07+00:00",
-   "eerst_gezien": "2026-11-23T16:58:08.572207+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 17:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108688977/live-psv-trainer-bosz-over-aanvoerder-mauro-junior-hij-komt-dit-kalenderjaar-niet-meer-in-actie.html": {
-   "titel": "LIVE | PSV-trainer Bosz over aanvoerder Mauro Júnior: `Hij komt dit kalenderjaar niet meer in actie`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108688977/live-psv-trainer-bosz-over-aanvoerder-mauro-junior-hij-komt-dit-kalenderjaar-niet-meer-in-actie.html",
-   "tekst": "",
-   "datum": "2026-11-23T16:49:06+00:00",
-   "eerst_gezien": "2026-11-23T16:58:08.572207+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 17:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108688975/sharona-de-j-wijst-naar-bill-c-in-hoger-beroep-om-moord-op-willem-van-der-willigen.html": {
-   "titel": "Sharona de J. wijst naar Bill C. in hoger beroep om moord op Willem van der Willigen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108688975/sharona-de-j-wijst-naar-bill-c-in-hoger-beroep-om-moord-op-willem-van-der-willigen.html",
-   "tekst": "",
-   "datum": "2026-11-23T16:49:06+00:00",
-   "eerst_gezien": "2026-11-23T16:58:08.572207+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 17:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108688974/live-psv-trainer-bosz-over-aanvoerder-mauro-junior-hij-komt-dit-kalenderjaar-niet-meer-in-actie.html": {
-   "titel": "LIVE | PSV-trainer Bosz over aanvoerder Mauro Júnior: `Hij komt dit kalenderjaar niet meer in actie`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108688974/live-psv-trainer-bosz-over-aanvoerder-mauro-junior-hij-komt-dit-kalenderjaar-niet-meer-in-actie.html",
-   "tekst": "",
-   "datum": "2026-11-23T16:49:05+00:00",
-   "eerst_gezien": "2026-11-23T16:58:08.572207+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108688972/sharona-de-j-wijst-naar-bill-c-in-hoger-beroep-om-moord-op-willem-van-der-willigen.html": {
-   "titel": "Sharona de J. wijst naar Bill C. in hoger beroep om moord op Willem van der Willigen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108688972/sharona-de-j-wijst-naar-bill-c-in-hoger-beroep-om-moord-op-willem-van-der-willigen.html",
-   "tekst": "",
-   "datum": "2026-11-23T16:49:05+00:00",
-   "eerst_gezien": "2026-11-23T16:58:08.572207+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108689303/bill-c-en-sharona-de-j-stonden-samen-terecht-voor-moord-maar-nu-wijst-zij-alleen-naar-hem.html": {
    "titel": "Bill C. en Sharona de J. stonden samen terecht voor moord, maar nu wijst zij alleen naar hem",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108689303/bill-c-en-sharona-de-j-stonden-samen-terecht-voor-moord-maar-nu-wijst-zij-alleen-naar-hem.html",
@@ -17198,7 +17132,7 @@
   },
   "Omroep Brabant": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 1,
    "fout": ""
   },
   "Omroep Brabant lokaal Helmond": {
@@ -17208,7 +17142,7 @@
   },
   "Omroep Brabant lokaal Deurne": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 27,
    "fout": ""
   },
   "Omroep Brabant lokaal Asten": {
@@ -17263,7 +17197,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 15,
+   "aantal": 16,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -19459,13 +19393,13 @@
    "gem": [],
    "datum": "2026-08-19"
   },
-  "ECLI:NL:RVS:2026:5777": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
   "ECLI:NL:RVS:2026:1840": {
    "gem": [],
    "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -19795,11 +19729,19 @@
    "gem": [],
    "datum": "2026-07-15"
   },
+  "ECLI:NL:RVS:2026:4994": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
   "ECLI:NL:RVS:2026:4067": {
    "gem": [],
    "datum": "2026-07-15"
   },
   "ECLI:NL:RVS:2026:4098": {
+   "gem": [],
+   "datum": "2026-07-15"
+  },
+  "ECLI:NL:RVS:2026:4099": {
    "gem": [],
    "datum": "2026-07-15"
   },
@@ -19811,27 +19753,11 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4081": {
+  "ECLI:NL:RVS:2026:4998": {
    "gem": [],
-   "datum": "2026-07-16"
+   "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:4092": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4190": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4191": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4225": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:5006": {
+  "ECLI:NL:RVS:2026:4999": {
    "gem": [],
    "datum": "2026-08-26"
   },
@@ -19839,13 +19765,93 @@
    "gem": [],
    "datum": "2026-08-26"
   },
+  "ECLI:NL:RVS:2026:5010": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
   "ECLI:NL:RVS:2026:5013": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5023": {
+  "ECLI:NL:RVS:2026:5014": {
    "gem": [],
    "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5019": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5027": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5324": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5475": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5894": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2025:5683": {
+   "gem": [],
+   "datum": "2025-12-03"
+  },
+  "ECLI:NL:RVS:2026:1808": {
+   "gem": [],
+   "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:5216": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:6088": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:4180": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4264": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:4273": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:4290": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:6645": {
+   "gem": [],
+   "datum": "2026-11-11"
+  },
+  "ECLI:NL:RVS:2026:6678": {
+   "gem": [],
+   "datum": "2026-11-11"
+  },
+  "ECLI:NL:RVS:2026:6365": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6479": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2024:1438": {
+   "gem": [],
+   "datum": "2024-04-10"
+  },
+  "ECLI:NL:RVS:2026:5897": {
+   "gem": [],
+   "datum": "2026-10-07"
   }
  }
 }
