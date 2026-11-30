@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "30-11-2026 03:26",
+ "bijgewerkt": "30-11-2026 03:44",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64956/film-over-filosoof-spinoza-te-zien-in-het-cultuurcentrum": {
    "titel": "Film over filosoof Spinoza te zien in het Cultuurcentrum",
@@ -7340,23 +7340,6 @@
    "dagen": 2,
    "prio": true,
    "tijd": "28-11 04:18"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#281126034133a2helmondrit141857": {
-   "titel": "A2 Helmond Rit: 141857",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281126034133a2helmondrit141857",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-28T03:41:33+01:00",
-   "eerst_gezien": "2026-11-28T03:11:20.737256+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "28-11 03:41"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108742555/vrienden-en-collegas-vragen-in-den-haag-aandacht-en-actie-om-asmler-omar-elshal-34-naar-huis-te-halen.html": {
    "titel": "Vrienden en collega`s vragen in Den Haag aandacht en actie om ASML`er Omar Elshal (34) naar huis te halen",
@@ -19677,6 +19660,14 @@
    "gem": [],
    "datum": "2026-10-29"
   },
+  "ECLI:NL:RVS:2026:6521": {
+   "gem": [],
+   "datum": "2026-11-05"
+  },
+  "ECLI:NL:RVS:2026:6360": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
   "ECLI:NL:RVS:2026:5489": {
    "gem": [],
    "datum": "2026-09-16"
@@ -19689,13 +19680,13 @@
    "gem": [],
    "datum": "2026-08-19"
   },
-  "ECLI:NL:RVS:2026:5777": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
   "ECLI:NL:RVS:2026:1840": {
    "gem": [],
    "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -20061,7 +20052,11 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4225": {
+  "ECLI:NL:RVS:2026:4092": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4190": {
    "gem": [],
    "datum": "2026-07-16"
   },
@@ -20077,57 +20072,21 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5008": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5010": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
   "ECLI:NL:RVS:2026:5013": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5903": {
+  "ECLI:NL:RVS:2026:5015": {
    "gem": [],
-   "datum": "2026-10-07"
+   "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5811": {
+  "ECLI:NL:RVS:2026:5019": {
    "gem": [],
-   "datum": "2026-09-30"
+   "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5793": {
+  "ECLI:NL:RVS:2026:5021": {
    "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:6240": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:6025": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2024:3150": {
-   "gem": [],
-   "datum": "2024-08-02"
-  },
-  "ECLI:NL:RVS:2026:4193": {
-   "gem": [],
-   "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:6521": {
-   "gem": [],
-   "datum": "2026-11-05"
-  },
-  "ECLI:NL:RVS:2026:5373": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:6360": {
-   "gem": [],
-   "datum": "2026-10-30"
+   "datum": "2026-08-26"
   }
  }
 }
