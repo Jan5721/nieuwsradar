@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "30-11-2026 10:10",
+ "bijgewerkt": "30-11-2026 10:29",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64956/film-over-filosoof-spinoza-te-zien-in-het-cultuurcentrum": {
    "titel": "Film over filosoof Spinoza te zien in het Cultuurcentrum",
@@ -443,7 +443,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 10:06"
@@ -670,23 +670,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "23-11 13:09"
-  },
-  "https://www.peelbelangonline.nl/nieuws/algemeen/64836/ramon-weren-57e-prins-van-de-plekkers": {
-   "titel": "Ramon Weren 57e prins van De Plekkers",
-   "link": "https://www.peelbelangonline.nl/nieuws/algemeen/64836/ramon-weren-57e-prins-van-de-plekkers",
-   "tekst": "ASTEN - Carnavalsvereniging De Plekkers uit Asten is een hoogheid rijker. Zondag werd Ramon Weren als 57e prins gepresenteerd.",
-   "datum": "2026-11-23T10:23:00+01:00",
-   "eerst_gezien": "2026-11-23T09:27:54.852556+00:00",
-   "bron": "Peelbelang",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "lokale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 10:23"
   },
   "https://www.ed.nl/asten/vogelvereniging-zang-en-kleur-houdt-vogelbeurs-in-asten~afe51dad/": {
    "titel": "Vogelvereniging Zang en Kleur houdt vogelbeurs in Asten",
@@ -1233,6 +1216,23 @@
    "prio": false,
    "tijd": "24-11 06:15"
   },
+  "https://www.omroepbrabant.nl/nieuws/6035731/elkerliek-ziekenhuis-biedt-snellere-hulp-bij-slaapapneu": {
+   "titel": "Elkerliek Ziekenhuis biedt snellere hulp bij slaapapneu",
+   "link": "https://www.omroepbrabant.nl/nieuws/6035731/elkerliek-ziekenhuis-biedt-snellere-hulp-bij-slaapapneu",
+   "tekst": "23 november 2026 KNO-artsen van het Elkerliek Ziekenhuis hebben een nieuwe werkwijze ingevoerd om patiënten met een vermoeden van slaapapneu sneller te helpen. Sinds deze week krijgen zij direct een WatchPAT mee naar huis voor een …",
+   "datum": "2026-11-30T09:26:03.325649+00:00",
+   "eerst_gezien": "2026-11-30T09:26:03.325649+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 10:26"
+  },
   "https://www.omroepbrabant.nl/nieuws/6035639/helmond-sport-wint-met-5-1-van-fc-dordrecht": {
    "titel": "Helmond Sport wint met 5-1 van FC Dordrecht",
    "link": "https://www.omroepbrabant.nl/nieuws/6035639/helmond-sport-wint-met-5-1-van-fc-dordrecht",
@@ -1763,23 +1763,6 @@
    "prio": false,
    "tijd": "23-11 14:45"
   },
-  "https://www.omroepbrabant.nl/nieuws/6035779/teammanager-publiekszaken-deurne-krijgt-mandaat-voor-huwelijksbesluiten": {
-   "titel": "Teammanager Publiekszaken Deurne krijgt mandaat voor huwelijksbesluiten",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035779/teammanager-publiekszaken-deurne-krijgt-mandaat-voor-huwelijksbesluiten",
-   "tekst": "23 november 2026 De gemeente Deurne heeft besloten dat de teammanager Publiekszaken voortaan namens het college mag beslissen over huwelijksverzoeken en het openen van de burgerlijke stand buiten normale tijden. Het besluit is op 15 …",
-   "datum": "2026-11-23T09:11:11.213761+00:00",
-   "eerst_gezien": "2026-11-23T09:11:11.213761+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 10:11"
-  },
   "https://www.omroepbrabant.nl/nieuws/6035720/school-na-brand-deels-verwoest-grootste-zorg-ligt-bij-de-300-leerlingen": {
    "titel": "School na brand deels verwoest, grootste zorg ligt bij de 300 leerlingen",
    "link": "https://www.omroepbrabant.nl/nieuws/6035720/school-na-brand-deels-verwoest-grootste-zorg-ligt-bij-de-300-leerlingen",
@@ -2168,7 +2151,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 10:08"
@@ -2407,7 +2390,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 10:08"
@@ -4090,7 +4073,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 10:01"
@@ -4823,6 +4806,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126101437a2deurnerit142751": {
+   "titel": "A2 Deurne Rit: 142751",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126101437a2deurnerit142751",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-30T10:14:37+01:00",
+   "eerst_gezien": "2026-11-30T09:26:03.325649+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "30-11 10:14"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#301126095834a2helmondrit142742": {
    "titel": "A2 Helmond Rit: 142742",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126095834a2helmondrit142742",
@@ -4835,7 +4835,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "30-11 09:58"
@@ -5316,23 +5316,6 @@
    "prio": false,
    "tijd": "29-11 13:43"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126123852a2helmondrit142421": {
-   "titel": "A2 Helmond Rit: 142421",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126123852a2helmondrit142421",
-   "tekst": "Ambulance 22-121 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-29T12:38:52+01:00",
-   "eerst_gezien": "2026-11-29T12:26:09.279339+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-11 12:38"
-  },
   "https://112brabant.nl/2026/11/29/brandweer-rukt-uit-voor-industriebrand-bij-van-rooi-meat/": {
    "titel": "Brandweer rukt uit voor industriebrand bij Van Rooi Meat",
    "link": "https://112brabant.nl/2026/11/29/brandweer-rukt-uit-voor-industriebrand-bij-van-rooi-meat/",
@@ -5400,6 +5383,23 @@
    "dagen": 21,
    "prio": false,
    "tijd": "30-11 00:01"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126123852a2helmondrit142421": {
+   "titel": "A2 Helmond Rit: 142421",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126123852a2helmondrit142421",
+   "tekst": "Ambulance 22-121 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-29T12:38:52+01:00",
+   "eerst_gezien": "2026-11-29T12:26:09.279339+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "29-11 12:38"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108751393/fanfare-wilhelmina-in-de-prijzen-op-bbm-concours.html": {
    "titel": "Fanfare Wilhelmina in de prijzen op BBM-concours",
@@ -16025,23 +16025,6 @@
    "prio": false,
    "tijd": "24-11 09:19"
   },
-  "https://www.ed.nl/asten/ivn-asten-someren-houdt-presentatie-over-bouwende-dieren-in-asten~a5bcfed9/": {
-   "titel": "IVN Asten-Someren houdt presentatie over bouwende dieren in Asten",
-   "link": "https://www.ed.nl/asten/ivn-asten-someren-houdt-presentatie-over-bouwende-dieren-in-asten~a5bcfed9/",
-   "tekst": "Ontwerper en architect Alwin de Lang geeft bij IVN Asten-Someren een presentatie over dieren die bouwen. Donderdag 26 november spreekt hij vanaf 20.00 uur in verenigingsgebouw de Stulp aan de Ostaderstraat 30 in Asten.",
-   "datum": "2026-11-23T09:14:46+00:00",
-   "eerst_gezien": "2026-11-23T09:27:54.852556+00:00",
-   "bron": "ED Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-11 10:14"
-  },
   "https://www.omroepbrabant.nl/nieuws/6034751/stroomstoring-in-helmond-herstel-verwacht-rond-half-negen": {
    "titel": "Stroomstoring in Helmond: herstel verwacht rond half negen",
    "link": "https://www.omroepbrabant.nl/nieuws/6034751/stroomstoring-in-helmond-herstel-verwacht-rond-half-negen",
@@ -17518,7 +17501,7 @@
   },
   "Peelbelang": {
    "ok": true,
-   "aantal": 15,
+   "aantal": 14,
    "fout": ""
   },
   "ED Helmond": {
@@ -17548,12 +17531,12 @@
   },
   "Omroep Brabant lokaal Helmond": {
    "ok": true,
-   "aantal": 29,
+   "aantal": 30,
    "fout": ""
   },
   "Omroep Brabant lokaal Deurne": {
    "ok": true,
-   "aantal": 30,
+   "aantal": 29,
    "fout": ""
   },
   "Omroep Brabant lokaal Asten": {
@@ -20064,43 +20047,15 @@
    "gem": [],
    "datum": "2026-07-13"
   },
-  "ECLI:NL:RVS:2026:4034": {
-   "gem": [],
-   "datum": "2026-07-14"
-  },
   "ECLI:NL:RVS:2026:4992": {
    "gem": [],
    "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:4224": {
-   "gem": [],
-   "datum": "2026-07-14"
-  },
-  "ECLI:NL:RVS:2026:4045": {
-   "gem": [],
-   "datum": "2026-07-15"
-  },
-  "ECLI:NL:RVS:2026:4993": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:4066": {
-   "gem": [],
-   "datum": "2026-07-15"
   },
   "ECLI:NL:RVS:2026:4994": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:4067": {
-   "gem": [],
-   "datum": "2026-07-15"
-  },
   "ECLI:NL:RVS:2026:4098": {
-   "gem": [],
-   "datum": "2026-07-15"
-  },
-  "ECLI:NL:RVS:2026:4099": {
    "gem": [],
    "datum": "2026-07-15"
   },
@@ -20116,23 +20071,11 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4076": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4092": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
   "ECLI:NL:RVS:2026:4190": {
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4191": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:5005": {
+  "ECLI:NL:RVS:2026:5008": {
    "gem": [],
    "datum": "2026-08-26"
   },
@@ -20140,9 +20083,21 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5013": {
+  "ECLI:NL:RVS:2026:5014": {
    "gem": [],
    "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5324": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:1379": {
+   "gem": [],
+   "datum": "2026-03-11"
+  },
+  "ECLI:NL:RVS:2026:5912": {
+   "gem": [],
+   "datum": "2026-10-07"
   }
  }
 }
