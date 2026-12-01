@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-12-2026 13:17",
+ "bijgewerkt": "01-12-2026 13:36",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64987/vrijwilligers-gezocht-voor-hulp-bij-aanvraag-noodfonds-energie": {
    "titel": "Vrijwilligers gezocht voor hulp bij aanvraag Noodfonds Energie",
@@ -5560,23 +5560,6 @@
    "prio": false,
    "tijd": "30-11 16:21"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126161114a2deurnerit142927": {
-   "titel": "A2 Deurne Rit: 142927",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126161114a2deurnerit142927",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-30T16:11:14+01:00",
-   "eerst_gezien": "2026-11-30T15:41:25.299870+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "30-11 16:11"
-  },
   "https://112brabant.nl/2026/11/30/vier-voertuigen-botsen-achterop-elkaar-weg-wordt-afgesloten/": {
    "titel": "Vier voertuigen botsen achterop elkaar, weg wordt afgesloten",
    "link": "https://112brabant.nl/2026/11/30/vier-voertuigen-botsen-achterop-elkaar-weg-wordt-afgesloten/",
@@ -5628,6 +5611,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126161114a2deurnerit142927": {
+   "titel": "A2 Deurne Rit: 142927",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126161114a2deurnerit142927",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-30T16:11:14+01:00",
+   "eerst_gezien": "2026-11-30T15:41:25.299870+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "30-11 16:11"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#301126155332a2helmondrit142913": {
    "titel": "A2 Helmond Rit: 142913",
@@ -17104,7 +17104,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 37,
+   "aantal": 36,
    "fout": ""
   },
   "112Brabant": {
@@ -19348,6 +19348,10 @@
    "gem": [],
    "datum": "2026-10-30"
   },
+  "ECLI:NL:RVS:2026:6371": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
   "ECLI:NL:RVS:2026:5498": {
    "gem": [],
    "datum": "2026-09-16"
@@ -19704,6 +19708,14 @@
    "gem": [],
    "datum": "2026-08-26"
   },
+  "ECLI:NL:RVS:2026:4066": {
+   "gem": [],
+   "datum": "2026-07-15"
+  },
+  "ECLI:NL:RVS:2026:4994": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
   "ECLI:NL:RVS:2026:4067": {
    "gem": [],
    "datum": "2026-07-15"
@@ -19724,10 +19736,6 @@
    "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:4996",
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:4074": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
   "ECLI:NL:RVS:2026:4076": {
    "gem": [],
    "datum": "2026-07-16"
@@ -19736,69 +19744,57 @@
    "gem": [],
    "datum": "2026-07-16"
   },
+  "ECLI:NL:RVS:2026:4998": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
   "ECLI:NL:RVS:2026:5006": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5010": {
+  "ECLI:NL:RVS:2026:5008": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5014": {
+  "ECLI:NL:RVS:2026:5013": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5023": {
+  "ECLI:NL:RVS:2026:5324": {
    "gem": [],
-   "datum": "2026-08-26"
+   "datum": "2026-09-09"
   },
   "ECLI:NL:RVS:2026:1379": {
    "gem": [],
    "datum": "2026-03-11"
   },
-  "ECLI:NL:RVS:2026:5919": {
+  "ECLI:NL:RVS:2026:5475": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5894": {
    "gem": [],
    "datum": "2026-10-07"
   },
-  "ECLI:NL:RVS:2026:5783": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:1942": {
+  "ECLI:NL:RVS:2026:1951": {
    "gem": [],
    "datum": "2026-04-08"
   },
-  "ECLI:NL:RVS:2026:6252": {
+  "ECLI:NL:RVS:2026:6088": {
    "gem": [],
-   "datum": "2026-10-12"
+   "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:4980": {
+  "ECLI:NL:RVS:2026:478": {
    "gem": [],
-   "datum": "2026-08-27"
+   "datum": "2026-01-28"
   },
-  "ECLI:NL:RVS:2026:4179": {
-   "gem": [],
-   "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:4180": {
-   "gem": [],
-   "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:4264": {
+  "ECLI:NL:RVS:2026:4299": {
    "gem": [],
    "datum": "2026-07-22"
   },
-  "ECLI:NL:RVS:2026:4278": {
+  "ECLI:NL:RVS:2026:5915": {
    "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:5779": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:6371": {
-   "gem": [],
-   "datum": "2026-11-02"
+   "datum": "2026-10-07"
   }
  }
 }
