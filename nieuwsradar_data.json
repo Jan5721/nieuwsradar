@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-12-2026 14:51",
+ "bijgewerkt": "01-12-2026 15:10",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64988/vlierden-eerste-halte-van-lichtshow-door-deurne": {
    "titel": "Vlierden eerste halte van lichtshow door Deurne",
@@ -909,7 +909,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 14:43"
@@ -1087,7 +1087,7 @@
   "https://www.omroepbrabant.nl/nieuws/6036037/brand-in-container-bij-kasteel-van-sinterklaas-in-helmond": {
    "titel": "Brand in container bij Kasteel van Sinterklaas in Helmond",
    "link": "https://www.omroepbrabant.nl/nieuws/6036037/brand-in-container-bij-kasteel-van-sinterklaas-in-helmond",
-   "tekst": "VIDEO woensdag In een container aan het Kasteelplein in Helmond is dinsdagnacht brand uitgebroken. De container met daarin een grote accu stond vlakbij Kasteel Helmond, dat voor de sinterklaasperiode is ingericht als het Kasteel van …",
+   "tekst": "VIDEO 25 november 2026 In een container aan het Kasteelplein in Helmond is dinsdagnacht brand uitgebroken. De container met daarin een grote accu stond vlakbij Kasteel Helmond, dat voor de sinterklaasperiode is ingericht als het Kasteel …",
    "datum": "2026-11-25T05:21:34.098671+00:00",
    "eerst_gezien": "2026-11-25T05:21:34.098671+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -2108,10 +2108,27 @@
    "prio": false,
    "tijd": "25-11 18:15"
   },
+  "https://www.omroepbrabant.nl/nieuws/6036950/kerstmarkt-in-someren-eind-op-vrijdag-11-december": {
+   "titel": "Kerstmarkt in Someren-Eind op vrijdag 11 december",
+   "link": "https://www.omroepbrabant.nl/nieuws/6036950/kerstmarkt-in-someren-eind-op-vrijdag-11-december",
+   "tekst": "",
+   "datum": "2026-12-01T14:06:49.562939+00:00",
+   "eerst_gezien": "2026-12-01T14:06:49.562939+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 15:06"
+  },
   "https://www.omroepbrabant.nl/nieuws/6036835/ivn-nestkasten-in-lierop-goed-bezet-in-2026": {
    "titel": "IVN-nestkasten in Lierop goed bezet in 2026",
    "link": "https://www.omroepbrabant.nl/nieuws/6036835/ivn-nestkasten-in-lierop-goed-bezet-in-2026",
-   "tekst": "",
+   "tekst": "Het IVN-nestkastenproject in Lierop heeft dit jaar een bezettingsgraad van 76 procent behaald. In totaal waren 115 van de 152 nestkasten in gebruik. Het project helpt onder andere bij de bestrijding van de eikenprocessierups.",
    "datum": "2026-12-01T09:30:00.681987+00:00",
    "eerst_gezien": "2026-12-01T09:30:00.681987+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -2145,7 +2162,7 @@
   "https://www.omroepbrabant.nl/nieuws/6036683/stroomstoring-in-someren-herstel-duurt-tot-na-middernacht": {
    "titel": "Stroomstoring in Someren: herstel duurt tot na middernacht",
    "link": "https://www.omroepbrabant.nl/nieuws/6036683/stroomstoring-in-someren-herstel-duurt-tot-na-middernacht",
-   "tekst": "De stroomstoring in Someren is ingetrokken. Het is niet bekend of en wanneer de storing voorbij is.",
+   "tekst": "zondag De stroomstoring in Someren is ingetrokken. Het is niet bekend of en wanneer de storing voorbij is.",
    "datum": "2026-11-29T20:29:20.527103+00:00",
    "eerst_gezien": "2026-11-29T20:29:20.527103+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -4215,6 +4232,23 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108769670/nasrin-62-vluchtte-voor-de-taliban-en-dat-veranderde-haar-leven-voorgoed-van-de-ene-op-de-andere-dag-vrijheid-verloren.html": {
+   "titel": "Nasrin (62) vluchtte voor de Taliban en dat veranderde haar leven voorgoed: `Van de ene op de andere dag vrijheid verloren`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108769670/nasrin-62-vluchtte-voor-de-taliban-en-dat-veranderde-haar-leven-voorgoed-van-de-ene-op-de-andere-dag-vrijheid-verloren.html",
+   "tekst": "",
+   "datum": "2026-12-01T13:49:08+00:00",
+   "eerst_gezien": "2026-12-01T14:06:49.562939+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 14:49"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108769492/geen-eigen-school-meer-voor-280-zeilbergse-kinderen-wel-elke-ochtend-de-touringcar-in.html": {
    "titel": "Geen eigen school meer voor 280 Zeilbergse kinderen, wel elke ochtend de touringcar in",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108769492/geen-eigen-school-meer-voor-280-zeilbergse-kinderen-wel-elke-ochtend-de-touringcar-in.html",
@@ -4228,7 +4262,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4480,23 +4514,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108767829/ingrid-36-yvonne-39-en-marion-40-groeiden-op-met-de-cursussen-van-hun-vader-nu-leiden-ze-saasen-groep-samen.html": {
-   "titel": "Ingrid (36), Yvonne (39) en Marion (40) groeiden op met de cursussen van hun vader, nu leiden ze Saasen Groep samen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108767829/ingrid-36-yvonne-39-en-marion-40-groeiden-op-met-de-cursussen-van-hun-vader-nu-leiden-ze-saasen-groep-samen.html",
-   "tekst": "",
-   "datum": "2026-12-01T10:19:02+00:00",
-   "eerst_gezien": "2026-12-01T10:24:51.123192+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 11:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108763087/eindelijk-nieuwe-roeden-voor-holtens-molen-wat-gaaf-ziet-nazaat-van-grondlegger.html": {
    "titel": "Eindelijk nieuwe roeden voor Holten`s Molen; `Wat gaaf`, ziet nazaat van grondlegger",
@@ -4948,6 +4965,40 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226150439a2deurnerit143361": {
+   "titel": "A2 Deurne Rit: 143361",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226150439a2deurnerit143361",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-01T15:04:39+01:00",
+   "eerst_gezien": "2026-12-01T14:06:49.562939+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-12 15:04"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226145837a2astenrit143354": {
+   "titel": "A2 Asten Rit: 143354",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226145837a2astenrit143354",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-01T14:58:37+01:00",
+   "eerst_gezien": "2026-12-01T14:06:49.562939+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-12 14:58"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#011226142534a2liesselrit143340": {
    "titel": "A2 Liessel Rit: 143340",
@@ -5510,57 +5561,6 @@
    "prio": false,
    "tijd": "30-11 18:52"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126182340a2helmondrit142988": {
-   "titel": "A2 Helmond Rit: 142988",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126182340a2helmondrit142988",
-   "tekst": "Ambulance 22-104 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-30T18:23:40+01:00",
-   "eerst_gezien": "2026-11-30T17:31:13.346841+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "30-11 18:23"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126182244a2helmondrit142986": {
-   "titel": "A2 Helmond Rit: 142986",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126182244a2helmondrit142986",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-30T18:22:44+01:00",
-   "eerst_gezien": "2026-11-30T17:31:13.346841+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "30-11 18:22"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126182217a1helmondrit142985": {
-   "titel": "A1 Helmond Rit: 142985",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126182217a1helmondrit142985",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-11-30T18:22:17+01:00",
-   "eerst_gezien": "2026-11-30T17:31:13.346841+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "30-11 18:22"
-  },
   "https://112brabant.nl/2026/11/30/vier-voertuigen-botsen-achterop-elkaar-weg-wordt-afgesloten/": {
    "titel": "Vier voertuigen botsen achterop elkaar, weg wordt afgesloten",
    "link": "https://112brabant.nl/2026/11/30/vier-voertuigen-botsen-achterop-elkaar-weg-wordt-afgesloten/",
@@ -5612,6 +5612,74 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108767829/ingrid-36-yvonne-39-en-marion-40-groeiden-op-met-de-cursussen-van-hun-vader-nu-leiden-ze-saasen-groep-samen.html": {
+   "titel": "Ingrid (36), Yvonne (39) en Marion (40) groeiden op met de cursussen van hun vader, nu leiden ze Saasen Groep samen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108767829/ingrid-36-yvonne-39-en-marion-40-groeiden-op-met-de-cursussen-van-hun-vader-nu-leiden-ze-saasen-groep-samen.html",
+   "tekst": "",
+   "datum": "2026-12-01T10:19:02+00:00",
+   "eerst_gezien": "2026-12-01T10:24:51.123192+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 11:19"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126182340a2helmondrit142988": {
+   "titel": "A2 Helmond Rit: 142988",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126182340a2helmondrit142988",
+   "tekst": "Ambulance 22-104 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-30T18:23:40+01:00",
+   "eerst_gezien": "2026-11-30T17:31:13.346841+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "30-11 18:23"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126182244a2helmondrit142986": {
+   "titel": "A2 Helmond Rit: 142986",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126182244a2helmondrit142986",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-30T18:22:44+01:00",
+   "eerst_gezien": "2026-11-30T17:31:13.346841+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "30-11 18:22"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126182217a1helmondrit142985": {
+   "titel": "A1 Helmond Rit: 142985",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126182217a1helmondrit142985",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-11-30T18:22:17+01:00",
+   "eerst_gezien": "2026-11-30T17:31:13.346841+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "30-11 18:22"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108767597/niemand-sluit-iemand-voor-zijn-plezier-op-hoogleraar-kijkt-hoe-dwang-in-de-ggz-minder-kan.html": {
    "titel": "`Niemand sluit iemand voor zijn plezier op`, hoogleraar kijkt hoe dwang in de ggz minder kan",
@@ -5896,24 +5964,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "24-11 15:19"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6035100/valpreventie-voor-ouderen-bijeenkomst-in-asten": {
-   "titel": "Valpreventie voor ouderen: bijeenkomst in Asten",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035100/valpreventie-voor-ouderen-bijeenkomst-in-asten",
-   "tekst": "17 november 2026 Ouderen in Someren liepen de afgelopen vijf jaar 540 keer ernstig letsel op door een val. Op donderdag 26 november is er een informatiebijeenkomst over valpreventie in Asten.",
-   "datum": "2026-11-24T14:03:35.404816+00:00",
-   "eerst_gezien": "2026-11-24T14:03:35.404816+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 15:03"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#301126162337ongevalwegvervoerletseln270helmondsingel205deurn": {
    "titel": "Ongeval wegvervoer letsel N270 - Helmondsingel 20,5 Deurne",
@@ -8598,23 +8648,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126150058p2intrekkenalarmbrwbrwoningscheerderhofhelmond": {
-   "titel": "P 2 (Intrekken Alarm Brw) BR woning Scheerderhof Helmond",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126150058p2intrekkenalarmbrwbrwoningscheerderhofhelmond",
-   "tekst": "Centrum groep-E (vrijwilligers) Brandweer Helmond BrabantZuidOost",
-   "datum": "2026-11-29T15:00:58+01:00",
-   "eerst_gezien": "2026-11-29T14:16:24.691187+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 brandweer",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-11 15:00"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108757088/bekende-ierse-band-verrast-bezoekers-van-pub-in-eindhoven-met-kort-optreden-nederlanders-zijn-savage.html": {
    "titel": "Bekende Ierse band verrast bezoekers van pub in Eindhoven met kort optreden: `Nederlanders zijn savage`",
@@ -15630,23 +15663,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.ed.nl/someren/geen-reling-geen-vangnet-geen-verankering-werknemer-valt-van-pallet-en-sterft-bedrijf-uit-lierop-ontkent-fout~a18cd145/": {
-   "titel": "Geen reling, geen vangnet, geen verankering: werknemer valt van pallet en sterft, bedrijf uit Lierop ontkent fout",
-   "link": "https://www.ed.nl/someren/geen-reling-geen-vangnet-geen-verankering-werknemer-valt-van-pallet-en-sterft-bedrijf-uit-lierop-ontkent-fout~a18cd145/",
-   "tekst": "Een dodelijke val in Lierop tijdens schuren en schilderen van een container komt Rutom Cargo mogelijk op een boete van een ton te staan. Het OM verwijt het transportbedrijf ernstige nalatigheid.",
-   "datum": "2026-11-24T14:00:00+00:00",
-   "eerst_gezien": "2026-11-24T15:56:02.861135+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 15:00"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108709709/betaald-parkeren-in-veghel-komt-eraan-maar-iedereen-mag-eerst-zijn-zegje-doen-via-een-enquete.html": {
    "titel": "Betaald parkeren in Veghel komt eraan, maar iedereen mag eerst zijn zegje doen via een enquête",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108709709/betaald-parkeren-in-veghel-komt-eraan-maar-iedereen-mag-eerst-zijn-zegje-doen-via-een-enquete.html",
@@ -16921,7 +16937,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "24-11 16:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108699135/damiaan-jongerengroep-houdt-derde-churchescape-in-helmond.html": {
    "titel": "Damiaan jongerengroep houdt derde Churchescape in Helmond",
@@ -16985,7 +17002,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "24-11 15:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108700266/nieuw-pand-op-markante-hoek-in-geldrop-klaar-met-gevel-die-teruggrijpt-op-1908.html": {
    "titel": "Nieuw pand op markante hoek in Geldrop klaar, met gevel die teruggrijpt op 1908",
@@ -17034,7 +17052,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "24-11 15:13"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108699843/nog-altijd-geen-groen-licht-voor-nieuwbouw-van-school-zesgehuchten-wijkplannen-schuiven-door.html": {
    "titel": "Nog altijd geen groen licht voor nieuwbouw van school Zesgehuchten, wijkplannen schuiven door",
@@ -17053,23 +17072,6 @@
    "prio": false,
    "tijd": "24-11 18:13"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108698129/senioren-in-nuenen-kunnen-vanaf-3-december-met-woon-en-zorgvragen-terecht-bij-nieuw-seniorenpunt.html": {
-   "titel": "Senioren in Nuenen kunnen vanaf 3 december met woon- en zorgvragen terecht bij nieuw SeniorenPunt",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108698129/senioren-in-nuenen-kunnen-vanaf-3-december-met-woon-en-zorgvragen-terecht-bij-nieuw-seniorenpunt.html",
-   "tekst": "",
-   "datum": "2026-11-24T13:49:08+00:00",
-   "eerst_gezien": "2026-11-24T14:03:35.404816+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 14:49"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108699422/bertus-borgers-brengt-brabant-funk-met-nieuw-livealbum-naar-deurne.html": {
    "titel": "Bertus Borgers brengt Brabant Funk met nieuw livealbum naar Deurne",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108699422/bertus-borgers-brengt-brabant-funk-met-nieuw-livealbum-naar-deurne.html",
@@ -17085,23 +17087,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.ed.nl/someren/werknemer-viel-van-pallet-op-ruim-2-meter-hoogte-en-stierf-ter-plekke-bedrijf-uit-lierop-ontkent-dat-het-fout-zat~a18cd145/": {
-   "titel": "Werknemer viel van pallet op ruim 2 meter hoogte en stierf ter plekke: bedrijf uit Lierop ontkent dat het fout zat",
-   "link": "https://www.ed.nl/someren/werknemer-viel-van-pallet-op-ruim-2-meter-hoogte-en-stierf-ter-plekke-bedrijf-uit-lierop-ontkent-dat-het-fout-zat~a18cd145/",
-   "tekst": "Een dodelijke val in Lierop tijdens schuren en schilderen van een container komt Rutom Cargo mogelijk op een boete van een ton te staan. Het OM verwijt het transportbedrijf ernstige nalatigheid.",
-   "datum": "2026-11-24T14:00:00+00:00",
-   "eerst_gezien": "2026-11-24T14:35:33.732568+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 15:00"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108699042/damiaan-jongerengroep-houdt-derde-churchescape-in-helmond.html": {
    "titel": "Damiaan jongerengroep houdt derde Churchescape in Helmond",
@@ -17142,40 +17127,6 @@
    "tekst": "",
    "datum": "2026-11-24T15:01:05+00:00",
    "eerst_gezien": "2026-11-24T15:07:19.919318+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://www.ed.nl/someren/lierops-bedrijf-krijgt-verwijt-van-ernstige-nalatigheid-na-dodelijke-val-schilder-van-palletwagen~a18cd145/": {
-   "titel": "Lierops bedrijf krijgt verwijt van ‘ernstige nalatigheid’ na dodelijke val schilder van palletwagen",
-   "link": "https://www.ed.nl/someren/lierops-bedrijf-krijgt-verwijt-van-ernstige-nalatigheid-na-dodelijke-val-schilder-van-palletwagen~a18cd145/",
-   "tekst": "Een dodelijke val in Lierop tijdens schuren en schilderen van een container komt Rutom Cargo mogelijk op een boete van een ton te staan. Het OM verwijt het transportbedrijf ernstige nalatigheid.",
-   "datum": "2026-11-24T14:00:00+00:00",
-   "eerst_gezien": "2026-11-24T14:03:35.404816+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Helmond",
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 15:00"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108698196/lierops-bedrijf-krijgt-verwijt-van-ernstige-nalatigheid-na-dodelijke-val-schilder-van-palletwagen.html": {
-   "titel": "Lierops bedrijf krijgt verwijt van `ernstige nalatigheid` na dodelijke val schilder van palletwagen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108698196/lierops-bedrijf-krijgt-verwijt-van-ernstige-nalatigheid-na-dodelijke-val-schilder-van-palletwagen.html",
-   "tekst": "",
-   "datum": "2026-11-24T14:01:05+00:00",
-   "eerst_gezien": "2026-11-24T14:03:35.404816+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -17240,7 +17191,7 @@
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 15,
+   "aantal": 16,
    "fout": ""
   },
   "Gemeente Helmond": {
@@ -17305,7 +17256,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 36,
+   "aantal": 35,
    "fout": ""
   },
   "112Brabant": {
@@ -19557,6 +19508,18 @@
    "gem": [],
    "datum": "2026-11-04"
   },
+  "ECLI:NL:RVS:2026:6555": {
+   "gem": [],
+   "datum": "2026-11-11"
+  },
+  "ECLI:NL:RVS:2026:6372": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
+  "ECLI:NL:RVS:2026:6449": {
+   "gem": [],
+   "datum": "2026-11-03"
+  },
   "ECLI:NL:RVS:2026:5498": {
    "gem": [],
    "datum": "2026-09-16"
@@ -19885,6 +19848,10 @@
    "gem": [],
    "datum": "2026-08-26"
   },
+  "ECLI:NL:RVS:2025:6456": {
+   "gem": [],
+   "datum": "2025-07-30"
+  },
   "ECLI:NL:RVS:2026:4008": {
    "gem": [],
    "datum": "2026-07-13"
@@ -19893,9 +19860,21 @@
    "gem": [],
    "datum": "2026-07-14"
   },
+  "ECLI:NL:RVS:2026:4992": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4224": {
+   "gem": [],
+   "datum": "2026-07-14"
+  },
   "ECLI:NL:RVS:2026:4045": {
    "gem": [],
    "datum": "2026-07-15"
+  },
+  "ECLI:NL:RVS:2026:4993": {
+   "gem": [],
+   "datum": "2026-08-26"
   },
   "ECLI:NL:RVS:2026:4066": {
    "gem": [],
@@ -19913,23 +19892,23 @@
    "gem": [],
    "datum": "2026-07-15"
   },
-  "ECLI:NL:RVS:2026:4996": {
-   "gem": [
-    "Helmond"
-   ],
-   "titel": "Bij besluit van 17 oktober 2023 heeft het college van burgemeester en wethouders van Beverwijk aan RSB Brothers B.V. (RSB) een omgevingsvergunning verleend voor de realisatie van een …",
-   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:4996",
-   "datum": "2026-08-26"
+  "ECLI:NL:RVS:2026:4074": {
+   "gem": [],
+   "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4092": {
+  "ECLI:NL:RVS:2026:4076": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4081": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4190": {
    "gem": [],
    "datum": "2026-07-16"
   },
   "ECLI:NL:RVS:2026:4998": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:4999": {
    "gem": [],
    "datum": "2026-08-26"
   },
@@ -19941,93 +19920,77 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5026": {
+  "ECLI:NL:RVS:2026:5019": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5497": {
+  "ECLI:NL:RVS:2026:5026": {
    "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:4569": {
-   "gem": [],
-   "datum": "2026-08-05"
+   "datum": "2026-08-26"
   },
   "ECLI:NL:RVS:2026:5475": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:4288": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:4628": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:5867": {
+  "ECLI:NL:RVS:2026:5919": {
    "gem": [],
    "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5804": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5955": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:1932": {
+   "gem": [],
+   "datum": "2026-04-08"
   },
   "ECLI:NL:RVS:2026:6240": {
    "gem": [],
    "datum": "2026-10-12"
   },
-  "ECLI:NL:RVS:2026:6025": {
+  "ECLI:NL:RVS:2026:459": {
    "gem": [],
-   "datum": "2026-10-15"
+   "datum": "2026-01-28"
   },
-  "ECLI:NL:RVS:2026:4169": {
+  "ECLI:NL:RVS:2026:461": {
    "gem": [],
-   "datum": "2026-07-17"
+   "datum": "2026-01-28"
   },
-  "ECLI:NL:RVS:2026:4178": {
-   "gem": [],
-   "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:4181": {
+  "ECLI:NL:RVS:2026:4216": {
    "gem": [],
    "datum": "2026-07-17"
   },
-  "ECLI:NL:RVS:2026:4217": {
+  "ECLI:NL:RVS:2026:2294": {
    "gem": [],
-   "datum": "2026-07-17"
+   "datum": "2026-04-22"
   },
-  "ECLI:NL:RVS:2026:4263": {
+  "ECLI:NL:RVS:2026:5779": {
    "gem": [],
-   "datum": "2026-07-22"
+   "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:4286": {
+  "ECLI:NL:RVS:2026:6376": {
    "gem": [],
-   "datum": "2026-07-22"
+   "datum": "2026-10-29"
   },
-  "ECLI:NL:RVS:2026:4302": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:6555": {
-   "gem": [],
-   "datum": "2026-11-11"
-  },
-  "ECLI:NL:RVS:2026:5639": {
-   "gem": [],
-   "datum": "2026-09-23"
-  },
-  "ECLI:NL:RVS:2026:3813": {
-   "gem": [],
-   "datum": "2026-07-01"
-  },
-  "ECLI:NL:RVS:2026:5910": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:6372": {
+  "ECLI:NL:RVS:2026:6397": {
    "gem": [],
    "datum": "2026-11-02"
   },
-  "ECLI:NL:RVS:2026:6449": {
+  "ECLI:NL:RVS:2026:5895": {
    "gem": [],
-   "datum": "2026-11-03"
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5891": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5661": {
+   "gem": [],
+   "datum": "2026-09-23"
   }
  }
 }
