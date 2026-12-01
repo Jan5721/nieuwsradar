@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-12-2026 07:28",
+ "bijgewerkt": "01-12-2026 07:47",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64981/tim-jansen-verlengt-contract-als-hoofdtrainer-sjvv": {
    "titel": "Tim Jansen verlengt contract als hoofdtrainer van SJVV",
@@ -676,7 +676,7 @@
    "titel": "Ook vanuit Helmond, Nuenen en Woensel bus naar ASML in Eindhoven",
    "link": "https://www.ed.nl/eindhoven/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven~a9c88f66/",
    "tekst": "Ook vanuit Helmond gaat er vanaf 2029 een rechtstreekse bus rijden naar de nieuwe ASML-campus in Eindhoven. De nieuwe buslijn loopt van het station in Helmond, via Nuenen en winkelcentrum Woensel naar het nieuwe busstation op de ASML-campus.",
-   "datum": "2026-12-01T06:00:06+00:00",
+   "datum": "2026-12-01T06:00:00+00:00",
    "eerst_gezien": "2026-12-01T06:07:36.182151+00:00",
    "bron": "ED Helmond",
    "gemeenten": [
@@ -842,23 +842,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 15:38"
-  },
-  "https://www.ed.nl/asten/vogelvereniging-zang-en-kleur-houdt-vogelbeurs-in-asten~afe51dad/": {
-   "titel": "Vogelvereniging Zang en Kleur houdt vogelbeurs in Asten",
-   "link": "https://www.ed.nl/asten/vogelvereniging-zang-en-kleur-houdt-vogelbeurs-in-asten~afe51dad/",
-   "tekst": "Vogelvereniging Zang en Kleur houdt een vogelbeurs in Asten. De markt is zondag 13 december van 08.30 tot en met 11.30 uur in Gemeenschapshuis ’t Kwartier aan de Kerkstraat 10.",
-   "datum": "2026-11-30T07:05:27+00:00",
-   "eerst_gezien": "2026-11-30T07:17:37.374578+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 08:05"
   },
   "https://www.ed.nl/asten/gratis-energiespreekuur-in-asten-over-isoleren-en-verduurzamen~a730bedf/": {
    "titel": "Gratis energiespreekuur in Asten over isoleren en verduurzamen",
@@ -3993,6 +3976,23 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108766139/uittips-december-2026-dit-is-er-deze-maand-te-doen-in-eindhoven.html": {
+   "titel": "Uittips december 2026: dit is er deze maand te doen in Eindhoven",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108766139/uittips-december-2026-dit-is-er-deze-maand-te-doen-in-eindhoven.html",
+   "tekst": "",
+   "datum": "2026-12-01T06:43:18+00:00",
+   "eerst_gezien": "2026-12-01T06:43:53.367020+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 07:43"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108765978/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven.html": {
    "titel": "Ook vanuit Helmond, Nuenen en Woensel bus naar ASML in Eindhoven",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108765978/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven.html",
@@ -4005,7 +4005,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4127,23 +4127,6 @@
   "https://drimble.nl/regio/noord-brabant/helmond/108763086/bekende-ierse-band-staat-plots-in-bomvolle-pub-in-eindhoven.html": {
    "titel": "Bekende Ierse band staat plots in... bomvolle pub in Eindhoven",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108763086/bekende-ierse-band-staat-plots-in-bomvolle-pub-in-eindhoven.html",
-   "tekst": "",
-   "datum": "2026-11-30T22:19:02+00:00",
-   "eerst_gezien": "2026-11-30T22:26:00.317920+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 23:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108763083/dit-betekende-maison-van-den-boer-voor-veghel-en-haar-inwoners-wat-jammer-dat-zon-prachtig-bedrijf-vertrekt.html": {
-   "titel": "Dit betekende Maison van den Boer voor Veghel en haar inwoners: `Wat jammer dat zo`n prachtig bedrijf vertrekt`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108763083/dit-betekende-maison-van-den-boer-voor-veghel-en-haar-inwoners-wat-jammer-dat-zon-prachtig-bedrijf-vertrekt.html",
    "tekst": "",
    "datum": "2026-11-30T22:19:02+00:00",
    "eerst_gezien": "2026-11-30T22:26:00.317920+00:00",
@@ -5357,6 +5340,40 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.ed.nl/asten/vogelvereniging-zang-en-kleur-houdt-vogelbeurs-in-asten~afe51dad/": {
+   "titel": "Vogelvereniging Zang en Kleur houdt vogelbeurs in Asten",
+   "link": "https://www.ed.nl/asten/vogelvereniging-zang-en-kleur-houdt-vogelbeurs-in-asten~afe51dad/",
+   "tekst": "Vogelvereniging Zang en Kleur houdt een vogelbeurs in Asten. De markt is zondag 13 december van 08.30 tot en met 11.30 uur in Gemeenschapshuis ’t Kwartier aan de Kerkstraat 10.",
+   "datum": "2026-11-30T07:05:27+00:00",
+   "eerst_gezien": "2026-11-30T07:17:37.374578+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 08:05"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108763083/dit-betekende-maison-van-den-boer-voor-veghel-en-haar-inwoners-wat-jammer-dat-zon-prachtig-bedrijf-vertrekt.html": {
+   "titel": "Dit betekende Maison van den Boer voor Veghel en haar inwoners: `Wat jammer dat zo`n prachtig bedrijf vertrekt`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108763083/dit-betekende-maison-van-den-boer-voor-veghel-en-haar-inwoners-wat-jammer-dat-zon-prachtig-bedrijf-vertrekt.html",
+   "tekst": "",
+   "datum": "2026-11-30T22:19:02+00:00",
+   "eerst_gezien": "2026-11-30T22:26:00.317920+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 23:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108765917/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven.html": {
    "titel": "Ook vanuit Helmond, Nuenen en Woensel bus naar ASML in Eindhoven",
@@ -8098,7 +8115,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "24-11 23:47"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#291126102317a2somerenrit142353": {
    "titel": "A2 Someren Rit: 142353",
@@ -15984,23 +16002,6 @@
    "prio": false,
    "tijd": "25-11 06:31"
   },
-  "https://www.omroepbrabant.nl/nieuws/6035886/enorme-drukte-op-brabantse-snelwegen-in-ochtendspits-meerdere-lange-files": {
-   "titel": "Enorme drukte op Brabantse snelwegen in ochtendspits: meerdere lange files",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035886/enorme-drukte-op-brabantse-snelwegen-in-ochtendspits-meerdere-lange-files",
-   "tekst": "Het was dinsdagochtend ontzettend druk op de Brabantse snelwegen. Op de A16, A17, A58 en A67 stonden 's ochtends ellenlange files. Het hoogtepunt van de ochtendspits is inmiddels voorbij, meldt de ANWB rond negen uur. De langste file van de ochtend stond op de A67 tussen Asten …",
-   "datum": "2026-11-24T06:32:25+00:00",
-   "eerst_gezien": "2026-11-24T08:26:53.593893+00:00",
-   "bron": "Omroep Brabant",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 07:32"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108700513/live-psv-trainer-bosz-maakt-bekend-wie-mauro-junior-vervangt-tegen-real-madrid-bekijk-hier-de-hele-opstelling.html": {
    "titel": "LIVE | PSV-trainer Bosz maakt bekend wie Mauro Júnior vervangt tegen Real Madrid: bekijk hier de hele opstelling",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108700513/live-psv-trainer-bosz-maakt-bekend-wie-mauro-junior-vervangt-tegen-real-madrid-bekijk-hier-de-hele-opstelling.html",
@@ -17209,23 +17210,6 @@
    "prio": false,
    "tijd": "24-11 07:49"
   },
-  "https://www.omroepbrabant.nl/nieuws/6035886/enorme-drukte-op-brabantse-snelwegen-meerdere-lange-files": {
-   "titel": "Enorme drukte op Brabantse snelwegen: meerdere lange files",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035886/enorme-drukte-op-brabantse-snelwegen-meerdere-lange-files",
-   "tekst": "Er staan dinsdagochtend meerdere lange files op de Brabantse snelwegen. Zowel op de A67 als de A16 staan er rond kwart voor negen 's ochtends files die veel vertraging opleveren. Wel neemt de drukte langzaamaan af. Op de A67 tussen Asten en knooppunt Leenderheide was het rond …",
-   "datum": "2026-11-24T06:32:25+00:00",
-   "eerst_gezien": "2026-11-24T07:55:02.739141+00:00",
-   "bron": "Omroep Brabant",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 07:32"
-  },
   "https://www.ed.nl/helmond/het-blijft-voorlopig-bij-een-mcdonalds-in-helmond-door-stroomtekort-geen-big-macs-aan-westzijde~abf7bd0b/": {
    "titel": "Het blijft voorlopig bij één McDonald’s in Helmond: door stroomtekort geen Big Macs aan westzijde",
    "link": "https://www.ed.nl/helmond/het-blijft-voorlopig-bij-een-mcdonalds-in-helmond-door-stroomtekort-geen-big-macs-aan-westzijde~abf7bd0b/",
@@ -17278,7 +17262,7 @@
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 2,
+   "aantal": 1,
    "fout": ""
   },
   "ED Asten": {
@@ -20010,31 +19994,31 @@
    "gem": [],
    "datum": "2026-07-16"
   },
+  "ECLI:NL:RVS:2026:4092": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
   "ECLI:NL:RVS:2026:4190": {
    "gem": [],
    "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4191": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4998": {
+   "gem": [],
+   "datum": "2026-08-26"
   },
   "ECLI:NL:RVS:2026:4225": {
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:5006": {
+  "ECLI:NL:RVS:2026:4999": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5013": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5014": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5015": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5019": {
+  "ECLI:NL:RVS:2026:5005": {
    "gem": [],
    "datum": "2026-08-26"
   }
