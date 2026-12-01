@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-12-2026 17:35",
+ "bijgewerkt": "01-12-2026 18:12",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64988/vlierden-eerste-halte-van-lichtshow-door-deurne": {
    "titel": "Vlierden eerste halte van lichtshow door Deurne",
@@ -650,7 +650,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 17:30"
@@ -858,7 +858,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 17:30"
@@ -909,7 +909,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 17:30"
@@ -943,7 +943,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 17:30"
@@ -4352,6 +4352,22 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108771296/rijden-in-donker-in-helmond-wolfsputter-baan-afgelopen-jaren-plek-met-meeste-ongelukken.html": {
+   "titel": "Rijden in donker in Helmond: Wolfsputter Baan afgelopen jaren plek met meeste ongelukken",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108771296/rijden-in-donker-in-helmond-wolfsputter-baan-afgelopen-jaren-plek-met-meeste-ongelukken.html",
+   "tekst": "",
+   "datum": "2026-12-01T16:49:05+00:00",
+   "eerst_gezien": "2026-12-01T17:09:19.514293+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108770363/december-2026-dit-is-er-deze-maand-te-doen-in-helmond.html": {
    "titel": "December 2026: dit is er deze maand te doen in Helmond",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108770363/december-2026-dit-is-er-deze-maand-te-doen-in-helmond.html",
@@ -4584,23 +4600,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108768535/simo-19-werd-met-137-kmu-geschept-in-eindhoven-en-overleed-ter-plekke-moeder-spreekt-harde-woorden.html": {
-   "titel": "Simo (19) werd met 137 km/u geschept in Eindhoven en overleed ter plekke, moeder spreekt harde woorden",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108768535/simo-19-werd-met-137-kmu-geschept-in-eindhoven-en-overleed-ter-plekke-moeder-spreekt-harde-woorden.html",
-   "tekst": "",
-   "datum": "2026-12-01T11:25:15+00:00",
-   "eerst_gezien": "2026-12-01T11:38:21.116057+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 12:25"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108770028/rosenberg-trio-brengt-muziek-van-charlie-chaplin-naar-deurne.html": {
    "titel": "Rosenberg Trio brengt muziek van Charlie Chaplin naar Deurne",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108770028/rosenberg-trio-brengt-muziek-van-charlie-chaplin-naar-deurne.html",
@@ -4767,6 +4766,24 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108771368/verschillende-kerstmarkten-dienen-zich-aan-in-de-gemeenten-asten-en-someren.html": {
+   "titel": "Verschillende kerstmarkten dienen zich aan in de gemeenten Asten en Someren",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108771368/verschillende-kerstmarkten-dienen-zich-aan-in-de-gemeenten-asten-en-someren.html",
+   "tekst": "De liefhebbers van lokale kerstmarkten hebben geluk: zowel in de gemeente Asten als in Someren is er een te vinden. Bezoekers zijn...",
+   "datum": "2026-12-01T16:59:05+00:00",
+   "eerst_gezien": "2026-12-01T17:09:19.514293+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten",
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 17:59"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108769488/omwonenden-strijden-tegen-uitrit-in-astens-winkelsteegje-levensgevaarlijk.html": {
    "titel": "Omwonenden strijden tegen uitrit in Astens winkelsteegje: `Levensgevaarlijk`",
@@ -5036,6 +5053,40 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226174743a2lieroprit143405": {
+   "titel": "A2 Lierop Rit: 143405",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226174743a2lieroprit143405",
+   "tekst": "Ambulance 22-121 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-01T17:47:43+01:00",
+   "eerst_gezien": "2026-12-01T17:09:19.514293+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-12 17:47"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226174315a2helmondrit143403": {
+   "titel": "A2 Helmond Rit: 143403",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226174315a2helmondrit143403",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-01T17:43:15+01:00",
+   "eerst_gezien": "2026-12-01T17:09:19.514293+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-12 17:43"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#011226172828a1deurnerit143399": {
    "titel": "A1 Deurne Rit: 143399",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226172828a1deurnerit143399",
@@ -5048,7 +5099,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "01-12 17:28"
@@ -5631,6 +5682,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108768535/simo-19-werd-met-137-kmu-geschept-in-eindhoven-en-overleed-ter-plekke-moeder-spreekt-harde-woorden.html": {
+   "titel": "Simo (19) werd met 137 km/u geschept in Eindhoven en overleed ter plekke, moeder spreekt harde woorden",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108768535/simo-19-werd-met-137-kmu-geschept-in-eindhoven-en-overleed-ter-plekke-moeder-spreekt-harde-woorden.html",
+   "tekst": "",
+   "datum": "2026-12-01T11:25:15+00:00",
+   "eerst_gezien": "2026-12-01T11:38:21.116057+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 12:25"
   },
   "https://www.ed.nl/asten/gratis-energiespreekuur-in-asten-over-isoleren-en-verduurzamen~a730bedf/": {
    "titel": "Gratis energiespreekuur in Asten over isoleren en verduurzamen",
@@ -6620,23 +6688,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 11:54"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6035101/wendy-en-youri-19-nemen-slagerij-over-vrienden-vinden-ons-gek": {
-   "titel": "Wendy en Youri (19) nemen slagerij over: 'Vrienden vinden ons gek'",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035101/wendy-en-youri-19-nemen-slagerij-over-vrienden-vinden-ons-gek",
-   "tekst": "VIDEO 17 november 2026 Hun vrienden zijn vooral bezig met studeren, uitgaan en genieten van hun jeugd. Maar Wendy Veenhuis en Youri de Lepper, allebei 19 jaar, hebben andere plannen. Het stel wordt de nieuwe eigenaar van Slagerij Hagelaar …",
-   "datum": "2026-11-24T17:00:41.047590+00:00",
-   "eerst_gezien": "2026-11-24T17:00:41.047590+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 18:00"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#301126134343a1helmondrit142854": {
    "titel": "A1 Helmond Rit: 142854",
@@ -8531,23 +8582,6 @@
    "prio": false,
    "tijd": "29-11 18:39"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126175839a2helmondrit142513": {
-   "titel": "A2 Helmond Rit: 142513",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126175839a2helmondrit142513",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-11-29T17:58:39+01:00",
-   "eerst_gezien": "2026-11-29T17:03:57.246077+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-11 17:58"
-  },
   "https://www.ed.nl/deurne/van-buurtsuper-naar-supermarkt-van-1500-vierkante-meter-zeilberg-krijgt-er-heel-wat-nieuws-bij~a9e73a81/": {
    "titel": "Van buurtsuper naar supermarkt van 1500 vierkante meter: Zeilberg krijgt er heel wat nieuws bij",
    "link": "https://www.ed.nl/deurne/van-buurtsuper-naar-supermarkt-van-1500-vierkante-meter-zeilberg-krijgt-er-heel-wat-nieuws-bij~a9e73a81/",
@@ -8681,40 +8715,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 12:31"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126173902a2helmondrit142504": {
-   "titel": "A2 Helmond Rit: 142504",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126173902a2helmondrit142504",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-29T17:39:02+01:00",
-   "eerst_gezien": "2026-11-29T17:03:57.246077+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-11 17:39"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126173751a2helmondrit142503": {
-   "titel": "A2 Helmond Rit: 142503",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126173751a2helmondrit142503",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-29T17:37:51+01:00",
-   "eerst_gezien": "2026-11-29T17:03:57.246077+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-11 17:37"
   },
   "https://www.ed.nl/helmond/broeder-joep-32-zorgt-graag-en-schrijft-er-tweede-boek-over-je-moet-altijd-de-mens-blijven-zien~ad4805fc/": {
    "titel": "Broeder Joep (32) zorgt graag en schrijft er tweede boek over: ‘Je moet altijd de mens blijven zien’",
@@ -16974,56 +16974,6 @@
    "prio": false,
    "tijd": "24-11 18:11"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108699710/spektakelstuk-in-spanje-psv-onder-19-speelt-gelijk-tegen-real-madrid-na-prachtgoals-bro-hansen.html": {
-   "titel": "Spektakelstuk in Spanje: PSV Onder 19 speelt gelijk tegen Real Madrid na prachtgoals Bro Hansen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108699710/spektakelstuk-in-spanje-psv-onder-19-speelt-gelijk-tegen-real-madrid-na-prachtgoals-bro-hansen.html",
-   "tekst": "",
-   "datum": "2026-11-24T17:01:07+00:00",
-   "eerst_gezien": "2026-11-24T17:17:03.899289+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 18:01"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108699635/spektakelstuk-in-spanje-psv-onder-19-speelt-gelijk-tegen-real-madrid-na-prachtgoals-bro-hansen.html": {
-   "titel": "Spektakelstuk in Spanje: PSV Onder-19 speelt gelijk tegen Real Madrid na prachtgoals Bro Hansen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108699635/spektakelstuk-in-spanje-psv-onder-19-speelt-gelijk-tegen-real-madrid-na-prachtgoals-bro-hansen.html",
-   "tekst": "",
-   "datum": "2026-11-24T16:55:05+00:00",
-   "eerst_gezien": "2026-11-24T17:00:41.047590+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108699604/live-slotfase-aangebroken-kan-psv-standhouden-en-de-3-3-in-madrid-over-de-streep-trekken.html": {
-   "titel": "LIVE | Slotfase aangebroken: kan PSV standhouden en de 3-3 in Madrid over de streep trekken'",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108699604/live-slotfase-aangebroken-kan-psv-standhouden-en-de-3-3-in-madrid-over-de-streep-trekken.html",
-   "tekst": "",
-   "datum": "2026-11-24T16:49:07+00:00",
-   "eerst_gezien": "2026-11-24T17:00:41.047590+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 17:49"
-  },
   "https://www.ed.nl/helmond/max-uit-helmond-weet-zeker-dat-dieren-legaal-zijn-geimporteerd-nu-ben-ik-de-gebeten-hond~a123c07c/": {
    "titel": "Max uit Helmond weet zeker dat dieren legaal zijn geïmporteerd: ‘Nu ben ik de gebeten hond’",
    "link": "https://www.ed.nl/helmond/max-uit-helmond-weet-zeker-dat-dieren-legaal-zijn-geimporteerd-nu-ben-ik-de-gebeten-hond~a123c07c/",
@@ -17200,7 +17150,7 @@
   },
   "Drimble Asten": {
    "ok": true,
-   "aantal": 6,
+   "aantal": 7,
    "fout": ""
   },
   "Drimble Someren": {
@@ -17210,7 +17160,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 32,
+   "aantal": 34,
    "fout": ""
   },
   "112Brabant": {
@@ -19518,13 +19468,13 @@
    "gem": [],
    "datum": "2026-08-19"
   },
-  "ECLI:NL:RVS:2026:5777": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
   "ECLI:NL:RVS:2026:1840": {
    "gem": [],
    "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -19870,14 +19820,6 @@
    "gem": [],
    "datum": "2026-07-15"
   },
-  "ECLI:NL:RVS:2026:4996": {
-   "gem": [
-    "Helmond"
-   ],
-   "titel": "Bij besluit van 17 oktober 2023 heeft het college van burgemeester en wethouders van Beverwijk aan RSB Brothers B.V. (RSB) een omgevingsvergunning verleend voor de realisatie van een …",
-   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:4996",
-   "datum": "2026-08-26"
-  },
   "ECLI:NL:RVS:2026:4074": {
    "gem": [],
    "datum": "2026-07-16"
@@ -19886,23 +19828,27 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4081": {
+  "ECLI:NL:RVS:2026:4225": {
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4092": {
+  "ECLI:NL:RVS:2026:5006": {
    "gem": [],
-   "datum": "2026-07-16"
+   "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:4190": {
+  "ECLI:NL:RVS:2026:5008": {
    "gem": [],
-   "datum": "2026-07-16"
+   "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:4191": {
+  "ECLI:NL:RVS:2026:5010": {
    "gem": [],
-   "datum": "2026-07-16"
+   "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:4998": {
+  "ECLI:NL:RVS:2026:5013": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5014": {
    "gem": [],
    "datum": "2026-08-26"
   }
