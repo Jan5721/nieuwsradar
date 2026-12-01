@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-12-2026 09:36",
+ "bijgewerkt": "01-12-2026 09:55",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64981/tim-jansen-verlengt-contract-als-hoofdtrainer-sjvv": {
    "titel": "Tim Jansen verlengt contract als hoofdtrainer van SJVV",
@@ -431,23 +431,6 @@
    "prio": false,
    "tijd": "24-11 10:45"
   },
-  "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64864/bekroonde-oostenrijkse-film-vier-minus-drei-te-zien-in-deurne": {
-   "titel": "Bekroonde Oostenrijkse film Vier Minus Drei te zien in Deurne",
-   "link": "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64864/bekroonde-oostenrijkse-film-vier-minus-drei-te-zien-in-deurne",
-   "tekst": "DEURNE - Vier Minus Drei is woensdag 25 november om 19.30 uur te zien in het Cultuurcentrum in Deurne. Een extra vertoning is vrijdag 27 november om 10.30 uur. Kaartjes zijn verkrijgbaar via ccdeurne.nl.",
-   "datum": "2026-11-24T09:37:00+01:00",
-   "eerst_gezien": "2026-11-24T09:15:19.065029+00:00",
-   "bron": "Weekblad voor Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "lokale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 09:37"
-  },
   "https://www.peelbelangonline.nl/nieuws/algemeen/64983/ommelse-muziekvereniging-brengt-vrek-t-is-wir-kerst": {
    "titel": "Ommelse muziekvereniging brengt ‘Vrek ... ‘t is wir Kerst’",
    "link": "https://www.peelbelangonline.nl/nieuws/algemeen/64983/ommelse-muziekvereniging-brengt-vrek-t-is-wir-kerst",
@@ -460,7 +443,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 09:17"
@@ -684,7 +667,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 09:15"
@@ -1917,10 +1900,27 @@
    "prio": false,
    "tijd": "24-11 20:09"
   },
+  "https://www.omroepbrabant.nl/nieuws/6036855/asbestverwijdering-bij-dakrenovatie-buizerdweg-in-heusden": {
+   "titel": "Asbestverwijdering bij dakrenovatie Buizerdweg in Heusden",
+   "link": "https://www.omroepbrabant.nl/nieuws/6036855/asbestverwijdering-bij-dakrenovatie-buizerdweg-in-heusden",
+   "tekst": "",
+   "datum": "2026-12-01T08:52:27.982510+00:00",
+   "eerst_gezien": "2026-12-01T08:52:27.982510+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 09:52"
+  },
   "https://www.omroepbrabant.nl/nieuws/6036426/stroomstoring-in-asten-herstel-verwacht-rond-kwart-over-twaalf": {
    "titel": "Stroomstoring in Asten: herstel verwacht rond kwart over twaalf",
    "link": "https://www.omroepbrabant.nl/nieuws/6036426/stroomstoring-in-asten-herstel-verwacht-rond-kwart-over-twaalf",
-   "tekst": "",
+   "tekst": "De stroomstoring in Asten is vrijdagochtend opgelost. De storing begon om twaalf minuten over acht en duurde slechts acht minuten.",
    "datum": "2026-11-27T07:33:26.467266+00:00",
    "eerst_gezien": "2026-11-27T07:33:26.467266+00:00",
    "bron": "Omroep Brabant lokaal Asten",
@@ -1954,7 +1954,7 @@
   "https://www.omroepbrabant.nl/nieuws/6036253/vergunning-verlengd-voor-tijdelijke-woonunit-in-heusden": {
    "titel": "Vergunning verlengd voor tijdelijke woonunit in Heusden",
    "link": "https://www.omroepbrabant.nl/nieuws/6036253/vergunning-verlengd-voor-tijdelijke-woonunit-in-heusden",
-   "tekst": "De gemeente Asten heeft de vergunning voor een tijdelijke woonunit aan 't Hoekske 10b in Heusden verlengd. Het besluit is op 24 november 2026 verzonden.",
+   "tekst": "donderdag De gemeente Asten heeft de vergunning voor een tijdelijke woonunit aan 't Hoekske 10b in Heusden verlengd. Het besluit is op 24 november 2026 verzonden.",
    "datum": "2026-11-26T08:48:18.472684+00:00",
    "eerst_gezien": "2026-11-26T08:48:18.472684+00:00",
    "bron": "Omroep Brabant lokaal Asten",
@@ -2410,40 +2410,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.helmond.nl/1/nieuws/2026/november/denk-mee-over-de-toekomstige-verkeersstructuur-van-helmond": {
-   "titel": "Denk mee over de toekomstige verkeersstructuur van Helmond",
-   "link": "https://www.helmond.nl/1/nieuws/2026/november/denk-mee-over-de-toekomstige-verkeersstructuur-van-helmond",
-   "tekst": "Hoe blijft Helmond ook in de toekomst goed bereikbaar, gezond en prettig om in te wonen, werken en ondernemen? Daar werkt de gemeente aan met studie toekomstige verkeersstructuur Helmond. We nodigen wijkraden, ondernemersverenigingen, belangengroepen en andere organisaties uit …",
-   "datum": "2026-11-26T08:35:50+00:00",
-   "eerst_gezien": "2026-11-26T09:04:21.460437+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "26-11 09:35"
-  },
-  "https://www.helmond.nl/1/nieuws/2026/december/aangepaste-openingstijden-milieustraat-in-december": {
-   "titel": "Aangepaste openingstijden milieustraat in december",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/aangepaste-openingstijden-milieustraat-in-december",
-   "tekst": "Gaat u in de decembermaand afval wegbrengen naar de milieustraat? Houd dan rekening met aangepaste openingstijden rondom de feestdagen.",
-   "datum": "2026-11-25T10:20:02+00:00",
-   "eerst_gezien": "2026-11-25T09:53:55.901824+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-11 11:20"
   },
   "https://www.deurne.nl/nieuws/noodfonds-energie-opent-4-januari": {
    "titel": "Noodfonds Energie opent op 4 januari",
@@ -3766,7 +3732,7 @@
    ],
    "soort": "bekendmaking",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 01:00"
@@ -3885,7 +3851,7 @@
    ],
    "soort": "bekendmaking",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 01:00"
@@ -3919,7 +3885,7 @@
    ],
    "soort": "bekendmaking",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 01:00"
@@ -3953,7 +3919,7 @@
    ],
    "soort": "bekendmaking",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 01:00"
@@ -4004,7 +3970,7 @@
    ],
    "soort": "bekendmaking",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4071,7 +4037,7 @@
    ],
    "soort": "bekendmaking",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4296,6 +4262,23 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108766983/geen-gedoe-meer-in-de-supermarkt-ook-veghel-moet-bulkautomaat-voor-statiegeld-krijgen.html": {
+   "titel": "Geen gedoe meer in de supermarkt: ook Veghel moet bulkautomaat voor statiegeld krijgen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108766983/geen-gedoe-meer-in-de-supermarkt-ook-veghel-moet-bulkautomaat-voor-statiegeld-krijgen.html",
+   "tekst": "",
+   "datum": "2026-12-01T08:49:07+00:00",
+   "eerst_gezien": "2026-12-01T08:52:27.982510+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 09:49"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108766785/brand-pal-naast-toren-van-kasteel-helmond-roept-vragen-op.html": {
    "titel": "Brand pal naast toren van Kasteel Helmond roept vragen op",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108766785/brand-pal-naast-toren-van-kasteel-helmond-roept-vragen-op.html",
@@ -4308,7 +4291,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4606,7 +4589,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 09:29"
@@ -4980,6 +4963,40 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226094310a2helmondrit143222": {
+   "titel": "A2 Helmond Rit: 143222",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226094310a2helmondrit143222",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-01T09:43:10+01:00",
+   "eerst_gezien": "2026-12-01T08:52:27.982510+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-12 09:43"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226093429ongevalwegvervoerletselhoijserstraatsomeren": {
+   "titel": "Ongeval wegvervoer letsel Hoijserstraat Someren",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226093429ongevalwegvervoerletselhoijserstraatsomeren",
+   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
+   "datum": "2026-12-01T09:34:29+01:00",
+   "eerst_gezien": "2026-12-01T08:52:27.982510+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 politie",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-12 09:34"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#011226093242a2astenrit143218": {
    "titel": "A2 Asten Rit: 143218",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226093242a2astenrit143218",
@@ -4992,7 +5009,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "01-12 09:32"
@@ -5009,7 +5026,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "01-12 09:16"
@@ -5575,6 +5592,40 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/november/denk-mee-over-de-toekomstige-verkeersstructuur-van-helmond": {
+   "titel": "Denk mee over de toekomstige verkeersstructuur van Helmond",
+   "link": "https://www.helmond.nl/1/nieuws/2026/november/denk-mee-over-de-toekomstige-verkeersstructuur-van-helmond",
+   "tekst": "Hoe blijft Helmond ook in de toekomst goed bereikbaar, gezond en prettig om in te wonen, werken en ondernemen? Daar werkt de gemeente aan met studie toekomstige verkeersstructuur Helmond. We nodigen wijkraden, ondernemersverenigingen, belangengroepen en andere organisaties uit …",
+   "datum": "2026-11-26T08:35:50+00:00",
+   "eerst_gezien": "2026-11-26T09:04:21.460437+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "26-11 09:35"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/aangepaste-openingstijden-milieustraat-in-december": {
+   "titel": "Aangepaste openingstijden milieustraat in december",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/aangepaste-openingstijden-milieustraat-in-december",
+   "tekst": "Gaat u in de decembermaand afval wegbrengen naar de milieustraat? Houd dan rekening met aangepaste openingstijden rondom de feestdagen.",
+   "datum": "2026-11-25T10:20:02+00:00",
+   "eerst_gezien": "2026-11-25T09:53:55.901824+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "25-11 11:20"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108713379/sluizen-in-zuid-willemsvaart-maanden-dicht-schippers-moeten-flink-omvaren.html": {
    "titel": "Sluizen in Zuid-Willemsvaart maanden dicht: schippers moeten flink omvaren",
@@ -8656,23 +8707,6 @@
    "prio": false,
    "tijd": "29-11 10:23"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126095011a2helmondrit142340": {
-   "titel": "A2 Helmond Rit: 142340",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126095011a2helmondrit142340",
-   "tekst": "Ambulance 22-103 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-29T09:50:11+01:00",
-   "eerst_gezien": "2026-11-29T10:50:17.717357+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-11 09:50"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108751217/90-jaar-na-de-bloemen-voor-juliana-keert-mary-94-nog-een-keer-terug-bij-de-eindhovense-sterrenwacht.html": {
    "titel": "90 jaar na de bloemen voor Juliana keert Mary (94) nog een keer terug bij de Eindhovense Sterrenwacht",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108751217/90-jaar-na-de-bloemen-voor-juliana-keert-mary-94-nog-een-keer-terug-bij-de-eindhovense-sterrenwacht.html",
@@ -8706,23 +8740,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 19:49"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126094848a2helmondrit142338": {
-   "titel": "A2 Helmond Rit: 142338",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126094848a2helmondrit142338",
-   "tekst": "Ambulance 22-107 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-29T09:48:48+01:00",
-   "eerst_gezien": "2026-11-29T10:50:17.717357+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-11 09:48"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108755256/helmond-kan-nieuw-pand-voor-verwarde-mensen-niet-op-tijd-openen-door-gebrek-aan-specialisten.html": {
    "titel": "Helmond kan nieuw pand voor verwarde mensen niet op tijd openen door gebrek aan specialisten",
@@ -8773,40 +8790,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 19:31"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126094626a2somerenrit142337": {
-   "titel": "A2 Someren Rit: 142337",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126094626a2somerenrit142337",
-   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-29T09:46:26+01:00",
-   "eerst_gezien": "2026-11-29T10:50:17.717357+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-11 09:46"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126094503a1helmondrit142336": {
-   "titel": "A1 Helmond Rit: 142336",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126094503a1helmondrit142336",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-29T09:45:03+01:00",
-   "eerst_gezien": "2026-11-29T10:50:17.717357+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "29-11 09:45"
   },
   "https://www.ed.nl/helmond/helmondse-senna-scoort-hit-met-monique-smit-maar-in-zuid-afrika-valt-de-tekst-niet-zo-goed-dit-is-waarom~ad0a343e/": {
    "titel": "Helmondse Senna scoort hit met Monique Smit, maar in Zuid-Afrika valt de tekst niet zo goed: dit is waarom",
@@ -17329,46 +17312,12 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108695807/vluchten-geannuleerd-op-eindhoven-airport-door-mist-vliegverkeer-inmiddels-weer-op-gang.html": {
-   "titel": "Vluchten geannuleerd op Eindhoven Airport door mist, vliegverkeer inmiddels weer op gang",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108695807/vluchten-geannuleerd-op-eindhoven-airport-door-mist-vliegverkeer-inmiddels-weer-op-gang.html",
-   "tekst": "",
-   "datum": "2026-11-24T08:49:08+00:00",
-   "eerst_gezien": "2026-11-24T08:59:08.273187+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 09:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108695805/ups-zet-tientallen-beveiligers-in-rond-eindhovens-distributiecentrum-na-blokkades-in-belgie.html": {
-   "titel": "UPS zet tientallen beveiligers in rond Eindhovens distributiecentrum na blokkades in België",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108695805/ups-zet-tientallen-beveiligers-in-rond-eindhovens-distributiecentrum-na-blokkades-in-belgie.html",
-   "tekst": "",
-   "datum": "2026-11-24T08:49:07+00:00",
-   "eerst_gezien": "2026-11-24T08:59:08.273187+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 09:49"
   }
  },
  "bronnen": {
   "Weekblad voor Deurne": {
    "ok": true,
-   "aantal": 26,
+   "aantal": 25,
    "fout": ""
   },
   "Peelbelang": {
@@ -17413,7 +17362,7 @@
   },
   "Omroep Brabant lokaal Asten": {
    "ok": true,
-   "aantal": 11,
+   "aantal": 12,
    "fout": ""
   },
   "Omroep Brabant lokaal Someren": {
@@ -17422,9 +17371,9 @@
    "fout": ""
   },
   "Gemeente Helmond": {
-   "ok": true,
-   "aantal": 2,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "HTTPError: HTTP Error 500: Internal server error"
   },
   "Gemeente Deurne": {
    "ok": true,
@@ -17463,7 +17412,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 7,
+   "aantal": 8,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -17483,7 +17432,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 32,
+   "aantal": 34,
    "fout": ""
   },
   "112Brabant": {
@@ -20079,6 +20028,10 @@
    "gem": [],
    "datum": "2026-08-26"
   },
+  "ECLI:NL:RVS:2026:4066": {
+   "gem": [],
+   "datum": "2026-07-15"
+  },
   "ECLI:NL:RVS:2026:4994": {
    "gem": [],
    "datum": "2026-08-26"
@@ -20095,6 +20048,22 @@
    "gem": [],
    "datum": "2026-07-15"
   },
+  "ECLI:NL:RVS:2026:4996": {
+   "gem": [
+    "Helmond"
+   ],
+   "titel": "Bij besluit van 17 oktober 2023 heeft het college van burgemeester en wethouders van Beverwijk aan RSB Brothers B.V. (RSB) een omgevingsvergunning verleend voor de realisatie van een …",
+   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:4996",
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4074": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4076": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
   "ECLI:NL:RVS:2026:4081": {
    "gem": [],
    "datum": "2026-07-16"
@@ -20103,53 +20072,21 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4998": {
+  "ECLI:NL:RVS:2026:4225": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:5006": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:4999": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5005": {
+  "ECLI:NL:RVS:2026:5010": {
    "gem": [],
    "datum": "2026-08-26"
   },
   "ECLI:NL:RVS:2026:5014": {
    "gem": [],
    "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5026": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5027": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5919": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:3195": {
-   "gem": [],
-   "datum": "2026-06-03"
-  },
-  "ECLI:NL:RVS:2026:4608": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:4178": {
-   "gem": [],
-   "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:4216": {
-   "gem": [],
-   "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:4286": {
-   "gem": [],
-   "datum": "2026-07-22"
   }
  }
 }
