@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-12-2026 16:04",
+ "bijgewerkt": "01-12-2026 16:22",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64988/vlierden-eerste-halte-van-lichtshow-door-deurne": {
    "titel": "Vlierden eerste halte van lichtshow door Deurne",
@@ -650,7 +650,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 16:00"
@@ -944,7 +944,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 15:30"
@@ -961,7 +961,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 15:40"
@@ -1135,6 +1135,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "25-11 06:21"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6035975/stroomstoring-treft-helmond-minder-dan-100-adressen-zonder-stroom": {
+   "titel": "Stroomstoring treft Helmond: minder dan 100 adressen zonder stroom",
+   "link": "https://www.omroepbrabant.nl/nieuws/6035975/stroomstoring-treft-helmond-minder-dan-100-adressen-zonder-stroom",
+   "tekst": "24 november 2026 De stroomstoring in Helmond die vanmiddag minder dan 100 adressen trof, is opgelost. De storing begon rond drie uur en was binnen een half uur verholpen.",
+   "datum": "2026-12-01T15:19:54.900229+00:00",
+   "eerst_gezien": "2026-12-01T15:19:54.900229+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 16:19"
   },
   "https://www.omroepbrabant.nl/nieuws/6035910/stroomstoring-in-helmond-herstel-verwacht-rond-kwart-over-een": {
    "titel": "Stroomstoring in Helmond: herstel verwacht rond kwart over één",
@@ -1616,23 +1633,6 @@
    "prio": false,
    "tijd": "26-11 15:09"
   },
-  "https://www.omroepbrabant.nl/nieuws/6035982/lekkage-in-wagnerstraat-deurne-mogelijk-geen-of-bruin-water": {
-   "titel": "Lekkage in Wagnerstraat Deurne: mogelijk geen of bruin water",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035982/lekkage-in-wagnerstraat-deurne-mogelijk-geen-of-bruin-water",
-   "tekst": "24 november 2026 De waterstoring in de Wagnerstraat en omgeving in Deurne is verholpen. Door een lekkage zaten bewoners sinds vanochtend zonder water of hadden ze last van bruin water en lage waterdruk.",
-   "datum": "2026-11-24T15:07:19.919318+00:00",
-   "eerst_gezien": "2026-11-24T15:07:19.919318+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 16:07"
-  },
   "https://www.omroepbrabant.nl/nieuws/6035859/veel-verdriet-en-vragen-na-grote-schoolbrand-in-deurne": {
    "titel": "Veel verdriet en vragen na grote schoolbrand in Deurne",
    "link": "https://www.omroepbrabant.nl/nieuws/6035859/veel-verdriet-en-vragen-na-grote-schoolbrand-in-deurne",
@@ -1989,6 +1989,57 @@
    "dagen": 7,
    "prio": false,
    "tijd": "26-11 09:48"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6035977/gezinnen-met-laag-inkomen-mogen-gratis-naar-museum-klok-peel-in-asten": {
+   "titel": "Gezinnen met laag inkomen mogen gratis naar Museum Klok & Peel in Asten",
+   "link": "https://www.omroepbrabant.nl/nieuws/6035977/gezinnen-met-laag-inkomen-mogen-gratis-naar-museum-klok-peel-in-asten",
+   "tekst": "24 november 2026 Gezinnen met een laag inkomen kunnen tussen 21 december en 3 januari gratis Museum Klok & Peel in Asten bezoeken. Deze actie is mogelijk dankzij samenwerking tussen Stichting Leergeld en het museum, met steun van de …",
+   "datum": "2026-12-01T15:19:54.900229+00:00",
+   "eerst_gezien": "2026-12-01T15:19:54.900229+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 16:19"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6035978/gratis-energiespreekuur-bij-kluswijs-heusden": {
+   "titel": "Gratis energiespreekuur bij KlusWijs Heusden",
+   "link": "https://www.omroepbrabant.nl/nieuws/6035978/gratis-energiespreekuur-bij-kluswijs-heusden",
+   "tekst": "24 november 2026 Op zaterdag 12 december organiseert KlusWijs Heusden een gratis energiespreekuur in Asten. Deskundigen geven onafhankelijk advies over isoleren, energiebesparing en subsidies, waaronder een isolatievergoeding van de …",
+   "datum": "2026-12-01T15:19:54.900229+00:00",
+   "eerst_gezien": "2026-12-01T15:19:54.900229+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 16:19"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6035979/licht-tuinbouwkassen-lijkt-soms-sterker-door-weersomstandigheden": {
+   "titel": "Licht tuinbouwkassen lijkt soms sterker door weersomstandigheden",
+   "link": "https://www.omroepbrabant.nl/nieuws/6035979/licht-tuinbouwkassen-lijkt-soms-sterker-door-weersomstandigheden",
+   "tekst": "24 november 2026 Het licht van tuinbouwkassen lijkt soms feller door weersomstandigheden zoals mist, lage bewolking of vochtige lucht. Dit betekent niet automatisch dat bedrijven zich niet aan de regels houden.",
+   "datum": "2026-12-01T15:19:54.900229+00:00",
+   "eerst_gezien": "2026-12-01T15:19:54.900229+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 16:19"
   },
   "https://www.omroepbrabant.nl/nieuws/6035821/stroomstoring-treft-minder-dan-25-adressen-in-heusden": {
    "titel": "Stroomstoring treft minder dan 25 adressen in Heusden",
@@ -2445,7 +2496,7 @@
    ],
    "soort": "gemeente",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 14:34"
@@ -4199,12 +4250,12 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108770266/december-2026-dit-is-er-deze-maand-te-doen-in-helmond.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/108770363/december-2026-dit-is-er-deze-maand-te-doen-in-helmond.html": {
    "titel": "December 2026: dit is er deze maand te doen in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108770266/december-2026-dit-is-er-deze-maand-te-doen-in-helmond.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108770363/december-2026-dit-is-er-deze-maand-te-doen-in-helmond.html",
    "tekst": "",
-   "datum": "2026-12-01T15:01:05+00:00",
-   "eerst_gezien": "2026-12-01T15:01:52.193095+00:00",
+   "datum": "2026-12-01T15:13:26+00:00",
+   "eerst_gezien": "2026-12-01T15:19:54.900229+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -4227,7 +4278,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 15:58"
@@ -4448,40 +4499,6 @@
    "prio": false,
    "tijd": "01-12 12:25"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108768177/van-pabo-naar-directiekamer-drie-zussen-nemen-saasen-groep-over.html": {
-   "titel": "Van pabo naar directiekamer: drie zussen nemen Saasen Groep over",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108768177/van-pabo-naar-directiekamer-drie-zussen-nemen-saasen-groep-over.html",
-   "tekst": "",
-   "datum": "2026-12-01T11:01:05+00:00",
-   "eerst_gezien": "2026-12-01T11:19:38.961341+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 12:01"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108768080/het-moment-dat-iedereen-ineens-zijn-of-haar-muzikale-jaaroverzicht-deelt-komt-er-weer-aan.html": {
-   "titel": "Hét moment dat iedereen ineens zijn of haar muzikale jaaroverzicht deelt komt er weer aan",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108768080/het-moment-dat-iedereen-ineens-zijn-of-haar-muzikale-jaaroverzicht-deelt-komt-er-weer-aan.html",
-   "tekst": "",
-   "datum": "2026-12-01T10:49:07+00:00",
-   "eerst_gezien": "2026-12-01T11:00:41.280722+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 11:49"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108770028/rosenberg-trio-brengt-muziek-van-charlie-chaplin-naar-deurne.html": {
    "titel": "Rosenberg Trio brengt muziek van Charlie Chaplin naar Deurne",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108770028/rosenberg-trio-brengt-muziek-van-charlie-chaplin-naar-deurne.html",
@@ -4494,7 +4511,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4916,6 +4933,23 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226161900a2helmondrit143377": {
+   "titel": "A2 Helmond Rit: 143377",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226161900a2helmondrit143377",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-01T16:19:00+01:00",
+   "eerst_gezien": "2026-12-01T15:19:54.900229+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-12 16:19"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#011226150439a2deurnerit143361": {
    "titel": "A2 Deurne Rit: 143361",
@@ -5529,6 +5563,56 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108770266/december-2026-dit-is-er-deze-maand-te-doen-in-helmond.html": {
+   "titel": "December 2026: dit is er deze maand te doen in Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108770266/december-2026-dit-is-er-deze-maand-te-doen-in-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-01T15:01:05+00:00",
+   "eerst_gezien": "2026-12-01T15:01:52.193095+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108768177/van-pabo-naar-directiekamer-drie-zussen-nemen-saasen-groep-over.html": {
+   "titel": "Van pabo naar directiekamer: drie zussen nemen Saasen Groep over",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108768177/van-pabo-naar-directiekamer-drie-zussen-nemen-saasen-groep-over.html",
+   "tekst": "",
+   "datum": "2026-12-01T11:01:05+00:00",
+   "eerst_gezien": "2026-12-01T11:19:38.961341+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 12:01"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108768080/het-moment-dat-iedereen-ineens-zijn-of-haar-muzikale-jaaroverzicht-deelt-komt-er-weer-aan.html": {
+   "titel": "Hét moment dat iedereen ineens zijn of haar muzikale jaaroverzicht deelt komt er weer aan",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108768080/het-moment-dat-iedereen-ineens-zijn-of-haar-muzikale-jaaroverzicht-deelt-komt-er-weer-aan.html",
+   "tekst": "",
+   "datum": "2026-12-01T10:49:07+00:00",
+   "eerst_gezien": "2026-12-01T11:00:41.280722+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 11:49"
   },
   "https://www.ed.nl/helmond/wagenbouwers-kunnen-dit-jaar-in-helmond-zonder-boete-naar-de-optocht-rijden-dankzij-een-nieuwe-ontheffing~a95b382b/": {
    "titel": "Wagenbouwers kunnen dit jaar in Helmond zonder boete naar de optocht rijden dankzij een nieuwe ontheffing",
@@ -8630,23 +8714,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126161758p2bob02liftopsluitingsteenweghelmond223231": {
-   "titel": "P 2 BOB-02 Liftopsluiting Steenweg Helmond 223231",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126161758p2bob02liftopsluitingsteenweghelmond223231",
-   "tekst": "Centrum monitorcode Brandweer Helmond BrabantZuidOost",
-   "datum": "2026-11-29T16:17:58+01:00",
-   "eerst_gezien": "2026-11-29T15:50:29.256645+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 brandweer",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-11 16:17"
-  },
   "https://www.ed.nl/asten/albanees-22-vervoerde-drugs-vanuit-belgie-voor-vier-keer-zijn-maandsalaris-forse-celstraf-dreigt~a1b099dba/": {
    "titel": "Albanees (22) vervoerde drugs vanuit België voor vier keer zijn maandsalaris; forse celstraf dreigt",
    "link": "https://www.ed.nl/asten/albanees-22-vervoerde-drugs-vanuit-belgie-voor-vier-keer-zijn-maandsalaris-forse-celstraf-dreigt~a1b099dba/",
@@ -10095,23 +10162,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "27-11 15:25"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6035112/stroomstoring-treft-helmond-minder-dan-100-adressen": {
-   "titel": "Stroomstoring treft Helmond: minder dan 100 adressen",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035112/stroomstoring-treft-helmond-minder-dan-100-adressen",
-   "tekst": "17 november 2026 De stroomstoring in Helmond is opgelost. Minder dan 100 adressen zaten sinds kwart voor twee vanmiddag zonder stroom. De storing werd verholpen om kwart voor vijf.",
-   "datum": "2026-11-24T15:07:19.919318+00:00",
-   "eerst_gezien": "2026-11-24T15:07:19.919318+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 16:07"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108748035/finn-27-deelt-online-alles-over-zijn-weg-van-meisje-naar-jongen-ik-hoop-dat-mensen-zien-dat-je-schijt-moet-hebben.html": {
    "titel": "Finn (27) deelt online alles over zijn weg van meisje naar jongen: `Ik hoop dat mensen zien dat je schijt moet hebben`",
@@ -16954,40 +17004,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108698862/stroomstoring-op-brouwhuissedijk-in-helmond-opgelost.html": {
-   "titel": "Stroomstoring op Brouwhuissedijk in Helmond opgelost",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108698862/stroomstoring-op-brouwhuissedijk-in-helmond-opgelost.html",
-   "tekst": "",
-   "datum": "2026-11-24T15:19:03+00:00",
-   "eerst_gezien": "2026-11-24T15:23:24.886662+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 16:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108698804/work-hard-play-hard-dit-helmondse-feestbeest-doet-mee-aan-dutchie-shore.html": {
-   "titel": "Work hard, play hard: dit Helmondse feestbeest doet mee aan Dutchie Shore",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108698804/work-hard-play-hard-dit-helmondse-feestbeest-doet-mee-aan-dutchie-shore.html",
-   "tekst": "",
-   "datum": "2026-11-24T15:13:25+00:00",
-   "eerst_gezien": "2026-11-24T15:23:24.886662+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 16:13"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108700266/nieuw-pand-op-markante-hoek-in-geldrop-klaar-met-gevel-die-teruggrijpt-op-1908.html": {
    "titel": "Nieuw pand op markante hoek in Geldrop klaar, met gevel die teruggrijpt op 1908",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108700266/nieuw-pand-op-markante-hoek-in-geldrop-klaar-met-gevel-die-teruggrijpt-op-1908.html",
@@ -17093,17 +17109,17 @@
   },
   "Omroep Brabant lokaal Helmond": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 29,
    "fout": ""
   },
   "Omroep Brabant lokaal Deurne": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 27,
    "fout": ""
   },
   "Omroep Brabant lokaal Asten": {
    "ok": true,
-   "aantal": 8,
+   "aantal": 11,
    "fout": ""
   },
   "Omroep Brabant lokaal Someren": {
@@ -17153,7 +17169,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 17,
+   "aantal": 15,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -17173,7 +17189,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 33,
+   "aantal": 34,
    "fout": ""
   },
   "112Brabant": {
@@ -19477,13 +19493,13 @@
    "gem": [],
    "datum": "2026-08-19"
   },
-  "ECLI:NL:RVS:2026:5777": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
   "ECLI:NL:RVS:2026:1840": {
    "gem": [],
    "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -19773,10 +19789,6 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2024:5431": {
-   "gem": [],
-   "datum": "2024-12-24"
-  },
   "ECLI:NL:RVS:2026:4991": {
    "gem": [],
    "datum": "2026-08-26"
@@ -19784,10 +19796,6 @@
   "ECLI:NL:RVS:2025:6456": {
    "gem": [],
    "datum": "2025-07-30"
-  },
-  "ECLI:NL:RVS:2026:4008": {
-   "gem": [],
-   "datum": "2026-07-13"
   },
   "ECLI:NL:RVS:2026:4034": {
    "gem": [],
@@ -19801,34 +19809,6 @@
    "gem": [],
    "datum": "2026-07-14"
   },
-  "ECLI:NL:RVS:2026:4045": {
-   "gem": [],
-   "datum": "2026-07-15"
-  },
-  "ECLI:NL:RVS:2026:4993": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:4066": {
-   "gem": [],
-   "datum": "2026-07-15"
-  },
-  "ECLI:NL:RVS:2026:4994": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:4067": {
-   "gem": [],
-   "datum": "2026-07-15"
-  },
-  "ECLI:NL:RVS:2026:4098": {
-   "gem": [],
-   "datum": "2026-07-15"
-  },
-  "ECLI:NL:RVS:2026:4099": {
-   "gem": [],
-   "datum": "2026-07-15"
-  },
   "ECLI:NL:RVS:2026:4996": {
    "gem": [
     "Helmond"
@@ -19837,95 +19817,15 @@
    "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:4996",
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:4074": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4076": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4081": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4092": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4190": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
   "ECLI:NL:RVS:2026:4191": {
    "gem": [],
    "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4998": {
-   "gem": [],
-   "datum": "2026-08-26"
   },
   "ECLI:NL:RVS:2026:4225": {
    "gem": [],
    "datum": "2026-07-16"
   },
   "ECLI:NL:RVS:2026:4999": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5005": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5006": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5008": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5010": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5013": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5014": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5015": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5018": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5019": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5021": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5022": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5023": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5025": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5026": {
    "gem": [],
    "datum": "2026-08-26"
   },
@@ -19937,125 +19837,61 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5324": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5925": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
   "ECLI:NL:RVS:2026:4569": {
    "gem": [],
    "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:1379": {
-   "gem": [],
-   "datum": "2026-03-11"
-  },
-  "ECLI:NL:RVS:2026:5475": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5919": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5903": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5804": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5810": {
-   "gem": [],
-   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2026:5811": {
    "gem": [],
    "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:5894": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5793": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5955": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:5783": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:3195": {
-   "gem": [],
-   "datum": "2026-06-03"
-  },
-  "ECLI:NL:RVS:2026:4288": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2025:5683": {
-   "gem": [],
-   "datum": "2025-12-03"
-  },
-  "ECLI:NL:RVS:2026:4628": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:1808": {
-   "gem": [],
-   "datum": "2026-04-01"
-  },
   "ECLI:NL:RVS:2026:5867": {
    "gem": [],
    "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5216": {
-   "gem": [],
-   "datum": "2026-09-09"
   },
   "ECLI:NL:RVS:2026:1932": {
    "gem": [],
    "datum": "2026-04-08"
   },
-  "ECLI:NL:RVS:2026:1942": {
-   "gem": [],
-   "datum": "2026-04-08"
-  },
-  "ECLI:NL:RVS:2026:1951": {
-   "gem": [],
-   "datum": "2026-04-08"
-  },
-  "ECLI:NL:RVS:2026:6240": {
+  "ECLI:NL:RVS:2026:6239": {
    "gem": [],
    "datum": "2026-10-12"
   },
-  "ECLI:NL:RVS:2026:1941": {
+  "ECLI:NL:RVS:2024:3150": {
    "gem": [],
-   "datum": "2026-04-08"
+   "datum": "2024-08-02"
   },
-  "ECLI:NL:RVS:2026:6252": {
+  "ECLI:NL:RVS:2026:4169": {
    "gem": [],
-   "datum": "2026-10-12"
+   "datum": "2026-07-17"
   },
-  "ECLI:NL:RVS:2026:6025": {
+  "ECLI:NL:RVS:2026:4227": {
    "gem": [],
-   "datum": "2026-10-15"
+   "datum": "2026-07-20"
   },
-  "ECLI:NL:RVS:2026:4980": {
+  "ECLI:NL:RVS:2026:4267": {
    "gem": [],
-   "datum": "2026-08-27"
+   "datum": "2026-07-22"
   },
-  "ECLI:NL:RVS:2026:4608": {
+  "ECLI:NL:RVS:2026:4301": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:4577": {
    "gem": [],
    "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:5462": {
+   "gem": [],
+   "datum": "2026-09-17"
+  },
+  "ECLI:NL:RVS:2026:6275": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:5891": {
+   "gem": [],
+   "datum": "2026-10-07"
   }
  }
 }
