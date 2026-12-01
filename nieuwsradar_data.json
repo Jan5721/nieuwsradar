@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-12-2026 19:07",
+ "bijgewerkt": "01-12-2026 19:25",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64988/vlierden-eerste-halte-van-lichtshow-door-deurne": {
    "titel": "Vlierden eerste halte van lichtshow door Deurne",
@@ -4364,7 +4364,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5002,6 +5002,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226192121a1helmondrit143432": {
+   "titel": "A1 Helmond Rit: 143432",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226192121a1helmondrit143432",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-01T19:21:21+01:00",
+   "eerst_gezien": "2026-12-01T18:23:19.956217+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "01-12 19:21"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#011226190109a2liesselrit143426": {
    "titel": "A2 Liessel Rit: 143426",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226190109a2liesselrit143426",
@@ -5014,7 +5031,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "01-12 19:01"
@@ -16937,23 +16954,6 @@
    "prio": false,
    "tijd": "24-11 19:25"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108700227/nieuw-leven-op-historische-textielplek-in-centrum-geldrop.html": {
-   "titel": "Nieuw leven op historische textielplek in centrum Geldrop",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108700227/nieuw-leven-op-historische-textielplek-in-centrum-geldrop.html",
-   "tekst": "",
-   "datum": "2026-11-24T18:13:26+00:00",
-   "eerst_gezien": "2026-11-24T18:21:12.572080+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 19:13"
-  },
   "https://www.ed.nl/helmond/max-uit-helmond-weet-zeker-dat-dieren-legaal-zijn-geimporteerd-nu-ben-ik-de-gebeten-hond~a123c07c/": {
    "titel": "Max uit Helmond weet zeker dat dieren legaal zijn geïmporteerd: ‘Nu ben ik de gebeten hond’",
    "link": "https://www.ed.nl/helmond/max-uit-helmond-weet-zeker-dat-dieren-legaal-zijn-geimporteerd-nu-ben-ik-de-gebeten-hond~a123c07c/",
@@ -16986,23 +16986,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108700266/nieuw-pand-op-markante-hoek-in-geldrop-klaar-met-gevel-die-teruggrijpt-op-1908.html": {
-   "titel": "Nieuw pand op markante hoek in Geldrop klaar, met gevel die teruggrijpt op 1908",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108700266/nieuw-pand-op-markante-hoek-in-geldrop-klaar-met-gevel-die-teruggrijpt-op-1908.html",
-   "tekst": "",
-   "datum": "2026-11-24T18:19:02+00:00",
-   "eerst_gezien": "2026-11-24T18:21:12.572080+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 19:19"
   }
  },
  "bronnen": {
@@ -17123,7 +17106,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 33,
+   "aantal": 34,
    "fout": ""
   },
   "112Brabant": {
@@ -19439,13 +19422,13 @@
    "gem": [],
    "datum": "2026-08-19"
   },
-  "ECLI:NL:RVS:2026:5777": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
   "ECLI:NL:RVS:2026:1840": {
    "gem": [],
    "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -19811,15 +19794,27 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4092": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4190": {
+  "ECLI:NL:RVS:2026:4191": {
    "gem": [],
    "datum": "2026-07-16"
   },
   "ECLI:NL:RVS:2026:4998": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5005": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5008": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5010": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5013": {
    "gem": [],
    "datum": "2026-08-26"
   }
