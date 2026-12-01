@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-12-2026 07:10",
+ "bijgewerkt": "01-12-2026 07:28",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64981/tim-jansen-verlengt-contract-als-hoofdtrainer-sjvv": {
    "titel": "Tim Jansen verlengt contract als hoofdtrainer van SJVV",
@@ -684,7 +684,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 07:00"
@@ -3993,12 +3993,12 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108765917/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/108765978/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven.html": {
    "titel": "Ook vanuit Helmond, Nuenen en Woensel bus naar ASML in Eindhoven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108765917/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108765978/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven.html",
    "tekst": "",
-   "datum": "2026-12-01T06:04:20+00:00",
-   "eerst_gezien": "2026-12-01T06:07:36.182151+00:00",
+   "datum": "2026-12-01T06:13:25+00:00",
+   "eerst_gezien": "2026-12-01T06:26:00.918374+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -4158,33 +4158,16 @@
    "prio": false,
    "tijd": "30-11 23:19"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108763081/zangeres-sietske-van-dalen-33-uit-schijndel-kan-alles-maar-volgens-haar-beste-vriendin-mag-er-een-ding-best-wat-meer.html": {
-   "titel": "Zangeres Sietske van Dalen (33) uit Schijndel kan alles, maar volgens haar beste vriendin mag er één ding best wat meer",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108763081/zangeres-sietske-van-dalen-33-uit-schijndel-kan-alles-maar-volgens-haar-beste-vriendin-mag-er-een-ding-best-wat-meer.html",
-   "tekst": "",
-   "datum": "2026-11-30T22:19:02+00:00",
-   "eerst_gezien": "2026-11-30T22:26:00.317920+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 23:19"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108762964/vrachtwagens-en-autos-botsen-op-elkaar-weg-tussen-helmond-en-deurne-dicht.html": {
    "titel": "Vrachtwagens en auto´s botsen op elkaar, weg tussen Helmond en Deurne dicht",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108762964/vrachtwagens-en-autos-botsen-op-elkaar-weg-tussen-helmond-en-deurne-dicht.html",
    "tekst": "Vier voertuigen zijn maandag in de avondspits op elkaar gebotst op de Helmondsingel in Deurne. De weg tussen Deurne en Helmond is afgesloten...",
    "datum": "2026-11-30T22:17:05+00:00",
    "eerst_gezien": "2026-11-30T22:26:00.317920+00:00",
-   "bron": "Drimble Helmond",
+   "bron": "Drimble Deurne",
    "gemeenten": [
-    "Deurne",
-    "Helmond"
+    "Helmond",
+    "Deurne"
    ],
    "soort": "verzamelsite",
    "betaald": false,
@@ -4523,7 +4506,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 06:59"
@@ -4740,7 +4723,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "01-12 07:01"
@@ -5323,23 +5306,6 @@
    "prio": false,
    "tijd": "30-11 10:14"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126095834a2helmondrit142742": {
-   "titel": "A2 Helmond Rit: 142742",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126095834a2helmondrit142742",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-30T09:58:34+01:00",
-   "eerst_gezien": "2026-11-30T09:08:04.216093+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "30-11 09:58"
-  },
   "https://112brabant.nl/2026/11/30/vier-voertuigen-botsen-achterop-elkaar-weg-wordt-afgesloten/": {
    "titel": "Vier voertuigen botsen achterop elkaar, weg wordt afgesloten",
    "link": "https://112brabant.nl/2026/11/30/vier-voertuigen-botsen-achterop-elkaar-weg-wordt-afgesloten/",
@@ -5391,6 +5357,56 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108765917/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven.html": {
+   "titel": "Ook vanuit Helmond, Nuenen en Woensel bus naar ASML in Eindhoven",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108765917/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven.html",
+   "tekst": "",
+   "datum": "2026-12-01T06:04:20+00:00",
+   "eerst_gezien": "2026-12-01T06:07:36.182151+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108763081/zangeres-sietske-van-dalen-33-uit-schijndel-kan-alles-maar-volgens-haar-beste-vriendin-mag-er-een-ding-best-wat-meer.html": {
+   "titel": "Zangeres Sietske van Dalen (33) uit Schijndel kan alles, maar volgens haar beste vriendin mag er één ding best wat meer",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108763081/zangeres-sietske-van-dalen-33-uit-schijndel-kan-alles-maar-volgens-haar-beste-vriendin-mag-er-een-ding-best-wat-meer.html",
+   "tekst": "",
+   "datum": "2026-11-30T22:19:02+00:00",
+   "eerst_gezien": "2026-11-30T22:26:00.317920+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 23:19"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126095834a2helmondrit142742": {
+   "titel": "A2 Helmond Rit: 142742",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126095834a2helmondrit142742",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-30T09:58:34+01:00",
+   "eerst_gezien": "2026-11-30T09:08:04.216093+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "30-11 09:58"
   },
   "https://www.ed.nl/helmond/brandevoortse-fotografe-wint-prijs-met-natuurfoto-waarvoor-ze-niet-ver-hoefde-te-reizen~abbe79bf/": {
    "titel": "Brandevoortse fotografe wint prijs met natuurfoto waarvoor ze niet ver hoefde te reizen",
@@ -8453,23 +8469,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126071928a2helmondrit142294": {
-   "titel": "A2 Helmond Rit: 142294",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126071928a2helmondrit142294",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-29T07:19:28+01:00",
-   "eerst_gezien": "2026-11-29T06:30:35.079574+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-11 07:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108723447/280-kinderen-uit-deurne-per-touringcar-naar-school-in-someren-terugkeer-naar-eigen-dorp-pas-begin-volgend-jaar.html": {
    "titel": "280 kinderen uit Deurne per touringcar naar school in Someren, terugkeer naar eigen dorp pas begin volgend jaar",
@@ -17210,72 +17209,6 @@
    "prio": false,
    "tijd": "24-11 07:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108694958/supermarktpuzzel-ah-en-nettorama-in-centrum-geldrop-nog-niet-gelegd.html": {
-   "titel": "Supermarktpuzzel AH en Nettorama in centrum Geldrop nog niet gelegd",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108694958/supermarktpuzzel-ah-en-nettorama-in-centrum-geldrop-nog-niet-gelegd.html",
-   "tekst": "",
-   "datum": "2026-11-24T06:19:03+00:00",
-   "eerst_gezien": "2026-11-24T06:35:24.161178+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 07:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108694956/na-jaren-van-ellende-dreigen-walter-65-en-monique-59-weer-op-straat-te-belanden-we-laten-ons-niet-wegjagen.html": {
-   "titel": "Na jaren van ellende dreigen Walter (65) en Monique (59) weer op straat te belanden: `We laten ons niet wegjagen`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108694956/na-jaren-van-ellende-dreigen-walter-65-en-monique-59-weer-op-straat-te-belanden-we-laten-ons-niet-wegjagen.html",
-   "tekst": "",
-   "datum": "2026-11-24T06:19:03+00:00",
-   "eerst_gezien": "2026-11-24T06:35:24.161178+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 07:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108694942/supermarktpuzzel-ah-en-nettorama-in-centrum-geldrop-nog-niet-gelegd.html": {
-   "titel": "Supermarktpuzzel AH en Nettorama in centrum Geldrop nog niet gelegd",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108694942/supermarktpuzzel-ah-en-nettorama-in-centrum-geldrop-nog-niet-gelegd.html",
-   "tekst": "",
-   "datum": "2026-11-24T06:13:24+00:00",
-   "eerst_gezien": "2026-11-24T06:19:19.171476+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108694940/na-jaren-van-ellende-dreigen-walter-65-en-monique-59-weer-op-straat-te-belanden-we-laten-ons-niet-wegjagen.html": {
-   "titel": "Na jaren van ellende dreigen Walter (65) en Monique (59) weer op straat te belanden: `We laten ons niet wegjagen`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108694940/na-jaren-van-ellende-dreigen-walter-65-en-monique-59-weer-op-straat-te-belanden-we-laten-ons-niet-wegjagen.html",
-   "tekst": "",
-   "datum": "2026-11-24T06:13:24+00:00",
-   "eerst_gezien": "2026-11-24T06:19:19.171476+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.omroepbrabant.nl/nieuws/6035886/enorme-drukte-op-brabantse-snelwegen-meerdere-lange-files": {
    "titel": "Enorme drukte op Brabantse snelwegen: meerdere lange files",
    "link": "https://www.omroepbrabant.nl/nieuws/6035886/enorme-drukte-op-brabantse-snelwegen-meerdere-lange-files",
@@ -17425,12 +17358,12 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 10,
    "fout": ""
   },
   "Drimble Deurne": {
    "ok": true,
-   "aantal": 9,
+   "aantal": 10,
    "fout": ""
   },
   "Drimble Asten": {
@@ -17445,7 +17378,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 36,
+   "aantal": 35,
    "fout": ""
   },
   "112Brabant": {
@@ -19705,13 +19638,13 @@
    "gem": [],
    "datum": "2026-08-19"
   },
-  "ECLI:NL:RVS:2026:5777": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
   "ECLI:NL:RVS:2026:1840": {
    "gem": [],
    "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -20077,15 +20010,19 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4998": {
+  "ECLI:NL:RVS:2026:4190": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4225": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:5006": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:4999": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5008": {
+  "ECLI:NL:RVS:2026:5013": {
    "gem": [],
    "datum": "2026-08-26"
   },
@@ -20093,53 +20030,13 @@
    "gem": [],
    "datum": "2026-08-26"
   },
+  "ECLI:NL:RVS:2026:5015": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
   "ECLI:NL:RVS:2026:5019": {
    "gem": [],
    "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5022": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:1379": {
-   "gem": [],
-   "datum": "2026-03-11"
-  },
-  "ECLI:NL:RVS:2026:5810": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:3195": {
-   "gem": [],
-   "datum": "2026-06-03"
-  },
-  "ECLI:NL:RVS:2026:6240": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:4179": {
-   "gem": [],
-   "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:4180": {
-   "gem": [],
-   "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:4186": {
-   "gem": [],
-   "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:4286": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:4290": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:2294": {
-   "gem": [],
-   "datum": "2026-04-22"
   }
  }
 }
