@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-12-2026 13:55",
+ "bijgewerkt": "01-12-2026 14:14",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64988/vlierden-eerste-halte-van-lichtshow-door-deurne": {
    "titel": "Vlierden eerste halte van lichtshow door Deurne",
@@ -13,7 +13,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 13:45"
@@ -460,7 +460,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 13:51"
@@ -655,6 +655,23 @@
    "prio": false,
    "tijd": "25-11 09:26"
   },
+  "https://www.ed.nl/asten/zorgboerderij-de-veluwse-hoeve-houdt-mini-kerstmarkt-in-heusden~adb14e52/": {
+   "titel": "Zorgboerderij De Veluwse Hoeve houdt mini-kerstmarkt in Heusden",
+   "link": "https://www.ed.nl/asten/zorgboerderij-de-veluwse-hoeve-houdt-mini-kerstmarkt-in-heusden~adb14e52/",
+   "tekst": "Zorgboerderij de Veluwse Hoeve houdt een mini-kerstmarkt in Heusden, gemeente Asten. Vrijdag 11 december is de markt van 14.00 tot 16.30 uur aan de Veluwsedijk 8.",
+   "datum": "2026-12-01T13:02:00+00:00",
+   "eerst_gezien": "2026-12-01T13:11:16.337161+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 14:02"
+  },
   "https://www.ed.nl/helmond/weerbericht-helmond-december-2026~abad406b/": {
    "titel": "Krijgen we sneeuw? Dit is het weerbericht voor december in Helmond",
    "link": "https://www.ed.nl/helmond/weerbericht-helmond-december-2026~abad406b/",
@@ -808,23 +825,6 @@
    "prio": false,
    "tijd": "30-11 15:38"
   },
-  "https://www.ed.nl/deurne/deurne-maakt-zich-op-voor-42ste-editie-van-de-zandboscross~a916b9b1/": {
-   "titel": "Deurne maakt zich op voor 42ste editie van de Zandboscross",
-   "link": "https://www.ed.nl/deurne/deurne-maakt-zich-op-voor-42ste-editie-van-de-zandboscross~a916b9b1/",
-   "tekst": "De 42ste Score Utica Zandboscross vindt plaats in het Zandbos in Deurne. Zondag 6 december starten de wedstrijden vanaf 10.30 uur bij Green Valley Estate aan de Bruggenseweg 11A.",
-   "datum": "2026-11-30T12:12:10+00:00",
-   "eerst_gezien": "2026-11-30T12:15:50.758737+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 13:12"
-  },
   "https://www.ed.nl/asten/wandelaars-ontdekken-winterse-natuur-tijdens-kerstwandeling-in-asten~ae9d57fe/": {
    "titel": "Wandelaars ontdekken winterse natuur tijdens kerstwandeling in Asten",
    "link": "https://www.ed.nl/asten/wandelaars-ontdekken-winterse-natuur-tijdens-kerstwandeling-in-asten~ae9d57fe/",
@@ -858,6 +858,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 15:24"
+  },
+  "https://www.ed.nl/someren/ggd-brabant-zuid-oost-houdt-webinar-over-puberteit-voor-ouders-in-someren~a89d23ee/": {
+   "titel": "GGD Brabant Zuid-Oost houdt webinar over puberteit voor ouders in Someren",
+   "link": "https://www.ed.nl/someren/ggd-brabant-zuid-oost-houdt-webinar-over-puberteit-voor-ouders-in-someren~a89d23ee/",
+   "tekst": "GGD Brabant Zuid-Oost houdt een webinar over de puberteit voor ouders en verzorgers van kinderen van 10 tot en met 18 jaar. De bijeenkomst gaat over de ontwikkeling van pubers, groepsdruk, sociale invloeden en contact tussen ouders en kinderen.",
+   "datum": "2026-12-01T12:55:47+00:00",
+   "eerst_gezien": "2026-12-01T13:11:16.337161+00:00",
+   "bron": "ED Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 13:55"
   },
   "https://www.ed.nl/someren/kerstconcert-in-someren-met-koren-orkest-en-simone-slegers~a2d2e752/": {
    "titel": "Kerstconcert in Someren met koren, orkest en Simone Slegers",
@@ -2053,23 +2070,6 @@
    "prio": false,
    "tijd": "25-11 18:15"
   },
-  "https://www.omroepbrabant.nl/nieuws/6035103/alzheimer-cafe-peelland-steun-voor-mantelzorgers": {
-   "titel": "Alzheimer Café Peelland: steun voor mantelzorgers",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035103/alzheimer-cafe-peelland-steun-voor-mantelzorgers",
-   "tekst": "17 november 2026 In Asten vindt dinsdagavond 1 december een bijeenkomst plaats voor mantelzorgers van mensen met dementie. Het Alzheimer Café Peelland richt zich op het omgaan met overbelasting en het organiseren van hulp.",
-   "datum": "2026-11-24T14:19:29.267343+00:00",
-   "eerst_gezien": "2026-11-24T14:19:29.267343+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 15:19"
-  },
   "https://www.omroepbrabant.nl/nieuws/6036835/ivn-nestkasten-in-lierop-goed-bezet-in-2026": {
    "titel": "IVN-nestkasten in Lierop goed bezet in 2026",
    "link": "https://www.omroepbrabant.nl/nieuws/6036835/ivn-nestkasten-in-lierop-goed-bezet-in-2026",
@@ -2326,24 +2326,6 @@
    "prio": false,
    "tijd": "27-11 10:58"
   },
-  "https://www.omroepbrabant.nl/nieuws/6035100/valpreventie-voor-ouderen-bijeenkomst-in-asten": {
-   "titel": "Valpreventie voor ouderen: bijeenkomst in Asten",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035100/valpreventie-voor-ouderen-bijeenkomst-in-asten",
-   "tekst": "17 november 2026 Ouderen in Someren liepen de afgelopen vijf jaar 540 keer ernstig letsel op door een val. Op donderdag 26 november is er een informatiebijeenkomst over valpreventie in Asten.",
-   "datum": "2026-11-24T14:03:35.404816+00:00",
-   "eerst_gezien": "2026-11-24T14:03:35.404816+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 15:03"
-  },
   "https://www.helmond.nl/1/nieuws/2026/november/denk-mee-over-de-toekomstige-verkeersstructuur-van-helmond": {
    "titel": "Denk mee over de toekomstige verkeersstructuur van Helmond",
    "link": "https://www.helmond.nl/1/nieuws/2026/november/denk-mee-over-de-toekomstige-verkeersstructuur-van-helmond",
@@ -2377,6 +2359,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "25-11 11:20"
+  },
+  "https://www.deurne.nl/nieuws/dank-voor-jullie-enorme-inzet": {
+   "titel": "Dank voor jullie enorme inzet!",
+   "link": "https://www.deurne.nl/nieuws/dank-voor-jullie-enorme-inzet",
+   "tekst": "",
+   "datum": "2026-12-01T00:00:00+00:00",
+   "eerst_gezien": "2026-12-01T13:11:16.337161+00:00",
+   "bron": "Gemeente Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 01:00"
   },
   "https://www.deurne.nl/nieuws/noodfonds-energie-opent-4-januari": {
    "titel": "Noodfonds Energie opent op 4 januari",
@@ -2428,40 +2427,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.asten.nl/nieuws/artikel/ontdek-museum-klok-peel": {
-   "titel": "Ontdek Museum Klok & Peel",
-   "link": "https://www.asten.nl/nieuws/artikel/ontdek-museum-klok-peel",
-   "tekst": "Gratis kaartjes voor gezinnen met een kleine portemonnee.",
-   "datum": "2026-11-24T13:02:55+00:00",
-   "eerst_gezien": "2026-11-24T13:15:59.187214+00:00",
-   "bron": "Gemeente Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 14:02"
-  },
-  "https://www.asten.nl/nieuws/artikel/kom-naar-het-gratis-energiespreekuur-bij-kluswijs-heusden": {
-   "titel": "Kom naar het gratis energiespreekuur bij KlusWijs Heusden",
-   "link": "https://www.asten.nl/nieuws/artikel/kom-naar-het-gratis-energiespreekuur-bij-kluswijs-heusden",
-   "tekst": "Laat € 1.800 niet liggen om te verduurzamen of energie te besparen.",
-   "datum": "2026-11-24T12:56:03+00:00",
-   "eerst_gezien": "2026-11-24T13:15:59.187214+00:00",
-   "bron": "Gemeente Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 13:56"
   },
   "https://www.someren.nl/nieuws/artikel/openbare-hoorzitting-commissie-bezwaar": {
    "titel": "Openbare hoorzitting commissie bezwaar",
@@ -4212,6 +4177,40 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108769210/plan-voor-appartementen-lag-al-stil-toch-dienen-omwonenden-blaarthemseweg-bezwaar-in.html": {
+   "titel": "Plan voor appartementen lag al stil, toch dienen omwonenden Blaarthemseweg bezwaar in",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108769210/plan-voor-appartementen-lag-al-stil-toch-dienen-omwonenden-blaarthemseweg-bezwaar-in.html",
+   "tekst": "",
+   "datum": "2026-12-01T13:01:06+00:00",
+   "eerst_gezien": "2026-12-01T13:11:16.337161+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 14:01"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108769209/nasrin-hamidi-vluchtte-dertig-jaar-geleden-voor-de-taliban-nu-vertelt-ze-over-verlies-hoop-en-veerkracht.html": {
+   "titel": "Nasrin Hamidi vluchtte dertig jaar geleden voor de Taliban; nu vertelt ze over verlies, hoop en veerkracht",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108769209/nasrin-hamidi-vluchtte-dertig-jaar-geleden-voor-de-taliban-nu-vertelt-ze-over-verlies-hoop-en-veerkracht.html",
+   "tekst": "",
+   "datum": "2026-12-01T13:01:05+00:00",
+   "eerst_gezien": "2026-12-01T13:11:16.337161+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 14:01"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108768535/simo-19-werd-met-137-kmu-geschept-in-eindhoven-en-overleed-ter-plekke-moeder-spreekt-harde-woorden.html": {
    "titel": "Simo (19) werd met 137 km/u geschept in Eindhoven en overleed ter plekke, moeder spreekt harde woorden",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108768535/simo-19-werd-met-137-kmu-geschept-in-eindhoven-en-overleed-ter-plekke-moeder-spreekt-harde-woorden.html",
@@ -4575,6 +4574,22 @@
    "soort": "verzamelsite",
    "betaald": false,
    "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108769270/zorgboerderij-de-veluwse-hoeve-houdt-mini-kerstmarkt-in-heusden.html": {
+   "titel": "Zorgboerderij De Veluwse Hoeve houdt mini-kerstmarkt in Heusden",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108769270/zorgboerderij-de-veluwse-hoeve-houdt-mini-kerstmarkt-in-heusden.html",
+   "tekst": "",
+   "datum": "2026-12-01T13:05:08+00:00",
+   "eerst_gezien": "2026-12-01T13:11:16.337161+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false
   },
@@ -4964,6 +4979,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "28-11 23:55"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226141047a2helmondrit143332": {
+   "titel": "A2 Helmond Rit: 143332",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226141047a2helmondrit143332",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-01T14:10:47+01:00",
+   "eerst_gezien": "2026-12-01T13:11:16.337161+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-12 14:10"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#011226123538a1helmondrit143294": {
    "titel": "A1 Helmond Rit: 143294",
@@ -5594,6 +5626,58 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.ed.nl/deurne/deurne-maakt-zich-op-voor-42ste-editie-van-de-zandboscross~a916b9b1/": {
+   "titel": "Deurne maakt zich op voor 42ste editie van de Zandboscross",
+   "link": "https://www.ed.nl/deurne/deurne-maakt-zich-op-voor-42ste-editie-van-de-zandboscross~a916b9b1/",
+   "tekst": "De 42ste Score Utica Zandboscross vindt plaats in het Zandbos in Deurne. Zondag 6 december starten de wedstrijden vanaf 10.30 uur bij Green Valley Estate aan de Bruggenseweg 11A.",
+   "datum": "2026-11-30T12:12:10+00:00",
+   "eerst_gezien": "2026-11-30T12:15:50.758737+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 13:12"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6035103/alzheimer-cafe-peelland-steun-voor-mantelzorgers": {
+   "titel": "Alzheimer Café Peelland: steun voor mantelzorgers",
+   "link": "https://www.omroepbrabant.nl/nieuws/6035103/alzheimer-cafe-peelland-steun-voor-mantelzorgers",
+   "tekst": "17 november 2026 In Asten vindt dinsdagavond 1 december een bijeenkomst plaats voor mantelzorgers van mensen met dementie. Het Alzheimer Café Peelland richt zich op het omgaan met overbelasting en het organiseren van hulp.",
+   "datum": "2026-11-24T14:19:29.267343+00:00",
+   "eerst_gezien": "2026-11-24T14:19:29.267343+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "24-11 15:19"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6035100/valpreventie-voor-ouderen-bijeenkomst-in-asten": {
+   "titel": "Valpreventie voor ouderen: bijeenkomst in Asten",
+   "link": "https://www.omroepbrabant.nl/nieuws/6035100/valpreventie-voor-ouderen-bijeenkomst-in-asten",
+   "tekst": "17 november 2026 Ouderen in Someren liepen de afgelopen vijf jaar 540 keer ernstig letsel op door een val. Op donderdag 26 november is er een informatiebijeenkomst over valpreventie in Asten.",
+   "datum": "2026-11-24T14:03:35.404816+00:00",
+   "eerst_gezien": "2026-11-24T14:03:35.404816+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Asten",
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "24-11 15:03"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#301126162337ongevalwegvervoerletseln270helmondsingel205deurn": {
    "titel": "Ongeval wegvervoer letsel N270 - Helmondsingel 20,5 Deurne",
@@ -16965,12 +17049,12 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 7,
+   "aantal": 8,
    "fout": ""
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 3,
+   "aantal": 2,
    "fout": ""
   },
   "ED Asten": {
@@ -16980,7 +17064,7 @@
   },
   "ED Someren": {
    "ok": true,
-   "aantal": 1,
+   "aantal": 2,
    "fout": ""
   },
   "Omroep Brabant": {
@@ -17000,12 +17084,12 @@
   },
   "Omroep Brabant lokaal Asten": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 11,
    "fout": ""
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 16,
+   "aantal": 15,
    "fout": ""
   },
   "Gemeente Helmond": {
@@ -17015,12 +17099,12 @@
   },
   "Gemeente Deurne": {
    "ok": true,
-   "aantal": 3,
+   "aantal": 4,
    "fout": ""
   },
   "Gemeente Asten": {
    "ok": true,
-   "aantal": 2,
+   "aantal": 0,
    "fout": ""
   },
   "Gemeente Someren": {
@@ -17050,7 +17134,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 11,
+   "aantal": 13,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -17060,7 +17144,7 @@
   },
   "Drimble Asten": {
    "ok": true,
-   "aantal": 10,
+   "aantal": 11,
    "fout": ""
   },
   "Drimble Someren": {
@@ -17070,7 +17154,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 34,
+   "aantal": 35,
    "fout": ""
   },
   "112Brabant": {
@@ -19318,6 +19402,10 @@
    "gem": [],
    "datum": "2026-11-02"
   },
+  "ECLI:NL:RVS:2026:6482": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
   "ECLI:NL:RVS:2026:5498": {
    "gem": [],
    "datum": "2026-09-16"
@@ -19746,10 +19834,6 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5008": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
   "ECLI:NL:RVS:2026:5010": {
    "gem": [],
    "datum": "2026-08-26"
@@ -19758,15 +19842,7 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5014": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
   "ECLI:NL:RVS:2026:5015": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5018": {
    "gem": [],
    "datum": "2026-08-26"
   },
@@ -19778,19 +19854,11 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5022": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5023": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
   "ECLI:NL:RVS:2026:5025": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5026": {
+  "ECLI:NL:RVS:2026:5027": {
    "gem": [],
    "datum": "2026-08-26"
   },
@@ -19798,67 +19866,35 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5925": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
   "ECLI:NL:RVS:2026:4569": {
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:1379": {
+  "ECLI:NL:RVS:2026:5903": {
    "gem": [],
-   "datum": "2026-03-11"
-  },
-  "ECLI:NL:RVS:2026:5804": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5811": {
-   "gem": [],
-   "datum": "2026-09-30"
+   "datum": "2026-10-07"
   },
   "ECLI:NL:RVS:2026:5793": {
    "gem": [],
    "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:3195": {
+  "ECLI:NL:RVS:2026:4288": {
    "gem": [],
-   "datum": "2026-06-03"
+   "datum": "2026-07-22"
   },
-  "ECLI:NL:RVS:2026:5867": {
+  "ECLI:NL:RVS:2026:1942": {
    "gem": [],
-   "datum": "2026-10-07"
+   "datum": "2026-04-08"
   },
-  "ECLI:NL:RVS:2026:6240": {
+  "ECLI:NL:RVS:2026:6025": {
    "gem": [],
-   "datum": "2026-10-12"
+   "datum": "2026-10-15"
   },
-  "ECLI:NL:RVS:2026:6252": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:5495": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:478": {
-   "gem": [],
-   "datum": "2026-01-28"
-  },
-  "ECLI:NL:RVS:2026:4102": {
+  "ECLI:NL:RVS:2026:4169": {
    "gem": [],
    "datum": "2026-07-17"
   },
-  "ECLI:NL:RVS:2026:4176": {
-   "gem": [],
-   "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:4227": {
-   "gem": [],
-   "datum": "2026-07-20"
-  },
-  "ECLI:NL:RVS:2026:4267": {
+  "ECLI:NL:RVS:2026:4264": {
    "gem": [],
    "datum": "2026-07-22"
   },
@@ -19866,21 +19902,9 @@
    "gem": [],
    "datum": "2026-07-22"
   },
-  "ECLI:NL:RVS:2026:3225": {
+  "ECLI:NL:RVS:2026:5341": {
    "gem": [],
-   "datum": "2026-06-05"
-  },
-  "ECLI:NL:RVS:2026:5373": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:6482": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:5661": {
-   "gem": [],
-   "datum": "2026-09-23"
+   "datum": "2026-09-09"
   }
  }
 }
