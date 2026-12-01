@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-12-2026 23:25",
+ "bijgewerkt": "01-12-2026 23:43",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64988/vlierden-eerste-halte-van-lichtshow-door-deurne": {
    "titel": "Vlierden eerste halte van lichtshow door Deurne",
@@ -4346,7 +4346,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 23:19"
@@ -4363,7 +4363,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4379,7 +4379,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4395,7 +4395,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4411,7 +4411,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4542,7 +4542,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4696,6 +4696,24 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108775566/onderzoekers-zien-kansen-voor-geothermie-rond-asten-someren-heusden-en-waalwijk.html": {
+   "titel": "Onderzoekers zien kansen voor geothermie rond Asten, Someren, Heusden en Waalwijk",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108775566/onderzoekers-zien-kansen-voor-geothermie-rond-asten-someren-heusden-en-waalwijk.html",
+   "tekst": "Waar liggen kansen om woningen en glastuinbouw in Noord-Brabant en Limburg te verwarmen met aardwarmte' Nieuw onderzoek brengt de mogelijkheden...",
+   "datum": "2026-12-01T22:39:05+00:00",
+   "eerst_gezien": "2026-12-01T22:40:45.231095+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten",
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 23:39"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108771368/verschillende-kerstmarkten-dienen-zich-aan-in-de-gemeenten-asten-en-someren.html": {
    "titel": "Verschillende kerstmarkten dienen zich aan in de gemeenten Asten en Someren",
@@ -8155,23 +8173,6 @@
    "prio": false,
    "tijd": "29-11 23:48"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126233932a1helmondrit142612": {
-   "titel": "A1 Helmond Rit: 142612",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126233932a1helmondrit142612",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-29T23:39:32+01:00",
-   "eerst_gezien": "2026-11-29T23:01:28.928980+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "29-11 23:39"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108760086/na-bijna-25-jaar-stopt-liesbeth-met-haar-konijnenopvang-in-stratum-ik-ga-de-konijnen-missen-maar-ben-de-mensen-beu.html": {
    "titel": "Na bijna 25 jaar stopt Liesbeth met haar konijnenopvang in Stratum: `Ik ga de konijnen missen maar ben de mensen beu`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108760086/na-bijna-25-jaar-stopt-liesbeth-met-haar-konijnenopvang-in-stratum-ik-ga-de-konijnen-missen-maar-ben-de-mensen-beu.html",
@@ -8188,23 +8189,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 17:13"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126232337a2astenrit142608": {
-   "titel": "A2 Asten Rit: 142608",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126232337a2astenrit142608",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-29T23:23:37+01:00",
-   "eerst_gezien": "2026-11-29T23:01:28.928980+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-11 23:23"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108759895/zangeres-sietske-van-dalen-33-uit-schijndel-kan-alles-maar-volgens-haar-beste-vriendin-mag-er-een-ding-best-wat-meer.html": {
    "titel": "Zangeres Sietske van Dalen (33) uit Schijndel kan alles, maar volgens haar beste vriendin mag er één ding best wat meer",
@@ -17007,7 +16991,7 @@
   },
   "Drimble Asten": {
    "ok": true,
-   "aantal": 10,
+   "aantal": 11,
    "fout": ""
   },
   "Drimble Someren": {
@@ -19665,6 +19649,10 @@
    "gem": [],
    "datum": "2026-07-15"
   },
+  "ECLI:NL:RVS:2026:4993": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
   "ECLI:NL:RVS:2026:4066": {
    "gem": [],
    "datum": "2026-07-15"
@@ -19685,7 +19673,23 @@
    "gem": [],
    "datum": "2026-07-15"
   },
+  "ECLI:NL:RVS:2026:4996": {
+   "gem": [
+    "Helmond"
+   ],
+   "titel": "Bij besluit van 17 oktober 2023 heeft het college van burgemeester en wethouders van Beverwijk aan RSB Brothers B.V. (RSB) een omgevingsvergunning verleend voor de realisatie van een …",
+   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:4996",
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4074": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
   "ECLI:NL:RVS:2026:4076": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4081": {
    "gem": [],
    "datum": "2026-07-16"
   },
@@ -19697,53 +19701,17 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4225": {
+  "ECLI:NL:RVS:2026:4191": {
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4999": {
+  "ECLI:NL:RVS:2026:4998": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5013": {
+  "ECLI:NL:RVS:2026:4225": {
    "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5014": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5015": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5021": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5023": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5324": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:1379": {
-   "gem": [],
-   "datum": "2026-03-11"
-  },
-  "ECLI:NL:RVS:2026:5804": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5811": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5894": {
-   "gem": [],
-   "datum": "2026-10-07"
+   "datum": "2026-07-16"
   }
  }
 }
