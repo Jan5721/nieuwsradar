@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-12-2026 08:23",
+ "bijgewerkt": "01-12-2026 08:41",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64981/tim-jansen-verlengt-contract-als-hoofdtrainer-sjvv": {
    "titel": "Tim Jansen verlengt contract als hoofdtrainer van SJVV",
@@ -854,7 +854,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 08:19"
@@ -2582,23 +2582,6 @@
    "prio": false,
    "tijd": "25-11 16:18"
   },
-  "https://www.someren.nl/nieuws/artikel/oog-voor-signalen-van-criminaliteit-onder-jongeren": {
-   "titel": "Oog voor signalen van criminaliteit onder jongeren",
-   "link": "https://www.someren.nl/nieuws/artikel/oog-voor-signalen-van-criminaliteit-onder-jongeren",
-   "tekst": "Veel ouders denken: mijn kind overkomt dat niet. Toch kunnen jongeren ongemerkt betrokken raken bij criminaliteit. Soms begint dat met een klein verzoek. Bijvoorbeeld om een bankrekening beschikbaar te stellen of een pakketje weg te brengen in ruil voor geld.",
-   "datum": "2026-11-24T07:24:02+00:00",
-   "eerst_gezien": "2026-11-24T07:39:00.523003+00:00",
-   "bron": "Gemeente Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 08:24"
-  },
   "https://zoek.officielebekendmakingen.nl/gmb-2026-550511.html": {
    "titel": "Ingetrokken aanvraag voor het plaatsen van een airco aan van Diemenstraat 36 te Helmond",
    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-550511.html",
@@ -3987,7 +3970,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 08:13"
@@ -8436,40 +8419,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126082922ongevalwegvervoerletselenergiestraatliesselseweg": {
-   "titel": "Ongeval wegvervoer letsel Energiestraat Liesselseweg Deurne",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126082922ongevalwegvervoerletselenergiestraatliesselseweg",
-   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
-   "datum": "2026-11-29T08:29:22+01:00",
-   "eerst_gezien": "2026-11-29T08:03:41.317152+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 politie",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-11 08:29"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126082812a2deurnerit142303": {
-   "titel": "A2 Deurne Rit: 142303",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126082812a2deurnerit142303",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-29T08:28:12+01:00",
-   "eerst_gezien": "2026-11-29T08:03:41.317152+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-11 08:28"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108750879/van-boekhandel-tot-brouwerij-urban-trail-levert-ruim-een-ton-op-voor-kwf.html": {
    "titel": "Van boekhandel tot brouwerij: Urban Trail levert ruim een ton op voor KWF",
@@ -17144,22 +17093,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "24-11 08:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108695336/na-veel-getouwtrek-nu-geen-mcdonalds-op-deze-plek-in-helmond.html": {
-   "titel": "Na veel getouwtrek: nu geen McDonald`s op deze plek in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108695336/na-veel-getouwtrek-nu-geen-mcdonalds-op-deze-plek-in-helmond.html",
-   "tekst": "",
-   "datum": "2026-11-24T07:34:07+00:00",
-   "eerst_gezien": "2026-11-24T07:39:00.523003+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   }
  },
  "bronnen": {
@@ -17235,7 +17168,7 @@
   },
   "Gemeente Someren": {
    "ok": true,
-   "aantal": 5,
+   "aantal": 4,
    "fout": ""
   },
   "Bekendmakingen Helmond": {
@@ -19540,13 +19473,13 @@
    "gem": [],
    "datum": "2026-08-19"
   },
-  "ECLI:NL:RVS:2026:1840": {
-   "gem": [],
-   "datum": "2026-04-01"
-  },
   "ECLI:NL:RVS:2026:5777": {
    "gem": [],
    "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:1840": {
+   "gem": [],
+   "datum": "2026-04-01"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -19924,13 +19857,13 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4998": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
   "ECLI:NL:RVS:2026:4225": {
    "gem": [],
    "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4999": {
+   "gem": [],
+   "datum": "2026-08-26"
   }
  }
 }
