@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-12-2026 10:14",
+ "bijgewerkt": "01-12-2026 10:32",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64985/toeristisch-deurne-wil-het-dorp-hoger-in-top-2000-krijgen": {
    "titel": "Toeristisch Deurne wil Het Dorp hoger in Top 2000 krijgen",
@@ -13,7 +13,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 10:10"
@@ -684,7 +684,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 10:00"
@@ -837,7 +837,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 09:56"
@@ -927,23 +927,6 @@
    "prio": false,
    "tijd": "30-11 14:32"
   },
-  "https://www.ed.nl/deurne/eindelijk-nieuwe-roeden-voor-holtens-molen-wat-gaaf-ziet-nazaat-van-grondlegger~a7688160/": {
-   "titel": "Eindelijk nieuwe roeden voor Holten’s Molen; ‘Wat gaaf’, ziet nazaat van grondlegger",
-   "link": "https://www.ed.nl/deurne/eindelijk-nieuwe-roeden-voor-holtens-molen-wat-gaaf-ziet-nazaat-van-grondlegger~a7688160/",
-   "tekst": "Holten’s Molens in Deurne kan weer gaan draaien. Het monument beschikt sinds maandag weer over wieken met twee nieuwe roeden. Het leverde een niet alledaags schouwspel op, dat ook de nazaten van de stichter van de molen ademloos deed toekijken.",
-   "datum": "2026-11-30T10:29:00+00:00",
-   "eerst_gezien": "2026-11-30T15:41:25.299870+00:00",
-   "bron": "ED Someren",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 11:29"
-  },
   "https://www.omroepbrabant.nl/nieuws/6036816/vrachtwagens-en-autos-botsen-op-elkaar-weg-tussen-helmond-en-deurne-dicht": {
    "titel": "Vrachtwagens en auto's botsen op elkaar, weg tussen Helmond en Deurne dicht",
    "link": "https://www.omroepbrabant.nl/nieuws/6036816/vrachtwagens-en-autos-botsen-op-elkaar-weg-tussen-helmond-en-deurne-dicht",
@@ -974,7 +957,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 10:11"
@@ -2138,10 +2121,27 @@
    "prio": false,
    "tijd": "24-11 15:19"
   },
+  "https://www.omroepbrabant.nl/nieuws/6036835/ivn-nestkasten-in-lierop-goed-bezet-in-2026": {
+   "titel": "IVN-nestkasten in Lierop goed bezet in 2026",
+   "link": "https://www.omroepbrabant.nl/nieuws/6036835/ivn-nestkasten-in-lierop-goed-bezet-in-2026",
+   "tekst": "",
+   "datum": "2026-12-01T09:30:00.681987+00:00",
+   "eerst_gezien": "2026-12-01T09:30:00.681987+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 10:30"
+  },
   "https://www.omroepbrabant.nl/nieuws/6036820/stroomstoring-in-someren-herstel-verwacht-rond-kwart-voor-elf": {
    "titel": "Stroomstoring in Someren, herstel verwacht rond kwart voor elf",
    "link": "https://www.omroepbrabant.nl/nieuws/6036820/stroomstoring-in-someren-herstel-verwacht-rond-kwart-voor-elf",
-   "tekst": "",
+   "tekst": "De stroomstoring in Someren is maandagavond opgelost. Minder dan 25 adressen zaten sinds kwart voor zeven zonder stroom. De storing eindigde om een minuut over half elf.",
    "datum": "2026-11-30T18:07:32.602142+00:00",
    "eerst_gezien": "2026-11-30T18:07:32.602142+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -2175,7 +2175,7 @@
   "https://www.omroepbrabant.nl/nieuws/6036676/stroomstoring-treft-someren-herstel-verwacht-om-elf-uur": {
    "titel": "Stroomstoring treft Someren, herstel verwacht om elf uur",
    "link": "https://www.omroepbrabant.nl/nieuws/6036676/stroomstoring-treft-someren-herstel-verwacht-om-elf-uur",
-   "tekst": "De stroomstoring in Someren is zondagavond om acht uur opgelost. De storing begon rond negen minuten voor zeven en trof minder dan 100 adressen in een deel van postcodegebied 5712.",
+   "tekst": "zondag De stroomstoring in Someren is zondagavond om acht uur opgelost. De storing begon rond negen minuten voor zeven en trof minder dan 100 adressen in een deel van postcodegebied 5712.",
    "datum": "2026-11-29T18:00:21.180483+00:00",
    "eerst_gezien": "2026-11-29T18:00:21.180483+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -4263,6 +4263,22 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108767294/krijgen-we-sneeuw-dit-is-het-weerbericht-voor-december-in-helmond.html": {
+   "titel": "Krijgen we sneeuw' Dit is het weerbericht voor december in Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108767294/krijgen-we-sneeuw-dit-is-het-weerbericht-voor-december-in-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-01T09:19:03+00:00",
+   "eerst_gezien": "2026-12-01T09:30:00.681987+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108766983/geen-gedoe-meer-in-de-supermarkt-ook-veghel-moet-bulkautomaat-voor-statiegeld-krijgen.html": {
    "titel": "Geen gedoe meer in de supermarkt: ook Veghel moet bulkautomaat voor statiegeld krijgen",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108766983/geen-gedoe-meer-in-de-supermarkt-ook-veghel-moet-bulkautomaat-voor-statiegeld-krijgen.html",
@@ -4369,22 +4385,6 @@
    "tekst": "",
    "datum": "2026-12-01T06:13:25+00:00",
    "eerst_gezien": "2026-12-01T06:26:00.918374+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108765839/betaalde-wooncoaches-leiden-tot-verontwaardiging-bij-vrijwilligers-wij-doen-hetzelfde-werk-gratis.html": {
-   "titel": "Betaalde wooncoaches leiden tot verontwaardiging bij vrijwilligers: `Wij doen hetzelfde werk, gratis`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108765839/betaalde-wooncoaches-leiden-tot-verontwaardiging-bij-vrijwilligers-wij-doen-hetzelfde-werk-gratis.html",
-   "tekst": "",
-   "datum": "2026-12-01T05:41:09+00:00",
-   "eerst_gezien": "2026-12-01T05:49:54.922513+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -4964,6 +4964,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226101245a2deurnerit143238": {
+   "titel": "A2 Deurne Rit: 143238",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226101245a2deurnerit143238",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-01T10:12:45+01:00",
+   "eerst_gezien": "2026-12-01T09:30:00.681987+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-12 10:12"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#011226100719a2astenrit143236": {
    "titel": "A2 Asten Rit: 143236",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226100719a2astenrit143236",
@@ -4976,7 +4993,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "01-12 10:07"
@@ -4993,7 +5010,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "01-12 10:04"
@@ -5508,40 +5525,6 @@
    "prio": false,
    "tijd": "30-11 14:42"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126141737a2deurnerit142871": {
-   "titel": "A2 Deurne Rit: 142871",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126141737a2deurnerit142871",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-30T14:17:37+01:00",
-   "eerst_gezien": "2026-11-30T13:29:09.543481+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "30-11 14:17"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126141650a2helmondrit142870": {
-   "titel": "A2 Helmond Rit: 142870",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126141650a2helmondrit142870",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-30T14:16:50+01:00",
-   "eerst_gezien": "2026-11-30T13:29:09.543481+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "30-11 14:16"
-  },
   "https://112brabant.nl/2026/11/30/vier-voertuigen-botsen-achterop-elkaar-weg-wordt-afgesloten/": {
    "titel": "Vier voertuigen botsen achterop elkaar, weg wordt afgesloten",
    "link": "https://112brabant.nl/2026/11/30/vier-voertuigen-botsen-achterop-elkaar-weg-wordt-afgesloten/",
@@ -5593,6 +5576,73 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.ed.nl/deurne/eindelijk-nieuwe-roeden-voor-holtens-molen-wat-gaaf-ziet-nazaat-van-grondlegger~a7688160/": {
+   "titel": "Eindelijk nieuwe roeden voor Holten’s Molen; ‘Wat gaaf’, ziet nazaat van grondlegger",
+   "link": "https://www.ed.nl/deurne/eindelijk-nieuwe-roeden-voor-holtens-molen-wat-gaaf-ziet-nazaat-van-grondlegger~a7688160/",
+   "tekst": "Holten’s Molens in Deurne kan weer gaan draaien. Het monument beschikt sinds maandag weer over wieken met twee nieuwe roeden. Het leverde een niet alledaags schouwspel op, dat ook de nazaten van de stichter van de molen ademloos deed toekijken.",
+   "datum": "2026-11-30T10:29:00+00:00",
+   "eerst_gezien": "2026-11-30T15:41:25.299870+00:00",
+   "bron": "ED Someren",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 11:29"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108765839/betaalde-wooncoaches-leiden-tot-verontwaardiging-bij-vrijwilligers-wij-doen-hetzelfde-werk-gratis.html": {
+   "titel": "Betaalde wooncoaches leiden tot verontwaardiging bij vrijwilligers: `Wij doen hetzelfde werk, gratis`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108765839/betaalde-wooncoaches-leiden-tot-verontwaardiging-bij-vrijwilligers-wij-doen-hetzelfde-werk-gratis.html",
+   "tekst": "",
+   "datum": "2026-12-01T05:41:09+00:00",
+   "eerst_gezien": "2026-12-01T05:49:54.922513+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126141737a2deurnerit142871": {
+   "titel": "A2 Deurne Rit: 142871",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126141737a2deurnerit142871",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-30T14:17:37+01:00",
+   "eerst_gezien": "2026-11-30T13:29:09.543481+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "30-11 14:17"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126141650a2helmondrit142870": {
+   "titel": "A2 Helmond Rit: 142870",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126141650a2helmondrit142870",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-11-30T14:16:50+01:00",
+   "eerst_gezien": "2026-11-30T13:29:09.543481+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "30-11 14:16"
   },
   "https://www.ed.nl/helmond/kunsthal-helmond-houdt-gratis-rondleidingen-bij-deep-rooted-en-urban-matterz~ad0d45a9/": {
    "titel": "Kunsthal Helmond houdt gratis rondleidingen bij Deep Rooted en Urban Matterz",
@@ -8791,23 +8841,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "24-11 23:47"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126102317a2somerenrit142353": {
-   "titel": "A2 Someren Rit: 142353",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126102317a2somerenrit142353",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-29T10:23:17+01:00",
-   "eerst_gezien": "2026-11-29T10:50:17.717357+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-11 10:23"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108751217/90-jaar-na-de-bloemen-voor-juliana-keert-mary-94-nog-een-keer-terug-bij-de-eindhovense-sterrenwacht.html": {
    "titel": "90 jaar na de bloemen voor Juliana keert Mary (94) nog een keer terug bij de Eindhovense Sterrenwacht",
@@ -17299,105 +17332,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "24-11 10:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108696131/gewonde-bij-steekpartij-in-eindhovense-kliniek-verdachte-na-een-uur-aangehouden.html": {
-   "titel": "Gewonde bij steekpartij in Eindhovense kliniek, verdachte na een uur aangehouden",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108696131/gewonde-bij-steekpartij-in-eindhovense-kliniek-verdachte-na-een-uur-aangehouden.html",
-   "tekst": "",
-   "datum": "2026-11-24T09:25:13+00:00",
-   "eerst_gezien": "2026-11-24T09:31:27.298566+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 10:25"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108696078/in-stripboek-komt-helmondse-schilder-lucas-gassel-tot-leven-een-bescheiden-man-met-groot-talent.html": {
-   "titel": "In stripboek komt Helmondse schilder Lucas Gassel tot leven: een bescheiden man met groot talent",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108696078/in-stripboek-komt-helmondse-schilder-lucas-gassel-tot-leven-een-bescheiden-man-met-groot-talent.html",
-   "tekst": "",
-   "datum": "2026-11-24T09:19:03+00:00",
-   "eerst_gezien": "2026-11-24T09:31:27.298566+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 10:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108696076/update-zo-staat-het-ervoor-met-de-kasteel-traverse.html": {
-   "titel": "Update: zo staat het ervoor met de Kasteel-Traverse",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108696076/update-zo-staat-het-ervoor-met-de-kasteel-traverse.html",
-   "tekst": "",
-   "datum": "2026-11-24T09:19:03+00:00",
-   "eerst_gezien": "2026-11-24T09:31:27.298566+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-11 10:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108696075/gewonde-bij-steekpartij-in-eindhovense-kliniek-verdachte-na-een-uur-aangehouden.html": {
-   "titel": "Gewonde bij steekpartij in Eindhovense kliniek, verdachte na een uur aangehouden",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108696075/gewonde-bij-steekpartij-in-eindhovense-kliniek-verdachte-na-een-uur-aangehouden.html",
-   "tekst": "",
-   "datum": "2026-11-24T09:19:02+00:00",
-   "eerst_gezien": "2026-11-24T09:31:27.298566+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108696029/in-stripboek-komt-helmondse-schilder-lucas-gassel-tot-leven-een-bescheiden-man-met-groot-talent.html": {
-   "titel": "In stripboek komt Helmondse schilder Lucas Gassel tot leven: een bescheiden man met groot talent",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108696029/in-stripboek-komt-helmondse-schilder-lucas-gassel-tot-leven-een-bescheiden-man-met-groot-talent.html",
-   "tekst": "",
-   "datum": "2026-11-24T09:13:24+00:00",
-   "eerst_gezien": "2026-11-24T09:15:19.065029+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108696027/update-zo-staat-het-ervoor-met-de-kasteel-traverse.html": {
-   "titel": "Update: zo staat het ervoor met de Kasteel-Traverse",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108696027/update-zo-staat-het-ervoor-met-de-kasteel-traverse.html",
-   "tekst": "",
-   "datum": "2026-11-24T09:13:24+00:00",
-   "eerst_gezien": "2026-11-24T09:15:19.065029+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   }
  },
  "bronnen": {
@@ -17428,7 +17362,7 @@
   },
   "ED Someren": {
    "ok": true,
-   "aantal": 2,
+   "aantal": 1,
    "fout": ""
   },
   "Omroep Brabant": {
@@ -17453,13 +17387,13 @@
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 16,
+   "aantal": 17,
    "fout": ""
   },
   "Gemeente Helmond": {
    "ok": false,
    "aantal": 0,
-   "fout": "HTTPError: HTTP Error 500: Internal server error"
+   "fout": "ParseError: no element found: line 2, column 0"
   },
   "Gemeente Deurne": {
    "ok": true,
@@ -17518,7 +17452,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 34,
+   "aantal": 33,
    "fout": ""
   },
   "112Brabant": {
@@ -19782,13 +19716,13 @@
    "gem": [],
    "datum": "2026-08-19"
   },
-  "ECLI:NL:RVS:2026:5777": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
   "ECLI:NL:RVS:2026:1840": {
    "gem": [],
    "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -20165,6 +20099,210 @@
   "ECLI:NL:RVS:2026:4191": {
    "gem": [],
    "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4998": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4225": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4999": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5005": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5006": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5008": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5010": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5013": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5014": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5015": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5018": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5019": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5021": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5022": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5023": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5025": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5026": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5027": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5497": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5324": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5925": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:1379": {
+   "gem": [],
+   "datum": "2026-03-11"
+  },
+  "ECLI:NL:RVS:2026:5903": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5811": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5810": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5894": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2025:5683": {
+   "gem": [],
+   "datum": "2025-12-03"
+  },
+  "ECLI:NL:RVS:2026:1808": {
+   "gem": [],
+   "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:5216": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:1932": {
+   "gem": [],
+   "datum": "2026-04-08"
+  },
+  "ECLI:NL:RVS:2026:1951": {
+   "gem": [],
+   "datum": "2026-04-08"
+  },
+  "ECLI:NL:RVS:2026:6240": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:1941": {
+   "gem": [],
+   "datum": "2026-04-08"
+  },
+  "ECLI:NL:RVS:2026:6252": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:4980": {
+   "gem": [],
+   "datum": "2026-08-27"
+  },
+  "ECLI:NL:RVS:2026:6239": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:6088": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:461": {
+   "gem": [],
+   "datum": "2026-01-28"
+  },
+  "ECLI:NL:RVS:2026:478": {
+   "gem": [],
+   "datum": "2026-01-28"
+  },
+  "ECLI:NL:RVS:2026:4102": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4168": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4176": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4178": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4179": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4180": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4181": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4186": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4193": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4203": {
+   "gem": [],
+   "datum": "2026-07-20"
+  },
+  "ECLI:NL:RVS:2026:4227": {
+   "gem": [],
+   "datum": "2026-07-20"
+  },
+  "ECLI:NL:RVS:2026:4254": {
+   "gem": [],
+   "datum": "2026-07-20"
   }
  }
 }
