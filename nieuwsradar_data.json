@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-12-2026 14:32",
+ "bijgewerkt": "01-12-2026 14:51",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64988/vlierden-eerste-halte-van-lichtshow-door-deurne": {
    "titel": "Vlierden eerste halte van lichtshow door Deurne",
@@ -669,7 +669,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 14:20"
@@ -687,7 +687,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 14:15"
@@ -896,6 +896,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 15:24"
+  },
+  "https://www.ed.nl/someren/somerens-lust-brengt-kerstshow-let-it-show-naar-someren-eind~aa786e5d/": {
+   "titel": "Somerens Lust brengt kerstshow 'Let it Show!' naar Someren-Eind",
+   "link": "https://www.ed.nl/someren/somerens-lust-brengt-kerstshow-let-it-show-naar-someren-eind~aa786e5d/",
+   "tekst": "Muziekvereniging Somerens Lust geeft een kerstshow met muziek, zang en aankleding. Zaterdag 19 december zijn er twee voorstellingen in de bedrijfshal van Van den Einden aan de Nieuwendijk 115a in Someren-Eind.",
+   "datum": "2026-12-01T13:43:33+00:00",
+   "eerst_gezien": "2026-12-01T13:48:30.785576+00:00",
+   "bron": "ED Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 14:43"
   },
   "https://www.ed.nl/someren/ggd-brabant-zuid-oost-houdt-webinar-over-puberteit-voor-ouders-in-someren~a89d23ee/": {
    "titel": "GGD Brabant Zuid-Oost houdt webinar over puberteit voor ouders in Someren",
@@ -4198,6 +4215,23 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108769492/geen-eigen-school-meer-voor-280-zeilbergse-kinderen-wel-elke-ochtend-de-touringcar-in.html": {
+   "titel": "Geen eigen school meer voor 280 Zeilbergse kinderen, wel elke ochtend de touringcar in",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108769492/geen-eigen-school-meer-voor-280-zeilbergse-kinderen-wel-elke-ochtend-de-touringcar-in.html",
+   "tekst": "",
+   "datum": "2026-12-01T13:31:04+00:00",
+   "eerst_gezien": "2026-12-01T13:48:30.785576+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond",
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108769443/omwonenden-strijden-tegen-uitrit-in-astens-winkelsteegje-levensgevaarlijk.html": {
    "titel": "Omwonenden strijden tegen uitrit in Astens winkelsteegje: `Levensgevaarlijk`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108769443/omwonenden-strijden-tegen-uitrit-in-astens-winkelsteegje-levensgevaarlijk.html",
@@ -4210,7 +4244,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4226,7 +4260,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4243,7 +4277,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4260,7 +4294,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4276,7 +4310,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 14:13"
@@ -4293,7 +4327,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 14:13"
@@ -4311,7 +4345,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4463,23 +4497,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 11:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108767597/niemand-sluit-iemand-voor-zijn-plezier-op-hoogleraar-kijkt-hoe-dwang-in-de-ggz-minder-kan.html": {
-   "titel": "`Niemand sluit iemand voor zijn plezier op`, hoogleraar kijkt hoe dwang in de ggz minder kan",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108767597/niemand-sluit-iemand-voor-zijn-plezier-op-hoogleraar-kijkt-hoe-dwang-in-de-ggz-minder-kan.html",
-   "tekst": "",
-   "datum": "2026-12-01T09:49:06+00:00",
-   "eerst_gezien": "2026-12-01T10:07:02.259752+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 10:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108763087/eindelijk-nieuwe-roeden-voor-holtens-molen-wat-gaaf-ziet-nazaat-van-grondlegger.html": {
    "titel": "Eindelijk nieuwe roeden voor Holten`s Molen; `Wat gaaf`, ziet nazaat van grondlegger",
@@ -4676,7 +4693,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4761,22 +4778,6 @@
    "soort": "verzamelsite",
    "betaald": false,
    "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108769487/geen-eigen-school-meer-voor-280-zeilbergse-kinderen-wel-elke-ochtend-de-touringcar-in.html": {
-   "titel": "Geen eigen school meer voor 280 Zeilbergse kinderen, wel elke ochtend de touringcar in",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108769487/geen-eigen-school-meer-voor-280-zeilbergse-kinderen-wel-elke-ochtend-de-touringcar-in.html",
-   "tekst": "",
-   "datum": "2026-12-01T13:29:06+00:00",
-   "eerst_gezien": "2026-12-01T13:30:21.655707+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": true,
    "dagen": 7,
    "prio": false
   },
@@ -4948,23 +4949,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108749477/elf-nieuwe-parkeerplekken-voor-elektrische-autos-in-de-gemeente-someren.html": {
-   "titel": "Elf nieuwe parkeerplekken voor elektrische auto´s in de gemeente Someren",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108749477/elf-nieuwe-parkeerplekken-voor-elektrische-autos-in-de-gemeente-someren.html",
-   "tekst": "De gemeente Someren heeft elf nieuwe oplaadpunten voor elektrische auto´s aangewezen voor in Someren (10) en Lierop (1). De gemeente...",
-   "datum": "2026-11-29T14:29:07+00:00",
-   "eerst_gezien": "2026-11-29T14:34:31.584288+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-11 15:29"
-  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#011226142534a2liesselrit143340": {
    "titel": "A2 Liessel Rit: 143340",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226142534a2liesselrit143340",
@@ -4977,7 +4961,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "01-12 14:25"
@@ -5628,6 +5612,56 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108767597/niemand-sluit-iemand-voor-zijn-plezier-op-hoogleraar-kijkt-hoe-dwang-in-de-ggz-minder-kan.html": {
+   "titel": "`Niemand sluit iemand voor zijn plezier op`, hoogleraar kijkt hoe dwang in de ggz minder kan",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108767597/niemand-sluit-iemand-voor-zijn-plezier-op-hoogleraar-kijkt-hoe-dwang-in-de-ggz-minder-kan.html",
+   "tekst": "",
+   "datum": "2026-12-01T09:49:06+00:00",
+   "eerst_gezien": "2026-12-01T10:07:02.259752+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 10:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108769487/geen-eigen-school-meer-voor-280-zeilbergse-kinderen-wel-elke-ochtend-de-touringcar-in.html": {
+   "titel": "Geen eigen school meer voor 280 Zeilbergse kinderen, wel elke ochtend de touringcar in",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108769487/geen-eigen-school-meer-voor-280-zeilbergse-kinderen-wel-elke-ochtend-de-touringcar-in.html",
+   "tekst": "",
+   "datum": "2026-12-01T13:29:06+00:00",
+   "eerst_gezien": "2026-12-01T13:30:21.655707+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108749477/elf-nieuwe-parkeerplekken-voor-elektrische-autos-in-de-gemeente-someren.html": {
+   "titel": "Elf nieuwe parkeerplekken voor elektrische auto´s in de gemeente Someren",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108749477/elf-nieuwe-parkeerplekken-voor-elektrische-autos-in-de-gemeente-someren.html",
+   "tekst": "De gemeente Someren heeft elf nieuwe oplaadpunten voor elektrische auto´s aangewezen voor in Someren (10) en Lierop (1). De gemeente...",
+   "datum": "2026-11-29T14:29:07+00:00",
+   "eerst_gezien": "2026-11-29T14:34:31.584288+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-11 15:29"
   },
   "https://www.ed.nl/someren/kerstconcert-in-someren-met-koren-orkest-en-simone-slegers~a2d2e752/": {
    "titel": "Kerstconcert in Someren met koren, orkest en Simone Slegers",
@@ -8779,23 +8813,6 @@
    "prio": false,
    "tijd": "28-11 10:00"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126143501a2helmondrit142454": {
-   "titel": "A2 Helmond Rit: 142454",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126143501a2helmondrit142454",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-29T14:35:01+01:00",
-   "eerst_gezien": "2026-11-29T14:16:24.691187+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-11 14:35"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108755492/deze-week-in-helmond-wie-is-als-eerste-in-de-spits-in-eindhoven-de-snelfietser-de-treinforens-of-de-filerijder.html": {
    "titel": "Deze week in Helmond: wie is als eerste in de spits in Eindhoven, de (snel)fietser, de treinforens of de filerijder'",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108755492/deze-week-in-helmond-wie-is-als-eerste-in-de-spits-in-eindhoven-de-snelfietser-de-treinforens-of-de-filerijder.html",
@@ -8811,23 +8828,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291126143257a2astenrit142452": {
-   "titel": "A2 Asten Rit: 142452",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291126143257a2astenrit142452",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-29T14:32:57+01:00",
-   "eerst_gezien": "2026-11-29T14:16:24.691187+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-11 14:32"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108757159/marjan-berger-scoorde-mysterieuze-hit-met-frank-mirella-we-weten-nog-altijd-niet-hoe-het-afloopt.html": {
    "titel": "Marjan Berger scoorde mysterieuze hit met Frank & Mirella: `We weten nog altijd niet hoe het afloopt`",
@@ -17215,7 +17215,7 @@
   },
   "ED Someren": {
    "ok": true,
-   "aantal": 1,
+   "aantal": 2,
    "fout": ""
   },
   "Omroep Brabant": {
@@ -17300,7 +17300,7 @@
   },
   "Drimble Someren": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 10,
    "fout": ""
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
@@ -19885,10 +19885,6 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2025:6456": {
-   "gem": [],
-   "datum": "2025-07-30"
-  },
   "ECLI:NL:RVS:2026:4008": {
    "gem": [],
    "datum": "2026-07-13"
@@ -19897,21 +19893,9 @@
    "gem": [],
    "datum": "2026-07-14"
   },
-  "ECLI:NL:RVS:2026:4992": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:4224": {
-   "gem": [],
-   "datum": "2026-07-14"
-  },
   "ECLI:NL:RVS:2026:4045": {
    "gem": [],
    "datum": "2026-07-15"
-  },
-  "ECLI:NL:RVS:2026:4993": {
-   "gem": [],
-   "datum": "2026-08-26"
   },
   "ECLI:NL:RVS:2026:4066": {
    "gem": [],
@@ -19922,10 +19906,6 @@
    "datum": "2026-08-26"
   },
   "ECLI:NL:RVS:2026:4067": {
-   "gem": [],
-   "datum": "2026-07-15"
-  },
-  "ECLI:NL:RVS:2026:4098": {
    "gem": [],
    "datum": "2026-07-15"
   },
@@ -19941,29 +19921,113 @@
    "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:4996",
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:4076": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
   "ECLI:NL:RVS:2026:4092": {
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4190": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4191": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:5005": {
+  "ECLI:NL:RVS:2026:4998": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5006": {
+  "ECLI:NL:RVS:2026:4999": {
    "gem": [],
    "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5008": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5013": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5026": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5497": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:4569": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:5475": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:4288": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:4628": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2026:5867": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:6240": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:6025": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:4169": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4178": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4181": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4217": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4263": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:4286": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:4302": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:6555": {
+   "gem": [],
+   "datum": "2026-11-11"
+  },
+  "ECLI:NL:RVS:2026:5639": {
+   "gem": [],
+   "datum": "2026-09-23"
+  },
+  "ECLI:NL:RVS:2026:3813": {
+   "gem": [],
+   "datum": "2026-07-01"
+  },
+  "ECLI:NL:RVS:2026:5910": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:6372": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
+  "ECLI:NL:RVS:2026:6449": {
+   "gem": [],
+   "datum": "2026-11-03"
   }
  }
 }
