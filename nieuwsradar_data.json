@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "02-12-2026 08:18",
+ "bijgewerkt": "02-12-2026 08:38",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64988/vlierden-eerste-halte-van-lichtshow-door-deurne": {
    "titel": "Vlierden eerste halte van lichtshow door Deurne",
@@ -650,7 +650,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 08:11"
@@ -942,7 +942,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 08:03"
@@ -4215,12 +4215,12 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108778046/de-wieger-in-deurne-opent-gratis-de-deuren-in-kerstsfeer.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/108778067/de-wieger-in-deurne-opent-gratis-de-deuren-in-kerstsfeer.html": {
    "titel": "De Wieger in Deurne opent gratis de deuren in kerstsfeer",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108778046/de-wieger-in-deurne-opent-gratis-de-deuren-in-kerstsfeer.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108778067/de-wieger-in-deurne-opent-gratis-de-deuren-in-kerstsfeer.html",
    "tekst": "",
-   "datum": "2026-12-02T07:13:25+00:00",
-   "eerst_gezien": "2026-12-02T07:15:15.165079+00:00",
+   "datum": "2026-12-02T07:19:03+00:00",
+   "eerst_gezien": "2026-12-02T07:35:16.348642+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Deurne"
@@ -4509,22 +4509,21 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108772874/rotterdammer-zou-1000-euro-krijgen-voor-cobra-bij-huis-in-eindhoven-taxichauffeur-reed-hem-voor-400-euro.html": {
-   "titel": "Rotterdammer zou 1000 euro krijgen voor cobra bij huis in Eindhoven, taxichauffeur reed hem voor 400 euro",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108772874/rotterdammer-zou-1000-euro-krijgen-voor-cobra-bij-huis-in-eindhoven-taxichauffeur-reed-hem-voor-400-euro.html",
+  "https://drimble.nl/regio/noord-brabant/helmond/108778107/de-wieger-in-deurne-opent-gratis-de-deuren-in-kerstsfeer.html": {
+   "titel": "De Wieger in Deurne opent gratis de deuren in kerstsfeer",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108778107/de-wieger-in-deurne-opent-gratis-de-deuren-in-kerstsfeer.html",
    "tekst": "",
-   "datum": "2026-12-01T20:55:05+00:00",
-   "eerst_gezien": "2026-12-01T21:06:23.174177+00:00",
-   "bron": "Drimble Helmond",
+   "datum": "2026-12-02T07:29:05+00:00",
+   "eerst_gezien": "2026-12-02T07:35:16.348642+00:00",
+   "bron": "Drimble Deurne",
    "gemeenten": [
-    "Helmond"
+    "Deurne"
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": false,
+   "nieuw": true,
    "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 21:55"
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108774402/300-kids-eindelijk-weer-naar-school-na-grote-brand-plekje-weer-vinden.html": {
    "titel": "300 kids eindelijk weer naar school na grote brand: ´Plekje weer vinden´",
@@ -5726,23 +5725,6 @@
    "prio": false,
    "tijd": "01-12 09:12"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226085328a2helmondrit143194": {
-   "titel": "A2 Helmond Rit: 143194",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226085328a2helmondrit143194",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-01T08:53:28+01:00",
-   "eerst_gezien": "2026-12-01T07:56:51.082402+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "01-12 08:53"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
    "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
@@ -5776,6 +5758,56 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108778046/de-wieger-in-deurne-opent-gratis-de-deuren-in-kerstsfeer.html": {
+   "titel": "De Wieger in Deurne opent gratis de deuren in kerstsfeer",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108778046/de-wieger-in-deurne-opent-gratis-de-deuren-in-kerstsfeer.html",
+   "tekst": "",
+   "datum": "2026-12-02T07:13:25+00:00",
+   "eerst_gezien": "2026-12-02T07:15:15.165079+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108772874/rotterdammer-zou-1000-euro-krijgen-voor-cobra-bij-huis-in-eindhoven-taxichauffeur-reed-hem-voor-400-euro.html": {
+   "titel": "Rotterdammer zou 1000 euro krijgen voor cobra bij huis in Eindhoven, taxichauffeur reed hem voor 400 euro",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108772874/rotterdammer-zou-1000-euro-krijgen-voor-cobra-bij-huis-in-eindhoven-taxichauffeur-reed-hem-voor-400-euro.html",
+   "tekst": "",
+   "datum": "2026-12-01T20:55:05+00:00",
+   "eerst_gezien": "2026-12-01T21:06:23.174177+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 21:55"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226085328a2helmondrit143194": {
+   "titel": "A2 Helmond Rit: 143194",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226085328a2helmondrit143194",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-01T08:53:28+01:00",
+   "eerst_gezien": "2026-12-01T07:56:51.082402+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-12 08:53"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108772552/opdracht-voor-1000-euro-taxirit-voor-400-euro-zo-raakten-twee-verdachten-betrokken-bij-explosie-in-eindhoven.html": {
    "titel": "Opdracht voor 1000 euro, taxirit voor 400 euro: zo raakten twee verdachten betrokken bij explosie in Eindhoven",
@@ -16628,23 +16660,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108706224/automobilist-gooit-zakken-met-joints-uit-raam-tijdens-politiecontrole-in-helmond.html": {
-   "titel": "Automobilist gooit zakken met joints uit raam tijdens politiecontrole in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108706224/automobilist-gooit-zakken-met-joints-uit-raam-tijdens-politiecontrole-in-helmond.html",
-   "tekst": "",
-   "datum": "2026-11-25T07:19:03+00:00",
-   "eerst_gezien": "2026-11-25T07:29:45.613652+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-11 08:19"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108706896/nationaal-theaterweekend-hier-in-helmond-kun-je-lekker-goedkoop-naar-een-voorstelling.html": {
    "titel": "Nationaal Theaterweekend: hier in Helmond kun je lekker goedkoop naar een voorstelling",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108706896/nationaal-theaterweekend-hier-in-helmond-kun-je-lekker-goedkoop-naar-een-voorstelling.html",
@@ -16777,12 +16792,12 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 19,
+   "aantal": 18,
    "fout": ""
   },
   "Drimble Deurne": {
    "ok": true,
-   "aantal": 8,
+   "aantal": 9,
    "fout": ""
   },
   "Drimble Asten": {
@@ -16797,7 +16812,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 41,
+   "aantal": 40,
    "fout": ""
   },
   "112Brabant": {
@@ -19121,6 +19136,10 @@
    "gem": [],
    "datum": "2026-11-04"
   },
+  "ECLI:NL:RVS:2026:6282": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
   "ECLI:NL:RVS:2026:5498": {
    "gem": [],
    "datum": "2026-09-16"
@@ -19477,6 +19496,22 @@
    "gem": [],
    "datum": "2026-08-26"
   },
+  "ECLI:NL:RVS:2026:4066": {
+   "gem": [],
+   "datum": "2026-07-15"
+  },
+  "ECLI:NL:RVS:2026:4994": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4067": {
+   "gem": [],
+   "datum": "2026-07-15"
+  },
+  "ECLI:NL:RVS:2026:4098": {
+   "gem": [],
+   "datum": "2026-07-15"
+  },
   "ECLI:NL:RVS:2026:4099": {
    "gem": [],
    "datum": "2026-07-15"
@@ -19497,41 +19532,221 @@
    "gem": [],
    "datum": "2026-07-16"
   },
+  "ECLI:NL:RVS:2026:4081": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4092": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4190": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4191": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4998": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4225": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4999": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5005": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5008": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
   "ECLI:NL:RVS:2026:5010": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5018": {
+  "ECLI:NL:RVS:2026:5015": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5021": {
+  "ECLI:NL:RVS:2026:5019": {
    "gem": [],
    "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5022": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5023": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5025": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5026": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5324": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:1379": {
+   "gem": [],
+   "datum": "2026-03-11"
+  },
+  "ECLI:NL:RVS:2026:5475": {
+   "gem": [],
+   "datum": "2026-09-16"
   },
   "ECLI:NL:RVS:2026:5810": {
    "gem": [],
    "datum": "2026-09-30"
   },
+  "ECLI:NL:RVS:2026:5811": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5894": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5955": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
   "ECLI:NL:RVS:2026:3195": {
    "gem": [],
    "datum": "2026-06-03"
   },
-  "ECLI:NL:RVS:2026:6239": {
+  "ECLI:NL:RVS:2026:4288": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2025:5683": {
+   "gem": [],
+   "datum": "2025-12-03"
+  },
+  "ECLI:NL:RVS:2026:1808": {
+   "gem": [],
+   "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:5867": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5216": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:1932": {
+   "gem": [],
+   "datum": "2026-04-08"
+  },
+  "ECLI:NL:RVS:2026:6240": {
    "gem": [],
    "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:6252": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:5477": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:6088": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:478": {
+   "gem": [],
+   "datum": "2026-01-28"
+  },
+  "ECLI:NL:RVS:2024:3150": {
+   "gem": [],
+   "datum": "2024-08-02"
+  },
+  "ECLI:NL:RVS:2026:4102": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4168": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4169": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4176": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4177": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4178": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4181": {
+   "gem": [],
+   "datum": "2026-07-17"
   },
   "ECLI:NL:RVS:2026:4186": {
    "gem": [],
    "datum": "2026-07-17"
   },
-  "ECLI:NL:RVS:2026:4301": {
+  "ECLI:NL:RVS:2026:4218": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4203": {
+   "gem": [],
+   "datum": "2026-07-20"
+  },
+  "ECLI:NL:RVS:2026:4255": {
+   "gem": [],
+   "datum": "2026-07-20"
+  },
+  "ECLI:NL:RVS:2026:4263": {
    "gem": [],
    "datum": "2026-07-22"
   },
-  "ECLI:NL:RVS:2026:6282": {
+  "ECLI:NL:RVS:2026:4264": {
    "gem": [],
-   "datum": "2026-10-28"
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:4274": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:4282": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:4285": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:4290": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:4297": {
+   "gem": [],
+   "datum": "2026-07-22"
   }
  }
 }
