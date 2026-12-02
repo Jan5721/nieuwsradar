@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "02-12-2026 22:28",
+ "bijgewerkt": "02-12-2026 22:45",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65046/deurnenaar-aangehouden-voor-spoorsabotage-op-prinsjesdag": {
    "titel": "Deurnenaar aangehouden voor spoorsabotage op Prinsjesdag",
@@ -4358,7 +4358,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 22:13"
@@ -20510,13 +20510,13 @@
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5302": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
   "ECLI:NL:RVS:2026:5506": {
    "gem": [],
    "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5302": {
+   "gem": [],
+   "datum": "2026-09-11"
   },
   "ECLI:NL:RVS:2026:5507": {
    "gem": [],
@@ -20534,7 +20534,15 @@
    "gem": [],
    "datum": "2026-09-11"
   },
+  "ECLI:NL:RVS:2026:5367": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
   "ECLI:NL:RVS:2026:5370": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5371": {
    "gem": [],
    "datum": "2026-09-11"
   },
@@ -20542,7 +20550,51 @@
    "gem": [],
    "datum": "2026-09-11"
   },
+  "ECLI:NL:RVS:2026:5373": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5375": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5376": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5378": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5380": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5385": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5511": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5512": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5515": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5516": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5518": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5519": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -20550,15 +20602,39 @@
    "gem": [],
    "datum": "2026-09-16"
   },
+  "ECLI:NL:RVS:2026:5522": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5523": {
    "gem": [],
    "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:6074": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5389": {
+   "gem": [],
+   "datum": "2026-09-11"
   },
   "ECLI:NL:RVS:2026:5419": {
    "gem": [],
    "datum": "2026-09-11"
   },
+  "ECLI:NL:RVS:2026:5401": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
   "ECLI:NL:RVS:2026:5406": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:5408": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:5410": {
    "gem": [],
    "datum": "2026-09-14"
   },
@@ -20566,97 +20642,161 @@
    "gem": [],
    "datum": "2026-09-16"
   },
+  "ECLI:NL:RVS:2026:5529": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5530": {
    "gem": [],
    "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:6069": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5531": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:6043": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6155": {
+   "gem": [],
+   "datum": "2026-10-05"
+  },
+  "ECLI:NL:RVS:2026:528": {
+   "gem": [],
+   "datum": "2026-02-02"
+  },
+  "ECLI:NL:RVS:2026:5630": {
+   "gem": [],
+   "datum": "2026-09-23"
+  },
+  "ECLI:NL:RVS:2026:5489": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:3406": {
+   "gem": [],
+   "datum": "2026-06-24"
+  },
+  "ECLI:NL:RVS:2026:4850": {
+   "gem": [],
+   "datum": "2026-08-19"
+  },
+  "ECLI:NL:RVS:2026:1840": {
+   "gem": [],
+   "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
    "datum": "2026-08-05"
   },
+  "ECLI:NL:RVS:2026:5814": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
   "ECLI:NL:RVS:2026:4535": {
    "gem": [],
    "datum": "2026-08-04"
+  },
+  "ECLI:NL:RVS:2026:4480": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:4483": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:4504": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:4505": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:4563": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:4532": {
+   "gem": [],
+   "datum": "2026-08-06"
   },
   "ECLI:NL:RVS:2026:4536": {
    "gem": [],
    "datum": "2026-08-06"
   },
+  "ECLI:NL:RVS:2026:4552": {
+   "gem": [],
+   "datum": "2026-08-06"
+  },
+  "ECLI:NL:RVS:2026:4554": {
+   "gem": [],
+   "datum": "2026-08-06"
+  },
+  "ECLI:NL:RVS:2026:4631": {
+   "gem": [],
+   "datum": "2026-08-06"
+  },
+  "ECLI:NL:RVS:2026:4614": {
+   "gem": [],
+   "datum": "2026-08-07"
+  },
+  "ECLI:NL:RVS:2026:4615": {
+   "gem": [],
+   "datum": "2026-08-07"
+  },
+  "ECLI:NL:RVS:2026:4623": {
+   "gem": [],
+   "datum": "2026-08-07"
+  },
+  "ECLI:NL:RVS:2026:4709": {
+   "gem": [],
+   "datum": "2026-08-10"
+  },
+  "ECLI:NL:RVS:2026:4712": {
+   "gem": [],
+   "datum": "2026-08-10"
+  },
   "ECLI:NL:RVS:2026:4715": {
    "gem": [],
    "datum": "2026-08-10"
   },
-  "ECLI:NL:RVS:2026:4728": {
+  "ECLI:NL:RVS:2026:4537": {
    "gem": [],
    "datum": "2026-08-12"
   },
-  "ECLI:NL:RVS:2026:4731": {
-   "gem": [
-    "Deurne"
-   ],
-   "titel": "Bij besluit van 6 december 2023 heeft het college van burgemeester en wethouders van Deurne aan [belanghebbende A] en [belanghebbende B] medegedeeld dat van rechtswege een omgevingsvergunning is …",
-   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:4731",
+  "ECLI:NL:RVS:2026:4538": {
+   "gem": [],
    "datum": "2026-08-12"
   },
-  "ECLI:NL:RVS:2026:4936": {
+  "ECLI:NL:RVS:2026:4539": {
    "gem": [],
-   "datum": "2026-08-21"
+   "datum": "2026-08-12"
   },
-  "ECLI:NL:RVS:2026:4837": {
+  "ECLI:NL:RVS:2026:4540": {
    "gem": [],
-   "datum": "2026-08-26"
+   "datum": "2026-08-12"
   },
-  "ECLI:NL:RVS:2026:4838": {
+  "ECLI:NL:RVS:2026:4717": {
    "gem": [],
-   "datum": "2026-08-26"
+   "datum": "2026-08-12"
   },
-  "ECLI:NL:RVS:2026:4081": {
+  "ECLI:NL:RVS:2026:4719": {
    "gem": [],
-   "datum": "2026-07-16"
+   "datum": "2026-08-12"
   },
-  "ECLI:NL:RVS:2026:4225": {
+  "ECLI:NL:RVS:2026:4721": {
    "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:5008": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5013": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5023": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5783": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5867": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:4176": {
-   "gem": [],
-   "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:4186": {
-   "gem": [],
-   "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:4255": {
-   "gem": [],
-   "datum": "2026-07-20"
-  },
-  "ECLI:NL:RVS:2026:4301": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:5916": {
-   "gem": [],
-   "datum": "2026-10-07"
+   "datum": "2026-08-12"
   }
  }
 }
