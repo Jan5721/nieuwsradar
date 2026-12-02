@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "02-12-2026 21:25",
+ "bijgewerkt": "02-12-2026 21:43",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65046/deurnenaar-aangehouden-voor-spoorsabotage-op-prinsjesdag": {
    "titel": "Deurnenaar aangehouden voor spoorsabotage op Prinsjesdag",
@@ -5273,7 +5273,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "02-12 21:15"
@@ -5290,7 +5290,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "02-12 21:07"
@@ -17105,23 +17105,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108712011/willem-alexander-bezoekt-brabant-water-in-eindhoven-en-kan-het-niet-laten-om-af-en-toe-grap-te-maken.html": {
-   "titel": "Wil­lem-Alexander bezoekt Brabant Water in Eindhoven en kan het niet laten om af en toe grap te maken",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108712011/willem-alexander-bezoekt-brabant-water-in-eindhoven-en-kan-het-niet-laten-om-af-en-toe-grap-te-maken.html",
-   "tekst": "",
-   "datum": "2026-11-25T20:25:11+00:00",
-   "eerst_gezien": "2026-11-25T20:28:12.110913+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-11 21:25"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108717681/groen-hoogbouw-en-een-buslijn-naar-eindhoven-zo-moet-de-run-eruit-gaan-zien.html": {
    "titel": "Groen, hoogbouw en een buslijn naar Eindhoven: zo moet De Run eruit gaan zien",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108717681/groen-hoogbouw-en-een-buslijn-naar-eindhoven-zo-moet-de-run-eruit-gaan-zien.html",
@@ -20228,6 +20211,10 @@
    "gem": [],
    "datum": "2026-12-02"
   },
+  "ECLI:NL:RVS:2026:6659": {
+   "gem": [],
+   "datum": "2026-11-11"
+  },
   "ECLI:NL:RVS:2026:5411": {
    "gem": [],
    "datum": "2026-09-16"
@@ -20540,13 +20527,13 @@
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5506": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5302": {
    "gem": [],
    "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5506": {
+   "gem": [],
+   "datum": "2026-09-16"
   },
   "ECLI:NL:RVS:2026:5507": {
    "gem": [],
@@ -20584,61 +20571,65 @@
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5385": {
+  "ECLI:NL:RVS:2026:5375": {
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5389": {
+  "ECLI:NL:RVS:2026:5380": {
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5406": {
+  "ECLI:NL:RVS:2026:5511": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5516": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5522": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:6074": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5401": {
    "gem": [],
    "datum": "2026-09-14"
   },
-  "ECLI:NL:RVS:2026:5814": {
+  "ECLI:NL:RVS:2026:5530": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:6043": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:5777": {
    "gem": [],
    "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:4483": {
+  "ECLI:NL:RVS:2026:4563": {
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:4505": {
+  "ECLI:NL:RVS:2026:4536": {
    "gem": [],
-   "datum": "2026-08-05"
+   "datum": "2026-08-06"
+  },
+  "ECLI:NL:RVS:2026:4615": {
+   "gem": [],
+   "datum": "2026-08-07"
   },
   "ECLI:NL:RVS:2026:4722": {
    "gem": [],
    "datum": "2026-08-12"
   },
-  "ECLI:NL:RVS:2026:4805": {
+  "ECLI:NL:RVS:2026:4823": {
    "gem": [],
-   "datum": "2026-08-19"
-  },
-  "ECLI:NL:RVS:2026:4176": {
-   "gem": [],
-   "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:4218": {
-   "gem": [],
-   "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:4197": {
-   "gem": [],
-   "datum": "2026-07-20"
-  },
-  "ECLI:NL:RVS:2026:4265": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:4304": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:6659": {
-   "gem": [],
-   "datum": "2026-11-11"
+   "datum": "2026-08-18"
   }
  }
 }
