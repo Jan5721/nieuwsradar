@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "02-12-2026 16:07",
+ "bijgewerkt": "02-12-2026 16:26",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65046/deurnenaar-aangehouden-voor-spoorsabotage-op-prinsjesdag": {
    "titel": "Deurnenaar aangehouden voor spoorsabotage op Prinsjesdag",
@@ -448,6 +448,23 @@
    "prio": false,
    "tijd": "25-11 16:37"
   },
+  "https://www.peelbelangonline.nl/nieuws/algemeen/65047/algemeen-belang-sluit-aan-bij-lokaal-brabant": {
+   "titel": "Algemeen Belang sluit aan bij Lokaal Brabant: ‘Korte lijntjes en rechtstreeks contact’",
+   "link": "https://www.peelbelangonline.nl/nieuws/algemeen/65047/algemeen-belang-sluit-aan-bij-lokaal-brabant",
+   "tekst": "ASTEN - De Astense politieke partij Algemeen Belang sluit zich aan bij het provinciale Lokaal Brabant.",
+   "datum": "2026-12-02T16:13:00+01:00",
+   "eerst_gezien": "2026-12-02T15:23:30.141077+00:00",
+   "bron": "Peelbelang",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "lokale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 16:13"
+  },
   "https://www.peelbelangonline.nl/nieuws/algemeen/64989/hoe-wordt-ontmoeten-in-asten-makkelijker-": {
    "titel": "‘Hoe wordt ontmoeten in Asten makkelijker?’",
    "link": "https://www.peelbelangonline.nl/nieuws/algemeen/64989/hoe-wordt-ontmoeten-in-asten-makkelijker-",
@@ -650,7 +667,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 16:00"
@@ -2705,23 +2722,6 @@
    "prio": false,
    "tijd": "26-11 08:24"
   },
-  "https://www.someren.nl/nieuws/artikel/start-orange-the-world-in-someren-samen-in-actie-tegen-geweld-tegen-vrouwen-en-meisjes": {
-   "titel": "Start Orange the World in Someren: samen in actie tegen geweld tegen vrouwen en meisjes",
-   "link": "https://www.someren.nl/nieuws/artikel/start-orange-the-world-in-someren-samen-in-actie-tegen-geweld-tegen-vrouwen-en-meisjes",
-   "tekst": "Op het bordes van het gemeentehuis in Someren vond vandaag de aftrap plaats van de campagne Orange the World. Met deze wereldwijde actie wordt aandacht gevraagd voor geweld tegen vrouwen en meisjes. De campagne loopt tot en met 10 december, de Internationale Dag van de Rechten …",
-   "datum": "2026-11-25T15:18:34+00:00",
-   "eerst_gezien": "2026-11-25T15:30:47.653383+00:00",
-   "bron": "Gemeente Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-11 16:18"
-  },
   "https://zoek.officielebekendmakingen.nl/gmb-2026-550511.html": {
    "titel": "Ingetrokken aanvraag voor het plaatsen van een airco aan van Diemenstraat 36 te Helmond",
    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-550511.html",
@@ -4487,6 +4487,55 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108781983/tijdens-maandenlange-sluiting-van-eindhoven-airport-gaat-provincie-meten-hoe-sterk-ultrafijnstof-daalt.html": {
+   "titel": "Tijdens maandenlange sluiting van Eindhoven Airport gaat provincie meten hoe sterk ultrafijnstof daalt",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108781983/tijdens-maandenlange-sluiting-van-eindhoven-airport-gaat-provincie-meten-hoe-sterk-ultrafijnstof-daalt.html",
+   "tekst": "",
+   "datum": "2026-12-02T15:19:03+00:00",
+   "eerst_gezien": "2026-12-02T15:23:30.141077+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 16:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108781943/van-foodtruck-tot-kookwinkel-deze-helmondse-zaken-openden-in-november.html": {
+   "titel": "Van foodtruck tot kookwinkel: deze Helmondse zaken openden in november",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108781943/van-foodtruck-tot-kookwinkel-deze-helmondse-zaken-openden-in-november.html",
+   "tekst": "",
+   "datum": "2026-12-02T15:13:26+00:00",
+   "eerst_gezien": "2026-12-02T15:23:30.141077+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108781942/tijdens-maandenlange-sluiting-van-eindhoven-airport-gaat-provincie-meten-hoe-sterk-ultrafijnstof-daalt.html": {
+   "titel": "Tijdens maandenlange sluiting van Eindhoven Airport gaat provincie meten hoe sterk ultrafijnstof daalt",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108781942/tijdens-maandenlange-sluiting-van-eindhoven-airport-gaat-provincie-meten-hoe-sterk-ultrafijnstof-daalt.html",
+   "tekst": "",
+   "datum": "2026-12-02T15:13:26+00:00",
+   "eerst_gezien": "2026-12-02T15:23:30.141077+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108781843/van-foodtruck-tot-kookwinkel-deze-helmondse-zaken-openden-in-november.html": {
    "titel": "Van foodtruck tot kookwinkel: deze Helmondse zaken openden in november",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108781843/van-foodtruck-tot-kookwinkel-deze-helmondse-zaken-openden-in-november.html",
@@ -4499,7 +4548,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4515,7 +4564,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4636,56 +4685,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 13:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108780375/thuisbezorgd-zet-de-opvallendste-eettrends-en-een-paar-bijzondere-verzoeken-van-2026-op-een-rij.html": {
-   "titel": "Thuisbezorgd zet de opvallendste eettrends en een paar bijzondere verzoeken van 2026 op een rij",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108780375/thuisbezorgd-zet-de-opvallendste-eettrends-en-een-paar-bijzondere-verzoeken-van-2026-op-een-rij.html",
-   "tekst": "",
-   "datum": "2026-12-02T11:55:07+00:00",
-   "eerst_gezien": "2026-12-02T11:57:31.317582+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 12:55"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108780302/lena-32-uit-spanje-heeft-een-goede-baan-in-duizel-maar-dreigt-alles-kwijt-te-raken-door-haar-nederlands.html": {
-   "titel": "Lena (32) uit Spanje heeft een goede baan in Duizel, maar dreigt alles kwijt te raken door haar Nederlands",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108780302/lena-32-uit-spanje-heeft-een-goede-baan-in-duizel-maar-dreigt-alles-kwijt-te-raken-door-haar-nederlands.html",
-   "tekst": "",
-   "datum": "2026-12-02T11:49:08+00:00",
-   "eerst_gezien": "2026-12-02T11:57:31.317582+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 12:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108780028/opnieuw-verdachte-aangehouden-in-onderzoek-naar-spoorsabotage-prinsjesdag.html": {
-   "titel": "Opnieuw verdachte aangehouden in onderzoek naar spoorsabotage Prinsjesdag",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108780028/opnieuw-verdachte-aangehouden-in-onderzoek-naar-spoorsabotage-prinsjesdag.html",
-   "tekst": "",
-   "datum": "2026-12-02T11:25:25+00:00",
-   "eerst_gezien": "2026-12-02T11:39:13.056094+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108781331/56-jarige-man-aangehouden-in-onderzoek-naar-spoorsabotage-op-prinsjesdag.html": {
    "titel": "56-jarige man aangehouden in onderzoek naar spoorsabotage op Prinsjesdag",
@@ -5067,7 +5066,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 15:59"
@@ -5291,6 +5290,57 @@
    "prio": false,
    "tijd": "29-11 19:27"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#021226162326a2helmondrit143878": {
+   "titel": "A2 Helmond Rit: 143878",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#021226162326a2helmondrit143878",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-02T16:23:26+01:00",
+   "eerst_gezien": "2026-12-02T15:23:30.141077+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "02-12 16:23"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#021226162230p2bob01liftopsluitingprinshendriklaanhelmond2232": {
+   "titel": "P 2 BOB-01 Liftopsluiting Prins Hendriklaan Helmond 223231",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#021226162230p2bob01liftopsluitingprinshendriklaanhelmond2232",
+   "tekst": "Centrum monitorcode Brandweer Helmond BrabantZuidOost",
+   "datum": "2026-12-02T16:22:30+01:00",
+   "eerst_gezien": "2026-12-02T15:23:30.141077+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 brandweer",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "02-12 16:22"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#021226161946a2helmondrit143873": {
+   "titel": "A2 Helmond Rit: 143873",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#021226161946a2helmondrit143873",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-02T16:19:46+01:00",
+   "eerst_gezien": "2026-12-02T15:23:30.141077+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "02-12 16:19"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#021226155455a2deurnerit143865": {
    "titel": "A2 Deurne Rit: 143865",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#021226155455a2deurnerit143865",
@@ -5303,7 +5353,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "02-12 15:54"
@@ -5320,7 +5370,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "02-12 15:50"
@@ -5631,40 +5681,6 @@
    "prio": false,
    "tijd": "01-12 23:00"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226225444a2astenrit143495": {
-   "titel": "A2 Asten Rit: 143495",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226225444a2astenrit143495",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-01T22:54:44+01:00",
-   "eerst_gezien": "2026-12-01T22:03:52.441648+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "01-12 22:54"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226222644a1helmondrit143489": {
-   "titel": "A1 Helmond Rit: 143489",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226222644a1helmondrit143489",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-01T22:26:44+01:00",
-   "eerst_gezien": "2026-12-01T21:45:15.428409+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "01-12 22:26"
-  },
   "https://112brabant.nl/2026/12/02/56-jarige-man-aangehouden-in-onderzoek-naar-spoorsabotage-op-prinsjesdag/": {
    "titel": "56-jarige man aangehouden in onderzoek naar spoorsabotage op Prinsjesdag",
    "link": "https://112brabant.nl/2026/12/02/56-jarige-man-aangehouden-in-onderzoek-naar-spoorsabotage-op-prinsjesdag/",
@@ -5715,6 +5731,90 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108780375/thuisbezorgd-zet-de-opvallendste-eettrends-en-een-paar-bijzondere-verzoeken-van-2026-op-een-rij.html": {
+   "titel": "Thuisbezorgd zet de opvallendste eettrends en een paar bijzondere verzoeken van 2026 op een rij",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108780375/thuisbezorgd-zet-de-opvallendste-eettrends-en-een-paar-bijzondere-verzoeken-van-2026-op-een-rij.html",
+   "tekst": "",
+   "datum": "2026-12-02T11:55:07+00:00",
+   "eerst_gezien": "2026-12-02T11:57:31.317582+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 12:55"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108780302/lena-32-uit-spanje-heeft-een-goede-baan-in-duizel-maar-dreigt-alles-kwijt-te-raken-door-haar-nederlands.html": {
+   "titel": "Lena (32) uit Spanje heeft een goede baan in Duizel, maar dreigt alles kwijt te raken door haar Nederlands",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108780302/lena-32-uit-spanje-heeft-een-goede-baan-in-duizel-maar-dreigt-alles-kwijt-te-raken-door-haar-nederlands.html",
+   "tekst": "",
+   "datum": "2026-12-02T11:49:08+00:00",
+   "eerst_gezien": "2026-12-02T11:57:31.317582+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 12:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108780028/opnieuw-verdachte-aangehouden-in-onderzoek-naar-spoorsabotage-prinsjesdag.html": {
+   "titel": "Opnieuw verdachte aangehouden in onderzoek naar spoorsabotage Prinsjesdag",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108780028/opnieuw-verdachte-aangehouden-in-onderzoek-naar-spoorsabotage-prinsjesdag.html",
+   "tekst": "",
+   "datum": "2026-12-02T11:25:25+00:00",
+   "eerst_gezien": "2026-12-02T11:39:13.056094+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226225444a2astenrit143495": {
+   "titel": "A2 Asten Rit: 143495",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226225444a2astenrit143495",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-01T22:54:44+01:00",
+   "eerst_gezien": "2026-12-01T22:03:52.441648+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-12 22:54"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226222644a1helmondrit143489": {
+   "titel": "A1 Helmond Rit: 143489",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226222644a1helmondrit143489",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-01T22:26:44+01:00",
+   "eerst_gezien": "2026-12-01T21:45:15.428409+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "01-12 22:26"
   },
   "https://www.ed.nl/deurne/noodfonds-energie-opent-voor-huishoudens-met-laag-inkomen-in-deurne~a97e6321/": {
    "titel": "Noodfonds Energie opent voor huishoudens met laag inkomen in Deurne",
@@ -8558,40 +8658,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "30-11 16:23"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126162153a2deurnerit142932": {
-   "titel": "A2 Deurne Rit: 142932",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126162153a2deurnerit142932",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-30T16:21:53+01:00",
-   "eerst_gezien": "2026-11-30T15:41:25.299870+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "30-11 16:21"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126161114a2deurnerit142927": {
-   "titel": "A2 Deurne Rit: 142927",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126161114a2deurnerit142927",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-30T16:11:14+01:00",
-   "eerst_gezien": "2026-11-30T15:41:25.299870+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "30-11 16:11"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108768483/simo-19-werd-met-137-kmu-geschept-in-eindhoven-en-overleed-ter-plekke-moeder-spreekt-harde-woorden.html": {
    "titel": "Simo (19) werd met 137 km/u geschept in Eindhoven en overleed ter plekke, moeder spreekt harde woorden",
@@ -17027,7 +17093,7 @@
   },
   "Peelbelang": {
    "ok": true,
-   "aantal": 11,
+   "aantal": 12,
    "fout": ""
   },
   "ED Helmond": {
@@ -17092,7 +17158,7 @@
   },
   "Gemeente Someren": {
    "ok": true,
-   "aantal": 5,
+   "aantal": 4,
    "fout": ""
   },
   "Bekendmakingen Helmond": {
@@ -17137,7 +17203,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 22,
+   "aantal": 23,
    "fout": ""
   },
   "112Brabant": {
@@ -20057,6 +20123,26 @@
    "gem": [],
    "datum": "2026-12-02"
   },
+  "ECLI:NL:RVS:2026:5487": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5490": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5491": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5492": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5493": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5108": {
    "gem": [],
    "datum": "2026-09-09"
@@ -20432,30 +20518,6 @@
   "ECLI:NL:RVS:2026:5389": {
    "gem": [],
    "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5419": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5401": {
-   "gem": [],
-   "datum": "2026-09-14"
-  },
-  "ECLI:NL:RVS:2026:5406": {
-   "gem": [],
-   "datum": "2026-09-14"
-  },
-  "ECLI:NL:RVS:2026:5408": {
-   "gem": [],
-   "datum": "2026-09-14"
-  },
-  "ECLI:NL:RVS:2026:5410": {
-   "gem": [],
-   "datum": "2026-09-14"
-  },
-  "ECLI:NL:RVS:2026:5528": {
-   "gem": [],
-   "datum": "2026-09-16"
   }
  }
 }
