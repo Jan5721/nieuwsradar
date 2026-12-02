@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "02-12-2026 17:41",
+ "bijgewerkt": "02-12-2026 17:59",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65046/deurnenaar-aangehouden-voor-spoorsabotage-op-prinsjesdag": {
    "titel": "Deurnenaar aangehouden voor spoorsabotage op Prinsjesdag",
@@ -4515,7 +4515,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4776,7 +4776,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 17:33"
@@ -4793,7 +4793,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 17:31"
@@ -4810,7 +4810,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5429,7 +5429,7 @@
    ],
    "soort": "112 politie",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "02-12 17:23"
@@ -5825,23 +5825,6 @@
    "prio": false,
    "tijd": "02-12 07:16"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#021226034650a1helmondrit143564": {
-   "titel": "A1 Helmond Rit: 143564",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#021226034650a1helmondrit143564",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-02T03:46:50+01:00",
-   "eerst_gezien": "2026-12-02T02:56:31.586477+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "02-12 03:46"
-  },
   "https://112brabant.nl/2026/12/02/56-jarige-man-aangehouden-in-onderzoek-naar-spoorsabotage-op-prinsjesdag/": {
    "titel": "56-jarige man aangehouden in onderzoek naar spoorsabotage op Prinsjesdag",
    "link": "https://112brabant.nl/2026/12/02/56-jarige-man-aangehouden-in-onderzoek-naar-spoorsabotage-op-prinsjesdag/",
@@ -5892,6 +5875,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#021226034650a1helmondrit143564": {
+   "titel": "A1 Helmond Rit: 143564",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#021226034650a1helmondrit143564",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-02T03:46:50+01:00",
+   "eerst_gezien": "2026-12-02T02:56:31.586477+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "02-12 03:46"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108781490/eindhoven-wil-eigenaren-van-leegstaande-woningen-vanaf-2028-beboeten-maar-raad-is-kritisch.html": {
    "titel": "Eindhoven wil eigenaren van leegstaande woningen vanaf 2028 beboeten, maar raad is kritisch",
@@ -17274,23 +17274,6 @@
    "prio": false,
    "tijd": "25-11 18:43"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108710747/betonnen-paddenstoel-in-eindhoven-wordt-gesloopt-en-herbouwd-stichting-overweegt-bezwaar.html": {
-   "titel": "Betonnen paddenstoel in Eindhoven wordt gesloopt en herbouwd, stichting overweegt bezwaar",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108710747/betonnen-paddenstoel-in-eindhoven-wordt-gesloopt-en-herbouwd-stichting-overweegt-bezwaar.html",
-   "tekst": "",
-   "datum": "2026-11-25T16:49:09+00:00",
-   "eerst_gezien": "2026-11-25T16:59:03.197558+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-11 17:49"
-  },
   "https://www.ed.nl/helmond/groundhog-day-in-helmond-rechter-vraagt-ruziende-buren-om-eindelijk-aan-de-koffietafel-te-gaan-zitten~a77ab34c8/": {
    "titel": "‘Groundhog Day’ in Helmond: rechter vraagt ruziënde buren om eindelijk aan de koffietafel te gaan zitten",
    "link": "https://www.ed.nl/helmond/groundhog-day-in-helmond-rechter-vraagt-ruziende-buren-om-eindelijk-aan-de-koffietafel-te-gaan-zitten~a77ab34c8/",
@@ -17427,7 +17410,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 25,
+   "aantal": 24,
    "fout": ""
   },
   "112Brabant": {
@@ -20659,13 +20642,13 @@
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5506": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5302": {
    "gem": [],
    "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5506": {
+   "gem": [],
+   "datum": "2026-09-16"
   },
   "ECLI:NL:RVS:2026:5507": {
    "gem": [],
@@ -20675,43 +20658,11 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5304": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5365": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
   "ECLI:NL:RVS:2026:5367": {
    "gem": [],
    "datum": "2026-09-11"
   },
   "ECLI:NL:RVS:2026:5370": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5371": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5372": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5373": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5375": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5376": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5378": {
    "gem": [],
    "datum": "2026-09-11"
   },
@@ -20722,10 +20673,6 @@
   "ECLI:NL:RVS:2026:5385": {
    "gem": [],
    "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5511": {
-   "gem": [],
-   "datum": "2026-09-16"
   },
   "ECLI:NL:RVS:2026:5512": {
    "gem": [],
@@ -20739,17 +20686,61 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5518": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5521": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5522": {
    "gem": [],
    "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:6074": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5389": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5528": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5530": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5630": {
+   "gem": [],
+   "datum": "2026-09-23"
+  },
+  "ECLI:NL:RVS:2026:4600": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:4536": {
+   "gem": [],
+   "datum": "2026-08-06"
+  },
+  "ECLI:NL:RVS:2026:4631": {
+   "gem": [],
+   "datum": "2026-08-06"
+  },
+  "ECLI:NL:RVS:2026:4729": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2026:4818": {
+   "gem": [],
+   "datum": "2026-08-20"
+  },
+  "ECLI:NL:RVS:2026:4993": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:1379": {
+   "gem": [],
+   "datum": "2026-03-11"
+  },
+  "ECLI:NL:RVS:2026:4286": {
+   "gem": [],
+   "datum": "2026-07-22"
   }
  }
 }
