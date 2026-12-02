@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "02-12-2026 06:27",
+ "bijgewerkt": "02-12-2026 06:45",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64988/vlierden-eerste-halte-van-lichtshow-door-deurne": {
    "titel": "Vlierden eerste halte van lichtshow door Deurne",
@@ -1168,6 +1168,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "25-11 06:53"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6036037/brand-in-container-bij-kasteel-van-sinterklaas-in-helmond": {
+   "titel": "Brand in container bij Kasteel van Sinterklaas in Helmond",
+   "link": "https://www.omroepbrabant.nl/nieuws/6036037/brand-in-container-bij-kasteel-van-sinterklaas-in-helmond",
+   "tekst": "VIDEO 25 november 2026 In een container aan het Kasteelplein in Helmond is dinsdagnacht brand uitgebroken. De container met daarin een grote accu stond vlakbij Kasteel Helmond, dat voor de sinterklaasperiode is ingericht als het Kasteel …",
+   "datum": "2026-12-02T05:42:56.912963+00:00",
+   "eerst_gezien": "2026-12-02T05:42:56.912963+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 06:42"
   },
   "https://www.omroepbrabant.nl/nieuws/6035975/stroomstoring-treft-helmond-minder-dan-100-adressen-zonder-stroom": {
    "titel": "Stroomstoring treft Helmond: minder dan 100 adressen zonder stroom",
@@ -4159,7 +4176,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 06:19"
@@ -16642,23 +16659,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108705711/psv-implodeert-na-rust-tegen-real-madrid-we-werden-overlopen-en-toen-was-het-klaar.html": {
-   "titel": "PSV implodeert na rust tegen Real Madrid: `We werden overlopen en toen was het klaar`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108705711/psv-implodeert-na-rust-tegen-real-madrid-we-werden-overlopen-en-toen-was-het-klaar.html",
-   "tekst": "",
-   "datum": "2026-11-25T05:31:03+00:00",
-   "eerst_gezien": "2026-11-25T05:37:29.924865+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-11 06:31"
   }
  },
  "bronnen": {
@@ -16699,7 +16699,7 @@
   },
   "Omroep Brabant lokaal Helmond": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 29,
    "fout": ""
   },
   "Omroep Brabant lokaal Deurne": {
@@ -19459,35 +19459,11 @@
    "gem": [],
    "datum": "2026-07-15"
   },
-  "ECLI:NL:RVS:2026:4994": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:4067": {
-   "gem": [],
-   "datum": "2026-07-15"
-  },
-  "ECLI:NL:RVS:2026:4098": {
-   "gem": [],
-   "datum": "2026-07-15"
-  },
-  "ECLI:NL:RVS:2026:4099": {
-   "gem": [],
-   "datum": "2026-07-15"
-  },
-  "ECLI:NL:RVS:2026:4996": {
-   "gem": [
-    "Helmond"
-   ],
-   "titel": "Bij besluit van 17 oktober 2023 heeft het college van burgemeester en wethouders van Beverwijk aan RSB Brothers B.V. (RSB) een omgevingsvergunning verleend voor de realisatie van een …",
-   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:4996",
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:4074": {
+  "ECLI:NL:RVS:2026:4076": {
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4076": {
+  "ECLI:NL:RVS:2026:4081": {
    "gem": [],
    "datum": "2026-07-16"
   },
@@ -19495,15 +19471,11 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4998": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
   "ECLI:NL:RVS:2026:4999": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5010": {
+  "ECLI:NL:RVS:2026:5006": {
    "gem": [],
    "datum": "2026-08-26"
   },
@@ -19511,9 +19483,53 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5015": {
+  "ECLI:NL:RVS:2026:5018": {
    "gem": [],
    "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5025": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5026": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5804": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5793": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5783": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:1941": {
+   "gem": [],
+   "datum": "2026-04-08"
+  },
+  "ECLI:NL:RVS:2026:4608": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:4227": {
+   "gem": [],
+   "datum": "2026-07-20"
+  },
+  "ECLI:NL:RVS:2026:6512": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:5837": {
+   "gem": [],
+   "datum": "2026-10-05"
+  },
+  "ECLI:NL:RVS:2026:5662": {
+   "gem": [],
+   "datum": "2026-09-23"
   }
  }
 }
