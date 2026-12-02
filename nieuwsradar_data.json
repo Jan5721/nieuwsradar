@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "02-12-2026 18:17",
+ "bijgewerkt": "02-12-2026 18:36",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65046/deurnenaar-aangehouden-voor-spoorsabotage-op-prinsjesdag": {
    "titel": "Deurnenaar aangehouden voor spoorsabotage op Prinsjesdag",
@@ -649,7 +649,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 18:00"
@@ -4501,6 +4501,39 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108783035/aangekondigde-stakingen-busvervoer-van-de-baan-rust-keert-nu-voorlopig-weer-terug.html": {
+   "titel": "Aangekondigde stakingen busvervoer van de baan: ‘Rust keert nu voorlopig weer terug’",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108783035/aangekondigde-stakingen-busvervoer-van-de-baan-rust-keert-nu-voorlopig-weer-terug.html",
+   "tekst": "De vakbonden en werkgevers hebben een onderhandelingsresultaat bereikt over een nieuwe cao voor het streekvervoer. Hierdoor gaan de voor...",
+   "datum": "2026-12-02T17:29:09+00:00",
+   "eerst_gezien": "2026-12-02T17:33:29.945258+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 18:29"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108782996/helmondse-juwelier-bram-vecht-door-na-nederlaag-tegen-amerikaanse-internetgigant.html": {
+   "titel": "Helmondse juwelier Bram vecht door na nederlaag tegen Amerikaanse internetgigant",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108782996/helmondse-juwelier-bram-vecht-door-na-nederlaag-tegen-amerikaanse-internetgigant.html",
+   "tekst": "",
+   "datum": "2026-12-02T17:19:03+00:00",
+   "eerst_gezien": "2026-12-02T17:33:29.945258+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108782967/aanrijding-op-spoor-in-brandevoort-geen-treinen-tussen-eindhoven-en-helmond.html": {
    "titel": "Aanrijding op spoor in Brandevoort: geen treinen tussen Eindhoven en Helmond",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108782967/aanrijding-op-spoor-in-brandevoort-geen-treinen-tussen-eindhoven-en-helmond.html",
@@ -4513,7 +4546,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 18:13"
@@ -4530,7 +4563,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4546,7 +4579,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 18:01"
@@ -4563,7 +4596,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4795,22 +4828,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108781717/zo-zorgt-martijn-51-ervoor-dat-zijn-zoons-respect-voor-vrouwen-hebben-dat-heb-ik-ook-van-mijn-vader-geleerd.html": {
-   "titel": "Zo zorgt Martijn (51) ervoor dat zijn zoons respect voor vrouwen hebben: `Dat heb ik ook van mijn vader geleerd`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108781717/zo-zorgt-martijn-51-ervoor-dat-zijn-zoons-respect-voor-vrouwen-hebben-dat-heb-ik-ook-van-mijn-vader-geleerd.html",
-   "tekst": "",
-   "datum": "2026-12-02T14:49:07+00:00",
-   "eerst_gezien": "2026-12-02T15:05:17.916811+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108782872/jongen-zorg-ervoor-dat-ik-op-mijn-sterfbed-niet-lijd-zei-rob-in-zorginstelling-deurne-tegen-zijn-vriend-die-nu-12-jaar.html": {
    "titel": "`Jongen, zorg ervoor dat ik op mijn sterfbed niet lijd`, zei Rob in zorginstelling Deurne tegen zijn vriend, die nu 12 jaar...",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108782872/jongen-zorg-ervoor-dat-ik-op-mijn-sterfbed-niet-lijd-zei-rob-in-zorginstelling-deurne-tegen-zijn-vriend-die-nu-12-jaar.html",
@@ -4823,7 +4840,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5492,7 +5509,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "02-12 18:00"
@@ -5956,6 +5973,22 @@
    "prio": false,
    "tijd": "11-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108781717/zo-zorgt-martijn-51-ervoor-dat-zijn-zoons-respect-voor-vrouwen-hebben-dat-heb-ik-ook-van-mijn-vader-geleerd.html": {
+   "titel": "Zo zorgt Martijn (51) ervoor dat zijn zoons respect voor vrouwen hebben: `Dat heb ik ook van mijn vader geleerd`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108781717/zo-zorgt-martijn-51-ervoor-dat-zijn-zoons-respect-voor-vrouwen-hebben-dat-heb-ik-ook-van-mijn-vader-geleerd.html",
+   "tekst": "",
+   "datum": "2026-12-02T14:49:07+00:00",
+   "eerst_gezien": "2026-12-02T15:05:17.916811+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
   "https://www.ed.nl/asten/omwonenden-strijden-tegen-uitrit-in-astens-winkelsteegje-levensgevaarlijk~ac974856/": {
    "titel": "Omwonenden strijden tegen uitrit in Astens winkelsteegje: ‘Levensgevaarlijk’",
    "link": "https://www.ed.nl/asten/omwonenden-strijden-tegen-uitrit-in-astens-winkelsteegje-levensgevaarlijk~ac974856/",
@@ -6240,23 +6273,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "01-12 23:00"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6035289/bouw-en-exposeer-je-eigen-lego-dier-in-asten": {
-   "titel": "Bouw en exposeer je eigen LEGO-dier in Asten",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035289/bouw-en-exposeer-je-eigen-lego-dier-in-asten",
-   "tekst": "18 november 2026 LEGO-liefhebbers kunnen hun zelfgebouwde lievelingsdieren exposeren in Museum Klok & Peel in Asten. De bouwwerken worden tentoongesteld tijdens het evenement 'Museum in Wintersfeer'. Inzendingen kunnen op woensdag 16 …",
-   "datum": "2026-11-25T17:15:12.135693+00:00",
-   "eerst_gezien": "2026-11-25T17:15:12.135693+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-11 18:15"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108780793/komt-u-ook-naar-de-nieuwjaarsontmoeting-op-maandag-4-januari.html": {
    "titel": "Komt u ook naar de nieuwjaarsontmoeting op maandag 4 januari'",
@@ -8881,57 +8897,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 11:19"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126182340a2helmondrit142988": {
-   "titel": "A2 Helmond Rit: 142988",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126182340a2helmondrit142988",
-   "tekst": "Ambulance 22-104 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-30T18:23:40+01:00",
-   "eerst_gezien": "2026-11-30T17:31:13.346841+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "30-11 18:23"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126182244a2helmondrit142986": {
-   "titel": "A2 Helmond Rit: 142986",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126182244a2helmondrit142986",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-30T18:22:44+01:00",
-   "eerst_gezien": "2026-11-30T17:31:13.346841+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "30-11 18:22"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126182217a1helmondrit142985": {
-   "titel": "A1 Helmond Rit: 142985",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126182217a1helmondrit142985",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-11-30T18:22:17+01:00",
-   "eerst_gezien": "2026-11-30T17:31:13.346841+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "30-11 18:22"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108767597/niemand-sluit-iemand-voor-zijn-plezier-op-hoogleraar-kijkt-hoe-dwang-in-de-ggz-minder-kan.html": {
    "titel": "`Niemand sluit iemand voor zijn plezier op`, hoogleraar kijkt hoe dwang in de ggz minder kan",
@@ -17487,7 +17452,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 19,
+   "aantal": 20,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -20739,13 +20704,13 @@
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5302": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
   "ECLI:NL:RVS:2026:5506": {
    "gem": [],
    "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5302": {
+   "gem": [],
+   "datum": "2026-09-11"
   },
   "ECLI:NL:RVS:2026:5507": {
    "gem": [],
@@ -20799,11 +20764,15 @@
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5518": {
+  "ECLI:NL:RVS:2026:5385": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5511": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5519": {
+  "ECLI:NL:RVS:2026:5515": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -20811,25 +20780,21 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5522": {
+  "ECLI:NL:RVS:2026:5419": {
    "gem": [],
-   "datum": "2026-09-16"
+   "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5523": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:6074": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:5401": {
+  "ECLI:NL:RVS:2026:5410": {
    "gem": [],
    "datum": "2026-09-14"
   },
-  "ECLI:NL:RVS:2026:6069": {
+  "ECLI:NL:RVS:2026:5530": {
    "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5531": {
+   "gem": [],
+   "datum": "2026-09-16"
   }
  }
 }
