@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "02-12-2026 10:09",
+ "bijgewerkt": "02-12-2026 10:28",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65039/deurnes-mannenkoor-sluit-jubileumjaar-af-met-concert": {
    "titel": "Deurnes Mannenkoor sluit jubileumjaar af met concert",
@@ -13,7 +13,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 10:03"
@@ -650,7 +650,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 10:00"
@@ -2332,7 +2332,7 @@
   "https://www.omroepbrabant.nl/nieuws/6036152/sluizen-in-zuid-willemsvaart-maanden-dicht-schippers-moeten-flink-omvaren": {
    "titel": "Sluizen in Zuid-Willemsvaart maanden dicht: schippers moeten flink omvaren",
    "link": "https://www.omroepbrabant.nl/nieuws/6036152/sluizen-in-zuid-willemsvaart-maanden-dicht-schippers-moeten-flink-omvaren",
-   "tekst": "woensdag De sluizen 10 in Asten en 12 bij Someren-Eind gaan volgend jaar bijna vier maanden dicht om gerenoveerd te worden. Dat stond al op de planning, maar Rijkswaterstaat heeft vier weken extra nodig. Schippers moeten daardoor flink …",
+   "tekst": "25 november 2026 De sluizen 10 in Asten en 12 bij Someren-Eind gaan volgend jaar bijna vier maanden dicht om gerenoveerd te worden. Dat stond al op de planning, maar Rijkswaterstaat heeft vier weken extra nodig. Schippers moeten daardoor …",
    "datum": "2026-11-25T19:23:38.948333+00:00",
    "eerst_gezien": "2026-11-25T19:23:38.948333+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -4419,6 +4419,55 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108778807/petitie-voor-behoud-ah-supermarkt-aan-eindhovenseweg-in-geldrop.html": {
+   "titel": "Petitie voor behoud AH-supermarkt aan Eindhovenseweg in Geldrop",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108778807/petitie-voor-behoud-ah-supermarkt-aan-eindhovenseweg-in-geldrop.html",
+   "tekst": "",
+   "datum": "2026-12-02T09:19:03+00:00",
+   "eerst_gezien": "2026-12-02T09:25:23.122227+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 10:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108778773/wereldlichtjesdag-2026-hier-branden-de-kaarsjes-in-helmond.html": {
+   "titel": "Wereldlichtjesdag 2026: hier branden de kaarsjes in Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108778773/wereldlichtjesdag-2026-hier-branden-de-kaarsjes-in-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-02T09:13:26+00:00",
+   "eerst_gezien": "2026-12-02T09:25:23.122227+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108778772/petitie-voor-behoud-ah-supermarkt-aan-eindhovenseweg-in-geldrop.html": {
+   "titel": "Petitie voor behoud AH-supermarkt aan Eindhovenseweg in Geldrop",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108778772/petitie-voor-behoud-ah-supermarkt-aan-eindhovenseweg-in-geldrop.html",
+   "tekst": "",
+   "datum": "2026-12-02T09:13:25+00:00",
+   "eerst_gezien": "2026-12-02T09:25:23.122227+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108778689/wereldlichtjesdag-2026-hier-branden-de-kaarsjes-in-helmond.html": {
    "titel": "Wereldlichtjesdag 2026: hier branden de kaarsjes in Helmond",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108778689/wereldlichtjesdag-2026-hier-branden-de-kaarsjes-in-helmond.html",
@@ -4431,7 +4480,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4447,7 +4496,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4654,55 +4703,6 @@
    "tekst": "",
    "datum": "2026-12-01T22:42:03+00:00",
    "eerst_gezien": "2026-12-01T22:58:31.398019+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108774536/rotterdammer-bekent-cobra-aanslag-op-eindhovense-woning-goed-voor-1000-euro-maar-die-kreeg-hij-nooit.html": {
-   "titel": "Rotterdammer bekent cobra-aanslag op Eindhovense woning: goed voor 1000 euro, maar die kreeg hij nooit",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108774536/rotterdammer-bekent-cobra-aanslag-op-eindhovense-woning-goed-voor-1000-euro-maar-die-kreeg-hij-nooit.html",
-   "tekst": "",
-   "datum": "2026-12-01T22:19:01+00:00",
-   "eerst_gezien": "2026-12-01T22:22:18.712796+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 23:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108774413/politie-houdt-man-31-zonder-woonplaats-aan-voor-explosie-in-helmond.html": {
-   "titel": "Politie houdt man (31) zonder woonplaats aan voor explosie in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108774413/politie-houdt-man-31-zonder-woonplaats-aan-voor-explosie-in-helmond.html",
-   "tekst": "De politie heeft dinsdagochtend een man (31) zonder vaste woon- of verblijfplaats aangehouden. De verdachte heeft mogelijk iets te maken...",
-   "datum": "2026-12-01T22:17:05+00:00",
-   "eerst_gezien": "2026-12-01T22:22:18.712796+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108774187/december-2026-dit-is-er-deze-maand-te-doen-in-helmond.html": {
-   "titel": "December 2026: dit is er deze maand te doen in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108774187/december-2026-dit-is-er-deze-maand-te-doen-in-helmond.html",
-   "tekst": "",
-   "datum": "2026-12-01T22:15:02+00:00",
-   "eerst_gezien": "2026-12-01T22:22:18.712796+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -5912,6 +5912,89 @@
    "prio": false,
    "tijd": "01-12 10:04"
   },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6655": {
+   "titel": "Bij besluit van 26 juli 2022 heeft het college van burgemeester en wethouders van Someren een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante] is eigenaar van het …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6655",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6655",
+   "datum": "2026-11-11T00:00:00+00:00",
+   "eerst_gezien": "2026-11-29T16:08:31.315664+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "11-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108774536/rotterdammer-bekent-cobra-aanslag-op-eindhovense-woning-goed-voor-1000-euro-maar-die-kreeg-hij-nooit.html": {
+   "titel": "Rotterdammer bekent cobra-aanslag op Eindhovense woning: goed voor 1000 euro, maar die kreeg hij nooit",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108774536/rotterdammer-bekent-cobra-aanslag-op-eindhovense-woning-goed-voor-1000-euro-maar-die-kreeg-hij-nooit.html",
+   "tekst": "",
+   "datum": "2026-12-01T22:19:01+00:00",
+   "eerst_gezien": "2026-12-01T22:22:18.712796+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 23:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108774413/politie-houdt-man-31-zonder-woonplaats-aan-voor-explosie-in-helmond.html": {
+   "titel": "Politie houdt man (31) zonder woonplaats aan voor explosie in Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108774413/politie-houdt-man-31-zonder-woonplaats-aan-voor-explosie-in-helmond.html",
+   "tekst": "De politie heeft dinsdagochtend een man (31) zonder vaste woon- of verblijfplaats aangehouden. De verdachte heeft mogelijk iets te maken...",
+   "datum": "2026-12-01T22:17:05+00:00",
+   "eerst_gezien": "2026-12-01T22:22:18.712796+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108774187/december-2026-dit-is-er-deze-maand-te-doen-in-helmond.html": {
+   "titel": "December 2026: dit is er deze maand te doen in Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108774187/december-2026-dit-is-er-deze-maand-te-doen-in-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-01T22:15:02+00:00",
+   "eerst_gezien": "2026-12-01T22:22:18.712796+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#011226094310a2helmondrit143222": {
    "titel": "A2 Helmond Rit: 143222",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226094310a2helmondrit143222",
@@ -5962,40 +6045,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "01-12 09:32"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "18-11 01:00"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6655": {
-   "titel": "Bij besluit van 26 juli 2022 heeft het college van burgemeester en wethouders van Someren een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante] is eigenaar van het …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6655",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6655",
-   "datum": "2026-11-11T00:00:00+00:00",
-   "eerst_gezien": "2026-11-29T16:08:31.315664+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "11-11 01:00"
   },
   "https://www.ed.nl/deurne/egis-investeert-6-7-miljoen-euro-in-luchthavens-deurne-en-oostende-zestien-voltijdse-equivalenten-verdwijnen~ad98d8e3/": {
    "titel": "Egis investeert 6,7 miljoen euro in luchthavens Deurne en Oostende, zestien voltijdse equivalenten verdwijnen",
@@ -6113,40 +6162,6 @@
    "dagen": 2,
    "prio": true,
    "tijd": "01-12 09:13"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6035200/helmond-erkent-woonbestemming-aan-gerwenseweg": {
-   "titel": "Helmond erkent woonbestemming aan Gerwenseweg",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035200/helmond-erkent-woonbestemming-aan-gerwenseweg",
-   "tekst": "18 november 2026 De gemeente Helmond heeft een woonbestemming erkend voor een pand aan de Gerwenseweg. Dit besluit volgt uit een omgevingsvergunning die eerder dit jaar werd aangevraagd.",
-   "datum": "2026-11-25T09:21:44.525299+00:00",
-   "eerst_gezien": "2026-11-25T09:21:44.525299+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-11 10:21"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6035199/helmond-stelt-subsidieplafonds-voor-evenementen-in-2027-vast": {
-   "titel": "Helmond stelt subsidieplafonds voor evenementen in 2027 vast",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035199/helmond-stelt-subsidieplafonds-voor-evenementen-in-2027-vast",
-   "tekst": "18 november 2026 Burgemeester en wethouders van Helmond hebben het subsidieplafond voor evenementen in 2027 vastgesteld. In totaal is er vijfhonderdvierentachtigduizend euro beschikbaar.",
-   "datum": "2026-11-25T09:21:44.525299+00:00",
-   "eerst_gezien": "2026-11-25T09:21:44.525299+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-11 10:21"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108773121/rotterdammer-bekent-cobra-aanslag-op-eindhovense-woning-goed-voor-1000-euro-maar-die-kreeg-hij-nooit.html": {
    "titel": "Rotterdammer bekent cobra-aanslag op Eindhovense woning: goed voor 1000 euro, maar die kreeg hij nooit",
@@ -7971,23 +7986,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 23:19"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126101437a2deurnerit142751": {
-   "titel": "A2 Deurne Rit: 142751",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126101437a2deurnerit142751",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-30T10:14:37+01:00",
-   "eerst_gezien": "2026-11-30T09:26:03.325649+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "30-11 10:14"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108766139/uittips-december-2026-dit-is-er-deze-maand-te-doen-in-eindhoven.html": {
    "titel": "Uittips december 2026: dit is er deze maand te doen in Eindhoven",
@@ -16898,23 +16896,6 @@
    "prio": false,
    "tijd": "25-11 10:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108707058/nationaal-theaterweekend-hier-in-helmond-kun-je-lekker-goedkoop-naar-een-voorstelling.html": {
-   "titel": "Nationaal Theaterweekend: hier in Helmond kun je lekker goedkoop naar een voorstelling",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108707058/nationaal-theaterweekend-hier-in-helmond-kun-je-lekker-goedkoop-naar-een-voorstelling.html",
-   "tekst": "",
-   "datum": "2026-11-25T09:13:25+00:00",
-   "eerst_gezien": "2026-11-25T09:21:44.525299+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-11 10:13"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108708149/helmond-eert-rolstoeltennisser-niels-vink-na-behalen-calendar-slam.html": {
    "titel": "Helmond eert rolstoeltennisser Niels Vink na behalen Calendar Slam",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108708149/helmond-eert-rolstoeltennisser-niels-vink-na-behalen-calendar-slam.html",
@@ -17066,7 +17047,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 42,
+   "aantal": 39,
    "fout": ""
   },
   "112Brabant": {
@@ -19398,13 +19379,21 @@
    "gem": [],
    "datum": "2026-11-11"
   },
-  "ECLI:NL:RVS:2026:6069": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
   "ECLI:NL:RVS:2026:6317": {
    "gem": [],
    "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:5529": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5530": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:6069": {
+   "gem": [],
+   "datum": "2026-10-14"
   },
   "ECLI:NL:RVS:2026:5531": {
    "gem": [],
@@ -19762,14 +19751,6 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:4994": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:4067": {
-   "gem": [],
-   "datum": "2026-07-15"
-  },
   "ECLI:NL:RVS:2026:4098": {
    "gem": [],
    "datum": "2026-07-15"
@@ -19778,11 +19759,7 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4081": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4092": {
+  "ECLI:NL:RVS:2026:4076": {
    "gem": [],
    "datum": "2026-07-16"
   },
@@ -19790,13 +19767,37 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:5005": {
+  "ECLI:NL:RVS:2026:5008": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5010": {
+  "ECLI:NL:RVS:2026:5023": {
    "gem": [],
    "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5025": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5475": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5783": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:1932": {
+   "gem": [],
+   "datum": "2026-04-08"
+  },
+  "ECLI:NL:RVS:2026:4102": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4254": {
+   "gem": [],
+   "datum": "2026-07-20"
   }
  }
 }
