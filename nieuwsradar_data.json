@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "02-12-2026 03:41",
+ "bijgewerkt": "02-12-2026 03:59",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64988/vlierden-eerste-halte-van-lichtshow-door-deurne": {
    "titel": "Vlierden eerste halte van lichtshow door Deurne",
@@ -4926,6 +4926,23 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#021226034650a1helmondrit143564": {
+   "titel": "A1 Helmond Rit: 143564",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#021226034650a1helmondrit143564",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-02T03:46:50+01:00",
+   "eerst_gezien": "2026-12-02T02:56:31.586477+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "02-12 03:46"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#021226022705a2helmondrit143541": {
    "titel": "A2 Helmond Rit: 143541",
@@ -16828,7 +16845,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 40,
+   "aantal": 41,
    "fout": ""
   },
   "112Brabant": {
@@ -19132,6 +19149,14 @@
    "gem": [],
    "datum": "2026-10-28"
   },
+  "ECLI:NL:RVS:2026:6305": {
+   "gem": [],
+   "datum": "2026-10-27"
+  },
+  "ECLI:NL:RVS:2026:6489": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
   "ECLI:NL:RVS:2026:5498": {
    "gem": [],
    "datum": "2026-09-16"
@@ -19488,9 +19513,37 @@
    "gem": [],
    "datum": "2026-08-26"
   },
+  "ECLI:NL:RVS:2026:4066": {
+   "gem": [],
+   "datum": "2026-07-15"
+  },
+  "ECLI:NL:RVS:2026:4994": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4067": {
+   "gem": [],
+   "datum": "2026-07-15"
+  },
+  "ECLI:NL:RVS:2026:4098": {
+   "gem": [],
+   "datum": "2026-07-15"
+  },
   "ECLI:NL:RVS:2026:4099": {
    "gem": [],
    "datum": "2026-07-15"
+  },
+  "ECLI:NL:RVS:2026:4996": {
+   "gem": [
+    "Helmond"
+   ],
+   "titel": "Bij besluit van 17 oktober 2023 heeft het college van burgemeester en wethouders van Beverwijk aan RSB Brothers B.V. (RSB) een omgevingsvergunning verleend voor de realisatie van een …",
+   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:4996",
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4074": {
+   "gem": [],
+   "datum": "2026-07-16"
   },
   "ECLI:NL:RVS:2026:4076": {
    "gem": [],
@@ -19504,13 +19557,13 @@
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4190": {
+  "ECLI:NL:RVS:2026:4191": {
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4999": {
+  "ECLI:NL:RVS:2026:4225": {
    "gem": [],
-   "datum": "2026-08-26"
+   "datum": "2026-07-16"
   },
   "ECLI:NL:RVS:2026:5006": {
    "gem": [],
@@ -19520,77 +19573,17 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5010": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
   "ECLI:NL:RVS:2026:5013": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5021": {
+  "ECLI:NL:RVS:2026:5014": {
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5025": {
+  "ECLI:NL:RVS:2026:5015": {
    "gem": [],
    "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5027": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5497": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5919": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5903": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5804": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:1942": {
-   "gem": [],
-   "datum": "2026-04-08"
-  },
-  "ECLI:NL:RVS:2026:6240": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:6088": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:629": {
-   "gem": [],
-   "datum": "2026-02-04"
-  },
-  "ECLI:NL:RVS:2026:4102": {
-   "gem": [],
-   "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:4168": {
-   "gem": [],
-   "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:4290": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:6305": {
-   "gem": [],
-   "datum": "2026-10-27"
-  },
-  "ECLI:NL:RVS:2026:6489": {
-   "gem": [],
-   "datum": "2026-11-04"
   }
  }
 }
