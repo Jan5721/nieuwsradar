@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "02-12-2026 15:49",
+ "bijgewerkt": "02-12-2026 16:07",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65046/deurnenaar-aangehouden-voor-spoorsabotage-op-prinsjesdag": {
    "titel": "Deurnenaar aangehouden voor spoorsabotage op Prinsjesdag",
@@ -638,6 +638,23 @@
    "prio": false,
    "tijd": "26-11 16:10"
   },
+  "https://www.ed.nl/helmond/van-foodtruck-tot-kookwinkel-deze-helmondse-zaken-openden-in-november~af90c5d2/": {
+   "titel": "Van foodtruck tot kookwinkel: deze Helmondse zaken openden in november",
+   "link": "https://www.ed.nl/helmond/van-foodtruck-tot-kookwinkel-deze-helmondse-zaken-openden-in-november~af90c5d2/",
+   "tekst": "Knipper een keer met je ogen en Helmond heeft er een nieuwe zaak bij. Iets gemist? Geen zorgen! Wij praten je bij over openingen in november 2026.",
+   "datum": "2026-12-02T15:00:59+00:00",
+   "eerst_gezien": "2026-12-02T15:05:17.916811+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 16:00"
+  },
   "https://www.ed.nl/helmond/zo-zorgt-martijn-51-ervoor-dat-zijn-zoons-respect-voor-vrouwen-hebben-dat-heb-ik-ook-van-mijn-vader-geleerd~aa1888a3/": {
    "titel": "Zo zorgt Martijn (51) ervoor dat zijn zoons respect voor vrouwen hebben: ‘Dat heb ik ook van mijn vader geleerd’",
    "link": "https://www.ed.nl/helmond/zo-zorgt-martijn-51-ervoor-dat-zijn-zoons-respect-voor-vrouwen-hebben-dat-heb-ik-ook-van-mijn-vader-geleerd~aa1888a3/",
@@ -650,7 +667,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 15:30"
@@ -880,23 +897,6 @@
    "prio": false,
    "tijd": "01-12 17:30"
   },
-  "https://www.ed.nl/deurne/noodfonds-energie-opent-voor-huishoudens-met-laag-inkomen-in-deurne~a97e6321/": {
-   "titel": "Noodfonds Energie opent voor huishoudens met laag inkomen in Deurne",
-   "link": "https://www.ed.nl/deurne/noodfonds-energie-opent-voor-huishoudens-met-laag-inkomen-in-deurne~a97e6321/",
-   "tekst": "Huishoudens in Deurne met een laag inkomen en een hoge energierekening kunnen steun aanvragen bij het Tijdelijk Noodfonds Energie. Maandag 4 januari opent het fonds voor aanvragen en de regeling loopt tot vrijdag 7 mei.",
-   "datum": "2026-12-01T08:56:55+00:00",
-   "eerst_gezien": "2026-12-01T09:11:07.959298+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 09:56"
-  },
   "https://www.ed.nl/asten/parochie-heilige-franciscus-houdt-familiezondag-voor-gezinnen-in-asten~abcb102f/": {
    "titel": "Parochie Heilige Franciscus houdt familiezondag voor gezinnen in Asten",
    "link": "https://www.ed.nl/asten/parochie-heilige-franciscus-houdt-familiezondag-voor-gezinnen-in-asten~abcb102f/",
@@ -1016,23 +1016,6 @@
    "prio": false,
    "tijd": "01-12 14:43"
   },
-  "https://www.ed.nl/someren/ggd-brabant-zuid-oost-houdt-webinar-over-puberteit-voor-ouders-in-someren~a89d23ee/": {
-   "titel": "GGD Brabant Zuid-Oost houdt webinar over puberteit voor ouders in Someren",
-   "link": "https://www.ed.nl/someren/ggd-brabant-zuid-oost-houdt-webinar-over-puberteit-voor-ouders-in-someren~a89d23ee/",
-   "tekst": "GGD Brabant Zuid-Oost houdt een webinar over de puberteit voor ouders en verzorgers van kinderen van 10 tot en met 18 jaar. De bijeenkomst gaat over de ontwikkeling van pubers, groepsdruk, sociale invloeden en contact tussen ouders en kinderen.",
-   "datum": "2026-12-01T12:55:47+00:00",
-   "eerst_gezien": "2026-12-01T13:11:16.337161+00:00",
-   "bron": "ED Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 13:55"
-  },
   "https://www.omroepbrabant.nl/nieuws/6037106/spoorsabotage-op-prinsjesdag-man-56-uit-deurne-aangehouden": {
    "titel": "Spoorsabotage op Prinsjesdag: man (56) uit Deurne aangehouden",
    "link": "https://www.omroepbrabant.nl/nieuws/6037106/spoorsabotage-op-prinsjesdag-man-56-uit-deurne-aangehouden",
@@ -1080,7 +1063,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 15:46"
@@ -4504,12 +4487,28 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108781674/zo-zorgt-martijn-51-ervoor-dat-zijn-zoons-respect-voor-vrouwen-hebben-dat-heb-ik-ook-van-mijn-vader-geleerd.html": {
-   "titel": "Zo zorgt Martijn (51) ervoor dat zijn zoons respect voor vrouwen hebben: `Dat heb ik ook van mijn vader geleerd`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108781674/zo-zorgt-martijn-51-ervoor-dat-zijn-zoons-respect-voor-vrouwen-hebben-dat-heb-ik-ook-van-mijn-vader-geleerd.html",
+  "https://drimble.nl/regio/noord-brabant/helmond/108781843/van-foodtruck-tot-kookwinkel-deze-helmondse-zaken-openden-in-november.html": {
+   "titel": "Van foodtruck tot kookwinkel: deze Helmondse zaken openden in november",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108781843/van-foodtruck-tot-kookwinkel-deze-helmondse-zaken-openden-in-november.html",
    "tekst": "",
-   "datum": "2026-12-02T14:41:13+00:00",
-   "eerst_gezien": "2026-12-02T14:46:50.053346+00:00",
+   "datum": "2026-12-02T15:03:04+00:00",
+   "eerst_gezien": "2026-12-02T15:05:17.916811+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108781717/zo-zorgt-martijn-51-ervoor-dat-zijn-zoons-respect-voor-vrouwen-hebben-dat-heb-ik-ook-van-mijn-vader-geleerd.html": {
+   "titel": "Zo zorgt Martijn (51) ervoor dat zijn zoons respect voor vrouwen hebben: `Dat heb ik ook van mijn vader geleerd`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108781717/zo-zorgt-martijn-51-ervoor-dat-zijn-zoons-respect-voor-vrouwen-hebben-dat-heb-ik-ook-van-mijn-vader-geleerd.html",
+   "tekst": "",
+   "datum": "2026-12-02T14:49:07+00:00",
+   "eerst_gezien": "2026-12-02T15:05:17.916811+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -4688,40 +4687,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108779962/dit-is-volgens-thuisbezorgd-de-grootste-culinaire-hype-van-2026-in-brabant-zoekopdrachten-schieten-404-procent-omhoog.html": {
-   "titel": "Dit is volgens Thuisbezorgd de grootste culinaire hype van 2026 in Brabant: zoekopdrachten schieten 404 procent omhoog",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108779962/dit-is-volgens-thuisbezorgd-de-grootste-culinaire-hype-van-2026-in-brabant-zoekopdrachten-schieten-404-procent-omhoog.html",
-   "tekst": "",
-   "datum": "2026-12-02T11:19:03+00:00",
-   "eerst_gezien": "2026-12-02T11:20:07.955966+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 12:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108779960/opnieuw-verdachte-aangehouden-in-onderzoek-naar-spoorsabotage-prinsjesdag.html": {
-   "titel": "Opnieuw verdachte aangehouden in onderzoek naar spoorsabotage Prinsjesdag",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108779960/opnieuw-verdachte-aangehouden-in-onderzoek-naar-spoorsabotage-prinsjesdag.html",
-   "tekst": "",
-   "datum": "2026-12-02T11:19:03+00:00",
-   "eerst_gezien": "2026-12-02T11:20:07.955966+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Deurne",
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108781331/56-jarige-man-aangehouden-in-onderzoek-naar-spoorsabotage-op-prinsjesdag.html": {
    "titel": "56-jarige man aangehouden in onderzoek naar spoorsabotage op Prinsjesdag",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108781331/56-jarige-man-aangehouden-in-onderzoek-naar-spoorsabotage-op-prinsjesdag.html",
@@ -4828,6 +4793,22 @@
    "tekst": "Den Haag - Er is een derde verdachte aangehouden in het onderzoek naar de incidenten op het spoor op Prinsjesdag. Het betreft een 56-jarige...",
    "datum": "2026-12-02T11:20:05+00:00",
    "eerst_gezien": "2026-12-02T11:39:13.056094+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108779960/opnieuw-verdachte-aangehouden-in-onderzoek-naar-spoorsabotage-prinsjesdag.html": {
+   "titel": "Opnieuw verdachte aangehouden in onderzoek naar spoorsabotage Prinsjesdag",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108779960/opnieuw-verdachte-aangehouden-in-onderzoek-naar-spoorsabotage-prinsjesdag.html",
+   "tekst": "",
+   "datum": "2026-12-02T11:19:03+00:00",
+   "eerst_gezien": "2026-12-02T11:20:07.955966+00:00",
    "bron": "Drimble Deurne",
    "gemeenten": [
     "Deurne"
@@ -5074,6 +5055,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108781794/video-deuren-sinterklaashuis-someren-eind-voor-vijfde-jaar-geopend-levert-veel-blije-gezichten-op.html": {
+   "titel": "[VIDEO] Deuren Sinterklaashuis Someren-Eind voor vijfde jaar geopend: ´Levert veel blije gezichten op´",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108781794/video-deuren-sinterklaashuis-someren-eind-voor-vijfde-jaar-geopend-levert-veel-blije-gezichten-op.html",
+   "tekst": "Het Sinterklaashuis in Someren-Eind viert dit jaar een mijlpaal: het is het vijfde jaar dat kinderen daar op priv&ébezoek van de goedheiligman...",
+   "datum": "2026-12-02T14:59:03+00:00",
+   "eerst_gezien": "2026-12-02T15:05:17.916811+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 15:59"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108780804/vereniging-vrouwen-centraal-zet-zich-voor-tiende-jaar-op-rij-in-met-schrijfactie-we-zijn-bevoorrecht.html": {
    "titel": "Vereniging Vrouwen Centraal zet zich voor tiende jaar op rij in met schrijfactie: ´We zijn bevoorrecht´",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108780804/vereniging-vrouwen-centraal-zet-zich-voor-tiende-jaar-op-rij-in-met-schrijfactie-we-zijn-bevoorrecht.html",
@@ -5293,21 +5291,39 @@
    "prio": false,
    "tijd": "29-11 19:27"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108750266/dennis-geraerts-uit-someren-strijdt-tegen-japanse-duizendknoop-elke-dag-is-het-een-ander-feest.html": {
-   "titel": "Dennis Geraerts uit Someren strijdt tegen Japanse duizend­knoop: `Elke dag is het een ander feest`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108750266/dennis-geraerts-uit-someren-strijdt-tegen-japanse-duizendknoop-elke-dag-is-het-een-ander-feest.html",
-   "tekst": "",
-   "datum": "2026-11-29T16:30:08+00:00",
-   "eerst_gezien": "2026-11-29T16:45:16.487144+00:00",
-   "bron": "Drimble Someren",
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#021226155455a2deurnerit143865": {
+   "titel": "A2 Deurne Rit: 143865",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#021226155455a2deurnerit143865",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-02T15:54:55+01:00",
+   "eerst_gezien": "2026-12-02T15:05:17.916811+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
    "gemeenten": [
-    "Someren"
+    "Deurne"
    ],
-   "soort": "verzamelsite",
+   "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "02-12 15:54"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#021226155059a2helmondrit143862": {
+   "titel": "A2 Helmond Rit: 143862",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#021226155059a2helmondrit143862",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-02T15:50:59+01:00",
+   "eerst_gezien": "2026-12-02T15:05:17.916811+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "02-12 15:50"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#021226145559ongevalwegvervoerletseluiverlaanhelmond": {
    "titel": "Ongeval wegvervoer letsel Uiverlaan Helmond",
@@ -5699,6 +5715,89 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.ed.nl/deurne/noodfonds-energie-opent-voor-huishoudens-met-laag-inkomen-in-deurne~a97e6321/": {
+   "titel": "Noodfonds Energie opent voor huishoudens met laag inkomen in Deurne",
+   "link": "https://www.ed.nl/deurne/noodfonds-energie-opent-voor-huishoudens-met-laag-inkomen-in-deurne~a97e6321/",
+   "tekst": "Huishoudens in Deurne met een laag inkomen en een hoge energierekening kunnen steun aanvragen bij het Tijdelijk Noodfonds Energie. Maandag 4 januari opent het fonds voor aanvragen en de regeling loopt tot vrijdag 7 mei.",
+   "datum": "2026-12-01T08:56:55+00:00",
+   "eerst_gezien": "2026-12-01T09:11:07.959298+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 09:56"
+  },
+  "https://www.ed.nl/someren/ggd-brabant-zuid-oost-houdt-webinar-over-puberteit-voor-ouders-in-someren~a89d23ee/": {
+   "titel": "GGD Brabant Zuid-Oost houdt webinar over puberteit voor ouders in Someren",
+   "link": "https://www.ed.nl/someren/ggd-brabant-zuid-oost-houdt-webinar-over-puberteit-voor-ouders-in-someren~a89d23ee/",
+   "tekst": "GGD Brabant Zuid-Oost houdt een webinar over de puberteit voor ouders en verzorgers van kinderen van 10 tot en met 18 jaar. De bijeenkomst gaat over de ontwikkeling van pubers, groepsdruk, sociale invloeden en contact tussen ouders en kinderen.",
+   "datum": "2026-12-01T12:55:47+00:00",
+   "eerst_gezien": "2026-12-01T13:11:16.337161+00:00",
+   "bron": "ED Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 13:55"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108781674/zo-zorgt-martijn-51-ervoor-dat-zijn-zoons-respect-voor-vrouwen-hebben-dat-heb-ik-ook-van-mijn-vader-geleerd.html": {
+   "titel": "Zo zorgt Martijn (51) ervoor dat zijn zoons respect voor vrouwen hebben: `Dat heb ik ook van mijn vader geleerd`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108781674/zo-zorgt-martijn-51-ervoor-dat-zijn-zoons-respect-voor-vrouwen-hebben-dat-heb-ik-ook-van-mijn-vader-geleerd.html",
+   "tekst": "",
+   "datum": "2026-12-02T14:41:13+00:00",
+   "eerst_gezien": "2026-12-02T14:46:50.053346+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108779962/dit-is-volgens-thuisbezorgd-de-grootste-culinaire-hype-van-2026-in-brabant-zoekopdrachten-schieten-404-procent-omhoog.html": {
+   "titel": "Dit is volgens Thuisbezorgd de grootste culinaire hype van 2026 in Brabant: zoekopdrachten schieten 404 procent omhoog",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108779962/dit-is-volgens-thuisbezorgd-de-grootste-culinaire-hype-van-2026-in-brabant-zoekopdrachten-schieten-404-procent-omhoog.html",
+   "tekst": "",
+   "datum": "2026-12-02T11:19:03+00:00",
+   "eerst_gezien": "2026-12-02T11:20:07.955966+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 12:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108750266/dennis-geraerts-uit-someren-strijdt-tegen-japanse-duizendknoop-elke-dag-is-het-een-ander-feest.html": {
+   "titel": "Dennis Geraerts uit Someren strijdt tegen Japanse duizend­knoop: `Elke dag is het een ander feest`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108750266/dennis-geraerts-uit-someren-strijdt-tegen-japanse-duizendknoop-elke-dag-is-het-een-ander-feest.html",
+   "tekst": "",
+   "datum": "2026-11-29T16:30:08+00:00",
+   "eerst_gezien": "2026-11-29T16:45:16.487144+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.ed.nl/helmond/brand-pal-naast-toren-van-kasteel-helmond-roept-vragen-op~af60e9ac/": {
    "titel": "Brand pal naast toren van Kasteel Helmond roept vragen op",
@@ -8493,23 +8592,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "30-11 16:11"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#301126155332a2helmondrit142913": {
-   "titel": "A2 Helmond Rit: 142913",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301126155332a2helmondrit142913",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-11-30T15:53:32+01:00",
-   "eerst_gezien": "2026-11-30T15:04:25.211876+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "30-11 15:53"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108768483/simo-19-werd-met-137-kmu-geschept-in-eindhoven-en-overleed-ter-plekke-moeder-spreekt-harde-woorden.html": {
    "titel": "Simo (19) werd met 137 km/u geschept in Eindhoven en overleed ter plekke, moeder spreekt harde woorden",
@@ -15003,23 +15085,6 @@
    "prio": false,
    "tijd": "25-11 20:08"
   },
-  "https://www.helmondnu.nl/sport/sport/20563/four-the-clubs-wil-sportverenigingen-sterker-maken-iedere-clu": {
-   "titel": "FOUR The Clubs wil sportverenigingen sterker maken: iedere club verdient aandacht voor haar toekomst",
-   "link": "https://www.helmondnu.nl/sport/sport/20563/four-the-clubs-wil-sportverenigingen-sterker-maken-iedere-clu",
-   "tekst": "HELMOND Sportverenigingen zijn onmisbaar voor de samenleving. Ze brengen mensen samen, bieden jongeren kansen om zich te ontwikkelen en draaien op de inzet van trainers, bestuurders en vrijwilligers. Maar hoe zorg je ervoor dat een vereniging ook in de toekomst gezond, sterk en …",
-   "datum": "2026-11-25T14:53:00+00:00",
-   "eerst_gezien": "2026-11-26T21:08:17.549243+00:00",
-   "bron": "De Loop (HelmondNu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "lokale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-11 15:53"
-  },
   "https://www.ed.nl/deurne/eerste-schooldag-in-someren-komt-dichtbij-voor-280-getroffen-kinderen-uit-deurne-iedereen-staat-voor-elkaar-klaar~a408ed2f/": {
    "titel": "Eerste schooldag in Someren komt dichtbij voor 280 getroffen kinderen uit Deurne: ‘Iedereen staat voor elkaar klaar’",
    "link": "https://www.ed.nl/deurne/eerste-schooldag-in-someren-komt-dichtbij-voor-280-getroffen-kinderen-uit-deurne-iedereen-staat-voor-elkaar-klaar~a408ed2f/",
@@ -16967,12 +17032,12 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 13,
    "fout": ""
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 3,
+   "aantal": 2,
    "fout": ""
   },
   "ED Asten": {
@@ -16982,7 +17047,7 @@
   },
   "ED Someren": {
    "ok": true,
-   "aantal": 4,
+   "aantal": 3,
    "fout": ""
   },
   "Omroep Brabant": {
@@ -17052,12 +17117,12 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 13,
+   "aantal": 12,
    "fout": ""
   },
   "Drimble Deurne": {
    "ok": true,
-   "aantal": 9,
+   "aantal": 10,
    "fout": ""
   },
   "Drimble Asten": {
@@ -17072,7 +17137,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 20,
+   "aantal": 22,
    "fout": ""
   },
   "112Brabant": {
@@ -20260,13 +20325,13 @@
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5302": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
   "ECLI:NL:RVS:2026:5506": {
    "gem": [],
    "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5302": {
+   "gem": [],
+   "datum": "2026-09-11"
   },
   "ECLI:NL:RVS:2026:5507": {
    "gem": [],
@@ -20391,210 +20456,6 @@
   "ECLI:NL:RVS:2026:5528": {
    "gem": [],
    "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5529": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5530": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:6069": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:5531": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:6043": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6155": {
-   "gem": [],
-   "datum": "2026-10-05"
-  },
-  "ECLI:NL:RVS:2026:528": {
-   "gem": [],
-   "datum": "2026-02-02"
-  },
-  "ECLI:NL:RVS:2026:5630": {
-   "gem": [],
-   "datum": "2026-09-23"
-  },
-  "ECLI:NL:RVS:2026:5489": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:3406": {
-   "gem": [],
-   "datum": "2026-06-24"
-  },
-  "ECLI:NL:RVS:2026:4850": {
-   "gem": [],
-   "datum": "2026-08-19"
-  },
-  "ECLI:NL:RVS:2026:5777": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:1840": {
-   "gem": [],
-   "datum": "2026-04-01"
-  },
-  "ECLI:NL:RVS:2026:4600": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:5814": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:4535": {
-   "gem": [],
-   "datum": "2026-08-04"
-  },
-  "ECLI:NL:RVS:2026:4480": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:4483": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:4504": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:4505": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:4563": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:4532": {
-   "gem": [],
-   "datum": "2026-08-06"
-  },
-  "ECLI:NL:RVS:2026:4536": {
-   "gem": [],
-   "datum": "2026-08-06"
-  },
-  "ECLI:NL:RVS:2026:4552": {
-   "gem": [],
-   "datum": "2026-08-06"
-  },
-  "ECLI:NL:RVS:2026:4554": {
-   "gem": [],
-   "datum": "2026-08-06"
-  },
-  "ECLI:NL:RVS:2026:4631": {
-   "gem": [],
-   "datum": "2026-08-06"
-  },
-  "ECLI:NL:RVS:2026:4614": {
-   "gem": [],
-   "datum": "2026-08-07"
-  },
-  "ECLI:NL:RVS:2026:4615": {
-   "gem": [],
-   "datum": "2026-08-07"
-  },
-  "ECLI:NL:RVS:2026:4623": {
-   "gem": [],
-   "datum": "2026-08-07"
-  },
-  "ECLI:NL:RVS:2026:4709": {
-   "gem": [],
-   "datum": "2026-08-10"
-  },
-  "ECLI:NL:RVS:2026:4712": {
-   "gem": [],
-   "datum": "2026-08-10"
-  },
-  "ECLI:NL:RVS:2026:4715": {
-   "gem": [],
-   "datum": "2026-08-10"
-  },
-  "ECLI:NL:RVS:2026:4537": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4538": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4539": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4540": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4717": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4719": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4721": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4723": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4722": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4727": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4728": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4729": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4730": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4731": {
-   "gem": [
-    "Deurne"
-   ],
-   "titel": "Bij besluit van 6 december 2023 heeft het college van burgemeester en wethouders van Deurne aan [belanghebbende A] en [belanghebbende B] medegedeeld dat van rechtswege een omgevingsvergunning is …",
-   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:4731",
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4732": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4733": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4735": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4736": {
-   "gem": [],
-   "datum": "2026-08-12"
   }
  }
 }
