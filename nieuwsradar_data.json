@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "02-12-2026 11:26",
+ "bijgewerkt": "02-12-2026 11:46",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65045/de-hasselbraam-neemt-vernieuwd-groen-schoolplein-in-gebruik": {
    "titel": "De Hasselbraam neemt vernieuwd groen schoolplein in gebruik",
@@ -13,7 +13,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 11:19"
@@ -862,23 +862,6 @@
    "prio": false,
    "tijd": "01-12 08:46"
   },
-  "https://www.ed.nl/eindhoven/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven~a9c88f66/": {
-   "titel": "Ook vanuit Helmond, Nuenen en Woensel bus naar ASML in Eindhoven",
-   "link": "https://www.ed.nl/eindhoven/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven~a9c88f66/",
-   "tekst": "Ook vanuit Helmond gaat er vanaf 2029 een rechtstreekse bus rijden naar de nieuwe ASML-campus in Eindhoven. De nieuwe buslijn loopt van het station in Helmond, via Nuenen en winkelcentrum Woensel naar het nieuwe busstation op de ASML-campus.",
-   "datum": "2026-12-01T06:00:00+00:00",
-   "eerst_gezien": "2026-12-01T06:07:36.182151+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 07:00"
-  },
   "https://www.ed.nl/deurne/afgelopen-week-9-meldingen-van-de-gemeente-over-onder-meer-bouw-in-deurne~a1ad1558/": {
    "titel": "Afgelopen week 9 meldingen van de gemeente over onder meer bouw in Deurne",
    "link": "https://www.ed.nl/deurne/afgelopen-week-9-meldingen-van-de-gemeente-over-onder-meer-bouw-in-deurne~a1ad1558/",
@@ -929,6 +912,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 09:56"
+  },
+  "https://www.ed.nl/eindhoven/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven~a9c88f66/": {
+   "titel": "Ook vanuit Helmond, Nuenen en Woensel bus naar ASML in Eindhoven",
+   "link": "https://www.ed.nl/eindhoven/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven~a9c88f66/",
+   "tekst": "Ook vanuit Helmond gaat er vanaf 2029 een rechtstreekse bus rijden naar de nieuwe ASML-campus in Eindhoven. De nieuwe buslijn loopt van het station in Helmond, via Nuenen en winkelcentrum Woensel naar het nieuwe busstation op de ASML-campus.",
+   "datum": "2026-12-01T06:00:00+00:00",
+   "eerst_gezien": "2026-12-01T06:07:36.182151+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 07:00"
   },
   "https://www.ed.nl/helmond/betaalde-wooncoaches-leiden-tot-verontwaardiging-bij-vrijwilligers-wij-doen-hetzelfde-werk-gratis~a4fb3915/": {
    "titel": "Betaalde wooncoaches leiden tot verontwaardiging bij vrijwilligers: ‘Wij doen hetzelfde werk, gratis’",
@@ -3741,802 +3741,39 @@
    "prio": false,
    "tijd": "26-11 01:00"
   },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-554820.html": {
-   "titel": "Kennisgeving ontvangst aanvraag omgevingsvergunning Breemortelweg 14 5753RH Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-554820.html",
-   "tekst": "het realiseren van een agrarische bedrijfswoning",
-   "datum": "2026-11-27T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T08:37:47.899416+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-552501.html": {
-   "titel": "Tijdelijke algemene gehandicaptenparkeerplaats Aaltje Reddingiusstraat 7 Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-552501.html",
-   "tekst": "Tijdelijke algemene gehandicaptenparkeerplaats aan de Aaltje Reddingiusstraat in Deurne",
-   "datum": "2026-11-27T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T08:21:36.167592+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-555153.html": {
-   "titel": "Kennisgeving besluit op aanvraag omgevingsvergunning Piet Mondriaanstraat 14 5753DJ Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-555153.html",
-   "tekst": "het gedeeltelijk verhogen van een bedrijfspand",
-   "datum": "2026-11-27T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T08:37:47.899416+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-550240.html": {
-   "titel": "Kennisgeving voornemen tot verkoop bedrijfskavel",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-550240.html",
+  "https://drimble.nl/regio/noord-brabant/helmond/108779566/knvb-maakt-inhaalwedstrijden-van-helmond-sport-en-fc-eindhoven-bekend.html": {
+   "titel": "KNVB maakt inhaalwedstrijden van Helmond Sport en FC Eindhoven bekend",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108779566/knvb-maakt-inhaalwedstrijden-van-helmond-sport-en-fc-eindhoven-bekend.html",
    "tekst": "",
-   "datum": "2026-11-26T00:00:00+00:00",
-   "eerst_gezien": "2026-11-26T08:15:52.251520+00:00",
-   "bron": "Bekendmakingen Deurne",
+   "datum": "2026-12-02T10:36:06+00:00",
+   "eerst_gezien": "2026-12-02T10:42:02.107783+00:00",
+   "bron": "Drimble Helmond",
    "gemeenten": [
-    "Deurne"
+    "Helmond"
    ],
-   "soort": "bekendmaking",
+   "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false,
-   "tijd": "26-11 01:00"
+   "tijd": "02-12 11:36"
   },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-557042.html": {
-   "titel": "Verkeersbesluit 25 laadpalen (B3, fase 8). Uitbreiding openbaar laadnetwerk gemeente Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-557042.html",
-   "tekst": "Reserveren van parkeerplaatsen voor het opladen van electrische voertuigen",
-   "datum": "2026-11-30T00:00:00+00:00",
-   "eerst_gezien": "2026-11-30T08:29:52.917817+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-553729.html": {
-   "titel": "Kennisgeving besluit op aanvraag omgevingsvergunning Belgerenseweg 39 5756PP Vlierden",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-553729.html",
-   "tekst": "het herbouwen van een langgevelboerderij",
-   "datum": "2026-11-27T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T08:21:36.167592+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-554594.html": {
-   "titel": "Kennisgeving ontvangst aanvraag omgevingsvergunning Riet 14 5754PG Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-554594.html",
-   "tekst": "het bouwen van een nieuwbouwloods",
-   "datum": "2026-11-27T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T08:37:47.899416+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-561069.html": {
-   "titel": "Kennisgeving besluit op aanvraag omgevingsvergunning Beukelsdijk 2 5753PA Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-561069.html",
-   "tekst": "het splitsen van een perceel in 3 percelen",
-   "datum": "2026-12-02T00:00:00+00:00",
-   "eerst_gezien": "2026-12-02T08:29:57.697819+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-551868.html": {
-   "titel": "Kennisgeving besluit intrekking omgevingsvergunning Centurioweg 14 5759PH Helenaveen",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-551868.html",
-   "tekst": "het intrekken van een omgevingsvergunning",
-   "datum": "2026-11-26T00:00:00+00:00",
-   "eerst_gezien": "2026-11-26T08:32:21.046484+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "26-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-559807.html": {
-   "titel": "Gemeente Deurne​, melding Besluit activiteiten leefomgeving, Kwadestaartweg 19​ te Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-559807.html",
+  "https://drimble.nl/regio/noord-brabant/helmond/108779529/van-spanje-naar-een-succesvolle-baan-in-duizel-maar-toch-in-paniek-lena-32-dreigt-alles-kwijt-te-raken-door-haar-nederlands.html": {
+   "titel": "Van Spanje naar een succesvolle baan in Duizel, maar toch in paniek: Lena (32) dreigt alles kwijt te raken door haar Nederlands",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108779529/van-spanje-naar-een-succesvolle-baan-in-duizel-maar-toch-in-paniek-lena-32-dreigt-alles-kwijt-te-raken-door-haar-nederlands.html",
    "tekst": "",
-   "datum": "2026-12-02T00:00:00+00:00",
-   "eerst_gezien": "2026-12-02T08:29:57.697819+00:00",
-   "bron": "Bekendmakingen Deurne",
+   "datum": "2026-12-02T10:31:03+00:00",
+   "eerst_gezien": "2026-12-02T10:42:02.107783+00:00",
+   "bron": "Drimble Helmond",
    "gemeenten": [
-    "Deurne"
+    "Helmond"
    ],
-   "soort": "bekendmaking",
+   "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false,
-   "tijd": "02-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-560199.html": {
-   "titel": "Gemeente Deurne​, melding Besluit activiteiten leefomgeving, Langstraat 65​ te Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-560199.html",
-   "tekst": "",
-   "datum": "2026-12-02T00:00:00+00:00",
-   "eerst_gezien": "2026-12-02T08:29:57.697819+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-558131.html": {
-   "titel": "Huisregels en huishoudelijk reglement Gemeentelijke Opvanglocatie Oekraïne Deurne 2026",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-558131.html",
-   "tekst": "",
-   "datum": "2026-12-02T00:00:00+00:00",
-   "eerst_gezien": "2026-12-02T08:11:55.464964+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-554571.html": {
-   "titel": "Kennisgeving ontvangst aanvraag omgevingsvergunning Pastoor Jacobsstraat 84 5751JG Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-554571.html",
-   "tekst": "het verplaatsen van de voordeur naar de zijgevel",
-   "datum": "2026-11-27T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T08:21:36.167592+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-558360.html": {
-   "titel": "Kennisgeving ontvangst melding",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-558360.html",
-   "tekst": "Mobiel breken van bouw- en sloopafval",
-   "datum": "2026-12-01T00:00:00+00:00",
-   "eerst_gezien": "2026-12-01T08:33:31.491034+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-556656.html": {
-   "titel": "Kennisgeving besluit op aanvraag omgevingsvergunning Soemeersingel 99a 5759RC Helenaveen",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-556656.html",
-   "tekst": "het legaliseren van een mantelzorgwoning",
-   "datum": "2026-11-30T00:00:00+00:00",
-   "eerst_gezien": "2026-11-30T08:29:52.917817+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-561920.html": {
-   "titel": "Kennisgeving besluit verlenging beslistermijn Dennenveld 5 5752AD Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-561920.html",
-   "tekst": "het uitbreiden en verbouwen van een woonhuis en het kappen van zes bomen",
-   "datum": "2026-12-02T00:00:00+00:00",
-   "eerst_gezien": "2026-12-02T08:48:06.907234+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-554819.html": {
-   "titel": "Kennisgeving ontvangst aanvraag omgevingsvergunning Trienenbergweg 4 5754PJ Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-554819.html",
-   "tekst": "het plaatsen van een luchtwasser, een brandwand en het vergunningsvrij realiseren van een luchtinlaat",
-   "datum": "2026-11-27T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T08:37:47.899416+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-554832.html": {
-   "titel": "Kennisgeving besluit op aanvraag omgevingsvergunning voor een buitenplanse omgevingsplanactiviteit (BOPA) Keltenstraat 4 5753GN Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-554832.html",
-   "tekst": "het verbouwen van de woning",
-   "datum": "2026-11-27T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T08:37:47.899416+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-556746.html": {
-   "titel": "Kennisgeving ontvangst aanvraag omgevingsvergunning Suezlaan 48 5752BG Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-556746.html",
-   "tekst": "het bouwen van een overkapping",
-   "datum": "2026-11-30T00:00:00+00:00",
-   "eerst_gezien": "2026-11-30T08:29:52.917817+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-556518.html": {
-   "titel": "Gemeente Asten - sloopmelding ingediend en geaccepteerd voor het verwijderen van asbest uit woning en opstallen (exclusief kruipruimten) aan Wolfsplein 14 5721KV Asten",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-556518.html",
-   "tekst": "het verwijderen van asbest uit woning en opstallen (exclusief kruipruimten)",
-   "datum": "2026-11-30T00:00:00+00:00",
-   "eerst_gezien": "2026-11-30T08:29:52.917817+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-559379.html": {
-   "titel": "Hersteltarieven 2027 behorende bij Handboek kabels en leidingen gemeente Asten 2025",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-559379.html",
-   "tekst": "",
-   "datum": "2026-12-01T00:00:00+00:00",
-   "eerst_gezien": "2026-12-01T08:33:31.491034+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-561897.html": {
-   "titel": "Gemeente Asten - sloopmelding ingediend en geaccepteerd voor het verwijderen van asbest uit een woning aan Albert van Cuijckstraat 12 5721JP Asten",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-561897.html",
-   "tekst": "het verwijderen van asbest uit een woning",
-   "datum": "2026-12-02T00:00:00+00:00",
-   "eerst_gezien": "2026-12-02T08:48:06.907234+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-552933.html": {
-   "titel": "Gemeente Asten - verleende omgevingsvergunning, 't Hoekske 10b 5725AT Heusden",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-552933.html",
-   "tekst": "het verlengen van de vergunning voor een tijdelijke woonunit",
-   "datum": "2026-11-26T00:00:00+00:00",
-   "eerst_gezien": "2026-11-26T08:32:21.046484+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "26-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-558978.html": {
-   "titel": "Gemeente Asten - aanvraag omgevingsvergunning, Meijelseweg 66a 5725RH Heusden",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-558978.html",
-   "tekst": "het plaatsen van een tijdelijke woonunit",
-   "datum": "2026-12-01T00:00:00+00:00",
-   "eerst_gezien": "2026-12-01T08:33:31.491034+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-551327.html": {
-   "titel": "Gemeente Asten - verleende omgevingsvergunning, Behelp 11 5725TG Heusden",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-551327.html",
-   "tekst": "het uitbreiden van een woning",
-   "datum": "2026-11-26T00:00:00+00:00",
-   "eerst_gezien": "2026-11-26T08:32:21.046484+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "26-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-559209.html": {
-   "titel": "Gemeente Asten, melding Besluit activiteiten leefomgeving, Behelp 3a, Heusden",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-559209.html",
-   "tekst": "",
-   "datum": "2026-12-01T00:00:00+00:00",
-   "eerst_gezien": "2026-12-01T08:33:31.491034+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-553342.html": {
-   "titel": "Gemeente Asten - aanvraag omgevingsvergunning, Slobeendweg Heusden",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-553342.html",
-   "tekst": "het bouwen van een woning met inrit",
-   "datum": "2026-11-27T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T08:21:36.167592+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-555040.html": {
-   "titel": "Gemeente Asten - aanvraag omgevingsvergunning, Kanaalweg Asten",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-555040.html",
-   "tekst": "het realiseren van een tijdelijke opvanglocatie voor 204 asielzoekers",
-   "datum": "2026-11-30T00:00:00+00:00",
-   "eerst_gezien": "2026-11-30T08:11:56.765015+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-558339.html": {
-   "titel": "Gemeente Asten - sloopmelding ingediend en geaccepteerd voor het verwijderen van asbest uit woning en opstallen (exclusief kruipruimten) aan Wolfsplein 12 5721KV Asten",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-558339.html",
-   "tekst": "het verwijderen van asbest uit woning en opstallen (exclusief kruipruimten)",
-   "datum": "2026-12-01T00:00:00+00:00",
-   "eerst_gezien": "2026-12-01T08:33:31.491034+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-553268.html": {
-   "titel": "Gemeente Asten - aanvraag omgevingsvergunning, Molenweg 32 5721XH Asten",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-553268.html",
-   "tekst": "het verbouwen van een woonhuis inclusief realiseren van een nieuwe aanbouw + tijdelijke bewoning bijgebouw",
-   "datum": "2026-11-27T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T08:21:36.167592+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-554735.html": {
-   "titel": "Gemeente Asten - geen omgevingsvergunning nodig, 2e Sint Jozefstraat 3 5721GR Asten",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-554735.html",
-   "tekst": "het maken van een uitbouw aan de woning",
-   "datum": "2026-11-27T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T08:37:47.899416+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-560896.html": {
-   "titel": "Gemeente Asten - aanvraag omgevingsvergunning, Benoni 2 5721TT Asten",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-560896.html",
-   "tekst": "het legaliseren van een bestaand zwembad",
-   "datum": "2026-12-02T00:00:00+00:00",
-   "eerst_gezien": "2026-12-02T08:29:57.697819+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-561077.html": {
-   "titel": "Gemeente Asten - verleende omgevingsvergunning, Binnenhof 3 5721VS Asten",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-561077.html",
-   "tekst": "het rooien van een dode boom",
-   "datum": "2026-12-02T00:00:00+00:00",
-   "eerst_gezien": "2026-12-02T08:29:57.697819+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-556307.html": {
-   "titel": "Gemeente Asten - sloopmelding ingediend en geaccepteerd voor het verwijderen van asbesthoudende golfplaten aan 1e Sint Jozefstraat 2 5721GM Asten",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-556307.html",
-   "tekst": "het verwijderen van asbesthoudende golfplaten",
-   "datum": "2026-11-30T00:00:00+00:00",
-   "eerst_gezien": "2026-11-30T08:11:56.765015+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-558804.html": {
-   "titel": "Gemeente Asten - sloopmelding ingediend en geaccepteerd voor het verwijderen van asbesthoudend materiaal tbv dakrenovatie aan Buizerdweg 2 5725RX Heusden",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-558804.html",
-   "tekst": "het verwijderen van asbesthoudend materiaal tbv dakrenovatie",
-   "datum": "2026-12-01T00:00:00+00:00",
-   "eerst_gezien": "2026-12-01T08:33:31.491034+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-554015.html": {
-   "titel": "Buiten behandeling laten aanvraag omgevingsvergunning Esdoornstraat ong (naast 1) te Someren",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-554015.html",
-   "tekst": "Aanleggen van twee inritten Esdoornstraat ong (naast 1)",
-   "datum": "2026-11-27T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T08:21:36.167592+00:00",
-   "bron": "Bekendmakingen Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-561814.html": {
-   "titel": "Aanvraag omgevingsvergunning Boerenkamplaan 18 te Someren",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-561814.html",
-   "tekst": "Wijzigen van de gevel woonhuis Boerenkamplaan 18",
-   "datum": "2026-12-02T00:00:00+00:00",
-   "eerst_gezien": "2026-12-02T08:48:06.907234+00:00",
-   "bron": "Bekendmakingen Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-551517.html": {
-   "titel": "Verlenen omgevingsvergunning Hemelaar 24 te Lierop",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-551517.html",
-   "tekst": "Plaatsen draagbalk tbv verwijderen van een draagmuur Hemelaar 24",
-   "datum": "2026-11-26T00:00:00+00:00",
-   "eerst_gezien": "2026-11-26T08:32:21.046484+00:00",
-   "bron": "Bekendmakingen Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "26-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-561486.html": {
-   "titel": "Gemeente Someren, aanvraag omgevingsvergunning, Industrielaan 10, Someren",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-561486.html",
-   "tekst": "",
-   "datum": "2026-12-02T00:00:00+00:00",
-   "eerst_gezien": "2026-12-02T08:29:57.697819+00:00",
-   "bron": "Bekendmakingen Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-561023.html": {
-   "titel": "Verlengen beslistermijn aanvraag omgevingsvergunning Broekstraat 6 te Someren",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-561023.html",
-   "tekst": "Realiseren gevelrenovatie en oprichten overkapping Broekstraat 6",
-   "datum": "2026-12-02T00:00:00+00:00",
-   "eerst_gezien": "2026-12-02T08:29:57.697819+00:00",
-   "bron": "Bekendmakingen Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-554600.html": {
-   "titel": "Gemeente Someren, melding Besluit activiteiten leefomgeving, ​ Hooghoefweg​​ te ​Someren",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-554600.html",
-   "tekst": "",
-   "datum": "2026-11-27T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T08:37:47.899416+00:00",
-   "bron": "Bekendmakingen Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-556070.html": {
-   "titel": "Voornemen tot verkoop van gemeentelijke grond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-556070.html",
-   "tekst": "",
-   "datum": "2026-11-30T00:00:00+00:00",
-   "eerst_gezien": "2026-11-30T08:11:56.765015+00:00",
-   "bron": "Bekendmakingen Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-556552.html": {
-   "titel": "Aanvraag omgevingsvergunning Berkeindje 11 te Lierop",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-556552.html",
-   "tekst": "Afwijken bestemming tijdelijk bewonen bijgebouw Berkeindje 11",
-   "datum": "2026-11-30T00:00:00+00:00",
-   "eerst_gezien": "2026-11-30T08:11:56.765015+00:00",
-   "bron": "Bekendmakingen Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-553413.html": {
-   "titel": "Aanvraag omgevingsvergunning Nederweertseweg 30 te Someren",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-553413.html",
-   "tekst": "Kappen van 11 bomen Nederweertseweg 30",
-   "datum": "2026-11-27T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T08:21:36.167592+00:00",
-   "bron": "Bekendmakingen Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-561818.html": {
-   "titel": "Verlenen omgevingsvergunning Wijtenhofstraat 16 te Someren",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-561818.html",
-   "tekst": "Uitbreiden van een woonhuis Wijtenhofstraat 16",
-   "datum": "2026-12-02T00:00:00+00:00",
-   "eerst_gezien": "2026-12-02T08:48:06.907234+00:00",
-   "bron": "Bekendmakingen Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-550972.html": {
-   "titel": "Ingetrokken aanvraag omgevingsvergunning Vaarsehoef ong (tussen 3 en 5) te Lierop",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-550972.html",
-   "tekst": "Oprichten meergeneratiewoning Vaarsehoef ong (tussen 3 en 5)",
-   "datum": "2026-11-26T00:00:00+00:00",
-   "eerst_gezien": "2026-11-26T08:15:52.251520+00:00",
-   "bron": "Bekendmakingen Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "26-11 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-553574.html": {
-   "titel": "Aanvraag omgevingsvergunning Breestraat 12 te Someren",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-553574.html",
-   "tekst": "Gewijzigd uitvoeren oprichten vleesvarkensstal Breestraat 12",
-   "datum": "2026-11-27T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T08:21:36.167592+00:00",
-   "bron": "Bekendmakingen Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 01:00"
+   "tijd": "02-12 11:31"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108779418/afgelopen-week-9-meldingen-van-de-gemeente-over-onder-meer-bouw-in-helmond.html": {
    "titel": "Afgelopen week 9 meldingen van de gemeente over onder meer bouw in Helmond",
@@ -4550,7 +3787,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4566,10 +3803,9 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 11:13"
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108779374/afgelopen-week-9-meldingen-van-de-gemeente-over-onder-meer-bouw-in-helmond.html": {
    "titel": "Afgelopen week 9 meldingen van de gemeente over onder meer bouw in Helmond",
@@ -4583,7 +3819,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4818,40 +4054,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108777766/kan-de-ai-chip-van-bernardo-uit-eindhoven-wereldmarktleider-nvidia-verslaan-technische-doorbraak-in-laboratorium.html": {
-   "titel": "Kan de AI-chip van Bernardo uit Eindhoven wereldmarktleider Nvidia verslaan' `Technische doorbraak in laboratorium`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108777766/kan-de-ai-chip-van-bernardo-uit-eindhoven-wereldmarktleider-nvidia-verslaan-technische-doorbraak-in-laboratorium.html",
-   "tekst": "",
-   "datum": "2026-12-02T06:19:03+00:00",
-   "eerst_gezien": "2026-12-02T06:20:06.270049+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 07:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108777744/franse-uitbater-egis-investeert-67-miljoen-euro-in-luchthavens-van-deurne-en-oostende.html": {
-   "titel": "Franse uitbater Egis investeert 6,7 miljoen euro in luchthavens van Deurne en Oostende",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108777744/franse-uitbater-egis-investeert-67-miljoen-euro-in-luchthavens-van-deurne-en-oostende.html",
-   "tekst": "",
-   "datum": "2026-12-02T06:13:23+00:00",
-   "eerst_gezien": "2026-12-02T06:20:06.270049+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 07:13"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108778107/de-wieger-in-deurne-opent-gratis-de-deuren-in-kerstsfeer.html": {
    "titel": "De Wieger in Deurne opent gratis de deuren in kerstsfeer",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108778107/de-wieger-in-deurne-opent-gratis-de-deuren-in-kerstsfeer.html",
@@ -4867,6 +4069,23 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108777744/franse-uitbater-egis-investeert-67-miljoen-euro-in-luchthavens-van-deurne-en-oostende.html": {
+   "titel": "Franse uitbater Egis investeert 6,7 miljoen euro in luchthavens van Deurne en Oostende",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108777744/franse-uitbater-egis-investeert-67-miljoen-euro-in-luchthavens-van-deurne-en-oostende.html",
+   "tekst": "",
+   "datum": "2026-12-02T06:13:23+00:00",
+   "eerst_gezien": "2026-12-02T06:20:06.270049+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 07:13"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108774402/300-kids-eindelijk-weer-naar-school-na-grote-brand-plekje-weer-vinden.html": {
    "titel": "300 kids eindelijk weer naar school na grote brand: ´Plekje weer vinden´",
@@ -6050,6 +5269,820 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-554820.html": {
+   "titel": "Kennisgeving ontvangst aanvraag omgevingsvergunning Breemortelweg 14 5753RH Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-554820.html",
+   "tekst": "het realiseren van een agrarische bedrijfswoning",
+   "datum": "2026-11-27T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T08:37:47.899416+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-552501.html": {
+   "titel": "Tijdelijke algemene gehandicaptenparkeerplaats Aaltje Reddingiusstraat 7 Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-552501.html",
+   "tekst": "Tijdelijke algemene gehandicaptenparkeerplaats aan de Aaltje Reddingiusstraat in Deurne",
+   "datum": "2026-11-27T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T08:21:36.167592+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-555153.html": {
+   "titel": "Kennisgeving besluit op aanvraag omgevingsvergunning Piet Mondriaanstraat 14 5753DJ Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-555153.html",
+   "tekst": "het gedeeltelijk verhogen van een bedrijfspand",
+   "datum": "2026-11-27T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T08:37:47.899416+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-550240.html": {
+   "titel": "Kennisgeving voornemen tot verkoop bedrijfskavel",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-550240.html",
+   "tekst": "",
+   "datum": "2026-11-26T00:00:00+00:00",
+   "eerst_gezien": "2026-11-26T08:15:52.251520+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "26-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-557042.html": {
+   "titel": "Verkeersbesluit 25 laadpalen (B3, fase 8). Uitbreiding openbaar laadnetwerk gemeente Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-557042.html",
+   "tekst": "Reserveren van parkeerplaatsen voor het opladen van electrische voertuigen",
+   "datum": "2026-11-30T00:00:00+00:00",
+   "eerst_gezien": "2026-11-30T08:29:52.917817+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-553729.html": {
+   "titel": "Kennisgeving besluit op aanvraag omgevingsvergunning Belgerenseweg 39 5756PP Vlierden",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-553729.html",
+   "tekst": "het herbouwen van een langgevelboerderij",
+   "datum": "2026-11-27T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T08:21:36.167592+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-554594.html": {
+   "titel": "Kennisgeving ontvangst aanvraag omgevingsvergunning Riet 14 5754PG Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-554594.html",
+   "tekst": "het bouwen van een nieuwbouwloods",
+   "datum": "2026-11-27T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T08:37:47.899416+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-561069.html": {
+   "titel": "Kennisgeving besluit op aanvraag omgevingsvergunning Beukelsdijk 2 5753PA Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-561069.html",
+   "tekst": "het splitsen van een perceel in 3 percelen",
+   "datum": "2026-12-02T00:00:00+00:00",
+   "eerst_gezien": "2026-12-02T08:29:57.697819+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-551868.html": {
+   "titel": "Kennisgeving besluit intrekking omgevingsvergunning Centurioweg 14 5759PH Helenaveen",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-551868.html",
+   "tekst": "het intrekken van een omgevingsvergunning",
+   "datum": "2026-11-26T00:00:00+00:00",
+   "eerst_gezien": "2026-11-26T08:32:21.046484+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "26-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-559807.html": {
+   "titel": "Gemeente Deurne​, melding Besluit activiteiten leefomgeving, Kwadestaartweg 19​ te Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-559807.html",
+   "tekst": "",
+   "datum": "2026-12-02T00:00:00+00:00",
+   "eerst_gezien": "2026-12-02T08:29:57.697819+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-560199.html": {
+   "titel": "Gemeente Deurne​, melding Besluit activiteiten leefomgeving, Langstraat 65​ te Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-560199.html",
+   "tekst": "",
+   "datum": "2026-12-02T00:00:00+00:00",
+   "eerst_gezien": "2026-12-02T08:29:57.697819+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-558131.html": {
+   "titel": "Huisregels en huishoudelijk reglement Gemeentelijke Opvanglocatie Oekraïne Deurne 2026",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-558131.html",
+   "tekst": "",
+   "datum": "2026-12-02T00:00:00+00:00",
+   "eerst_gezien": "2026-12-02T08:11:55.464964+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-554571.html": {
+   "titel": "Kennisgeving ontvangst aanvraag omgevingsvergunning Pastoor Jacobsstraat 84 5751JG Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-554571.html",
+   "tekst": "het verplaatsen van de voordeur naar de zijgevel",
+   "datum": "2026-11-27T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T08:21:36.167592+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-558360.html": {
+   "titel": "Kennisgeving ontvangst melding",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-558360.html",
+   "tekst": "Mobiel breken van bouw- en sloopafval",
+   "datum": "2026-12-01T00:00:00+00:00",
+   "eerst_gezien": "2026-12-01T08:33:31.491034+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-556656.html": {
+   "titel": "Kennisgeving besluit op aanvraag omgevingsvergunning Soemeersingel 99a 5759RC Helenaveen",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-556656.html",
+   "tekst": "het legaliseren van een mantelzorgwoning",
+   "datum": "2026-11-30T00:00:00+00:00",
+   "eerst_gezien": "2026-11-30T08:29:52.917817+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-561920.html": {
+   "titel": "Kennisgeving besluit verlenging beslistermijn Dennenveld 5 5752AD Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-561920.html",
+   "tekst": "het uitbreiden en verbouwen van een woonhuis en het kappen van zes bomen",
+   "datum": "2026-12-02T00:00:00+00:00",
+   "eerst_gezien": "2026-12-02T08:48:06.907234+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-554819.html": {
+   "titel": "Kennisgeving ontvangst aanvraag omgevingsvergunning Trienenbergweg 4 5754PJ Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-554819.html",
+   "tekst": "het plaatsen van een luchtwasser, een brandwand en het vergunningsvrij realiseren van een luchtinlaat",
+   "datum": "2026-11-27T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T08:37:47.899416+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-554832.html": {
+   "titel": "Kennisgeving besluit op aanvraag omgevingsvergunning voor een buitenplanse omgevingsplanactiviteit (BOPA) Keltenstraat 4 5753GN Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-554832.html",
+   "tekst": "het verbouwen van de woning",
+   "datum": "2026-11-27T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T08:37:47.899416+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-556746.html": {
+   "titel": "Kennisgeving ontvangst aanvraag omgevingsvergunning Suezlaan 48 5752BG Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-556746.html",
+   "tekst": "het bouwen van een overkapping",
+   "datum": "2026-11-30T00:00:00+00:00",
+   "eerst_gezien": "2026-11-30T08:29:52.917817+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-556518.html": {
+   "titel": "Gemeente Asten - sloopmelding ingediend en geaccepteerd voor het verwijderen van asbest uit woning en opstallen (exclusief kruipruimten) aan Wolfsplein 14 5721KV Asten",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-556518.html",
+   "tekst": "het verwijderen van asbest uit woning en opstallen (exclusief kruipruimten)",
+   "datum": "2026-11-30T00:00:00+00:00",
+   "eerst_gezien": "2026-11-30T08:29:52.917817+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-559379.html": {
+   "titel": "Hersteltarieven 2027 behorende bij Handboek kabels en leidingen gemeente Asten 2025",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-559379.html",
+   "tekst": "",
+   "datum": "2026-12-01T00:00:00+00:00",
+   "eerst_gezien": "2026-12-01T08:33:31.491034+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-561897.html": {
+   "titel": "Gemeente Asten - sloopmelding ingediend en geaccepteerd voor het verwijderen van asbest uit een woning aan Albert van Cuijckstraat 12 5721JP Asten",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-561897.html",
+   "tekst": "het verwijderen van asbest uit een woning",
+   "datum": "2026-12-02T00:00:00+00:00",
+   "eerst_gezien": "2026-12-02T08:48:06.907234+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-552933.html": {
+   "titel": "Gemeente Asten - verleende omgevingsvergunning, 't Hoekske 10b 5725AT Heusden",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-552933.html",
+   "tekst": "het verlengen van de vergunning voor een tijdelijke woonunit",
+   "datum": "2026-11-26T00:00:00+00:00",
+   "eerst_gezien": "2026-11-26T08:32:21.046484+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "26-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-558978.html": {
+   "titel": "Gemeente Asten - aanvraag omgevingsvergunning, Meijelseweg 66a 5725RH Heusden",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-558978.html",
+   "tekst": "het plaatsen van een tijdelijke woonunit",
+   "datum": "2026-12-01T00:00:00+00:00",
+   "eerst_gezien": "2026-12-01T08:33:31.491034+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-551327.html": {
+   "titel": "Gemeente Asten - verleende omgevingsvergunning, Behelp 11 5725TG Heusden",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-551327.html",
+   "tekst": "het uitbreiden van een woning",
+   "datum": "2026-11-26T00:00:00+00:00",
+   "eerst_gezien": "2026-11-26T08:32:21.046484+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "26-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-559209.html": {
+   "titel": "Gemeente Asten, melding Besluit activiteiten leefomgeving, Behelp 3a, Heusden",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-559209.html",
+   "tekst": "",
+   "datum": "2026-12-01T00:00:00+00:00",
+   "eerst_gezien": "2026-12-01T08:33:31.491034+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-553342.html": {
+   "titel": "Gemeente Asten - aanvraag omgevingsvergunning, Slobeendweg Heusden",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-553342.html",
+   "tekst": "het bouwen van een woning met inrit",
+   "datum": "2026-11-27T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T08:21:36.167592+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-555040.html": {
+   "titel": "Gemeente Asten - aanvraag omgevingsvergunning, Kanaalweg Asten",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-555040.html",
+   "tekst": "het realiseren van een tijdelijke opvanglocatie voor 204 asielzoekers",
+   "datum": "2026-11-30T00:00:00+00:00",
+   "eerst_gezien": "2026-11-30T08:11:56.765015+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-558339.html": {
+   "titel": "Gemeente Asten - sloopmelding ingediend en geaccepteerd voor het verwijderen van asbest uit woning en opstallen (exclusief kruipruimten) aan Wolfsplein 12 5721KV Asten",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-558339.html",
+   "tekst": "het verwijderen van asbest uit woning en opstallen (exclusief kruipruimten)",
+   "datum": "2026-12-01T00:00:00+00:00",
+   "eerst_gezien": "2026-12-01T08:33:31.491034+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-553268.html": {
+   "titel": "Gemeente Asten - aanvraag omgevingsvergunning, Molenweg 32 5721XH Asten",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-553268.html",
+   "tekst": "het verbouwen van een woonhuis inclusief realiseren van een nieuwe aanbouw + tijdelijke bewoning bijgebouw",
+   "datum": "2026-11-27T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T08:21:36.167592+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-554735.html": {
+   "titel": "Gemeente Asten - geen omgevingsvergunning nodig, 2e Sint Jozefstraat 3 5721GR Asten",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-554735.html",
+   "tekst": "het maken van een uitbouw aan de woning",
+   "datum": "2026-11-27T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T08:37:47.899416+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-560896.html": {
+   "titel": "Gemeente Asten - aanvraag omgevingsvergunning, Benoni 2 5721TT Asten",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-560896.html",
+   "tekst": "het legaliseren van een bestaand zwembad",
+   "datum": "2026-12-02T00:00:00+00:00",
+   "eerst_gezien": "2026-12-02T08:29:57.697819+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-561077.html": {
+   "titel": "Gemeente Asten - verleende omgevingsvergunning, Binnenhof 3 5721VS Asten",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-561077.html",
+   "tekst": "het rooien van een dode boom",
+   "datum": "2026-12-02T00:00:00+00:00",
+   "eerst_gezien": "2026-12-02T08:29:57.697819+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-556307.html": {
+   "titel": "Gemeente Asten - sloopmelding ingediend en geaccepteerd voor het verwijderen van asbesthoudende golfplaten aan 1e Sint Jozefstraat 2 5721GM Asten",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-556307.html",
+   "tekst": "het verwijderen van asbesthoudende golfplaten",
+   "datum": "2026-11-30T00:00:00+00:00",
+   "eerst_gezien": "2026-11-30T08:11:56.765015+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-558804.html": {
+   "titel": "Gemeente Asten - sloopmelding ingediend en geaccepteerd voor het verwijderen van asbesthoudend materiaal tbv dakrenovatie aan Buizerdweg 2 5725RX Heusden",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-558804.html",
+   "tekst": "het verwijderen van asbesthoudend materiaal tbv dakrenovatie",
+   "datum": "2026-12-01T00:00:00+00:00",
+   "eerst_gezien": "2026-12-01T08:33:31.491034+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-554015.html": {
+   "titel": "Buiten behandeling laten aanvraag omgevingsvergunning Esdoornstraat ong (naast 1) te Someren",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-554015.html",
+   "tekst": "Aanleggen van twee inritten Esdoornstraat ong (naast 1)",
+   "datum": "2026-11-27T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T08:21:36.167592+00:00",
+   "bron": "Bekendmakingen Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-561814.html": {
+   "titel": "Aanvraag omgevingsvergunning Boerenkamplaan 18 te Someren",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-561814.html",
+   "tekst": "Wijzigen van de gevel woonhuis Boerenkamplaan 18",
+   "datum": "2026-12-02T00:00:00+00:00",
+   "eerst_gezien": "2026-12-02T08:48:06.907234+00:00",
+   "bron": "Bekendmakingen Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-551517.html": {
+   "titel": "Verlenen omgevingsvergunning Hemelaar 24 te Lierop",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-551517.html",
+   "tekst": "Plaatsen draagbalk tbv verwijderen van een draagmuur Hemelaar 24",
+   "datum": "2026-11-26T00:00:00+00:00",
+   "eerst_gezien": "2026-11-26T08:32:21.046484+00:00",
+   "bron": "Bekendmakingen Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "26-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-561486.html": {
+   "titel": "Gemeente Someren, aanvraag omgevingsvergunning, Industrielaan 10, Someren",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-561486.html",
+   "tekst": "",
+   "datum": "2026-12-02T00:00:00+00:00",
+   "eerst_gezien": "2026-12-02T08:29:57.697819+00:00",
+   "bron": "Bekendmakingen Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-561023.html": {
+   "titel": "Verlengen beslistermijn aanvraag omgevingsvergunning Broekstraat 6 te Someren",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-561023.html",
+   "tekst": "Realiseren gevelrenovatie en oprichten overkapping Broekstraat 6",
+   "datum": "2026-12-02T00:00:00+00:00",
+   "eerst_gezien": "2026-12-02T08:29:57.697819+00:00",
+   "bron": "Bekendmakingen Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-554600.html": {
+   "titel": "Gemeente Someren, melding Besluit activiteiten leefomgeving, ​ Hooghoefweg​​ te ​Someren",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-554600.html",
+   "tekst": "",
+   "datum": "2026-11-27T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T08:37:47.899416+00:00",
+   "bron": "Bekendmakingen Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-556070.html": {
+   "titel": "Voornemen tot verkoop van gemeentelijke grond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-556070.html",
+   "tekst": "",
+   "datum": "2026-11-30T00:00:00+00:00",
+   "eerst_gezien": "2026-11-30T08:11:56.765015+00:00",
+   "bron": "Bekendmakingen Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-556552.html": {
+   "titel": "Aanvraag omgevingsvergunning Berkeindje 11 te Lierop",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-556552.html",
+   "tekst": "Afwijken bestemming tijdelijk bewonen bijgebouw Berkeindje 11",
+   "datum": "2026-11-30T00:00:00+00:00",
+   "eerst_gezien": "2026-11-30T08:11:56.765015+00:00",
+   "bron": "Bekendmakingen Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-553413.html": {
+   "titel": "Aanvraag omgevingsvergunning Nederweertseweg 30 te Someren",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-553413.html",
+   "tekst": "Kappen van 11 bomen Nederweertseweg 30",
+   "datum": "2026-11-27T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T08:21:36.167592+00:00",
+   "bron": "Bekendmakingen Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-561818.html": {
+   "titel": "Verlenen omgevingsvergunning Wijtenhofstraat 16 te Someren",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-561818.html",
+   "tekst": "Uitbreiden van een woonhuis Wijtenhofstraat 16",
+   "datum": "2026-12-02T00:00:00+00:00",
+   "eerst_gezien": "2026-12-02T08:48:06.907234+00:00",
+   "bron": "Bekendmakingen Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-550972.html": {
+   "titel": "Ingetrokken aanvraag omgevingsvergunning Vaarsehoef ong (tussen 3 en 5) te Lierop",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-550972.html",
+   "tekst": "Oprichten meergeneratiewoning Vaarsehoef ong (tussen 3 en 5)",
+   "datum": "2026-11-26T00:00:00+00:00",
+   "eerst_gezien": "2026-11-26T08:15:52.251520+00:00",
+   "bron": "Bekendmakingen Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "26-11 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-553574.html": {
+   "titel": "Aanvraag omgevingsvergunning Breestraat 12 te Someren",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-553574.html",
+   "tekst": "Gewijzigd uitvoeren oprichten vleesvarkensstal Breestraat 12",
+   "datum": "2026-11-27T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T08:21:36.167592+00:00",
+   "bron": "Bekendmakingen Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108777766/kan-de-ai-chip-van-bernardo-uit-eindhoven-wereldmarktleider-nvidia-verslaan-technische-doorbraak-in-laboratorium.html": {
+   "titel": "Kan de AI-chip van Bernardo uit Eindhoven wereldmarktleider Nvidia verslaan' `Technische doorbraak in laboratorium`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108777766/kan-de-ai-chip-van-bernardo-uit-eindhoven-wereldmarktleider-nvidia-verslaan-technische-doorbraak-in-laboratorium.html",
+   "tekst": "",
+   "datum": "2026-12-02T06:19:03+00:00",
+   "eerst_gezien": "2026-12-02T06:20:06.270049+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 07:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108777743/kan-de-ai-chip-van-bernardo-uit-eindhoven-wereldmarktleider-nvidia-verslaan-technische-doorbraak-in-laboratorium.html": {
    "titel": "Kan de AI-chip van Bernardo uit Eindhoven wereldmarktleider Nvidia verslaan' `Technische doorbraak in laboratorium`",
@@ -16767,76 +16800,12 @@
    "prio": false,
    "tijd": "25-11 11:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108707706/het-piet-van-thielplein-was-een-saai-winkelplein-is-het-nu-wat.html": {
-   "titel": "Het Piet van Thielplein was een saai winkelplein: is het nu wat'",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108707706/het-piet-van-thielplein-was-een-saai-winkelplein-is-het-nu-wat.html",
-   "tekst": "",
-   "datum": "2026-11-25T10:31:03+00:00",
-   "eerst_gezien": "2026-11-25T10:42:05.958218+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108707705/cameras-tegen-afvaldumpers-in-den-haag-werkt-het-maar-eindhoven-wil-er-niet-aan-beginnen.html": {
-   "titel": "Camera`s tegen afvaldumpers' In Den Haag werkt het, maar Eindhoven wil er niet aan beginnen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108707705/cameras-tegen-afvaldumpers-in-den-haag-werkt-het-maar-eindhoven-wil-er-niet-aan-beginnen.html",
-   "tekst": "",
-   "datum": "2026-11-25T10:31:03+00:00",
-   "eerst_gezien": "2026-11-25T10:42:05.958218+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108707685/connie-palmen-komt-naar-helmond-en-vertelt-over-haar-veertigjarige-relatie-met-alcohol.html": {
-   "titel": "Connie Palmen komt naar Helmond en vertelt over haar `veertigjarige relatie` met alcohol",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108707685/connie-palmen-komt-naar-helmond-en-vertelt-over-haar-veertigjarige-relatie-met-alcohol.html",
-   "tekst": "",
-   "datum": "2026-11-25T10:28:06+00:00",
-   "eerst_gezien": "2026-11-25T10:42:05.958218+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108708149/helmond-eert-rolstoeltennisser-niels-vink-na-behalen-calendar-slam.html": {
    "titel": "Helmond eert rolstoeltennisser Niels Vink na behalen Calendar Slam",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108708149/helmond-eert-rolstoeltennisser-niels-vink-na-behalen-calendar-slam.html",
    "tekst": "",
    "datum": "2026-11-25T11:13:25+00:00",
    "eerst_gezien": "2026-11-25T11:14:11.610986+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108707669/connie-palmen-komt-naar-helmond-en-vertelt-over-haar-veertigjarige-relatie-met-alcohol.html": {
-   "titel": "Connie Palmen komt naar Helmond en vertelt over haar `veertigjarige relatie` met alcohol",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108707669/connie-palmen-komt-naar-helmond-en-vertelt-over-haar-veertigjarige-relatie-met-alcohol.html",
-   "tekst": "",
-   "datum": "2026-11-25T10:25:14+00:00",
-   "eerst_gezien": "2026-11-25T10:26:11.835579+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -16861,12 +16830,12 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 13,
    "fout": ""
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 5,
+   "aantal": 6,
    "fout": ""
   },
   "ED Asten": {
@@ -16930,19 +16899,19 @@
    "fout": ""
   },
   "Bekendmakingen Deurne": {
-   "ok": true,
-   "aantal": 19,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "TimeoutError: The read operation timed out"
   },
   "Bekendmakingen Asten": {
-   "ok": true,
-   "aantal": 16,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "TimeoutError: The read operation timed out"
   },
   "Bekendmakingen Someren": {
-   "ok": true,
-   "aantal": 12,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "HTTPError: HTTP Error 500: Internal Server Error"
   },
   "Drimble Helmond": {
    "ok": true,
@@ -16951,7 +16920,7 @@
   },
   "Drimble Deurne": {
    "ok": true,
-   "aantal": 9,
+   "aantal": 10,
    "fout": ""
   },
   "Drimble Asten": {
@@ -19886,6 +19855,30 @@
    "gem": [],
    "datum": "2026-12-02"
   },
+  "ECLI:NL:RVS:2026:5389": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5419": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5401": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:5406": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:5408": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:5410": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
   "ECLI:NL:RVS:2026:5528": {
    "gem": [],
    "datum": "2026-09-16"
@@ -19938,13 +19931,13 @@
    "gem": [],
    "datum": "2026-08-19"
   },
-  "ECLI:NL:RVS:2026:5777": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
   "ECLI:NL:RVS:2026:1840": {
    "gem": [],
    "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -20214,11 +20207,31 @@
    "gem": [],
    "datum": "2026-08-26"
   },
+  "ECLI:NL:RVS:2026:4930": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
   "ECLI:NL:RVS:2026:4982": {
    "gem": [],
    "datum": "2026-08-26"
   },
+  "ECLI:NL:RVS:2026:4983": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
   "ECLI:NL:RVS:2026:4988": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4989": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2024:5431": {
+   "gem": [],
+   "datum": "2024-12-24"
+  },
+  "ECLI:NL:RVS:2026:4991": {
    "gem": [],
    "datum": "2026-08-26"
   },
@@ -20234,13 +20247,49 @@
    "gem": [],
    "datum": "2026-07-14"
   },
+  "ECLI:NL:RVS:2026:4992": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4224": {
+   "gem": [],
+   "datum": "2026-07-14"
+  },
   "ECLI:NL:RVS:2026:4045": {
    "gem": [],
    "datum": "2026-07-15"
   },
+  "ECLI:NL:RVS:2026:4993": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
   "ECLI:NL:RVS:2026:4066": {
    "gem": [],
    "datum": "2026-07-15"
+  },
+  "ECLI:NL:RVS:2026:4994": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4067": {
+   "gem": [],
+   "datum": "2026-07-15"
+  },
+  "ECLI:NL:RVS:2026:4098": {
+   "gem": [],
+   "datum": "2026-07-15"
+  },
+  "ECLI:NL:RVS:2026:4099": {
+   "gem": [],
+   "datum": "2026-07-15"
+  },
+  "ECLI:NL:RVS:2026:4996": {
+   "gem": [
+    "Helmond"
+   ],
+   "titel": "Bij besluit van 17 oktober 2023 heeft het college van burgemeester en wethouders van Beverwijk aan RSB Brothers B.V. (RSB) een omgevingsvergunning verleend voor de realisatie van een …",
+   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:4996",
+   "datum": "2026-08-26"
   },
   "ECLI:NL:RVS:2026:4074": {
    "gem": [],
@@ -20250,9 +20299,49 @@
    "gem": [],
    "datum": "2026-07-16"
   },
+  "ECLI:NL:RVS:2026:4081": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4092": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4190": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4191": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4998": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
   "ECLI:NL:RVS:2026:4225": {
    "gem": [],
    "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4999": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5005": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5006": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5008": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5010": {
+   "gem": [],
+   "datum": "2026-08-26"
   },
   "ECLI:NL:RVS:2026:5013": {
    "gem": [],
@@ -20262,29 +20351,117 @@
    "gem": [],
    "datum": "2026-08-26"
   },
+  "ECLI:NL:RVS:2026:5015": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5018": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5019": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5021": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5022": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5023": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5025": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5026": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5027": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5497": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5324": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5925": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
   "ECLI:NL:RVS:2026:4569": {
    "gem": [],
    "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:1379": {
+   "gem": [],
+   "datum": "2026-03-11"
+  },
+  "ECLI:NL:RVS:2026:5475": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5919": {
+   "gem": [],
+   "datum": "2026-10-07"
   },
   "ECLI:NL:RVS:2026:5903": {
    "gem": [],
    "datum": "2026-10-07"
   },
-  "ECLI:NL:RVS:2026:1932": {
+  "ECLI:NL:RVS:2026:5804": {
    "gem": [],
-   "datum": "2026-04-08"
+   "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:461": {
+  "ECLI:NL:RVS:2026:5811": {
    "gem": [],
-   "datum": "2026-01-28"
+   "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:4217": {
+  "ECLI:NL:RVS:2026:5810": {
    "gem": [],
-   "datum": "2026-07-17"
+   "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:4303": {
+  "ECLI:NL:RVS:2026:5894": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5793": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5955": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5783": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:3195": {
+   "gem": [],
+   "datum": "2026-06-03"
+  },
+  "ECLI:NL:RVS:2026:4288": {
    "gem": [],
    "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2025:5683": {
+   "gem": [],
+   "datum": "2025-12-03"
+  },
+  "ECLI:NL:RVS:2026:4628": {
+   "gem": [],
+   "datum": "2026-08-12"
   }
  }
 }
