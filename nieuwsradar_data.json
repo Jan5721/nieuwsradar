@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "02-12-2026 07:41",
+ "bijgewerkt": "02-12-2026 07:59",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64988/vlierden-eerste-halte-van-lichtshow-door-deurne": {
    "titel": "Vlierden eerste halte van lichtshow door Deurne",
@@ -650,7 +650,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 07:10"
@@ -4181,6 +4181,23 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108777935/eindhoven-eist-dat-hermes-snel-iets-doet-aan-volle-bussen-die-reizigers-laten-staan.html": {
+   "titel": "Eindhoven eist dat Hermes snel iets doet aan volle bussen die reizigers laten staan",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108777935/eindhoven-eist-dat-hermes-snel-iets-doet-aan-volle-bussen-die-reizigers-laten-staan.html",
+   "tekst": "",
+   "datum": "2026-12-02T06:49:07+00:00",
+   "eerst_gezien": "2026-12-02T06:56:55.617052+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 07:49"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108777835/egis-investeert-67-miljoen-euro-in-luchthavens-deurne-en-oostende-zestien-voltijdse-equivalenten-verdwijnen.html": {
    "titel": "Egis investeert 6,7 miljoen euro in luchthavens Deurne en Oostende, zestien voltijdse equivalenten verdwijnen",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108777835/egis-investeert-67-miljoen-euro-in-luchthavens-deurne-en-oostende-zestien-voltijdse-equivalenten-verdwijnen.html",
@@ -4193,7 +4210,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5709,24 +5726,6 @@
    "prio": false,
    "tijd": "01-12 08:53"
   },
-  "https://112brabant.nl/2026/11/30/vier-voertuigen-botsen-achterop-elkaar-weg-wordt-afgesloten/": {
-   "titel": "Vier voertuigen botsen achterop elkaar, weg wordt afgesloten",
-   "link": "https://112brabant.nl/2026/11/30/vier-voertuigen-botsen-achterop-elkaar-weg-wordt-afgesloten/",
-   "tekst": "DEURNE - Op de Helmondsingel in Deurne, tussen Deurne en Helmond, zijn vier voertuigen met elkaar in botsing gekomen. Het gaat om twee personenauto's, waarvan één een taxi, een veewagen en een vrachtwagen. Alle voertuigen reden achter op elkaar en botsten vlakbij een …",
-   "datum": "2026-11-30T16:22:04+00:00",
-   "eerst_gezien": "2026-11-30T16:36:03.484868+00:00",
-   "bron": "112Brabant",
-   "gemeenten": [
-    "Helmond",
-    "Deurne"
-   ],
-   "soort": "112-nieuws",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 17:22"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
    "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
@@ -5760,6 +5759,24 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://112brabant.nl/2026/11/30/vier-voertuigen-botsen-achterop-elkaar-weg-wordt-afgesloten/": {
+   "titel": "Vier voertuigen botsen achterop elkaar, weg wordt afgesloten",
+   "link": "https://112brabant.nl/2026/11/30/vier-voertuigen-botsen-achterop-elkaar-weg-wordt-afgesloten/",
+   "tekst": "DEURNE - Op de Helmondsingel in Deurne, tussen Deurne en Helmond, zijn vier voertuigen met elkaar in botsing gekomen. Het gaat om twee personenauto's, waarvan één een taxi, een veewagen en een vrachtwagen. Alle voertuigen reden achter op elkaar en botsten vlakbij een …",
+   "datum": "2026-11-30T16:22:04+00:00",
+   "eerst_gezien": "2026-11-30T16:36:03.484868+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Helmond",
+    "Deurne"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 17:22"
   },
   "https://www.ed.nl/deurne/zestien-voltijdse-equivalenten-verdwijnen-bij-antwerp-city-airport-na-vertrek-tui-fly~ad98d8e3/": {
    "titel": "Zestien voltijdse equivalenten verdwijnen bij Antwerp City Airport na vertrek TUI fly",
@@ -15306,23 +15323,6 @@
    "prio": false,
    "tijd": "25-11 11:01"
   },
-  "https://www.ed.nl/helmond/automobilist-gooit-zakken-met-joints-uit-raam-tijdens-politiecontrole-in-helmond~a7134004/": {
-   "titel": "Automobilist gooit zakken met joints uit raam tijdens politiecontrole in Helmond",
-   "link": "https://www.ed.nl/helmond/automobilist-gooit-zakken-met-joints-uit-raam-tijdens-politiecontrole-in-helmond~a7134004/",
-   "tekst": "Een automobilist is dinsdagavond aangehouden in Helmond op verdenking van het bezit van en de handel in softdrugs. De man gooide tijdens een politieachtervolging twee zakken uit zijn auto. Daarin bleken voorgedraaide joints te zitten.",
-   "datum": "2026-11-25T06:49:01+00:00",
-   "eerst_gezien": "2026-11-25T06:57:30.525043+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-11 07:49"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108714709/al-vier-jaar-dezelfde-burenruzie-in-helmond-de-rechter-is-er-klaar-mee-hier-word-je-echt-niet-gelukkiger-van.html": {
    "titel": "Al vier jaar dezelfde burenruzie in Helmond, de rechter is er klaar mee: `Hier word je echt niet gelukkiger van`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108714709/al-vier-jaar-dezelfde-burenruzie-in-helmond-de-rechter-is-er-klaar-mee-hier-word-je-echt-niet-gelukkiger-van.html",
@@ -15535,23 +15535,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "25-11 10:00"
-  },
-  "https://www.ed.nl/asten/werkgroep-veldbiologie-houdt-winterwandeling-in-asten-heusden~ac5d2870/": {
-   "titel": "Werkgroep Veldbiologie houdt winterwandeling in Asten-Heusden",
-   "link": "https://www.ed.nl/asten/werkgroep-veldbiologie-houdt-winterwandeling-in-asten-heusden~ac5d2870/",
-   "tekst": "Leden van de werkgroep Veldbiologie maken een wandeling door De Peel. Dinsdag 22 december start de wandeling om 09.15 uur bij de Kokmeeuwenweg in Asten-Heusden.",
-   "datum": "2026-11-25T06:39:00+00:00",
-   "eerst_gezien": "2026-11-25T06:41:38.719048+00:00",
-   "bron": "ED Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-11 07:39"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108711686/weekendtips-deze-dingen-doe-je-in-eindhoven-27-29-november.html": {
    "titel": "Weekendtips: deze dingen doe je in Eindhoven (27 - 29 november)",
@@ -16643,7 +16626,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "25-11 08:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108706120/brand-bij-kasteel-van-sinterklaas-accucontainer-vat-vlam.html": {
    "titel": "Brand bij kasteel van Sinterklaas, accucontainer vat vlam",
@@ -16678,23 +16662,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108706073/burgemeester-dijsselbloem-ziet-rechtsextremisme-in-eindhoven-toenemen-vooral-online.html": {
-   "titel": "Burgemeester Dijsselbloem ziet rechtsextremisme in Eindhoven toenemen, vooral online",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108706073/burgemeester-dijsselbloem-ziet-rechtsextremisme-in-eindhoven-toenemen-vooral-online.html",
-   "tekst": "",
-   "datum": "2026-11-25T06:49:08+00:00",
-   "eerst_gezien": "2026-11-25T06:57:30.525043+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-11 07:49"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108706896/nationaal-theaterweekend-hier-in-helmond-kun-je-lekker-goedkoop-naar-een-voorstelling.html": {
    "titel": "Nationaal Theaterweekend: hier in Helmond kun je lekker goedkoop naar een voorstelling",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108706896/nationaal-theaterweekend-hier-in-helmond-kun-je-lekker-goedkoop-naar-een-voorstelling.html",
@@ -16727,22 +16694,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "25-11 09:01"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108706087/automobilist-gooit-zakken-met-joints-uit-raam-tijdens-politiecontrole-in-helmond.html": {
-   "titel": "Automobilist gooit zakken met joints uit raam tijdens politiecontrole in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108706087/automobilist-gooit-zakken-met-joints-uit-raam-tijdens-politiecontrole-in-helmond.html",
-   "tekst": "",
-   "datum": "2026-11-25T06:51:02+00:00",
-   "eerst_gezien": "2026-11-25T06:57:30.525043+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   }
  },
  "bronnen": {
@@ -16843,7 +16794,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 18,
+   "aantal": 19,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -16868,7 +16819,7 @@
   },
   "112Brabant": {
    "ok": true,
-   "aantal": 1,
+   "aantal": 0,
    "fout": ""
   },
   "Raad van State": {
@@ -19211,13 +19162,13 @@
    "gem": [],
    "datum": "2026-08-19"
   },
-  "ECLI:NL:RVS:2026:5777": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
   "ECLI:NL:RVS:2026:1840": {
    "gem": [],
    "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -19535,10 +19486,6 @@
    "gem": [],
    "datum": "2026-07-14"
   },
-  "ECLI:NL:RVS:2026:4045": {
-   "gem": [],
-   "datum": "2026-07-15"
-  },
   "ECLI:NL:RVS:2026:4993": {
    "gem": [],
    "datum": "2026-08-26"
@@ -19547,49 +19494,13 @@
    "gem": [],
    "datum": "2026-07-15"
   },
-  "ECLI:NL:RVS:2026:4994": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
   "ECLI:NL:RVS:2026:4067": {
-   "gem": [],
-   "datum": "2026-07-15"
-  },
-  "ECLI:NL:RVS:2026:4098": {
    "gem": [],
    "datum": "2026-07-15"
   },
   "ECLI:NL:RVS:2026:4099": {
    "gem": [],
    "datum": "2026-07-15"
-  },
-  "ECLI:NL:RVS:2026:4996": {
-   "gem": [
-    "Helmond"
-   ],
-   "titel": "Bij besluit van 17 oktober 2023 heeft het college van burgemeester en wethouders van Beverwijk aan RSB Brothers B.V. (RSB) een omgevingsvergunning verleend voor de realisatie van een …",
-   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:4996",
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:4074": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4076": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4081": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4092": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4190": {
-   "gem": [],
-   "datum": "2026-07-16"
   },
   "ECLI:NL:RVS:2026:4191": {
    "gem": [],
@@ -19599,13 +19510,37 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:4225": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
   "ECLI:NL:RVS:2026:5005": {
    "gem": [],
    "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5014": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5019": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5026": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5324": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5919": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2025:5683": {
+   "gem": [],
+   "datum": "2025-12-03"
+  },
+  "ECLI:NL:RVS:2026:1808": {
+   "gem": [],
+   "datum": "2026-04-01"
   }
  }
 }
