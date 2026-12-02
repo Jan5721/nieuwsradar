@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "02-12-2026 02:46",
+ "bijgewerkt": "02-12-2026 03:04",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/64988/vlierden-eerste-halte-van-lichtshow-door-deurne": {
    "titel": "Vlierden eerste halte van lichtshow door Deurne",
@@ -1172,7 +1172,7 @@
   "https://www.omroepbrabant.nl/nieuws/6036037/brand-in-container-bij-kasteel-van-sinterklaas-in-helmond": {
    "titel": "Brand in container bij Kasteel van Sinterklaas in Helmond",
    "link": "https://www.omroepbrabant.nl/nieuws/6036037/brand-in-container-bij-kasteel-van-sinterklaas-in-helmond",
-   "tekst": "VIDEO woensdag In een container aan het Kasteelplein in Helmond is dinsdagnacht brand uitgebroken. De container met daarin een grote accu stond vlakbij Kasteel Helmond, dat voor de sinterklaasperiode is ingericht als het Kasteel van …",
+   "tekst": "VIDEO 25 november 2026 In een container aan het Kasteelplein in Helmond is dinsdagnacht brand uitgebroken. De container met daarin een grote accu stond vlakbij Kasteel Helmond, dat voor de sinterklaasperiode is ingericht als het Kasteel …",
    "datum": "2026-11-25T05:21:34.098671+00:00",
    "eerst_gezien": "2026-11-25T05:21:34.098671+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -4939,7 +4939,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "02-12 02:27"
@@ -19156,13 +19156,13 @@
    "gem": [],
    "datum": "2026-08-19"
   },
-  "ECLI:NL:RVS:2026:1840": {
-   "gem": [],
-   "datum": "2026-04-01"
-  },
   "ECLI:NL:RVS:2026:5777": {
    "gem": [],
    "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:1840": {
+   "gem": [],
+   "datum": "2026-04-01"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -19500,47 +19500,11 @@
    "gem": [],
    "datum": "2026-07-15"
   },
-  "ECLI:NL:RVS:2026:4098": {
-   "gem": [],
-   "datum": "2026-07-15"
-  },
-  "ECLI:NL:RVS:2026:4099": {
-   "gem": [],
-   "datum": "2026-07-15"
-  },
-  "ECLI:NL:RVS:2026:4996": {
-   "gem": [
-    "Helmond"
-   ],
-   "titel": "Bij besluit van 17 oktober 2023 heeft het college van burgemeester en wethouders van Beverwijk aan RSB Brothers B.V. (RSB) een omgevingsvergunning verleend voor de realisatie van een …",
-   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:4996",
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:4074": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
   "ECLI:NL:RVS:2026:4076": {
    "gem": [],
    "datum": "2026-07-16"
   },
-  "ECLI:NL:RVS:2026:4081": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4092": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4190": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4998": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:4225": {
+  "ECLI:NL:RVS:2026:4191": {
    "gem": [],
    "datum": "2026-07-16"
   },
@@ -19548,9 +19512,33 @@
    "gem": [],
    "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:5006": {
+  "ECLI:NL:RVS:2026:5008": {
    "gem": [],
    "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5018": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5021": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5804": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:4628": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2026:6240": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:4203": {
+   "gem": [],
+   "datum": "2026-07-20"
   }
  }
 }
