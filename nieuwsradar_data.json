@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "03-12-2026 01:55",
+ "bijgewerkt": "03-12-2026 02:15",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65046/deurnenaar-aangehouden-voor-spoorsabotage-op-prinsjesdag": {
    "titel": "Deurnenaar aangehouden voor spoorsabotage op Prinsjesdag",
@@ -4532,6 +4532,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 19:27"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226020257a2helmondrit144063": {
+   "titel": "A2 Helmond Rit: 144063",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226020257a2helmondrit144063",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-03T02:02:57+01:00",
+   "eerst_gezien": "2026-12-03T01:11:57.804148+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "03-12 02:02"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#031226004155a1helmondrit144048": {
    "titel": "A1 Helmond Rit: 144048",
@@ -16871,7 +16888,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 34,
+   "aantal": 35,
    "fout": ""
   },
   "112Brabant": {
@@ -20179,19 +20196,15 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5516": {
+  "ECLI:NL:RVS:2026:5512": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5518": {
+  "ECLI:NL:RVS:2026:5515": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5519": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5522": {
+  "ECLI:NL:RVS:2026:5521": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -20206,6 +20219,14 @@
   "ECLI:NL:RVS:2026:5419": {
    "gem": [],
    "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5401": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:5528": {
+   "gem": [],
+   "datum": "2026-09-16"
   }
  }
 }
