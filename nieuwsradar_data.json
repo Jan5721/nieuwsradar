@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "03-12-2026 06:34",
+ "bijgewerkt": "03-12-2026 06:53",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65046/deurnenaar-aangehouden-voor-spoorsabotage-op-prinsjesdag": {
    "titel": "Deurnenaar aangehouden voor spoorsabotage op Prinsjesdag",
@@ -632,7 +632,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 06:30"
@@ -3668,12 +3668,12 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108788707/na-felle-kritiek-forum-steunt-helmonds-burgemeester-plan-om-scholieren-voor-te-lichten-over-geweld.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/108788782/na-felle-kritiek-forum-steunt-helmonds-burgemeester-plan-om-scholieren-voor-te-lichten-over-geweld.html": {
    "titel": "Na felle kritiek Forum steunt Helmonds burgemeester plan om scholieren voor te lichten over geweld",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108788707/na-felle-kritiek-forum-steunt-helmonds-burgemeester-plan-om-scholieren-voor-te-lichten-over-geweld.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108788782/na-felle-kritiek-forum-steunt-helmonds-burgemeester-plan-om-scholieren-voor-te-lichten-over-geweld.html",
    "tekst": "",
-   "datum": "2026-12-03T05:31:03+00:00",
-   "eerst_gezien": "2026-12-03T05:31:52.439111+00:00",
+   "datum": "2026-12-03T05:49:07+00:00",
+   "eerst_gezien": "2026-12-03T05:50:30.329910+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -3696,7 +3696,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -3949,23 +3949,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108783736/de-mannen-die-nog-met-een-trekzaag-konden-werken-in-de-rips-hadden-geen-radio-nodig-ze-praatten-met-elkaar.html": {
-   "titel": "De mannen die nog met een trekzaag konden werken in De Rips, hadden geen radio nodig: ze praatten met elkaar",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108783736/de-mannen-die-nog-met-een-trekzaag-konden-werken-in-de-rips-hadden-geen-radio-nodig-ze-praatten-met-elkaar.html",
-   "tekst": "",
-   "datum": "2026-12-02T19:19:03+00:00",
-   "eerst_gezien": "2026-12-02T19:26:52.328801+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 20:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108788438/derde-verdachte-aangehouden-voor-spoorsabotage-op-prinsjesdag.html": {
    "titel": "Derde verdachte aangehouden voor spoorsabotage op Prinsjesdag",
@@ -5262,6 +5245,39 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108788707/na-felle-kritiek-forum-steunt-helmonds-burgemeester-plan-om-scholieren-voor-te-lichten-over-geweld.html": {
+   "titel": "Na felle kritiek Forum steunt Helmonds burgemeester plan om scholieren voor te lichten over geweld",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108788707/na-felle-kritiek-forum-steunt-helmonds-burgemeester-plan-om-scholieren-voor-te-lichten-over-geweld.html",
+   "tekst": "",
+   "datum": "2026-12-03T05:31:03+00:00",
+   "eerst_gezien": "2026-12-03T05:31:52.439111+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108783736/de-mannen-die-nog-met-een-trekzaag-konden-werken-in-de-rips-hadden-geen-radio-nodig-ze-praatten-met-elkaar.html": {
+   "titel": "De mannen die nog met een trekzaag konden werken in De Rips, hadden geen radio nodig: ze praatten met elkaar",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108783736/de-mannen-die-nog-met-een-trekzaag-konden-werken-in-de-rips-hadden-geen-radio-nodig-ze-praatten-met-elkaar.html",
+   "tekst": "",
+   "datum": "2026-12-02T19:19:03+00:00",
+   "eerst_gezien": "2026-12-02T19:26:52.328801+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 20:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108783719/weekendtips-deze-dingen-doe-je-in-eindhoven-4-6-december.html": {
    "titel": "Weekendtips: deze dingen doe je in Eindhoven (4 - 6 december)",
@@ -8583,23 +8599,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "01-12 07:01"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226063730a2helmondrit143161": {
-   "titel": "A2 Helmond Rit: 143161",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226063730a2helmondrit143161",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-01T06:37:30+01:00",
-   "eerst_gezien": "2026-12-01T05:49:54.922513+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "01-12 06:37"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108771296/rijden-in-donker-in-helmond-wolfsputter-baan-afgelopen-jaren-plek-met-meeste-ongelukken.html": {
    "titel": "Rijden in donker in Helmond: Wolfsputter Baan afgelopen jaren plek met meeste ongelukken",
@@ -16968,7 +16967,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 18,
+   "aantal": 17,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -20276,19 +20275,7 @@
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5376": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
   "ECLI:NL:RVS:2026:5378": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5380": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5385": {
    "gem": [],
    "datum": "2026-09-11"
   },
@@ -20300,10 +20287,6 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5515": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5516": {
    "gem": [],
    "datum": "2026-09-16"
@@ -20312,23 +20295,31 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5519": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5521": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5522": {
+  "ECLI:NL:RVS:2026:5406": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:5410": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:5528": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5523": {
+  "ECLI:NL:RVS:2026:5529": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:6074": {
+  "ECLI:NL:RVS:2026:5530": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:6069": {
    "gem": [],
    "datum": "2026-10-14"
   }
