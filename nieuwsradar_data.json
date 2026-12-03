@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "03-12-2026 02:15",
+ "bijgewerkt": "03-12-2026 02:33",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65046/deurnenaar-aangehouden-voor-spoorsabotage-op-prinsjesdag": {
    "titel": "Deurnenaar aangehouden voor spoorsabotage op Prinsjesdag",
@@ -4545,7 +4545,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "03-12 02:02"
@@ -20128,13 +20128,13 @@
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5506": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5302": {
    "gem": [],
    "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5506": {
+   "gem": [],
+   "datum": "2026-09-16"
   },
   "ECLI:NL:RVS:2026:5507": {
    "gem": [],
@@ -20204,7 +20204,15 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5521": {
+  "ECLI:NL:RVS:2026:5516": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5518": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5519": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -20212,21 +20220,13 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:6074": {
+  "ECLI:NL:RVS:2026:5389": {
    "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-09-11"
   },
   "ECLI:NL:RVS:2026:5419": {
    "gem": [],
    "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5401": {
-   "gem": [],
-   "datum": "2026-09-14"
-  },
-  "ECLI:NL:RVS:2026:5528": {
-   "gem": [],
-   "datum": "2026-09-16"
   }
  }
 }
