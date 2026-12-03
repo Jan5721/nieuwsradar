@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "03-12-2026 05:38",
+ "bijgewerkt": "03-12-2026 05:58",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65046/deurnenaar-aangehouden-voor-spoorsabotage-op-prinsjesdag": {
    "titel": "Deurnenaar aangehouden voor spoorsabotage op Prinsjesdag",
@@ -4562,7 +4562,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "03-12 05:26"
@@ -20162,13 +20162,13 @@
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5302": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
   "ECLI:NL:RVS:2026:5506": {
    "gem": [],
    "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5302": {
+   "gem": [],
+   "datum": "2026-09-11"
   },
   "ECLI:NL:RVS:2026:5507": {
    "gem": [],
@@ -20202,69 +20202,53 @@
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5373": {
+  "ECLI:NL:RVS:2026:5375": {
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5376": {
+  "ECLI:NL:RVS:2026:5380": {
    "gem": [],
    "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5385": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5511": {
+   "gem": [],
+   "datum": "2026-09-16"
   },
   "ECLI:NL:RVS:2026:5515": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5518": {
+  "ECLI:NL:RVS:2026:5516": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5522": {
+  "ECLI:NL:RVS:2026:5521": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:6074": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:5401": {
-   "gem": [],
-   "datum": "2026-09-14"
-  },
-  "ECLI:NL:RVS:2026:5529": {
+  "ECLI:NL:RVS:2026:5523": {
    "gem": [],
    "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5419": {
+   "gem": [],
+   "datum": "2026-09-11"
   },
   "ECLI:NL:RVS:2026:6043": {
    "gem": [],
    "datum": "2026-10-15"
   },
-  "ECLI:NL:RVS:2026:528": {
+  "ECLI:NL:RVS:2026:5630": {
    "gem": [],
-   "datum": "2026-02-02"
+   "datum": "2026-09-23"
   },
-  "ECLI:NL:RVS:2026:3406": {
+  "ECLI:NL:RVS:2026:4737": {
    "gem": [],
-   "datum": "2026-06-24"
-  },
-  "ECLI:NL:RVS:2026:4600": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:4505": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:4536": {
-   "gem": [],
-   "datum": "2026-08-06"
-  },
-  "ECLI:NL:RVS:2026:4554": {
-   "gem": [],
-   "datum": "2026-08-06"
-  },
-  "ECLI:NL:RVS:2026:4631": {
-   "gem": [],
-   "datum": "2026-08-06"
+   "datum": "2026-08-12"
   }
  }
 }
