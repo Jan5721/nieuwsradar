@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "03-12-2026 08:27",
+ "bijgewerkt": "03-12-2026 08:45",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65046/deurnenaar-aangehouden-voor-spoorsabotage-op-prinsjesdag": {
    "titel": "Deurnenaar aangehouden voor spoorsabotage op Prinsjesdag",
@@ -961,19 +961,19 @@
    "prio": false,
    "tijd": "02-12 11:02"
   },
-  "https://www.omroepbrabant.nl/nieuws/6037198/uur-vertraging-op-a67-na-ongeluk-rijstrook-afgesloten-bij-geldrop": {
-   "titel": "Uur vertraging op A67 na ongeluk: rijstrook afgesloten bij Geldrop",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037198/uur-vertraging-op-a67-na-ongeluk-rijstrook-afgesloten-bij-geldrop",
-   "tekst": "Verkeer op de A67 van Venlo naar Eindhoven heeft donderdag een uur vertraging door een ongeval. Het ongeluk gebeurde tussen Asten en Geldrop. De linkerrijstrook is dicht. Het is niet bekend wat er precies is gebeurd. Volgens Rijkswaterstaat is een berger onderweg om de betrokken …",
+  "https://www.omroepbrabant.nl/nieuws/6037198/uur-vertraging-op-a67-na-ongeluk-met-drie-voertuigen": {
+   "titel": "Uur vertraging op A67 na ongeluk met drie voertuigen",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037198/uur-vertraging-op-a67-na-ongeluk-met-drie-voertuigen",
+   "tekst": "Verkeer op de A67 van Venlo naar Eindhoven had donderdag ruim een uur vertraging door een ongeval. Tussen Asten en Geldrop gebeurde rond zeven uur een ongeluk tussen drie voertuigen. De linkerrijstrook ging tijdelijk dicht. Het is niet bekend wat er precies is gebeurd. …",
    "datum": "2026-12-03T06:24:04+00:00",
-   "eerst_gezien": "2026-12-03T07:04:09.752692+00:00",
+   "eerst_gezien": "2026-12-03T07:42:37.849560+00:00",
    "bron": "Omroep Brabant",
    "gemeenten": [
     "Asten"
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 07:24"
@@ -2615,24 +2615,6 @@
    "prio": false,
    "tijd": "30-11 10:41"
   },
-  "https://www.someren.nl/nieuws/artikel/gratis-naar-museum-klok-peel-voor-gezinnen-met-een-kleine-portemonnee": {
-   "titel": "Gratis naar Museum Klok & Peel voor gezinnen met een kleine portemonnee",
-   "link": "https://www.someren.nl/nieuws/artikel/gratis-naar-museum-klok-peel-voor-gezinnen-met-een-kleine-portemonnee",
-   "tekst": "Tussen 21 december en 3 januari kunnen gezinnen met een laag inkomen gratis een bezoek brengen aan Museum Klok & Peel in Asten. Deze actie is een samenwerking tussen Stichting Leergeld en Museum Klok & Peel, mogelijk gemaakt met steun van gemeente Asten en Someren.",
-   "datum": "2026-11-26T07:24:01+00:00",
-   "eerst_gezien": "2026-11-26T07:43:09.141812+00:00",
-   "bron": "Gemeente Someren",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "26-11 08:24"
-  },
   "https://zoek.officielebekendmakingen.nl/gmb-2026-556372.html": {
    "titel": "Verordening onroerende-zaakbelastingen Helmond 2027",
    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-556372.html",
@@ -3663,7 +3645,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 08:13"
@@ -3934,6 +3916,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108789370/derde-verdachte-aangehouden-voor-spoorincidenten-op-prinsjesdag-in-brabant.html": {
+   "titel": "Derde verdachte aangehouden voor spoorincidenten op Prinsjesdag in Brabant",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108789370/derde-verdachte-aangehouden-voor-spoorincidenten-op-prinsjesdag-in-brabant.html",
+   "tekst": "Het onderzoek naar de grootschalige verstoringen op het spoor tijdens Prinsjesdag heeft opnieuw geleid tot een arrestatie. De politie...",
+   "datum": "2026-12-03T07:36:08+00:00",
+   "eerst_gezien": "2026-12-03T07:42:37.849560+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "03-12 08:36"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108788438/derde-verdachte-aangehouden-voor-spoorsabotage-op-prinsjesdag.html": {
    "titel": "Derde verdachte aangehouden voor spoorsabotage op Prinsjesdag",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108788438/derde-verdachte-aangehouden-voor-spoorsabotage-op-prinsjesdag.html",
@@ -4163,22 +4162,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 17:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108782634/jongen-zorg-ervoor-dat-ik-op-mijn-sterfbed-niet-lijd-zei-rob-in-zorginstelling-deurne-tegen-zijn-vriend-die-nu-12-jaar.html": {
-   "titel": "`Jongen, zorg ervoor dat ik op mijn sterfbed niet lijd`, zei Rob in zorginstelling Deurne tegen zijn vriend, die nu 12 jaar...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108782634/jongen-zorg-ervoor-dat-ik-op-mijn-sterfbed-niet-lijd-zei-rob-in-zorginstelling-deurne-tegen-zijn-vriend-die-nu-12-jaar.html",
-   "tekst": "",
-   "datum": "2026-12-02T16:29:05+00:00",
-   "eerst_gezien": "2026-12-02T16:38:49.232779+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108787058/waarom-asten-afziet-van-renovatie-van-zwembad-de-schop-nieuwbouw-kost-vooraf-meer-maar-daarna-jaarlijks-minder.html": {
    "titel": "Waarom Asten afziet van renovatie van zwembad De Schop: nieuwbouw kost vooraf meer, maar daarna jaarlijks minder",
@@ -4597,7 +4580,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "03-12 08:15"
@@ -4614,7 +4597,7 @@
    ],
    "soort": "112 politie",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "03-12 08:14"
@@ -5280,6 +5263,39 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6037198/uur-vertraging-op-a67-na-ongeluk-rijstrook-afgesloten-bij-geldrop": {
+   "titel": "Uur vertraging op A67 na ongeluk: rijstrook afgesloten bij Geldrop",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037198/uur-vertraging-op-a67-na-ongeluk-rijstrook-afgesloten-bij-geldrop",
+   "tekst": "Verkeer op de A67 van Venlo naar Eindhoven heeft donderdag een uur vertraging door een ongeval. Het ongeluk gebeurde tussen Asten en Geldrop. De linkerrijstrook is dicht. Het is niet bekend wat er precies is gebeurd. Volgens Rijkswaterstaat is een berger onderweg om de betrokken …",
+   "datum": "2026-12-03T06:24:04+00:00",
+   "eerst_gezien": "2026-12-03T07:04:09.752692+00:00",
+   "bron": "Omroep Brabant",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "03-12 07:24"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108782634/jongen-zorg-ervoor-dat-ik-op-mijn-sterfbed-niet-lijd-zei-rob-in-zorginstelling-deurne-tegen-zijn-vriend-die-nu-12-jaar.html": {
+   "titel": "`Jongen, zorg ervoor dat ik op mijn sterfbed niet lijd`, zei Rob in zorginstelling Deurne tegen zijn vriend, die nu 12 jaar...",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108782634/jongen-zorg-ervoor-dat-ik-op-mijn-sterfbed-niet-lijd-zei-rob-in-zorginstelling-deurne-tegen-zijn-vriend-die-nu-12-jaar.html",
+   "tekst": "",
+   "datum": "2026-12-02T16:29:05+00:00",
+   "eerst_gezien": "2026-12-02T16:38:49.232779+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108789179/philips-zwaar-in-de-fout-met-ontslag-leidinggevende-het-helpt-ons-als-we-hem-lozen.html": {
    "titel": "Philips zwaar in de fout met ontslag leidinggevende: `Het helpt ons als we hem lozen`",
@@ -15837,23 +15853,6 @@
    "prio": false,
    "tijd": "26-11 19:13"
   },
-  "https://www.helmondnu.nl/algemeen/algemeen/20565/henk-van-dijk-een-vertrouwd-gezicht-een-warm-hart-en-altijd-e": {
-   "titel": "Henk van Dijk: een vertrouwd gezicht, een warm hart en altijd een camera bij de hand",
-   "link": "https://www.helmondnu.nl/algemeen/algemeen/20565/henk-van-dijk-een-vertrouwd-gezicht-een-warm-hart-en-altijd-e",
-   "tekst": "12 augustus 1946 - 25 november 2026",
-   "datum": "2026-11-26T07:38:00+00:00",
-   "eerst_gezien": "2026-11-26T21:08:17.549243+00:00",
-   "bron": "De Loop (HelmondNu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "lokale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "26-11 08:38"
-  },
   "https://www.ed.nl/deurne/eerste-schooldag-in-someren-komt-dichtbij-voor-280-getroffen-kinderen-uit-deurne-iedereen-staat-voor-elkaar-klaar~a408ed2f/": {
    "titel": "Eerste schooldag in Someren komt dichtbij voor 280 getroffen kinderen uit Deurne: ‘Iedereen staat voor elkaar klaar’",
    "link": "https://www.ed.nl/deurne/eerste-schooldag-in-someren-komt-dichtbij-voor-280-getroffen-kinderen-uit-deurne-iedereen-staat-voor-elkaar-klaar~a408ed2f/",
@@ -17028,7 +17027,7 @@
   },
   "Gemeente Someren": {
    "ok": true,
-   "aantal": 4,
+   "aantal": 3,
    "fout": ""
   },
   "Bekendmakingen Helmond": {
@@ -20317,9 +20316,21 @@
    "gem": [],
    "datum": "2026-09-11"
   },
+  "ECLI:NL:RVS:2026:5506": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5507": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5508": {
    "gem": [],
    "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5304": {
+   "gem": [],
+   "datum": "2026-09-11"
   },
   "ECLI:NL:RVS:2026:5365": {
    "gem": [],
@@ -20330,6 +20341,10 @@
    "datum": "2026-09-11"
   },
   "ECLI:NL:RVS:2026:5370": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5371": {
    "gem": [],
    "datum": "2026-09-11"
   },
@@ -20349,117 +20364,41 @@
    "gem": [],
    "datum": "2026-09-11"
   },
+  "ECLI:NL:RVS:2026:5378": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
   "ECLI:NL:RVS:2026:5380": {
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5515": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5516": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5518": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5522": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5389": {
+  "ECLI:NL:RVS:2026:5385": {
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5410": {
-   "gem": [],
-   "datum": "2026-09-14"
-  },
-  "ECLI:NL:RVS:2026:6069": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:5531": {
+  "ECLI:NL:RVS:2026:5511": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:6043": {
+  "ECLI:NL:RVS:2026:5512": {
    "gem": [],
-   "datum": "2026-10-15"
+   "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:1840": {
+  "ECLI:NL:RVS:2026:5519": {
    "gem": [],
-   "datum": "2026-04-01"
+   "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:4504": {
+  "ECLI:NL:RVS:2026:5523": {
    "gem": [],
-   "datum": "2026-08-05"
+   "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:4563": {
+  "ECLI:NL:RVS:2026:6074": {
    "gem": [],
-   "datum": "2026-08-05"
+   "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:4552": {
+  "ECLI:NL:RVS:2026:5419": {
    "gem": [],
-   "datum": "2026-08-06"
-  },
-  "ECLI:NL:RVS:2026:4539": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4540": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4721": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4723": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4727": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4341": {
-   "gem": [],
-   "datum": "2026-07-27"
-  },
-  "ECLI:NL:RVS:2026:4818": {
-   "gem": [],
-   "datum": "2026-08-20"
-  },
-  "ECLI:NL:RVS:2026:4837": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:4982": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:4190": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:1379": {
-   "gem": [],
-   "datum": "2026-03-11"
-  },
-  "ECLI:NL:RVS:2026:1942": {
-   "gem": [],
-   "datum": "2026-04-08"
-  },
-  "ECLI:NL:RVS:2026:4177": {
-   "gem": [],
-   "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:4274": {
-   "gem": [],
-   "datum": "2026-07-22"
+   "datum": "2026-09-11"
   }
  }
 }
