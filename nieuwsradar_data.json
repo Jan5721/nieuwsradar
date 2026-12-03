@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "03-12-2026 04:24",
+ "bijgewerkt": "03-12-2026 04:42",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65046/deurnenaar-aangehouden-voor-spoorsabotage-op-prinsjesdag": {
    "titel": "Deurnenaar aangehouden voor spoorsabotage op Prinsjesdag",
@@ -3898,6 +3898,23 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108788438/derde-verdachte-aangehouden-voor-spoorsabotage-op-prinsjesdag.html": {
+   "titel": "Derde verdachte aangehouden voor spoorsabotage op Prinsjesdag",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108788438/derde-verdachte-aangehouden-voor-spoorsabotage-op-prinsjesdag.html",
+   "tekst": "De politie heeft opnieuw iemand aangehouden in het onderzoek naar de sabotage van het spoor op 15 september. Het gaat om een man van 56 uit de Brabant",
+   "datum": "2026-12-03T03:30:10+00:00",
+   "eerst_gezien": "2026-12-03T03:39:35.932988+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "03-12 04:30"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108788201/eis-12-jaar-voor-moord-op-zieke-stiefvader-van-partner-in-deurne.html": {
    "titel": "Eis 12 jaar voor moord op zieke stiefvader van partner in Deurne",
@@ -16873,7 +16890,7 @@
   },
   "Drimble Deurne": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 15,
    "fout": ""
   },
   "Drimble Asten": {
@@ -20128,13 +20145,13 @@
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5506": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5302": {
    "gem": [],
    "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5506": {
+   "gem": [],
+   "datum": "2026-09-16"
   },
   "ECLI:NL:RVS:2026:5507": {
    "gem": [],
@@ -20200,6 +20217,10 @@
    "gem": [],
    "datum": "2026-09-16"
   },
+  "ECLI:NL:RVS:2026:5518": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5519": {
    "gem": [],
    "datum": "2026-09-16"
@@ -20208,9 +20229,33 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5522": {
+  "ECLI:NL:RVS:2026:5523": {
    "gem": [],
    "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5419": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5408": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:5528": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:6069": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6043": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:528": {
+   "gem": [],
+   "datum": "2026-02-02"
   }
  }
 }
