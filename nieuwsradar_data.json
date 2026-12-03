@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "03-12-2026 17:45",
+ "bijgewerkt": "03-12-2026 18:04",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65059/deurne-moet-deurne-blijven-met-een-eigen-dna": {
    "titel": "‘Deurne moet Deurne blijven met een eigen DNA’",
@@ -13,7 +13,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 17:25"
@@ -426,7 +426,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 17:23"
@@ -677,7 +677,7 @@
    "titel": "Belastingdienst komt naar de mensen toe met opening van steunpunt in Helmond",
    "link": "https://www.ed.nl/helmond/belastingdienst-komt-naar-de-mensen-toe-met-opening-van-steunpunt-in-helmond~a1be3693/",
    "tekst": "De Belastingdienst sloot in 2012 haar Helmondse kantoor. Nu keert ze terug in de stad met een steunpunt. Elke woensdag kunnen mensen terecht in het gebouw van Senzer. „Hier wonen relatief veel mensen die moeite hebben om rond te komen.”",
-   "datum": "2026-12-03T15:28:30+00:00",
+   "datum": "2026-12-03T15:28:00+00:00",
    "eerst_gezien": "2026-12-03T15:45:53.855410+00:00",
    "bron": "ED Helmond",
    "gemeenten": [
@@ -4565,12 +4565,12 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108794013/asml-brengt-ontslagen-terug-tot-honderden.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/108794135/asml-brengt-ontslagen-terug-tot-honderden.html": {
    "titel": "ASML brengt ontslagen terug tot honderden",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108794013/asml-brengt-ontslagen-terug-tot-honderden.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108794135/asml-brengt-ontslagen-terug-tot-honderden.html",
    "tekst": "",
-   "datum": "2026-12-03T16:31:03+00:00",
-   "eerst_gezien": "2026-12-03T16:41:43.332065+00:00",
+   "datum": "2026-12-03T16:49:07+00:00",
+   "eerst_gezien": "2026-12-03T17:01:10.337656+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -4580,7 +4580,7 @@
    "nieuw": true,
    "dagen": 7,
    "prio": false,
-   "tijd": "03-12 17:31"
+   "tijd": "03-12 17:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108793608/belastingdienst-komt-naar-de-mensen-toe-met-opening-van-steunpunt-in-helmond.html": {
    "titel": "Belastingdienst komt naar de mensen toe met opening van steunpunt in Helmond",
@@ -4767,22 +4767,6 @@
   "https://drimble.nl/regio/noord-brabant/helmond/108792529/belastingdienst-opent-steunpunt-bij-senzer-in-helmond.html": {
    "titel": "Belastingdienst opent steunpunt bij Senzer in Helmond",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108792529/belastingdienst-opent-steunpunt-bij-senzer-in-helmond.html",
-   "tekst": "",
-   "datum": "2026-12-03T13:49:08+00:00",
-   "eerst_gezien": "2026-12-03T13:53:42.861110+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108792528/de-cacaofabriek-in-helmond-eert-michael-caine-met-twee-films.html": {
-   "titel": "De Cacaofabriek in Helmond eert Michael Caine met twee films",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108792528/de-cacaofabriek-in-helmond-eert-michael-caine-met-twee-films.html",
    "tekst": "",
    "datum": "2026-12-03T13:49:08+00:00",
    "eerst_gezien": "2026-12-03T13:53:42.861110+00:00",
@@ -5418,6 +5402,40 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 00:53"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226175257a2helmondrit144413": {
+   "titel": "A2 Helmond Rit: 144413",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226175257a2helmondrit144413",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-03T17:52:57+01:00",
+   "eerst_gezien": "2026-12-03T17:01:10.337656+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "03-12 17:52"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226174338a2astenrit144409": {
+   "titel": "A2 Asten Rit: 144409",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226174338a2astenrit144409",
+   "tekst": "Ambulance 22-111 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-03T17:43:38+01:00",
+   "eerst_gezien": "2026-12-03T17:01:10.337656+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "03-12 17:43"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#031226171828a2deurnerit144399": {
    "titel": "A2 Deurne Rit: 144399",
@@ -6082,23 +6100,6 @@
    "prio": false,
    "tijd": "02-12 23:01"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#021226225521a2deurnerit144016": {
-   "titel": "A2 Deurne Rit: 144016",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#021226225521a2deurnerit144016",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-02T22:55:21+01:00",
-   "eerst_gezien": "2026-12-02T22:01:26.309308+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "02-12 22:55"
-  },
   "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/": {
    "titel": "Auto raakt van de weg bij verkeersdrempel en botst tegen boom",
    "link": "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/",
@@ -6149,6 +6150,56 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108794013/asml-brengt-ontslagen-terug-tot-honderden.html": {
+   "titel": "ASML brengt ontslagen terug tot honderden",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108794013/asml-brengt-ontslagen-terug-tot-honderden.html",
+   "tekst": "",
+   "datum": "2026-12-03T16:31:03+00:00",
+   "eerst_gezien": "2026-12-03T16:41:43.332065+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "03-12 17:31"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108792528/de-cacaofabriek-in-helmond-eert-michael-caine-met-twee-films.html": {
+   "titel": "De Cacaofabriek in Helmond eert Michael Caine met twee films",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108792528/de-cacaofabriek-in-helmond-eert-michael-caine-met-twee-films.html",
+   "tekst": "",
+   "datum": "2026-12-03T13:49:08+00:00",
+   "eerst_gezien": "2026-12-03T13:53:42.861110+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#021226225521a2deurnerit144016": {
+   "titel": "A2 Deurne Rit: 144016",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#021226225521a2deurnerit144016",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-02T22:55:21+01:00",
+   "eerst_gezien": "2026-12-02T22:01:26.309308+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "02-12 22:55"
   },
   "https://www.omroepbrabant.nl/nieuws/6035472/twee-gewonden-bij-botsing-in-helmond": {
    "titel": "Twee gewonden bij botsing in Helmond",
@@ -10151,23 +10202,6 @@
    "prio": true,
    "tijd": "01-12 18:17"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226174743a2lieroprit143405": {
-   "titel": "A2 Lierop Rit: 143405",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226174743a2lieroprit143405",
-   "tekst": "Ambulance 22-121 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-01T17:47:43+01:00",
-   "eerst_gezien": "2026-12-01T17:09:19.514293+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "01-12 17:47"
-  },
   "https://www.ed.nl/helmond/betaalde-wooncoaches-leiden-tot-verontwaardiging-bij-vrijwilligers-wij-doen-hetzelfde-werk-gratis~a4fb3915/": {
    "titel": "Betaalde wooncoaches leiden tot verontwaardiging bij vrijwilligers: ‘Wij doen hetzelfde werk, gratis’",
    "link": "https://www.ed.nl/helmond/betaalde-wooncoaches-leiden-tot-verontwaardiging-bij-vrijwilligers-wij-doen-hetzelfde-werk-gratis~a4fb3915/",
@@ -10251,23 +10285,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226174315a2helmondrit143403": {
-   "titel": "A2 Helmond Rit: 143403",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226174315a2helmondrit143403",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-01T17:43:15+01:00",
-   "eerst_gezien": "2026-12-01T17:09:19.514293+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "01-12 17:43"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108778807/petitie-voor-behoud-ah-supermarkt-aan-eindhovenseweg-in-geldrop.html": {
    "titel": "Petitie voor behoud AH-supermarkt aan Eindhovenseweg in Geldrop",
@@ -17964,72 +17981,6 @@
    "prio": false,
    "tijd": "26-11 18:04"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108721771/nieuwe-duitse-kebabzaak-opent-in-eindhoven-vlak-bij-succesformule-hizmet.html": {
-   "titel": "Nieuwe Duitse kebabzaak opent in Eindhoven vlak bij succesformule Hizmet",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108721771/nieuwe-duitse-kebabzaak-opent-in-eindhoven-vlak-bij-succesformule-hizmet.html",
-   "tekst": "",
-   "datum": "2026-11-26T17:01:05+00:00",
-   "eerst_gezien": "2026-11-26T17:06:30.979121+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "26-11 18:01"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108721681/borstkankeronderzoek-bijna-zeven-op-de-tien-vrouwen-uit-helmond-deden-mee.html": {
-   "titel": "Borstkankeronderzoek: bijna zeven op de tien vrouwen uit Helmond deden mee",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108721681/borstkankeronderzoek-bijna-zeven-op-de-tien-vrouwen-uit-helmond-deden-mee.html",
-   "tekst": "",
-   "datum": "2026-11-26T16:49:09+00:00",
-   "eerst_gezien": "2026-11-26T16:50:38.981433+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "26-11 17:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108721679/nieuwe-duitse-kebabzaak-opent-in-eindhoven-vlak-bij-succesformule-hizmet.html": {
-   "titel": "Nieuwe Duitse kebabzaak opent in Eindhoven vlak bij succesformule Hizmet",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108721679/nieuwe-duitse-kebabzaak-opent-in-eindhoven-vlak-bij-succesformule-hizmet.html",
-   "tekst": "",
-   "datum": "2026-11-26T16:49:08+00:00",
-   "eerst_gezien": "2026-11-26T16:50:38.981433+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108721623/borstkankeronderzoek-bijna-zeven-op-de-tien-vrouwen-uit-helmond-deden-mee.html": {
-   "titel": "Borstkankeronderzoek: bijna zeven op de tien vrouwen uit Helmond deden mee",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108721623/borstkankeronderzoek-bijna-zeven-op-de-tien-vrouwen-uit-helmond-deden-mee.html",
-   "tekst": "",
-   "datum": "2026-11-26T16:43:16+00:00",
-   "eerst_gezien": "2026-11-26T16:50:38.981433+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108722211/werd-kater-sjors-9-uit-beek-en-donk-slachtoffer-van-een-luchtbuks.html": {
    "titel": "Werd kater Sjors (9) uit Beek en Donk slachtoffer van een luchtbuks'",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108722211/werd-kater-sjors-9-uit-beek-en-donk-slachtoffer-van-een-luchtbuks.html",
@@ -18146,7 +18097,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 13,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -18166,7 +18117,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 40,
+   "aantal": 41,
    "fout": ""
   },
   "112Brabant": {
@@ -21534,7 +21485,19 @@
    "gem": [],
    "datum": "2026-09-09"
   },
+  "ECLI:NL:RVS:2026:5319": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5494": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5322": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5323": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -21546,6 +21509,10 @@
    "gem": [],
    "datum": "2026-09-16"
   },
+  "ECLI:NL:RVS:2026:5325": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:5327": {
    "gem": [],
    "datum": "2026-09-09"
@@ -21554,45 +21521,25 @@
    "gem": [],
    "datum": "2026-09-09"
   },
+  "ECLI:NL:RVS:2026:5332": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:5333": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5338": {
+  "ECLI:NL:RVS:2026:5334": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5341": {
+  "ECLI:NL:RVS:2026:5335": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5344": {
+  "ECLI:NL:RVS:2026:5336": {
    "gem": [],
    "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5348": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5356": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5288": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:4833": {
-   "gem": [],
-   "datum": "2026-08-20"
-  },
-  "ECLI:NL:RVS:2026:4264": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:4303": {
-   "gem": [],
-   "datum": "2026-07-22"
   }
  }
 }
