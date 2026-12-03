@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "03-12-2026 12:09",
+ "bijgewerkt": "03-12-2026 12:28",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65051/bussen-brengen-leerlingen-basisschool-zeilberg-naar-tijdelijk": {
    "titel": "Bussen brengen leerlingen Basisschool Zeilberg naar tijdelijke school in Someren",
@@ -14,7 +14,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 11:57"
@@ -650,7 +650,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 12:00"
@@ -808,6 +808,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 12:12"
+  },
+  "https://www.ed.nl/deurne/verlichte-kerststallen-keren-terug-in-sint-jozefparochie-in-deurne~ab87de69/": {
+   "titel": "Verlichte kerststallen keren terug in Sint Jozefparochie in Deurne",
+   "link": "https://www.ed.nl/deurne/verlichte-kerststallen-keren-terug-in-sint-jozefparochie-in-deurne~ab87de69/",
+   "tekst": "Verlichte kerststallen zijn vanaf december weer te zien in de wijk Sint Jozefparochie in Deurne. Vrijdag 18 december tot en met woensdag 6 januari zijn de stallen iedere avond te bewonderen van 18.00 tot 22.00 uur.",
+   "datum": "2026-12-03T11:16:00+00:00",
+   "eerst_gezien": "2026-12-03T11:25:00.854069+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "03-12 12:16"
   },
   "https://www.ed.nl/deurne/deurne-herdenkt-overleden-kinderen-tijdens-viering-wereldlichtjesdag~aaa50d07/": {
    "titel": "Deurne herdenkt overleden kinderen tijdens viering Wereldlichtjesdag",
@@ -2287,7 +2304,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 12:06"
@@ -2531,6 +2548,23 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
+  "https://www.asten.nl/nieuws/artikel/help-mee-als-vrijwilliger-bij-de-tijdelijke-asielopvang": {
+   "titel": "Help mee als vrijwilliger bij de tijdelijke asielopvang",
+   "link": "https://www.asten.nl/nieuws/artikel/help-mee-als-vrijwilliger-bij-de-tijdelijke-asielopvang",
+   "tekst": "Help mee als vrijwilliger, alle hulp is welkom!",
+   "datum": "2026-12-01T18:09:55+00:00",
+   "eerst_gezien": "2026-12-03T11:25:00.854069+00:00",
+   "bron": "Gemeente Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 19:09"
+  },
   "https://www.asten.nl/nieuws/artikel/open-dag-tijdelijke-locatie-asielopvang-kanaalweg": {
    "titel": "Open dag tijdelijke locatie asielopvang Kanaalweg",
    "link": "https://www.asten.nl/nieuws/artikel/open-dag-tijdelijke-locatie-asielopvang-kanaalweg",
@@ -2543,7 +2577,7 @@
    ],
    "soort": "gemeente",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 19:02"
@@ -4515,6 +4549,23 @@
    "prio": false,
    "tijd": "27-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108791314/voortvluchtige-youssef-m-opgepakt-in-mierlo-man-stond-op-europese-most-wanted-lijst-na-gewelddadige-overval-op-bejaard.html": {
+   "titel": "Voortvluchtige Youssef M. opgepakt in Mierlo: man stond op Europese Most Wanted-lijst na gewelddadige overval op bejaard...",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108791314/voortvluchtige-youssef-m-opgepakt-in-mierlo-man-stond-op-europese-most-wanted-lijst-na-gewelddadige-overval-op-bejaard.html",
+   "tekst": "",
+   "datum": "2026-12-03T11:19:03+00:00",
+   "eerst_gezien": "2026-12-03T11:25:00.854069+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "03-12 12:19"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108791087/grijze-bak-pas-om-de-vier-weken-aan-de-straat-helmond-gaat-het-een-jaar-lang-testen.html": {
    "titel": "Grijze bak pas om de vier weken aan de straat: Helmond gaat het een jaar lang testen",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108791087/grijze-bak-pas-om-de-vier-weken-aan-de-straat-helmond-gaat-het-een-jaar-lang-testen.html",
@@ -4527,7 +4578,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4546,7 +4597,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 11:59"
@@ -4563,7 +4614,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 11:49"
@@ -4685,23 +4736,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 08:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108789126/gemeenten-in-zuidoost-brabant-stevenen-af-op-financieel-ravijnjaar-2028-schulden-lopen-op-bezuinigen-is-troef.html": {
-   "titel": "Gemeenten in Zuidoost-Brabant stevenen af op financieel ravijnjaar 2028: schulden lopen op, bezuinigen is troef",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108789126/gemeenten-in-zuidoost-brabant-stevenen-af-op-financieel-ravijnjaar-2028-schulden-lopen-op-bezuinigen-is-troef.html",
-   "tekst": "",
-   "datum": "2026-12-03T06:49:06+00:00",
-   "eerst_gezien": "2026-12-03T07:04:09.752692+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "03-12 07:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108789370/derde-verdachte-aangehouden-voor-spoorincidenten-op-prinsjesdag-in-brabant.html": {
    "titel": "Derde verdachte aangehouden voor spoorincidenten op Prinsjesdag in Brabant",
@@ -6049,6 +6083,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108789126/gemeenten-in-zuidoost-brabant-stevenen-af-op-financieel-ravijnjaar-2028-schulden-lopen-op-bezuinigen-is-troef.html": {
+   "titel": "Gemeenten in Zuidoost-Brabant stevenen af op financieel ravijnjaar 2028: schulden lopen op, bezuinigen is troef",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108789126/gemeenten-in-zuidoost-brabant-stevenen-af-op-financieel-ravijnjaar-2028-schulden-lopen-op-bezuinigen-is-troef.html",
+   "tekst": "",
+   "datum": "2026-12-03T06:49:06+00:00",
+   "eerst_gezien": "2026-12-03T07:04:09.752692+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "03-12 07:49"
   },
   "https://www.ed.nl/helmond/afgelopen-week-9-meldingen-van-de-gemeente-over-onder-meer-bouw-in-helmond~a0f02a6c/": {
    "titel": "Afgelopen week 9 meldingen van de gemeente over onder meer bouw in Helmond",
@@ -16291,24 +16342,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
-  },
-  "https://www.ed.nl/helmond/nieuw-adresje-voor-hobbykoks-kookwinkel-coenen-is-geopend~a461ae03/": {
-   "titel": "Nieuw adresje voor hobbykoks: Kookwinkel Coenen is geopend",
-   "link": "https://www.ed.nl/helmond/nieuw-adresje-voor-hobbykoks-kookwinkel-coenen-is-geopend~a461ae03/",
-   "tekst": "Een nieuwe braadpan scoren, op zoek naar een goed koksmes of inspiratie opdoen voor je volgende etentje? Helmondse hobbykoks hebben er een nieuw adresje bij. In de binnenstad is Kookwinkel Coenen geopend.",
-   "datum": "2026-11-26T11:13:00+00:00",
-   "eerst_gezien": "2026-11-26T11:28:57.056768+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
    "prio": false,
-   "tijd": "26-11 12:13"
+   "tijd": "26-11 12:29"
   },
   "https://www.ed.nl/asten/frans-poos-presenteert-boek-over-conflicten-in-bibliotheek-asten~ae63038a/": {
    "titel": "Frans Poos presenteert boek over conflicten in Bibliotheek Asten",
@@ -16427,23 +16462,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "26-11 14:43"
-  },
-  "https://www.ed.nl/deurne/andre-rieu-speelt-kerstklassiekers-in-concertfilm-in-deurne~aedca3fe/": {
-   "titel": "André Rieu speelt kerstklassiekers in concertfilm in Deurne",
-   "link": "https://www.ed.nl/deurne/andre-rieu-speelt-kerstklassiekers-in-concertfilm-in-deurne~aedca3fe/",
-   "tekst": "Cultuurcentrum Deurne vertoont de concertfilm André Rieu’s 2026 Christmas Concert: Let It Snow. De film is zaterdag 12 december om 13.30 uur en zondag 13 december om 10.30 uur te zien.",
-   "datum": "2026-11-26T11:12:26+00:00",
-   "eerst_gezien": "2026-11-26T11:12:48.841054+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "26-11 12:12"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108729324/modelvliegtuigjes-op-te-halen-in-nuenen-yvonne-heeft-hangertje-gevonden.html": {
    "titel": "Modelvliegtuigjes op te halen in Nuenen, Yvonne heeft hangertje gevonden",
@@ -16675,23 +16693,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "27-11 07:19"
-  },
-  "https://www.ed.nl/helmond/damiaanparochie-helmond-zoekt-zangers-voor-peuter-en-kleuterkerstviering-in-stiphout~aabc9e73/": {
-   "titel": "Damiaanparochie Helmond zoekt zangers voor peuter- en kleuterkerstviering in Stiphout",
-   "link": "https://www.ed.nl/helmond/damiaanparochie-helmond-zoekt-zangers-voor-peuter-en-kleuterkerstviering-in-stiphout~aabc9e73/",
-   "tekst": "De Damiaanparochie Helmond zoekt zangers voor een gelegenheidskoor bij de peuter- en kleuterviering in Stiphout. De viering is donderdag 24 december om 17.00 uur in de St. Trudokerk aan de Dorpsstraat 32.",
-   "datum": "2026-11-26T11:12:05+00:00",
-   "eerst_gezien": "2026-11-26T11:12:48.841054+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "26-11 12:12"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108726168/kippenvel-na-overlijden-henk-van-dijk-1946-2026-straaljagers-vliegen-over-helmond-als-soort-eerbetoon.html": {
    "titel": "Kippenvel na overlijden Henk van Dijk (1946-2026): straaljagers vliegen over Helmond als soort eerbetoon",
@@ -17825,87 +17826,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108718865/damiaanparochie-helmond-zoekt-zangers-voor-peuter-en-kleuterkerstviering-in-stiphout.html": {
-   "titel": "Damiaanparochie Helmond zoekt zangers voor peuter- en kleuterkerstviering in Stiphout",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108718865/damiaanparochie-helmond-zoekt-zangers-voor-peuter-en-kleuterkerstviering-in-stiphout.html",
-   "tekst": "",
-   "datum": "2026-11-26T11:19:03+00:00",
-   "eerst_gezien": "2026-11-26T11:28:57.056768+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108718864/andre-rieu-speelt-kerstklassiekers-in-concertfilm-in-deurne.html": {
-   "titel": "André Rieu speelt kerstklassiekers in concertfilm in Deurne",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108718864/andre-rieu-speelt-kerstklassiekers-in-concertfilm-in-deurne.html",
-   "tekst": "",
-   "datum": "2026-11-26T11:19:03+00:00",
-   "eerst_gezien": "2026-11-26T11:28:57.056768+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108718863/nieuw-adresje-voor-hobbykoks-kookwinkel-coenen-is-geopend.html": {
-   "titel": "Nieuw adresje voor hobbykoks: Kookwinkel Coenen is geopend",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108718863/nieuw-adresje-voor-hobbykoks-kookwinkel-coenen-is-geopend.html",
-   "tekst": "",
-   "datum": "2026-11-26T11:19:02+00:00",
-   "eerst_gezien": "2026-11-26T11:28:57.056768+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108718820/damiaanparochie-helmond-zoekt-zangers-voor-peuter-en-kleuterkerstviering-in-stiphout.html": {
-   "titel": "Damiaanparochie Helmond zoekt zangers voor peuter- en kleuterkerstviering in Stiphout",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108718820/damiaanparochie-helmond-zoekt-zangers-voor-peuter-en-kleuterkerstviering-in-stiphout.html",
-   "tekst": "",
-   "datum": "2026-11-26T11:13:23+00:00",
-   "eerst_gezien": "2026-11-26T11:28:57.056768+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108718819/andre-rieu-speelt-kerstklassiekers-in-concertfilm-in-deurne.html": {
-   "titel": "André Rieu speelt kerstklassiekers in concertfilm in Deurne",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108718819/andre-rieu-speelt-kerstklassiekers-in-concertfilm-in-deurne.html",
-   "tekst": "",
-   "datum": "2026-11-26T11:13:23+00:00",
-   "eerst_gezien": "2026-11-26T11:28:57.056768+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "26-11 12:25"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108720399/provincie-kiest-voorkeursroute-voor-ondergrondse-stroomkabel-tussen-eindhoven-en-maarheeze.html": {
    "titel": "Provincie kiest voorkeursroute voor ondergrondse stroomkabel tussen Eindhoven en Maarheeze",
@@ -17975,7 +17897,7 @@
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 3,
+   "aantal": 4,
    "fout": ""
   },
   "ED Asten": {
@@ -18025,7 +17947,7 @@
   },
   "Gemeente Asten": {
    "ok": true,
-   "aantal": 1,
+   "aantal": 2,
    "fout": ""
   },
   "Gemeente Someren": {
@@ -21003,6 +20925,10 @@
    "gem": [],
    "datum": "2026-10-27"
   },
+  "ECLI:NL:RVS:2026:3967": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
   "ECLI:NL:RVS:2026:3972": {
    "gem": [],
    "datum": "2026-07-08"
@@ -21359,7 +21285,27 @@
    "gem": [],
    "datum": "2026-09-11"
   },
+  "ECLI:NL:RVS:2026:5370": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5371": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5372": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5373": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
   "ECLI:NL:RVS:2026:5375": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5376": {
    "gem": [],
    "datum": "2026-09-11"
   },
@@ -21367,73 +21313,17 @@
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5380": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
   "ECLI:NL:RVS:2026:5385": {
    "gem": [],
    "datum": "2026-09-11"
   },
+  "ECLI:NL:RVS:2026:5511": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5512": {
    "gem": [],
    "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5516": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5518": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5389": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5406": {
-   "gem": [],
-   "datum": "2026-09-14"
-  },
-  "ECLI:NL:RVS:2026:6069": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:4600": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:4532": {
-   "gem": [],
-   "datum": "2026-08-06"
-  },
-  "ECLI:NL:RVS:2026:4536": {
-   "gem": [],
-   "datum": "2026-08-06"
-  },
-  "ECLI:NL:RVS:2026:4727": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4801": {
-   "gem": [],
-   "datum": "2026-08-18"
-  },
-  "ECLI:NL:RVS:2026:4991": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5008": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:4288": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:4297": {
-   "gem": [],
-   "datum": "2026-07-22"
   }
  }
 }
