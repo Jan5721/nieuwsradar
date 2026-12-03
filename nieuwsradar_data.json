@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "03-12-2026 13:42",
+ "bijgewerkt": "03-12-2026 14:01",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65051/bussen-brengen-leerlingen-basisschool-zeilberg-naar-tijdelijk": {
    "titel": "Bussen brengen leerlingen Basisschool Zeilberg naar tijdelijke school in Someren",
@@ -944,23 +944,6 @@
    "prio": false,
    "tijd": "03-12 07:24"
   },
-  "https://www.omroepbrabant.nl/nieuws/6037106/spoorsabotage-op-prinsjesdag-man-56-uit-deurne-aangehouden": {
-   "titel": "Spoorsabotage op Prinsjesdag: man (56) uit Deurne aangehouden",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037106/spoorsabotage-op-prinsjesdag-man-56-uit-deurne-aangehouden",
-   "tekst": "Voor de spoorsabotage op Prinsjesdag heeft de politie dinsdag een 56-jarige man uit Deurne opgepakt. Op de derde dinsdag van september werden in het buitengebied van Deurne spullen op het spoor gelegd. De man wordt ervan verdacht daarbij betrokken te zijn geweest, zo maakte de …",
-   "datum": "2026-12-02T11:12:00+00:00",
-   "eerst_gezien": "2026-12-02T12:16:14.360782+00:00",
-   "bron": "Omroep Brabant",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 12:12"
-  },
   "https://www.omroepbrabant.nl/nieuws/6037140/vrouw-valt-na-botsing-met-andere-fietsers-in-helmond": {
    "titel": "Vrouw valt na botsing met andere fietsers in Helmond",
    "link": "https://www.omroepbrabant.nl/nieuws/6037140/vrouw-valt-na-botsing-met-andere-fietsers-in-helmond",
@@ -1506,6 +1489,23 @@
    "prio": false,
    "tijd": "02-12 17:00"
   },
+  "https://www.omroepbrabant.nl/nieuws/6037106/spoorsabotage-op-prinsjesdag-man-56-uit-deurne-aangehouden": {
+   "titel": "Spoorsabotage op Prinsjesdag: man (56) uit Deurne aangehouden",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037106/spoorsabotage-op-prinsjesdag-man-56-uit-deurne-aangehouden",
+   "tekst": "",
+   "datum": "2026-12-02T12:16:14.360782+00:00",
+   "eerst_gezien": "2026-12-02T12:16:14.360782+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 13:16"
+  },
   "https://www.omroepbrabant.nl/nieuws/6037075/vergunning-verleend-voor-splitsen-perceel-aan-beukelsdijk-in-deurne": {
    "titel": "Vergunning verleend voor splitsen perceel aan Beukelsdijk in Deurne",
    "link": "https://www.omroepbrabant.nl/nieuws/6037075/vergunning-verleend-voor-splitsen-perceel-aan-beukelsdijk-in-deurne",
@@ -1946,7 +1946,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 13:38"
@@ -2133,7 +2133,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 13:38"
@@ -4560,7 +4560,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 13:31"
@@ -5372,6 +5372,74 @@
    "prio": false,
    "tijd": "30-11 00:53"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226135813a1helmondrit144293": {
+   "titel": "A1 Helmond Rit: 144293",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226135813a1helmondrit144293",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-03T13:58:13+01:00",
+   "eerst_gezien": "2026-12-03T12:58:44.121394+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "03-12 13:58"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226135734a1liesselrit144292": {
+   "titel": "A1 Liessel Rit: 144292",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226135734a1liesselrit144292",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-03T13:57:34+01:00",
+   "eerst_gezien": "2026-12-03T12:58:44.121394+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "03-12 13:57"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226135556ongevalwegvervoerletselleenselweg5757shliessel": {
+   "titel": "Ongeval wegvervoer letsel Leenselweg 5757SH Liessel",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226135556ongevalwegvervoerletselleenselweg5757shliessel",
+   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
+   "datum": "2026-12-03T13:55:56+01:00",
+   "eerst_gezien": "2026-12-03T12:58:44.121394+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 politie",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "03-12 13:55"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226134715ongevalwegvervoerletselleenselwegliessel": {
+   "titel": "Ongeval wegvervoer letsel Leenselweg Liessel",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226134715ongevalwegvervoerletselleenselwegliessel",
+   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
+   "datum": "2026-12-03T13:47:15+01:00",
+   "eerst_gezien": "2026-12-03T12:58:44.121394+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 politie",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "03-12 13:47"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#031226132309a1helmondrit144272": {
    "titel": "A1 Helmond Rit: 144272",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226132309a1helmondrit144272",
@@ -5384,7 +5452,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "03-12 13:23"
@@ -5983,23 +6051,6 @@
    "prio": false,
    "tijd": "02-12 16:58"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#021226162326a2helmondrit143878": {
-   "titel": "A2 Helmond Rit: 143878",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#021226162326a2helmondrit143878",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-02T16:23:26+01:00",
-   "eerst_gezien": "2026-12-02T15:23:30.141077+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "02-12 16:23"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
    "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
@@ -6033,6 +6084,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#021226162326a2helmondrit143878": {
+   "titel": "A2 Helmond Rit: 143878",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#021226162326a2helmondrit143878",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-02T16:23:26+01:00",
+   "eerst_gezien": "2026-12-02T15:23:30.141077+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "02-12 16:23"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108789946/helmondse-burgemeester-steunt-het-plan-om-scholieren-voor-te-lichten-over-geweld-ondanks-felle-kritiek-fvd.html": {
    "titel": "Helmondse burgemeester steunt het plan om scholieren voor te lichten over geweld, ondanks felle kritiek FvD",
@@ -17949,7 +18017,7 @@
   },
   "Omroep Brabant": {
    "ok": true,
-   "aantal": 2,
+   "aantal": 1,
    "fout": ""
   },
   "Omroep Brabant lokaal Helmond": {
@@ -17959,7 +18027,7 @@
   },
   "Omroep Brabant lokaal Deurne": {
    "ok": true,
-   "aantal": 29,
+   "aantal": 30,
    "fout": ""
   },
   "Omroep Brabant lokaal Asten": {
@@ -18034,7 +18102,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 37,
+   "aantal": 40,
    "fout": ""
   },
   "112Brabant": {
@@ -20962,6 +21030,46 @@
    "gem": [],
    "datum": "2026-10-27"
   },
+  "ECLI:NL:RVS:2026:5802": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5805": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5807": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5809": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5812": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5813": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5814": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5816": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5753": {
+   "gem": [],
+   "datum": "2026-10-01"
+  },
+  "ECLI:NL:RVS:2026:5758": {
+   "gem": [],
+   "datum": "2026-10-01"
+  },
   "ECLI:NL:RVS:2026:5834": {
    "gem": [],
    "datum": "2026-10-01"
@@ -21314,69 +21422,13 @@
    "gem": [],
    "datum": "2026-09-10"
   },
-  "ECLI:NL:RVS:2026:5498": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5278": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5281": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
   "ECLI:NL:RVS:2026:5500": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5282": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5284": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5288": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5285": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5501": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5504": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5286": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
   "ECLI:NL:RVS:2026:5294": {
    "gem": [],
    "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5300": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5302": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5506": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5507": {
-   "gem": [],
-   "datum": "2026-09-16"
   }
  }
 }
