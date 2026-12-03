@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "03-12-2026 19:19",
+ "bijgewerkt": "03-12-2026 19:38",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65059/deurne-moet-deurne-blijven-met-een-eigen-dna": {
    "titel": "‘Deurne moet Deurne blijven met een eigen DNA’",
@@ -667,7 +667,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 19:00"
@@ -4560,7 +4560,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5289,6 +5289,23 @@
    "prio": false,
    "tijd": "30-11 00:53"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226193155a2somerenrit144447": {
+   "titel": "A2 Someren Rit: 144447",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226193155a2somerenrit144447",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-03T19:31:55+01:00",
+   "eerst_gezien": "2026-12-03T18:35:05.946750+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "03-12 19:31"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#031226175257a2helmondrit144413": {
    "titel": "A2 Helmond Rit: 144413",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226175257a2helmondrit144413",
@@ -5935,23 +5952,6 @@
    "prio": false,
    "tijd": "03-12 02:02"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226004155a1helmondrit144048": {
-   "titel": "A1 Helmond Rit: 144048",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226004155a1helmondrit144048",
-   "tekst": "Ambulance 22-103 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-03T00:41:55+01:00",
-   "eerst_gezien": "2026-12-02T23:55:31.385670+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "03-12 00:41"
-  },
   "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/": {
    "titel": "Auto raakt van de weg bij verkeersdrempel en botst tegen boom",
    "link": "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/",
@@ -6002,6 +6002,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226004155a1helmondrit144048": {
+   "titel": "A1 Helmond Rit: 144048",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226004155a1helmondrit144048",
+   "tekst": "Ambulance 22-103 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-03T00:41:55+01:00",
+   "eerst_gezien": "2026-12-02T23:55:31.385670+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "03-12 00:41"
   },
   "https://www.ed.nl/deurne/jongen-zorg-ervoor-dat-ik-op-mijn-sterfbed-niet-lijd-zei-rob-in-zorginstelling-deurne-tegen-zijn-vriend-die-nu-12-jaar-cel-boven-het-hoofd-hangt~aa76ab1c/": {
    "titel": "‘Jongen, zorg ervoor dat ik op mijn sterfbed niet lijd’, zei Rob in zorginstelling Deurne tegen zijn vriend, die nu 12 jaar cel boven het hoofd hangt",
@@ -10065,40 +10082,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "01-12 19:56"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226192606a2helmondrit143433": {
-   "titel": "A2 Helmond Rit: 143433",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226192606a2helmondrit143433",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-01T19:26:06+01:00",
-   "eerst_gezien": "2026-12-01T18:41:00.613142+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "01-12 19:26"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#011226192121a1helmondrit143432": {
-   "titel": "A1 Helmond Rit: 143432",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#011226192121a1helmondrit143432",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-01T19:21:21+01:00",
-   "eerst_gezien": "2026-12-01T18:23:19.956217+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "01-12 19:21"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108781041/nieuw-veiligheidsplan-moet-eindhoven-ook-in-de-toekomst-op-koers-houden.html": {
    "titel": "Nieuw veiligheidsplan moet Eindhoven ook in de toekomst op koers houden",
@@ -21318,7 +21301,19 @@
    "gem": [],
    "datum": "2026-09-09"
   },
+  "ECLI:NL:RVS:2026:5311": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5312": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:5313": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5314": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -21326,11 +21321,15 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5323": {
+  "ECLI:NL:RVS:2026:5319": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5324": {
+  "ECLI:NL:RVS:2026:5494": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5322": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -21342,7 +21341,7 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5332": {
+  "ECLI:NL:RVS:2026:5333": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -21354,19 +21353,7 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5343": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5344": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5345": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5353": {
+  "ECLI:NL:RVS:2026:5348": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -21374,21 +21361,45 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5359": {
+  "ECLI:NL:RVS:2026:5363": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5267": {
+  "ECLI:NL:RVS:2026:5281": {
    "gem": [],
    "datum": "2026-09-10"
   },
-  "ECLI:NL:RVS:2026:5273": {
+  "ECLI:NL:RVS:2026:5285": {
    "gem": [],
-   "datum": "2026-09-10"
+   "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5275": {
+  "ECLI:NL:RVS:2026:5294": {
    "gem": [],
-   "datum": "2026-09-10"
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5370": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5371": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:4983": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4628": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2026:4181": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:4255": {
+   "gem": [],
+   "datum": "2026-07-20"
   }
  }
 }
