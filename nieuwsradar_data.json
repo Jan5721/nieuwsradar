@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "04-12-2026 10:25",
+ "bijgewerkt": "04-12-2026 10:43",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65061/fred-weijers-nieuwe-voorzitter-nacht-van-het-witte-doek": {
    "titel": "Fred Weijers nieuwe voorzitter Nacht van het Witte Doek",
@@ -425,7 +425,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 10:00"
@@ -955,7 +955,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 10:22"
@@ -1181,23 +1181,6 @@
    "prio": false,
    "tijd": "27-11 17:41"
   },
-  "https://www.omroepbrabant.nl/nieuws/6036490/helmond-stelt-nieuwe-subsidieregels-sociale-woningbouw-vast": {
-   "titel": "Helmond stelt nieuwe subsidieregels sociale woningbouw vast",
-   "link": "https://www.omroepbrabant.nl/nieuws/6036490/helmond-stelt-nieuwe-subsidieregels-sociale-woningbouw-vast",
-   "tekst": "27 november 2026 Het college van burgemeester en wethouders van Helmond heeft de Nadere regels subsidie stimuleringsfonds sociale woningbouw Helmond 2027 vastgesteld. Deze regeling treedt op 1 januari 2027 in werking.",
-   "datum": "2026-11-27T09:26:03.763400+00:00",
-   "eerst_gezien": "2026-11-27T09:26:03.763400+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 10:26"
-  },
   "https://www.omroepbrabant.nl/nieuws/6036136/aangepaste-openingstijden-milieustraat-helmond-in-december": {
    "titel": "Aangepaste openingstijden milieustraat Helmond in december",
    "link": "https://www.omroepbrabant.nl/nieuws/6036136/aangepaste-openingstijden-milieustraat-helmond-in-december",
@@ -1401,23 +1384,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "27-11 12:18"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6035563/helmond-past-hondenkaart-aan-nieuwe-regels-voor-uitlaat-en-loslaatstroken": {
-   "titel": "Helmond past hondenkaart aan: nieuwe regels voor uitlaat- en loslaatstroken",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035563/helmond-past-hondenkaart-aan-nieuwe-regels-voor-uitlaat-en-loslaatstroken",
-   "tekst": "20 november 2026 De gemeente Helmond heeft op 6 oktober 2026 een derde wijziging van het Uitvoeringsbesluit hondenkaart Helmond 2021 vastgesteld. Er zijn nieuwe gebieden aangewezen voor hondenuitlaatstroken, loslaatstroken en …",
-   "datum": "2026-11-27T09:58:06.664254+00:00",
-   "eerst_gezien": "2026-11-27T09:58:06.664254+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 10:58"
   },
   "https://www.omroepbrabant.nl/nieuws/6037400/waterstoring-rond-de-biesdeel-in-vlierden": {
    "titel": "Waterstoring rond de Biesdeel in Vlierden",
@@ -4563,6 +4529,40 @@
    "prio": false,
    "tijd": "04-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108801920/verkering-van-wim-84-en-wilma-82-ging-na-twee-jaar-uit-toen-we-elkaar-later-weer-tegenkwamen-was-het-meteen-serieus.html": {
+   "titel": "Verkering van Wim (84) en Wilma (82) ging na twee jaar uit: `Toen we elkaar later weer tegenkwamen, was het meteen serieus`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108801920/verkering-van-wim-84-en-wilma-82-ging-na-twee-jaar-uit-toen-we-elkaar-later-weer-tegenkwamen-was-het-meteen-serieus.html",
+   "tekst": "",
+   "datum": "2026-12-04T09:31:03+00:00",
+   "eerst_gezien": "2026-12-04T09:41:07.008902+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "04-12 10:31"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108801918/drugsdumper-overloon-ik-wilde-snel-geld-verdienen-zonder-na-te-denken-over-de-gevolgen-voor-de-natuur.html": {
+   "titel": "Drugsdumper Overloon: `Ik wilde snel geld verdienen, zonder na te denken over de gevolgen voor de natuur`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108801918/drugsdumper-overloon-ik-wilde-snel-geld-verdienen-zonder-na-te-denken-over-de-gevolgen-voor-de-natuur.html",
+   "tekst": "",
+   "datum": "2026-12-04T09:31:03+00:00",
+   "eerst_gezien": "2026-12-04T09:41:07.008902+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "04-12 10:31"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108801767/martijn-meijs-bespreekt-kansen-en-risicos-van-ai-in-geldrop.html": {
    "titel": "Martijn Meijs bespreekt kansen en risico`s van AI in Geldrop",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108801767/martijn-meijs-bespreekt-kansen-en-risicos-van-ai-in-geldrop.html",
@@ -4575,7 +4575,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 10:13"
@@ -4592,7 +4592,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4771,23 +4771,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108801339/diamanten-paar-wim-en-wilma-uit-geldrop-we-geven-elkaar-ruimte.html": {
-   "titel": "Diamanten paar Wim en Wilma uit Geldrop: `We geven elkaar ruimte`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108801339/diamanten-paar-wim-en-wilma-uit-geldrop-we-geven-elkaar-ruimte.html",
-   "tekst": "",
-   "datum": "2026-12-04T08:13:25+00:00",
-   "eerst_gezien": "2026-12-04T08:25:21.929447+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 09:13"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108799869/blunder-met-boxtel-boorde-deurne-geen-19-miljoen-door-de-neus.html": {
    "titel": "`Blunder met Boxtel boorde Deurne geen 19 miljoen door de neus`",
@@ -5089,6 +5072,22 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108801912/grote-stapels-gestolen-boodschappen-ontdekt-in-vakantiehuisje-in-someren.html": {
+   "titel": "Grote stapels gestolen boodschappen ontdekt in vakantiehuisje in Someren",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108801912/grote-stapels-gestolen-boodschappen-ontdekt-in-vakantiehuisje-in-someren.html",
+   "tekst": "Tientallen repen chocolade, een hoop blikken vis, bussen wasmiddel en nog veel meer boodschappen. Het leek even alsof agenten een supermarkt...",
+   "datum": "2026-12-04T09:29:23+00:00",
+   "eerst_gezien": "2026-12-04T09:41:07.008902+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108797342/grote-stapels-gestolen-boodschappen-ontdekt-in-vakantiehuisje-in-someren.html": {
    "titel": "Grote stapels gestolen boodschappen ontdekt in vakantiehuisje in Someren",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108797342/grote-stapels-gestolen-boodschappen-ontdekt-in-vakantiehuisje-in-someren.html",
@@ -5312,23 +5311,6 @@
    "prio": false,
    "tijd": "30-11 17:29"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108756602/slechte-resultaten-kosten-renee-slegers-de-kop-arsenal-ontslaat-succestrainer-uit-someren-eind.html": {
-   "titel": "Slechte resultaten kosten Ren&ée Slegers de kop: Arsenal ontslaat succestrainer uit Someren-Eind",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108756602/slechte-resultaten-kosten-renee-slegers-de-kop-arsenal-ontslaat-succestrainer-uit-someren-eind.html",
-   "tekst": "De in Someren-Eind opgegroeide Ren&ée Slegers kan Londen met opgeheven hoofd verlaten. De trainer, die vorig jaar de Champions League...",
-   "datum": "2026-11-30T09:29:06+00:00",
-   "eerst_gezien": "2026-11-30T10:03:55.545429+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 10:29"
-  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#041226101911a2astenrit144638": {
    "titel": "A2 Asten Rit: 144638",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226101911a2astenrit144638",
@@ -5341,7 +5323,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "04-12 10:19"
@@ -5975,23 +5957,6 @@
    "prio": true,
    "tijd": "03-12 13:23"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226131929a2astenrit144269": {
-   "titel": "A2 Asten Rit: 144269",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226131929a2astenrit144269",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-03T13:19:29+01:00",
-   "eerst_gezien": "2026-12-03T12:19:47.919087+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "03-12 13:19"
-  },
   "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/": {
    "titel": "Auto raakt van de weg bij verkeersdrempel en botst tegen boom",
    "link": "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/",
@@ -6042,6 +6007,74 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6035563/helmond-past-hondenkaart-aan-nieuwe-regels-voor-uitlaat-en-loslaatstroken": {
+   "titel": "Helmond past hondenkaart aan: nieuwe regels voor uitlaat- en loslaatstroken",
+   "link": "https://www.omroepbrabant.nl/nieuws/6035563/helmond-past-hondenkaart-aan-nieuwe-regels-voor-uitlaat-en-loslaatstroken",
+   "tekst": "20 november 2026 De gemeente Helmond heeft op 6 oktober 2026 een derde wijziging van het Uitvoeringsbesluit hondenkaart Helmond 2021 vastgesteld. Er zijn nieuwe gebieden aangewezen voor hondenuitlaatstroken, loslaatstroken en …",
+   "datum": "2026-11-27T09:58:06.664254+00:00",
+   "eerst_gezien": "2026-11-27T09:58:06.664254+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-11 10:58"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108801339/diamanten-paar-wim-en-wilma-uit-geldrop-we-geven-elkaar-ruimte.html": {
+   "titel": "Diamanten paar Wim en Wilma uit Geldrop: `We geven elkaar ruimte`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108801339/diamanten-paar-wim-en-wilma-uit-geldrop-we-geven-elkaar-ruimte.html",
+   "tekst": "",
+   "datum": "2026-12-04T08:13:25+00:00",
+   "eerst_gezien": "2026-12-04T08:25:21.929447+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "04-12 09:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108756602/slechte-resultaten-kosten-renee-slegers-de-kop-arsenal-ontslaat-succestrainer-uit-someren-eind.html": {
+   "titel": "Slechte resultaten kosten Ren&ée Slegers de kop: Arsenal ontslaat succestrainer uit Someren-Eind",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108756602/slechte-resultaten-kosten-renee-slegers-de-kop-arsenal-ontslaat-succestrainer-uit-someren-eind.html",
+   "tekst": "De in Someren-Eind opgegroeide Ren&ée Slegers kan Londen met opgeheven hoofd verlaten. De trainer, die vorig jaar de Champions League...",
+   "datum": "2026-11-30T09:29:06+00:00",
+   "eerst_gezien": "2026-11-30T10:03:55.545429+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 10:29"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226131929a2astenrit144269": {
+   "titel": "A2 Asten Rit: 144269",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226131929a2astenrit144269",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-03T13:19:29+01:00",
+   "eerst_gezien": "2026-12-03T12:19:47.919087+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "03-12 13:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108801337/het-leven-van-een-wisselspeler-verhalen-uit-programmablad-helmond-sport-gebundeld.html": {
    "titel": "Het leven van een wisselspeler: verhalen uit programmablad Helmond Sport gebundeld",
@@ -17745,7 +17778,7 @@
   },
   "Omroep Brabant lokaal Helmond": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 26,
    "fout": ""
   },
   "Omroep Brabant lokaal Deurne": {
@@ -17805,7 +17838,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 15,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -17825,7 +17858,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 39,
+   "aantal": 38,
    "fout": ""
   },
   "112Brabant": {
@@ -21232,6 +21265,206 @@
   "ECLI:NL:RVS:2026:5333": {
    "gem": [],
    "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5334": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5335": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5336": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5337": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5338": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5340": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5341": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5342": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5343": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5344": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5345": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5348": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5349": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5352": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5353": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5354": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5356": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5359": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5361": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5363": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5496": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5267": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5273": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5275": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5498": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5278": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5281": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5500": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5282": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5284": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5288": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5285": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5501": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5504": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5286": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5294": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5300": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5302": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5506": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5507": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5508": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5304": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5365": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5367": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5370": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5371": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5372": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5373": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5375": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5376": {
+   "gem": [],
+   "datum": "2026-09-11"
   }
  }
 }
