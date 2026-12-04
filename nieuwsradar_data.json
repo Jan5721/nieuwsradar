@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "04-12-2026 20:49",
+ "bijgewerkt": "04-12-2026 21:09",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65076/heerlijk-avondje": {
    "titel": "Heerlijk avondje",
@@ -4523,7 +4523,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 20:36"
@@ -5361,7 +5361,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "04-12 20:40"
@@ -5876,40 +5876,6 @@
    "prio": false,
    "tijd": "04-12 08:20"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226054541a2deurnerit144560": {
-   "titel": "A2 Deurne Rit: 144560",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226054541a2deurnerit144560",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-04T05:45:41+01:00",
-   "eerst_gezien": "2026-12-04T05:01:32.913227+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "04-12 05:45"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226050323a2astenrit144554": {
-   "titel": "A2 Asten Rit: 144554",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226050323a2astenrit144554",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-04T05:03:23+01:00",
-   "eerst_gezien": "2026-12-04T04:04:46.266412+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "04-12 05:03"
-  },
   "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/": {
    "titel": "Auto raakt van de weg bij verkeersdrempel en botst tegen boom",
    "link": "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/",
@@ -5960,6 +5926,40 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226054541a2deurnerit144560": {
+   "titel": "A2 Deurne Rit: 144560",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226054541a2deurnerit144560",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-04T05:45:41+01:00",
+   "eerst_gezien": "2026-12-04T05:01:32.913227+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "04-12 05:45"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226050323a2astenrit144554": {
+   "titel": "A2 Asten Rit: 144554",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226050323a2astenrit144554",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-04T05:03:23+01:00",
+   "eerst_gezien": "2026-12-04T04:04:46.266412+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "04-12 05:03"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108805287/meierijstad-sluit-deal-over-opvang-jonge-asielzoekers-maar-andere-gemeenten-moeten-daar-wel-iets-voor-terugdoen.html": {
    "titel": "Meierijstad sluit deal over opvang jonge asielzoekers: maar andere gemeenten moeten daar wel iets voor terugdoen",
@@ -17137,55 +17137,6 @@
    "prio": false,
    "tijd": "27-11 21:13"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108734311/helmondse-zangeres-senna-scoort-met-hey-poes-maar-in-zuid-afrika-valt-de-tekst-niet-helemaal-goed.html": {
-   "titel": "Helmondse zangeres Senna scoort met `Hey poes`, maar in Zuid-Afrika valt de tekst niet helemaal goed",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108734311/helmondse-zangeres-senna-scoort-met-hey-poes-maar-in-zuid-afrika-valt-de-tekst-niet-helemaal-goed.html",
-   "tekst": "",
-   "datum": "2026-11-27T20:01:05+00:00",
-   "eerst_gezien": "2026-11-27T20:18:29.968216+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 21:01"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108734310/handelse-processie-verhuist-naar-mei-vanwege-toenemende-hitte.html": {
-   "titel": "Handelse Processie verhuist naar mei vanwege toenemende hitte",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108734310/handelse-processie-verhuist-naar-mei-vanwege-toenemende-hitte.html",
-   "tekst": "",
-   "datum": "2026-11-27T20:01:05+00:00",
-   "eerst_gezien": "2026-11-27T20:18:29.968216+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108734288/helmondse-zangeres-senna-scoort-met-hey-poes-maar-in-zuid-afrika-valt-de-tekst-niet-helemaal-goed.html": {
-   "titel": "Helmondse zangeres Senna scoort met `Hey poes`, maar in Zuid-Afrika valt de tekst niet helemaal goed",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108734288/helmondse-zangeres-senna-scoort-met-hey-poes-maar-in-zuid-afrika-valt-de-tekst-niet-helemaal-goed.html",
-   "tekst": "",
-   "datum": "2026-11-27T19:55:08+00:00",
-   "eerst_gezien": "2026-11-27T20:18:29.968216+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108739055/lapjes-uit-hele-land-worden-warme-knuffels-voor-vrouwen-in-eindhovense-opvang-dankzij-lotte-en-diana.html": {
    "titel": "Lapjes uit hele land worden `warme knuffels` voor vrouwen in Eindhovense opvang, dankzij Lotte en Diana",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108739055/lapjes-uit-hele-land-worden-warme-knuffels-voor-vrouwen-in-eindhovense-opvang-dankzij-lotte-en-diana.html",
@@ -17339,7 +17290,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 33,
+   "aantal": 31,
    "fout": ""
   },
   "112Brabant": {
@@ -20699,9 +20650,17 @@
    "gem": [],
    "datum": "2026-09-09"
   },
+  "ECLI:NL:RVS:2026:5315": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:5319": {
    "gem": [],
    "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5494": {
+   "gem": [],
+   "datum": "2026-09-16"
   },
   "ECLI:NL:RVS:2026:5322": {
    "gem": [],
@@ -20711,15 +20670,19 @@
    "gem": [],
    "datum": "2026-09-09"
   },
+  "ECLI:NL:RVS:2026:5324": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5495": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5325": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:5331": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5332": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5334": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20727,7 +20690,19 @@
    "gem": [],
    "datum": "2026-09-09"
   },
+  "ECLI:NL:RVS:2026:5338": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5340": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:5341": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5342": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20735,11 +20710,19 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5354": {
+  "ECLI:NL:RVS:2026:5345": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5275": {
+  "ECLI:NL:RVS:2026:5267": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5273": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5278": {
    "gem": [],
    "datum": "2026-09-10"
   },
@@ -20747,37 +20730,137 @@
    "gem": [],
    "datum": "2026-09-10"
   },
-  "ECLI:NL:RVS:2026:5304": {
+  "ECLI:NL:RVS:2026:5288": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5501": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5504": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5286": {
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5389": {
+  "ECLI:NL:RVS:2026:5300": {
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:3406": {
+  "ECLI:NL:RVS:2026:5506": {
    "gem": [],
-   "datum": "2026-06-24"
+   "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:4540": {
+  "ECLI:NL:RVS:2026:5507": {
    "gem": [],
-   "datum": "2026-08-12"
+   "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:4785": {
+  "ECLI:NL:RVS:2026:5508": {
    "gem": [],
-   "datum": "2026-08-18"
+   "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:4936": {
+  "ECLI:NL:RVS:2026:5367": {
    "gem": [],
-   "datum": "2026-08-21"
+   "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:4989": {
+  "ECLI:NL:RVS:2026:5371": {
    "gem": [],
-   "datum": "2026-08-26"
+   "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:4225": {
+  "ECLI:NL:RVS:2026:5372": {
    "gem": [],
-   "datum": "2026-07-16"
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5373": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5376": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5378": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5380": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5401": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:5406": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:5408": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:5410": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:5530": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5531": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:6043": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6143": {
+   "gem": [],
+   "datum": "2026-10-20"
+  },
+  "ECLI:NL:RVS:2026:528": {
+   "gem": [],
+   "datum": "2026-02-02"
+  },
+  "ECLI:NL:RVS:2026:6140": {
+   "gem": [],
+   "datum": "2026-10-20"
+  },
+  "ECLI:NL:RVS:2026:6139": {
+   "gem": [],
+   "datum": "2026-10-20"
+  },
+  "ECLI:NL:RVS:2026:4600": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:4480": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:4483": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:4554": {
+   "gem": [],
+   "datum": "2026-08-06"
+  },
+  "ECLI:NL:RVS:2026:4614": {
+   "gem": [],
+   "datum": "2026-08-07"
+  },
+  "ECLI:NL:RVS:2026:4615": {
+   "gem": [],
+   "datum": "2026-08-07"
+  },
+  "ECLI:NL:RVS:2026:4712": {
+   "gem": [],
+   "datum": "2026-08-10"
   }
  }
 }
