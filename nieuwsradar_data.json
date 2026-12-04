@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "04-12-2026 15:23",
+ "bijgewerkt": "04-12-2026 15:41",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65076/heerlijk-avondje": {
    "titel": "Heerlijk avondje",
@@ -13,7 +13,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 15:15"
@@ -870,7 +870,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 15:17"
@@ -1688,27 +1688,10 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 15:20"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6036444/vergunning-voor-herbouwen-langgevelboerderij-in-vlierden-verleend": {
-   "titel": "Vergunning voor herbouwen langgevelboerderij in Vlierden verleend",
-   "link": "https://www.omroepbrabant.nl/nieuws/6036444/vergunning-voor-herbouwen-langgevelboerderij-in-vlierden-verleend",
-   "tekst": "27 november 2026 De gemeente Deurne heeft op 25 november 2026 een vergunning verleend voor het herbouwen van een langgevelboerderij aan de Belgerenseweg 39 in Vlierden.",
-   "datum": "2026-11-27T14:30:44.576122+00:00",
-   "eerst_gezien": "2026-11-27T14:30:44.576122+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
    "nieuw": false,
    "dagen": 7,
    "prio": false,
-   "tijd": "27-11 15:30"
+   "tijd": "04-12 15:20"
   },
   "https://www.omroepbrabant.nl/nieuws/6036445/vergunning-verleend-voor-verbouwing-woning-aan-keltenstraat-in-deurne": {
    "titel": "Vergunning verleend voor verbouwing woning aan Keltenstraat in Deurne",
@@ -4558,7 +4541,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 15:13"
@@ -4980,6 +4963,23 @@
    "prio": false,
    "tijd": "02-12 23:24"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108804615/schrijverscollectief-presenteert-boek-over-naoorlogse-boerenleven-in-heusden-ospel-en-meijel.html": {
+   "titel": "Schrijverscollectief presenteert boek over naoorlogse boerenleven in Heusden, Ospel en Meijel",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108804615/schrijverscollectief-presenteert-boek-over-naoorlogse-boerenleven-in-heusden-ospel-en-meijel.html",
+   "tekst": "Zes heemkundigen uit Heusden, Asten, Meijel en Ospel â verenigd in het ‘Schrijverscollectief de Groote Peel 2026’ â besteedden...",
+   "datum": "2026-12-04T14:29:05+00:00",
+   "eerst_gezien": "2026-12-04T14:38:34.936297+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "04-12 15:29"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108801453/jong-nederland-asten-geeft-gratis-kerstconcert-in-kerk-in-asten.html": {
    "titel": "Jong Nederland Asten geeft gratis kerstconcert in kerk in Asten",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108801453/jong-nederland-asten-geeft-gratis-kerstconcert-in-kerk-in-asten.html",
@@ -5364,6 +5364,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 23:55"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226152234a2astenrit144780": {
+   "titel": "A2 Asten Rit: 144780",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226152234a2astenrit144780",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-04T15:22:34+01:00",
+   "eerst_gezien": "2026-12-04T14:38:34.936297+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "04-12 15:22"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#041226144042a2helmondrit144756": {
    "titel": "A2 Helmond Rit: 144756",
@@ -15939,23 +15956,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.ed.nl/someren/politiehondenvereniging-de-trouwe-rakkers-in-lierop-viert-50-jarig-bestaan~ace72473/": {
-   "titel": "Politiehondenvereniging De Trouwe Rakkers in Lierop viert 50-jarig bestaan",
-   "link": "https://www.ed.nl/someren/politiehondenvereniging-de-trouwe-rakkers-in-lierop-viert-50-jarig-bestaan~ace72473/",
-   "tekst": "Politiehondenvereniging De Trouwe Rakkers uit Lierop viert het 50-jarig bestaan. Zaterdag 12 december is er een jubileumfeest met een demonstratie van activiteiten van de vereniging.",
-   "datum": "2026-11-27T14:25:42+00:00",
-   "eerst_gezien": "2026-11-27T14:30:44.576122+00:00",
-   "bron": "ED Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 15:25"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108748035/finn-27-deelt-online-alles-over-zijn-weg-van-meisje-naar-jongen-ik-hoop-dat-mensen-zien-dat-je-schijt-moet-hebben.html": {
    "titel": "Finn (27) deelt online alles over zijn weg van meisje naar jongen: `Ik hoop dat mensen zien dat je schijt moet hebben`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108748035/finn-27-deelt-online-alles-over-zijn-weg-van-meisje-naar-jongen-ik-hoop-dat-mensen-zien-dat-je-schijt-moet-hebben.html",
@@ -17524,7 +17524,7 @@
   },
   "Omroep Brabant lokaal Deurne": {
    "ok": true,
-   "aantal": 30,
+   "aantal": 29,
    "fout": ""
   },
   "Omroep Brabant lokaal Asten": {
@@ -17589,7 +17589,7 @@
   },
   "Drimble Asten": {
    "ok": true,
-   "aantal": 9,
+   "aantal": 10,
    "fout": ""
   },
   "Drimble Someren": {
@@ -17599,7 +17599,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 25,
+   "aantal": 26,
    "fout": ""
   },
   "112Brabant": {
@@ -20999,6 +20999,10 @@
    "gem": [],
    "datum": "2026-09-09"
   },
+  "ECLI:NL:RVS:2026:5332": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:5333": {
    "gem": [],
    "datum": "2026-09-09"
@@ -21006,6 +21010,202 @@
   "ECLI:NL:RVS:2026:5334": {
    "gem": [],
    "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5335": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5336": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5337": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5338": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5340": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5341": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5342": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5343": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5344": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5345": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5348": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5349": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5352": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5353": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5354": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5356": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5359": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5361": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5363": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5496": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5267": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5273": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5275": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5498": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5278": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5281": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5500": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5282": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5284": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5288": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5285": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5501": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5504": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5286": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5294": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5300": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5506": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5302": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5507": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5508": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5304": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5365": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5367": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5370": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5371": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5372": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5373": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5375": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5376": {
+   "gem": [],
+   "datum": "2026-09-11"
   }
  }
 }
