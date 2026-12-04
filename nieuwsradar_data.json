@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "04-12-2026 05:07",
+ "bijgewerkt": "04-12-2026 05:26",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65060/una-sono-uit-liessel-luidt-kerstperiode-muzikaal-in": {
    "titel": "Una Sono uit Liessel luidt kerstperiode muzikaal in",
@@ -1185,7 +1185,7 @@
   "https://www.omroepbrabant.nl/nieuws/6036490/helmond-stelt-nieuwe-subsidieregels-sociale-woningbouw-vast": {
    "titel": "Helmond stelt nieuwe subsidieregels sociale woningbouw vast",
    "link": "https://www.omroepbrabant.nl/nieuws/6036490/helmond-stelt-nieuwe-subsidieregels-sociale-woningbouw-vast",
-   "tekst": "vrijdag Het college van burgemeester en wethouders van Helmond heeft de Nadere regels subsidie stimuleringsfonds sociale woningbouw Helmond 2027 vastgesteld. Deze regeling treedt op 1 januari 2027 in werking.",
+   "tekst": "27 november 2026 Het college van burgemeester en wethouders van Helmond heeft de Nadere regels subsidie stimuleringsfonds sociale woningbouw Helmond 2027 vastgesteld. Deze regeling treedt op 1 januari 2027 in werking.",
    "datum": "2026-11-27T09:26:03.763400+00:00",
    "eerst_gezien": "2026-11-27T09:26:03.763400+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -5192,7 +5192,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "04-12 05:03"
@@ -5843,23 +5843,6 @@
    "prio": true,
    "tijd": "03-12 09:24"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226092325ongevalwegvervoerletseloverloop5704elhelmond": {
-   "titel": "Ongeval wegvervoer letsel Overloop 5704EL Helmond",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226092325ongevalwegvervoerletseloverloop5704elhelmond",
-   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
-   "datum": "2026-12-03T09:23:25+01:00",
-   "eerst_gezien": "2026-12-03T08:37:03.234253+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 politie",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "03-12 09:23"
-  },
   "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/": {
    "titel": "Auto raakt van de weg bij verkeersdrempel en botst tegen boom",
    "link": "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/",
@@ -5910,6 +5893,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226092325ongevalwegvervoerletseloverloop5704elhelmond": {
+   "titel": "Ongeval wegvervoer letsel Overloop 5704EL Helmond",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226092325ongevalwegvervoerletseloverloop5704elhelmond",
+   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
+   "datum": "2026-12-03T09:23:25+01:00",
+   "eerst_gezien": "2026-12-03T08:37:03.234253+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 politie",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "03-12 09:23"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#031226081549a1helmondrit144138": {
    "titel": "A1 Helmond Rit: 144138",
@@ -17462,7 +17462,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 40,
+   "aantal": 39,
    "fout": ""
   },
   "112Brabant": {
@@ -20774,15 +20774,7 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5239": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5245": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5246": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20794,19 +20786,11 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5306": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5310": {
    "gem": [],
    "datum": "2026-09-09"
   },
   "ECLI:NL:RVS:2026:5311": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5312": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20818,35 +20802,15 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5315": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5319": {
    "gem": [],
    "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5494": {
-   "gem": [],
-   "datum": "2026-09-16"
   },
   "ECLI:NL:RVS:2026:5322": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5323": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5324": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5495": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5325": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20858,23 +20822,7 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5332": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5333": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5334": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5335": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5336": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20882,13 +20830,57 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5338": {
+  "ECLI:NL:RVS:2026:5342": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5340": {
+  "ECLI:NL:RVS:2026:5349": {
    "gem": [],
    "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5356": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5361": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5500": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5501": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5286": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5375": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5511": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5401": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:3406": {
+   "gem": [],
+   "datum": "2026-06-24"
+  },
+  "ECLI:NL:RVS:2026:4712": {
+   "gem": [],
+   "datum": "2026-08-10"
+  },
+  "ECLI:NL:RVS:2026:4737": {
+   "gem": [],
+   "datum": "2026-08-12"
   }
  }
 }
