@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "05-12-2026 00:23",
+ "bijgewerkt": "05-12-2026 00:43",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65076/heerlijk-avondje": {
    "titel": "Heerlijk avondje",
@@ -5325,7 +5325,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "05-12 00:18"
@@ -5342,7 +5342,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "05-12 00:17"
@@ -17031,23 +17031,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108738165/willem-ii-geeft-zege-weg-tegen-groningen-en-breekt-negatief-eredivisierecord.html": {
-   "titel": "Willem II geeft zege weg tegen Groningen en breekt negatief eredivisierecord",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108738165/willem-ii-geeft-zege-weg-tegen-groningen-en-breekt-negatief-eredivisierecord.html",
-   "tekst": "Willem II heeft door een late tegentreffer naast zijn eerste zege van het seizoen gegrepen. Op bezoek bij FC Groningen werd het 1-1....",
-   "datum": "2026-11-27T23:21:09+00:00",
-   "eerst_gezien": "2026-11-27T23:27:28.229273+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "28-11 00:21"
-  },
   "https://www.ed.nl/helmond/erwin-58-en-nicole-52-krijgen-hun-nieuwe-huis-in-mierlo-hout-opgeleverd-maar-nu-begint-pas-het-echte-werk~ae07e5f3/": {
    "titel": "Erwin (58) en Nicole (52) krijgen hun nieuwe huis in Mierlo-Hout opgeleverd, maar nu begint pas het echte werk",
    "link": "https://www.ed.nl/helmond/erwin-58-en-nicole-52-krijgen-hun-nieuwe-huis-in-mierlo-hout-opgeleverd-maar-nu-begint-pas-het-echte-werk~ae07e5f3/",
@@ -20602,7 +20585,23 @@
    "gem": [],
    "datum": "2026-09-09"
   },
+  "ECLI:NL:RVS:2026:5324": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5495": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5325": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:5327": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5331": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20614,11 +20613,23 @@
    "gem": [],
    "datum": "2026-09-09"
   },
+  "ECLI:NL:RVS:2026:5334": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5336": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:5340": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5343": {
+  "ECLI:NL:RVS:2026:5341": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5342": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20626,11 +20637,11 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5352": {
+  "ECLI:NL:RVS:2026:5345": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5353": {
+  "ECLI:NL:RVS:2026:5349": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20638,15 +20649,11 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5361": {
+  "ECLI:NL:RVS:2026:5359": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5363": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5273": {
+  "ECLI:NL:RVS:2026:5267": {
    "gem": [],
    "datum": "2026-09-10"
   },
@@ -20658,23 +20665,19 @@
    "gem": [],
    "datum": "2026-09-10"
   },
-  "ECLI:NL:RVS:2026:5500": {
+  "ECLI:NL:RVS:2026:5284": {
    "gem": [],
-   "datum": "2026-09-16"
+   "datum": "2026-09-10"
   },
   "ECLI:NL:RVS:2026:5285": {
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5501": {
+  "ECLI:NL:RVS:2026:5506": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5300": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5367": {
+  "ECLI:NL:RVS:2026:5365": {
    "gem": [],
    "datum": "2026-09-11"
   },
@@ -20682,19 +20685,7 @@
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5375": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5376": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5378": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5380": {
+  "ECLI:NL:RVS:2026:5372": {
    "gem": [],
    "datum": "2026-09-11"
   },
@@ -20702,89 +20693,25 @@
    "gem": [],
    "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5519": {
+  "ECLI:NL:RVS:2026:5521": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5389": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5419": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5406": {
+  "ECLI:NL:RVS:2026:5408": {
    "gem": [],
    "datum": "2026-09-14"
-  },
-  "ECLI:NL:RVS:2026:5528": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5529": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:6069": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:5531": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:6043": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:528": {
-   "gem": [],
-   "datum": "2026-02-02"
-  },
-  "ECLI:NL:RVS:2026:6140": {
-   "gem": [],
-   "datum": "2026-10-20"
-  },
-  "ECLI:NL:RVS:2026:6139": {
-   "gem": [],
-   "datum": "2026-10-20"
   },
   "ECLI:NL:RVS:2026:1840": {
    "gem": [],
    "datum": "2026-04-01"
   },
-  "ECLI:NL:RVS:2026:4600": {
+  "ECLI:NL:RVS:2026:4723": {
    "gem": [],
-   "datum": "2026-08-05"
+   "datum": "2026-08-12"
   },
-  "ECLI:NL:RVS:2026:4480": {
+  "ECLI:NL:RVS:2026:5021": {
    "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:4483": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:4563": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:4536": {
-   "gem": [],
-   "datum": "2026-08-06"
-  },
-  "ECLI:NL:RVS:2026:4552": {
-   "gem": [],
-   "datum": "2026-08-06"
-  },
-  "ECLI:NL:RVS:2026:4614": {
-   "gem": [],
-   "datum": "2026-08-07"
-  },
-  "ECLI:NL:RVS:2026:4615": {
-   "gem": [],
-   "datum": "2026-08-07"
+   "datum": "2026-08-26"
   }
  }
 }
