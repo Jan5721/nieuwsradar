@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "04-12-2026 16:54",
+ "bijgewerkt": "04-12-2026 17:23",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65076/heerlijk-avondje": {
    "titel": "Heerlijk avondje",
@@ -790,40 +790,6 @@
    "prio": false,
    "tijd": "03-12 23:13"
   },
-  "https://www.ed.nl/helmond/helmond-stelt-nieuw-ontwerp-voor-berkendonk-vast-recreatiegebied-gaat-flink-op-de-schop~ad82948a/": {
-   "titel": "Helmond stelt nieuw ontwerp voor Berkendonk vast: recreatiegebied gaat flink op de schop",
-   "link": "https://www.ed.nl/helmond/helmond-stelt-nieuw-ontwerp-voor-berkendonk-vast-recreatiegebied-gaat-flink-op-de-schop~ad82948a/",
-   "tekst": "Recreatiegebied Berkendonk krijgt een flinke gedaanteverwisseling die 3,6 miljoen euro kost. Er komen onder meer een groot buitenpodium, speel- en sportvoorzieningen en 72 nieuwe bomen.",
-   "datum": "2026-12-03T19:00:00+00:00",
-   "eerst_gezien": "2026-12-03T19:12:37.942785+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "03-12 20:00"
-  },
-  "https://www.ed.nl/deurne/blunder-met-boxtel-boorde-deurne-geen-19-miljoen-door-de-neus~a1a06b72/": {
-   "titel": "‘Blunder met Boxtel boorde Deurne geen 19 miljoen door de neus’",
-   "link": "https://www.ed.nl/deurne/blunder-met-boxtel-boorde-deurne-geen-19-miljoen-door-de-neus~a1a06b72/",
-   "tekst": "Een verwarring met Boxtel en verkeerd berekende afstanden hebben Deurne geen 19 miljoen euro gekost. De gemeente zou sowieso geen subsidie hebben gekregen.",
-   "datum": "2026-12-03T18:00:28+00:00",
-   "eerst_gezien": "2026-12-03T18:17:00.643932+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "03-12 19:00"
-  },
   "https://www.ed.nl/deurne/rots-en-watertraining-helpt-kinderen-in-deurne-steviger-in-hun-schoenen-staan~ad5de5ba/": {
    "titel": "Rots en Watertraining helpt kinderen in Deurne steviger in hun schoenen staan",
    "link": "https://www.ed.nl/deurne/rots-en-watertraining-helpt-kinderen-in-deurne-steviger-in-hun-schoenen-staan~ad5de5ba/",
@@ -840,6 +806,40 @@
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 15:17"
+  },
+  "https://www.ed.nl/helmond/helmond-stelt-nieuw-ontwerp-voor-berkendonk-vast-recreatiegebied-gaat-flink-op-de-schop~ad82948a/": {
+   "titel": "Helmond stelt nieuw ontwerp voor Berkendonk vast: recreatiegebied gaat flink op de schop",
+   "link": "https://www.ed.nl/helmond/helmond-stelt-nieuw-ontwerp-voor-berkendonk-vast-recreatiegebied-gaat-flink-op-de-schop~ad82948a/",
+   "tekst": "Recreatiegebied Berkendonk krijgt een flinke gedaanteverwisseling die 3,6 miljoen euro kost. Er komen onder meer een groot buitenpodium, speel- en sportvoorzieningen en 72 nieuwe bomen.",
+   "datum": "2026-12-03T19:00:00+00:00",
+   "eerst_gezien": "2026-12-03T19:12:37.942785+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "03-12 20:00"
+  },
+  "https://www.ed.nl/deurne/blunder-met-boxtel-boorde-deurne-geen-19-miljoen-door-de-neus~a1a06b72/": {
+   "titel": "‘Blunder met Boxtel boorde Deurne geen 19 miljoen door de neus’",
+   "link": "https://www.ed.nl/deurne/blunder-met-boxtel-boorde-deurne-geen-19-miljoen-door-de-neus~a1a06b72/",
+   "tekst": "Een verwarring met Boxtel en verkeerd berekende afstanden hebben Deurne geen 19 miljoen euro gekost. De gemeente zou sowieso geen subsidie hebben gekregen.",
+   "datum": "2026-12-03T18:00:28+00:00",
+   "eerst_gezien": "2026-12-03T18:17:00.643932+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "03-12 19:00"
   },
   "https://www.ed.nl/deurne/deurnenaren-starten-campagne-voor-het-dorp-en-hopen-op-een-historische-knaller-in-de-top-2000~a78d28f3/": {
    "titel": "Deurnenaren starten campagne voor Het Dorp en hopen op een historische knaller in de Top 2000",
@@ -887,7 +887,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 16:32"
@@ -2221,23 +2221,6 @@
    "prio": false,
    "tijd": "29-11 19:00"
   },
-  "https://www.omroepbrabant.nl/nieuws/6036540/renee-slegers-ontslagen-als-hoofdtrainster-van-voetbalsters-arsenal": {
-   "titel": "Renée Slegers ontslagen als hoofdtrainster van voetbalsters Arsenal",
-   "link": "https://www.omroepbrabant.nl/nieuws/6036540/renee-slegers-ontslagen-als-hoofdtrainster-van-voetbalsters-arsenal",
-   "tekst": "27 november 2026 Arsenal heeft hoofdtrainster Renée Slegers ontslagen. De 36-jarige coach uit Someren-Eind wordt verantwoordelijk gehouden voor een slechte start van het seizoen. De club staat zesde in de nationale competitie en verloor …",
-   "datum": "2026-11-27T15:54:43.024376+00:00",
-   "eerst_gezien": "2026-11-27T15:54:43.024376+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 16:54"
-  },
   "https://www.omroepbrabant.nl/nieuws/6036523/waterstoring-rond-het-wilhelminaplein-in-someren": {
    "titel": "Waterstoring rond het Wilhelminaplein in Someren",
    "link": "https://www.omroepbrabant.nl/nieuws/6036523/waterstoring-rond-het-wilhelminaplein-in-someren",
@@ -2357,57 +2340,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 10:08"
-  },
-  "https://www.helmond.nl/1/nieuws/2026/december/gratis-hulp-bij-belasting-en-toeslagen": {
-   "titel": "Gratis hulp bij belasting en toeslagen",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/gratis-hulp-bij-belasting-en-toeslagen",
-   "tekst": "Vanaf woensdag 9 december kunt u gratis hulp krijgen bij het nieuwe steunpunt van de Belastingdienst in Helmond. Het steunpunt zit in het gebouw van Senzer. Iedereen die in Helmond-De Peel woont, kan er terecht. Het maakt niet uit hoeveel u verdient of hoeveel spaargeld of bezit …",
-   "datum": "2026-12-03T14:12:37+00:00",
-   "eerst_gezien": "2026-12-03T13:16:58.005679+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "03-12 15:12"
-  },
-  "https://www.helmond.nl/1/nieuws/2026/december/komt-u-ook-naar-de-nieuwjaarsontmoeting-op-maandag-4-januari": {
-   "titel": "Komt u ook naar de nieuwjaarsontmoeting op maandag 4 januari?",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/komt-u-ook-naar-de-nieuwjaarsontmoeting-op-maandag-4-januari",
-   "tekst": "Maandag 4 januari 2027 organiseren we een nieuwjaarsontmoeting. Iedereen is van harte welkom! Het college van burgemeester en wethouders van Helmond nodigt inwoners, ondernemers, maatschappelijke organisaties en verenigingen uit voor deze avond De nieuwjaarsontmoeting is maandag …",
-   "datum": "2026-12-02T13:17:15+00:00",
-   "eerst_gezien": "2026-12-02T12:34:41.806789+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 14:17"
-  },
-  "https://www.helmond.nl/1/nieuws/2026/december/belangrijke-stap-in-ontwikkeling-berkendonk-ontwerp-voor-fase-1-vastgesteld": {
-   "titel": "Belangrijke stap in ontwikkeling Berkendonk: Ontwerp voor fase 1 vastgesteld",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/belangrijke-stap-in-ontwikkeling-berkendonk-ontwerp-voor-fase-1-vastgesteld",
-   "tekst": "Berkendonk groeit de komende jaren tot een groen, aantrekkelijk en veelzijdig recreatiegebied aan de oostkant van de stad. Helmonders kunnen er het hele jaar door terecht. Het gebied wordt in verschillende fasen ontwikkeld. Voor fase 1 is het ontwerp nu klaar. We verwachten eind …",
-   "datum": "2026-12-02T08:24:10+00:00",
-   "eerst_gezien": "2026-12-02T08:11:55.464964+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 09:24"
   },
   "https://www.deurne.nl/nieuws/overheden-versterken-samenwerking-in-de-peel": {
    "titel": "Overheden versterken samenwerking in De Peel",
@@ -4546,6 +4478,89 @@
    "prio": false,
    "tijd": "04-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108805491/bewoners-in-stratum-willen-dat-gemeente-nu-ingrijpt-bij-renovatie-van-104-huizen.html": {
+   "titel": "Bewoners in Stratum willen dat gemeente nu ingrijpt bij renovatie van 104 huizen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108805491/bewoners-in-stratum-willen-dat-gemeente-nu-ingrijpt-bij-renovatie-van-104-huizen.html",
+   "tekst": "",
+   "datum": "2026-12-04T16:13:26+00:00",
+   "eerst_gezien": "2026-12-04T16:20:09.578523+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "04-12 17:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108805488/opnieuw-slecht-nieuws-voor-omwonenden-n69-geluidsschermen-door-stikstofregels-niet-mogelijk.html": {
+   "titel": "Opnieuw slecht nieuws voor omwonenden N69: geluidsschermen door stikstofregels niet mogelijk",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108805488/opnieuw-slecht-nieuws-voor-omwonenden-n69-geluidsschermen-door-stikstofregels-niet-mogelijk.html",
+   "tekst": "",
+   "datum": "2026-12-04T16:13:25+00:00",
+   "eerst_gezien": "2026-12-04T16:20:09.578523+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "04-12 17:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108805374/ervaar-jij-overlast-van-vuurwerk-in-je-woonplaats-meld-het-op-onze-kaart.html": {
+   "titel": "Ervaar jij overlast van vuurwerk in je woonplaats' Meld het op onze kaart",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108805374/ervaar-jij-overlast-van-vuurwerk-in-je-woonplaats-meld-het-op-onze-kaart.html",
+   "tekst": "",
+   "datum": "2026-12-04T16:01:05+00:00",
+   "eerst_gezien": "2026-12-04T16:20:09.578523+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "04-12 17:01"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108805373/bewoners-in-stratum-willen-dat-gemeente-nu-ingrijpt-bij-renovatie-van-104-huizen.html": {
+   "titel": "Bewoners in Stratum willen dat gemeente nu ingrijpt bij renovatie van 104 huizen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108805373/bewoners-in-stratum-willen-dat-gemeente-nu-ingrijpt-bij-renovatie-van-104-huizen.html",
+   "tekst": "",
+   "datum": "2026-12-04T16:01:05+00:00",
+   "eerst_gezien": "2026-12-04T16:20:09.578523+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108805370/opnieuw-slecht-nieuws-voor-omwonenden-n69-geluidsschermen-door-stikstofregels-niet-mogelijk.html": {
+   "titel": "Opnieuw slecht nieuws voor omwonenden N69: geluidsschermen door stikstofregels niet mogelijk",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108805370/opnieuw-slecht-nieuws-voor-omwonenden-n69-geluidsschermen-door-stikstofregels-niet-mogelijk.html",
+   "tekst": "",
+   "datum": "2026-12-04T16:01:04+00:00",
+   "eerst_gezien": "2026-12-04T16:20:09.578523+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108805290/willie-wortels-bij-asml-krijgen-nieuw-testcentrum-we-willen-beter-en-meer-innoveren.html": {
    "titel": "Willie Wortels bij ASML krijgen nieuw testcentrum: `We willen beter en meer innoveren`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108805290/willie-wortels-bij-asml-krijgen-nieuw-testcentrum-we-willen-beter-en-meer-innoveren.html",
@@ -4558,7 +4573,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 16:49"
@@ -4575,7 +4590,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 16:49"
@@ -4592,7 +4607,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 16:36"
@@ -4712,89 +4727,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 13:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108803481/hoe-een-veldhovense-kweker-met-reageerbuisjes-en-ledlampen-plantmateriaal-maakt-dat-zelfs-naar-zuid-korea-gaat.html": {
-   "titel": "Hoe een Veldhovense kweker met reageerbuisjes en ledlampen plantmateriaal maakt dat zelfs naar Zuid-Korea gaat",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108803481/hoe-een-veldhovense-kweker-met-reageerbuisjes-en-ledlampen-plantmateriaal-maakt-dat-zelfs-naar-zuid-korea-gaat.html",
-   "tekst": "",
-   "datum": "2026-12-04T12:19:03+00:00",
-   "eerst_gezien": "2026-12-04T12:27:40.096615+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 13:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108803480/eindhoven-kapt-ruim-veertig-bomen-voor-uitbreiding-van-philips-stadion.html": {
-   "titel": "Eindhoven kapt ruim veertig bomen voor uitbreiding van Philips Stadion",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108803480/eindhoven-kapt-ruim-veertig-bomen-voor-uitbreiding-van-philips-stadion.html",
-   "tekst": "",
-   "datum": "2026-12-04T12:19:03+00:00",
-   "eerst_gezien": "2026-12-04T12:27:40.096615+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 13:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108803446/hoe-een-veldhovense-kweker-met-reageerbuisjes-en-ledlampen-plantmateriaal-maakt-dat-zelfs-naar-zuid-korea-gaat.html": {
-   "titel": "Hoe een Veldhovense kweker met reageerbuisjes en ledlampen plantmateriaal maakt dat zelfs naar Zuid-Korea gaat",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108803446/hoe-een-veldhovense-kweker-met-reageerbuisjes-en-ledlampen-plantmateriaal-maakt-dat-zelfs-naar-zuid-korea-gaat.html",
-   "tekst": "",
-   "datum": "2026-12-04T12:13:25+00:00",
-   "eerst_gezien": "2026-12-04T12:27:40.096615+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108803445/eindhoven-kapt-ruim-veertig-bomen-voor-uitbreiding-van-philips-stadion.html": {
-   "titel": "Eindhoven kapt ruim veertig bomen voor uitbreiding van Philips Stadion",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108803445/eindhoven-kapt-ruim-veertig-bomen-voor-uitbreiding-van-philips-stadion.html",
-   "tekst": "",
-   "datum": "2026-12-04T12:13:24+00:00",
-   "eerst_gezien": "2026-12-04T12:27:40.096615+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108803255/veldhovense-moeder-81-krijgt-nooit-een-bericht-van-de-gemeente-totdat-de-belastingaanslag-op-de-deurmat-ploft-en-die-hakt.html": {
-   "titel": "Veldhovense moeder (81) krijgt nooit een bericht van de gemeente, totdat de belastingaanslag op de deurmat ploft: en die hakt...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108803255/veldhovense-moeder-81-krijgt-nooit-een-bericht-van-de-gemeente-totdat-de-belastingaanslag-op-de-deurmat-ploft-en-die-hakt.html",
-   "tekst": "",
-   "datum": "2026-12-04T11:49:09+00:00",
-   "eerst_gezien": "2026-12-04T11:50:38.392981+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 12:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108799869/blunder-met-boxtel-boorde-deurne-geen-19-miljoen-door-de-neus.html": {
    "titel": "`Blunder met Boxtel boorde Deurne geen 19 miljoen door de neus`",
@@ -5377,7 +5309,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "04-12 16:41"
@@ -5908,6 +5840,140 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/gratis-hulp-bij-belasting-en-toeslagen": {
+   "titel": "Gratis hulp bij belasting en toeslagen",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/gratis-hulp-bij-belasting-en-toeslagen",
+   "tekst": "Vanaf woensdag 9 december kunt u gratis hulp krijgen bij het nieuwe steunpunt van de Belastingdienst in Helmond. Het steunpunt zit in het gebouw van Senzer. Iedereen die in Helmond-De Peel woont, kan er terecht. Het maakt niet uit hoeveel u verdient of hoeveel spaargeld of bezit …",
+   "datum": "2026-12-03T14:12:37+00:00",
+   "eerst_gezien": "2026-12-03T13:16:58.005679+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "03-12 15:12"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/komt-u-ook-naar-de-nieuwjaarsontmoeting-op-maandag-4-januari": {
+   "titel": "Komt u ook naar de nieuwjaarsontmoeting op maandag 4 januari?",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/komt-u-ook-naar-de-nieuwjaarsontmoeting-op-maandag-4-januari",
+   "tekst": "Maandag 4 januari 2027 organiseren we een nieuwjaarsontmoeting. Iedereen is van harte welkom! Het college van burgemeester en wethouders van Helmond nodigt inwoners, ondernemers, maatschappelijke organisaties en verenigingen uit voor deze avond De nieuwjaarsontmoeting is maandag …",
+   "datum": "2026-12-02T13:17:15+00:00",
+   "eerst_gezien": "2026-12-02T12:34:41.806789+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 14:17"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/belangrijke-stap-in-ontwikkeling-berkendonk-ontwerp-voor-fase-1-vastgesteld": {
+   "titel": "Belangrijke stap in ontwikkeling Berkendonk: Ontwerp voor fase 1 vastgesteld",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/belangrijke-stap-in-ontwikkeling-berkendonk-ontwerp-voor-fase-1-vastgesteld",
+   "tekst": "Berkendonk groeit de komende jaren tot een groen, aantrekkelijk en veelzijdig recreatiegebied aan de oostkant van de stad. Helmonders kunnen er het hele jaar door terecht. Het gebied wordt in verschillende fasen ontwikkeld. Voor fase 1 is het ontwerp nu klaar. We verwachten eind …",
+   "datum": "2026-12-02T08:24:10+00:00",
+   "eerst_gezien": "2026-12-02T08:11:55.464964+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 09:24"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108803481/hoe-een-veldhovense-kweker-met-reageerbuisjes-en-ledlampen-plantmateriaal-maakt-dat-zelfs-naar-zuid-korea-gaat.html": {
+   "titel": "Hoe een Veldhovense kweker met reageerbuisjes en ledlampen plantmateriaal maakt dat zelfs naar Zuid-Korea gaat",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108803481/hoe-een-veldhovense-kweker-met-reageerbuisjes-en-ledlampen-plantmateriaal-maakt-dat-zelfs-naar-zuid-korea-gaat.html",
+   "tekst": "",
+   "datum": "2026-12-04T12:19:03+00:00",
+   "eerst_gezien": "2026-12-04T12:27:40.096615+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "04-12 13:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108803480/eindhoven-kapt-ruim-veertig-bomen-voor-uitbreiding-van-philips-stadion.html": {
+   "titel": "Eindhoven kapt ruim veertig bomen voor uitbreiding van Philips Stadion",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108803480/eindhoven-kapt-ruim-veertig-bomen-voor-uitbreiding-van-philips-stadion.html",
+   "tekst": "",
+   "datum": "2026-12-04T12:19:03+00:00",
+   "eerst_gezien": "2026-12-04T12:27:40.096615+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "04-12 13:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108803446/hoe-een-veldhovense-kweker-met-reageerbuisjes-en-ledlampen-plantmateriaal-maakt-dat-zelfs-naar-zuid-korea-gaat.html": {
+   "titel": "Hoe een Veldhovense kweker met reageerbuisjes en ledlampen plantmateriaal maakt dat zelfs naar Zuid-Korea gaat",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108803446/hoe-een-veldhovense-kweker-met-reageerbuisjes-en-ledlampen-plantmateriaal-maakt-dat-zelfs-naar-zuid-korea-gaat.html",
+   "tekst": "",
+   "datum": "2026-12-04T12:13:25+00:00",
+   "eerst_gezien": "2026-12-04T12:27:40.096615+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108803445/eindhoven-kapt-ruim-veertig-bomen-voor-uitbreiding-van-philips-stadion.html": {
+   "titel": "Eindhoven kapt ruim veertig bomen voor uitbreiding van Philips Stadion",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108803445/eindhoven-kapt-ruim-veertig-bomen-voor-uitbreiding-van-philips-stadion.html",
+   "tekst": "",
+   "datum": "2026-12-04T12:13:24+00:00",
+   "eerst_gezien": "2026-12-04T12:27:40.096615+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108803255/veldhovense-moeder-81-krijgt-nooit-een-bericht-van-de-gemeente-totdat-de-belastingaanslag-op-de-deurmat-ploft-en-die-hakt.html": {
+   "titel": "Veldhovense moeder (81) krijgt nooit een bericht van de gemeente, totdat de belastingaanslag op de deurmat ploft: en die hakt...",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108803255/veldhovense-moeder-81-krijgt-nooit-een-bericht-van-de-gemeente-totdat-de-belastingaanslag-op-de-deurmat-ploft-en-die-hakt.html",
+   "tekst": "",
+   "datum": "2026-12-04T11:49:09+00:00",
+   "eerst_gezien": "2026-12-04T11:50:38.392981+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "04-12 12:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108803254/in-dit-eindhovense-lab-maakt-andre-boereboom-nieuwe-planten-veel-sneller-dan-met-stekken.html": {
    "titel": "In dit Eindhovense lab maakt André Boereboom nieuwe planten veel sneller dan met stekken",
@@ -9017,23 +9083,6 @@
    "prio": false,
    "tijd": "03-12 11:19"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#021226171435ongevalspoorvervoerletseeindhovenhelmondbrandevo": {
-   "titel": "Ongeval spoorvervoer letse Eindhoven - Helmond Brandevoor 48,6 Eindhoven",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#021226171435ongevalspoorvervoerletseeindhovenhelmondbrandevo",
-   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
-   "datum": "2026-12-02T17:14:35+01:00",
-   "eerst_gezien": "2026-12-02T16:19:32.770564+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 politie",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "02-12 17:14"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108790124/jarig-alzheimer-cafe-peelland-schiet-in-roos-met-mantelzorgavond-wat-staat-ons-nog-allemaal-te-wachten.html": {
    "titel": "Jarig Alzheimer Café Peelland schiet in roos met mantelzorgavond: `Wat staat ons nog allemaal te wachten'`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108790124/jarig-alzheimer-cafe-peelland-schiet-in-roos-met-mantelzorgavond-wat-staat-ons-nog-allemaal-te-wachten.html",
@@ -9050,40 +9099,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 10:13"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#021226165925ongevalwegvervoerletselmonseigneurberkvensstraat": {
-   "titel": "Ongeval wegvervoer letsel Monseigneur Berkvensstraat Liessel",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#021226165925ongevalwegvervoerletselmonseigneurberkvensstraat",
-   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
-   "datum": "2026-12-02T16:59:25+01:00",
-   "eerst_gezien": "2026-12-02T16:00:37.154113+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 politie",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "02-12 16:59"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#021226165859a2liesselrit143899": {
-   "titel": "A2 Liessel Rit: 143899",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#021226165859a2liesselrit143899",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-02T16:58:59+01:00",
-   "eerst_gezien": "2026-12-02T16:00:37.154113+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "02-12 16:58"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108789946/helmondse-burgemeester-steunt-het-plan-om-scholieren-voor-te-lichten-over-geweld-ondanks-felle-kritiek-fvd.html": {
    "titel": "Helmondse burgemeester steunt het plan om scholieren voor te lichten over geweld, ondanks felle kritiek FvD",
@@ -13139,7 +13154,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "27-11 23:17"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108765978/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven.html": {
    "titel": "Ook vanuit Helmond, Nuenen en Woensel bus naar ASML in Eindhoven",
@@ -14258,22 +14274,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 13:29"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108733014/arsenal-zet-trainster-renee-slegers-uit-someren-eind-op-straat-na-tegenvallende-resultaten.html": {
-   "titel": "Arsenal zet trainster Renée Slegers uit Someren-Eind op straat na tegenvallende resultaten",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108733014/arsenal-zet-trainster-renee-slegers-uit-someren-eind-op-straat-na-tegenvallende-resultaten.html",
-   "tekst": "",
-   "datum": "2026-11-27T16:19:03+00:00",
-   "eerst_gezien": "2026-11-27T16:41:39.583066+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108759720/raadsleden-willen-opheldering-over-uitspraken-van-burgemeester-dijsselbloem-over-asml-in-buitenhof.html": {
    "titel": "Raadsleden willen opheldering over uitspraken van burgemeester Dijsselbloem over ASML in Buitenhof",
@@ -17318,22 +17318,6 @@
    "prio": false,
    "tijd": "27-11 20:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108733012/half-miljoen-illegale-sigaretten-en-37000-euro-cash-ontdekt-in-veldhoven.html": {
-   "titel": "Half miljoen illegale sigaretten en 37.000 euro cash ontdekt in Veldhoven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108733012/half-miljoen-illegale-sigaretten-en-37000-euro-cash-ontdekt-in-veldhoven.html",
-   "tekst": "",
-   "datum": "2026-11-27T16:19:03+00:00",
-   "eerst_gezien": "2026-11-27T16:41:39.583066+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.omroepbrabant.nl/nieuws/6036504/teun-kon-niet-wachten-op-natuurijs-nam-schaatsen-voor-de-zekerheid-al-mee": {
    "titel": "Teun kon niet wachten op natuurijs: nam schaatsen voor de zekerheid al mee",
    "link": "https://www.omroepbrabant.nl/nieuws/6036504/teun-kon-niet-wachten-op-natuurijs-nam-schaatsen-voor-de-zekerheid-al-mee",
@@ -17350,22 +17334,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "27-11 17:32"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108732955/arsenal-zet-trainster-renee-slegers-uit-someren-eind-op-straat-na-tegenvallende-resultaten.html": {
-   "titel": "Arsenal zet trainster Renée Slegers uit Someren-Eind op straat na tegenvallende resultaten",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108732955/arsenal-zet-trainster-renee-slegers-uit-someren-eind-op-straat-na-tegenvallende-resultaten.html",
-   "tekst": "",
-   "datum": "2026-11-27T16:11:19+00:00",
-   "eerst_gezien": "2026-11-27T16:18:13.848939+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   }
  },
  "bronnen": {
@@ -17381,12 +17349,12 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 10,
+   "aantal": 8,
    "fout": ""
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 3,
+   "aantal": 5,
    "fout": ""
   },
   "ED Asten": {
@@ -17421,13 +17389,13 @@
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 16,
+   "aantal": 15,
    "fout": ""
   },
   "Gemeente Helmond": {
-   "ok": true,
-   "aantal": 3,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "HTTPError: HTTP Error 500: Internal server error"
   },
   "Gemeente Deurne": {
    "ok": true,
@@ -20870,23 +20838,27 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5495": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5325": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5327": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5331": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5332": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5334": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5337": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5338": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5340": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5342": {
    "gem": [],
    "datum": "2026-09-09"
   }
