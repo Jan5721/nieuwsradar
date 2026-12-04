@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "04-12-2026 12:15",
+ "bijgewerkt": "04-12-2026 12:35",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65064/kerstmarkten-zamelen-geld-in-voor-ptss-assistentiehonden": {
    "titel": "Kerstmarkten zamelen geld in voor PTSS-assistentiehonden",
@@ -649,7 +649,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 12:02"
@@ -929,7 +929,7 @@
   "https://www.omroepbrabant.nl/nieuws/6037452/stroomstoring-in-helmond": {
    "titel": "Stroomstoring in Helmond",
    "link": "https://www.omroepbrabant.nl/nieuws/6037452/stroomstoring-in-helmond",
-   "tekst": "In Helmond is vrijdagochtend een stroomstoring ontstaan. De storing begon rond zestien minuten over elf en treft een deel van postcodegebied 5707. De oorzaak is nog onbekend. Naar verwachting is het probleem vrijdagmiddag rond half vier …",
+   "tekst": "In Helmond zitten sinds vrijdagochtend zestien minuten over elf minder dan 100 adressen zonder stroom. De storing is veroorzaakt door graafwerkzaamheden waarbij een kabel is beschadigd. Naar verwachting is het probleem vrijdagmiddag rond …",
    "datum": "2026-12-04T10:35:59.953735+00:00",
    "eerst_gezien": "2026-12-04T10:35:59.953735+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -4546,6 +4546,22 @@
    "prio": false,
    "tijd": "04-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108802895/stroomstoring-op-mierloseweg-in-helmond-aan-de-gang.html": {
+   "titel": "Stroomstoring op Mierloseweg in Helmond aan de gang",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108802895/stroomstoring-op-mierloseweg-in-helmond-aan-de-gang.html",
+   "tekst": "",
+   "datum": "2026-12-04T11:19:03+00:00",
+   "eerst_gezien": "2026-12-04T11:31:18.414946+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108802698/maxima-mc-in-veldhoven-gaat-oudere-borstkankerpatienten-behandelen-zonder-operatie-en-narcose.html": {
    "titel": "Máxima MC in Veldhoven gaat oudere borstkankerpatiënten behandelen zonder operatie en narcose",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108802698/maxima-mc-in-veldhoven-gaat-oudere-borstkankerpatienten-behandelen-zonder-operatie-en-narcose.html",
@@ -4558,7 +4574,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 12:01"
@@ -4575,7 +4591,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 12:01"
@@ -5107,7 +5123,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 11:59"
@@ -5892,23 +5908,6 @@
    "prio": false,
    "tijd": "03-12 14:34"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226142744a2astenrit144312": {
-   "titel": "A2 Asten Rit: 144312",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226142744a2astenrit144312",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-03T14:27:44+01:00",
-   "eerst_gezien": "2026-12-03T13:35:16.862006+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "03-12 14:27"
-  },
   "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/": {
    "titel": "Auto raakt van de weg bij verkeersdrempel en botst tegen boom",
    "link": "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/",
@@ -5959,6 +5958,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226142744a2astenrit144312": {
+   "titel": "A2 Asten Rit: 144312",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226142744a2astenrit144312",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-03T14:27:44+01:00",
+   "eerst_gezien": "2026-12-03T13:35:16.862006+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "03-12 14:27"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108801654/leny-van-welie-van-leeuwen-krijgt-vrijwilligerspenning-helmond-voor-25-jaar-inzet.html": {
    "titel": "Leny van Welie-van Leeuwen krijgt vrijwilligerspenning Helmond voor 25 jaar inzet",
@@ -6127,23 +6143,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 10:58"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6035583/zelfs-doden-verkochten-auto-onderdelen-volgens-facturen-in-deze-fraudezaak": {
-   "titel": "Zelfs doden verkochten auto-onderdelen volgens facturen in deze fraudezaak",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035583/zelfs-doden-verkochten-auto-onderdelen-volgens-facturen-in-deze-fraudezaak",
-   "tekst": "VIDEO 20 november 2026 Drie mannen uit Helmond zijn donderdag opgepakt voor mogelijke fraude met de handel in auto-onderdelen. De FIOD vermoedt dat de verdachten valse facturen gebruikten. Op sommige daarvan stonden zelfs namen van mensen …",
-   "datum": "2026-11-27T11:18:05.915859+00:00",
-   "eerst_gezien": "2026-11-27T11:18:05.915859+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 12:18"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108801494/het-leven-van-een-wisselspeler-verhalen-uit-programmablad-helmond-sport-gebundeld.html": {
    "titel": "Het leven van een wisselspeler: verhalen uit programmablad Helmond Sport gebundeld",
@@ -9321,23 +9320,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#021226122536a2helmondrit143759": {
-   "titel": "A2 Helmond Rit: 143759",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#021226122536a2helmondrit143759",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-02T12:25:36+01:00",
-   "eerst_gezien": "2026-12-02T11:39:13.056094+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "02-12 12:25"
   },
   "https://www.ed.nl/asten/bibliotheek-asten-houdt-muzikale-kersteditie-van-boekjesenbabbels~ac320ac3/": {
    "titel": "Bibliotheek Asten houdt muzikale kersteditie van Boekjes&Babbels",
@@ -14833,23 +14815,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108730257/platenbeurs-met-100-meter-aan-cds-en-lps-in-deurne.html": {
-   "titel": "Platenbeurs met 100 meter aan cd`s en lp`s in Deurne",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108730257/platenbeurs-met-100-meter-aan-cds-en-lps-in-deurne.html",
-   "tekst": "",
-   "datum": "2026-11-27T11:13:24+00:00",
-   "eerst_gezien": "2026-11-27T11:18:05.915859+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 12:13"
-  },
   "https://www.ed.nl/helmond/meer-dan-9300-corporatiehuizen-in-helmond-slecht-geisoleerd~ad195a577/": {
    "titel": "Meer dan 9300 corporatiehuizen in Helmond slecht geïsoleerd",
    "link": "https://www.ed.nl/helmond/meer-dan-9300-corporatiehuizen-in-helmond-slecht-geisoleerd~ad195a577/",
@@ -16336,23 +16301,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.ed.nl/asten/ivn-asten-someren-verkent-natuur-rond-kasteel-gemert~a8b3c78e/": {
-   "titel": "IVN Asten-Someren verkent natuur rond Kasteel Gemert",
-   "link": "https://www.ed.nl/asten/ivn-asten-someren-verkent-natuur-rond-kasteel-gemert~a8b3c78e/",
-   "tekst": "De werkgroep Veldbiologie van IVN Asten-Someren houdt een wandeling bij Kasteel Gemert en Heerlijck Hopveld. Dinsdag 8 december begint de wandeling om 10.00 uur bij de parkeerplaats aan de Ridder-Rutgerlaan in Gemert.",
-   "datum": "2026-11-27T11:15:08+00:00",
-   "eerst_gezien": "2026-11-27T11:18:05.915859+00:00",
-   "bron": "ED Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 12:15"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108740992/van-buurtsuper-naar-supermarkt-van-1500-vierkante-meter-zeilberg-krijgt-er-heel-wat-nieuws-bij.html": {
    "titel": "Van buurtsuper naar supermarkt van 1500 vierkante meter: Zeilberg krijgt er heel wat nieuws bij",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108740992/van-buurtsuper-naar-supermarkt-van-1500-vierkante-meter-zeilberg-krijgt-er-heel-wat-nieuws-bij.html",
@@ -17592,89 +17540,6 @@
    "prio": false,
    "tijd": "27-11 12:55"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108730366/eindhovenaar-krijgt-vier-jaar-cel-voor-cocaine-export-via-bladels-bedrijf.html": {
-   "titel": "Eindhovenaar krijgt vier jaar cel voor cocaïne-export via Bladels bedrijf",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108730366/eindhovenaar-krijgt-vier-jaar-cel-voor-cocaine-export-via-bladels-bedrijf.html",
-   "tekst": "",
-   "datum": "2026-11-27T11:19:03+00:00",
-   "eerst_gezien": "2026-11-27T11:34:02.363697+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 12:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108730365/het-verhaal-van-bernard-van-dam-is-toch-nog-niet-af-verloren-kist-levert-bergen-nieuwe-informatie-over-eerdse-schrijver.html": {
-   "titel": "Het verhaal van Bernard van Dam is toch nog niet af: verloren kist levert bergen nieuwe informatie over Eerdse schrijver...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108730365/het-verhaal-van-bernard-van-dam-is-toch-nog-niet-af-verloren-kist-levert-bergen-nieuwe-informatie-over-eerdse-schrijver.html",
-   "tekst": "",
-   "datum": "2026-11-27T11:19:03+00:00",
-   "eerst_gezien": "2026-11-27T11:34:02.363697+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 12:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108730260/minder-vierkante-meters-meer-slimme-zorg-dit-verandert-er-bij-het-mmc-in-eindhoven-en-veldhoven.html": {
-   "titel": "Minder vierkante meters, meer slimme zorg: dit verandert er bij het MMC in Eindhoven en Veldhoven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108730260/minder-vierkante-meters-meer-slimme-zorg-dit-verandert-er-bij-het-mmc-in-eindhoven-en-veldhoven.html",
-   "tekst": "",
-   "datum": "2026-11-27T11:13:24+00:00",
-   "eerst_gezien": "2026-11-27T11:18:05.915859+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 12:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108730256/eindhovenaar-krijgt-vier-jaar-cel-voor-cocaine-export-via-bladels-bedrijf.html": {
-   "titel": "Eindhovenaar krijgt vier jaar cel voor cocaïne-export via Bladels bedrijf",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108730256/eindhovenaar-krijgt-vier-jaar-cel-voor-cocaine-export-via-bladels-bedrijf.html",
-   "tekst": "",
-   "datum": "2026-11-27T11:13:23+00:00",
-   "eerst_gezien": "2026-11-27T11:18:05.915859+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108730255/het-verhaal-van-bernard-van-dam-is-toch-nog-niet-af-verloren-kist-levert-bergen-nieuwe-informatie-over-eerdse-schrijver.html": {
-   "titel": "Het verhaal van Bernard van Dam is toch nog niet af: verloren kist levert bergen nieuwe informatie over Eerdse schrijver...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108730255/het-verhaal-van-bernard-van-dam-is-toch-nog-niet-af-verloren-kist-levert-bergen-nieuwe-informatie-over-eerdse-schrijver.html",
-   "tekst": "",
-   "datum": "2026-11-27T11:13:23+00:00",
-   "eerst_gezien": "2026-11-27T11:18:05.915859+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.ed.nl/deurne/eerste-schaatsers-wagen-zich-op-natuurijs-in-deurne-maar-een-enkeling-haalt-nat-pak-daar-zijn-ze-er-doorheen-gegaan~a0c8e12c/": {
    "titel": "Eerste schaatsers wagen zich op natuurijs in Deurne, maar een enkeling haalt nat pak: ‘Daar zijn ze er doorheen gegaan’",
    "link": "https://www.ed.nl/deurne/eerste-schaatsers-wagen-zich-op-natuurijs-in-deurne-maar-een-enkeling-haalt-nat-pak-daar-zijn-ze-er-doorheen-gegaan~a0c8e12c/",
@@ -17808,7 +17673,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 15,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -17828,7 +17693,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 34,
+   "aantal": 33,
    "fout": ""
   },
   "112Brabant": {
@@ -21216,11 +21081,11 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5327": {
+  "ECLI:NL:RVS:2026:5325": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5331": {
+  "ECLI:NL:RVS:2026:5327": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -21228,15 +21093,7 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5333": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5335": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5336": {
+  "ECLI:NL:RVS:2026:5337": {
    "gem": [],
    "datum": "2026-09-09"
   }
