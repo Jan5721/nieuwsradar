@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "04-12-2026 02:39",
+ "bijgewerkt": "04-12-2026 02:57",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65060/una-sono-uit-liessel-luidt-kerstperiode-muzikaal-in": {
    "titel": "Una Sono uit Liessel luidt kerstperiode muzikaal in",
@@ -5860,23 +5860,6 @@
    "prio": true,
    "tijd": "03-12 08:15"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226081431ongevalwegvervoerletselburgemeestervanhoutlaanaz": {
-   "titel": "Ongeval wegvervoer letsel Burgemeester van Houtlaan Azalealaan Helmond",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226081431ongevalwegvervoerletselburgemeestervanhoutlaanaz",
-   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
-   "datum": "2026-12-03T08:14:31+01:00",
-   "eerst_gezien": "2026-12-03T07:23:27.936920+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 politie",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "03-12 08:14"
-  },
   "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/": {
    "titel": "Auto raakt van de weg bij verkeersdrempel en botst tegen boom",
    "link": "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/",
@@ -5927,6 +5910,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226081431ongevalwegvervoerletselburgemeestervanhoutlaanaz": {
+   "titel": "Ongeval wegvervoer letsel Burgemeester van Houtlaan Azalealaan Helmond",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226081431ongevalwegvervoerletselburgemeestervanhoutlaanaz",
+   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
+   "datum": "2026-12-03T08:14:31+01:00",
+   "eerst_gezien": "2026-12-03T07:23:27.936920+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 politie",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "03-12 08:14"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108794717/blunder-met-boxtel-boorde-deurne-geen-19-miljoen-door-de-neus.html": {
    "titel": "`Blunder met Boxtel boorde Deurne geen 19 miljoen door de neus`",
@@ -17462,7 +17462,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 41,
+   "aantal": 40,
    "fout": ""
   },
   "112Brabant": {
@@ -20870,11 +20870,19 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5336": {
+  "ECLI:NL:RVS:2026:5342": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5337": {
+  "ECLI:NL:RVS:2026:5345": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5348": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5354": {
    "gem": [],
    "datum": "2026-09-09"
   }
