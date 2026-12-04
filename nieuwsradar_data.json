@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "04-12-2026 18:19",
+ "bijgewerkt": "04-12-2026 18:37",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65076/heerlijk-avondje": {
    "titel": "Heerlijk avondje",
@@ -840,23 +840,6 @@
    "prio": false,
    "tijd": "03-12 16:30"
   },
-  "https://www.ed.nl/helmond/belastingdienst-komt-naar-de-mensen-toe-met-opening-van-steunpunt-in-helmond~a1be3693/": {
-   "titel": "Belastingdienst komt naar de mensen toe met opening van steunpunt in Helmond",
-   "link": "https://www.ed.nl/helmond/belastingdienst-komt-naar-de-mensen-toe-met-opening-van-steunpunt-in-helmond~a1be3693/",
-   "tekst": "De Belastingdienst sloot in 2012 zijn Helmondse kantoor. Nu keert hij terug in de stad met een steunpunt. Elke woensdag kunnen mensen terecht in het gebouw van Senzer. „Hier wonen relatief veel mensen die moeite hebben om rond te komen.”",
-   "datum": "2026-12-03T15:28:00+00:00",
-   "eerst_gezien": "2026-12-03T15:45:53.855410+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "03-12 16:28"
-  },
   "https://www.omroepbrabant.nl/nieuws/6037480/helmondse-horecabaas-onder-vuur-om-niet-betalen-salarissen-en-rekeningen": {
    "titel": "Helmondse horecabaas onder vuur om niet betalen salarissen en rekeningen",
    "link": "https://www.omroepbrabant.nl/nieuws/6037480/helmondse-horecabaas-onder-vuur-om-niet-betalen-salarissen-en-rekeningen",
@@ -890,6 +873,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 17:30"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6037481/boer-uit-deurne-zat-in-appgroep-met-sabotage-instructies-prinsjesdag": {
+   "titel": "Boer uit Deurne zat in appgroep met sabotage-instructies Prinsjesdag",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037481/boer-uit-deurne-zat-in-appgroep-met-sabotage-instructies-prinsjesdag",
+   "tekst": "Een melkveehouder uit Deurne zat in een WhatsAppgroep waarin instructies werden gedeeld over hoe het treinspoor ontregeld moest worden op Prinsjesdag. Dat blijkt uit berichten die zijn ingezien door Nieuwsuur . Op de derde dinsdag van september werd het treinverkeer in heel …",
+   "datum": "2026-12-04T17:30:00+00:00",
+   "eerst_gezien": "2026-12-04T17:35:02.056022+00:00",
+   "bron": "Omroep Brabant",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "04-12 18:30"
   },
   "https://www.omroepbrabant.nl/nieuws/6037370/grote-stapels-gestolen-boodschappen-ontdekt-in-vakantiehuisje-in-someren": {
    "titel": "Grote stapels gestolen boodschappen ontdekt in vakantiehuisje in Someren",
@@ -1192,7 +1192,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 18:15"
@@ -1387,7 +1387,7 @@
   "https://www.omroepbrabant.nl/nieuws/6037400/waterstoring-rond-de-biesdeel-in-vlierden": {
    "titel": "Waterstoring rond de Biesdeel in Vlierden",
    "link": "https://www.omroepbrabant.nl/nieuws/6037400/waterstoring-rond-de-biesdeel-in-vlierden",
-   "tekst": "",
+   "tekst": "De waterstoring rond de Biesdeel in Vlierden is opgelost. Door een lekkage zaten bewoners vrijdagochtend zonder water, hadden last van bruin water of lage waterdruk.",
    "datum": "2026-12-04T08:25:21.929447+00:00",
    "eerst_gezien": "2026-12-04T08:25:21.929447+00:00",
    "bron": "Omroep Brabant lokaal Deurne",
@@ -1421,7 +1421,7 @@
   "https://www.omroepbrabant.nl/nieuws/6037319/auto-raakt-van-de-weg-en-komt-tot-stilstand-tegen-een-boom-in-liessel": {
    "titel": "Auto raakt van de weg en komt tot stilstand tegen een boom in Liessel",
    "link": "https://www.omroepbrabant.nl/nieuws/6037319/auto-raakt-van-de-weg-en-komt-tot-stilstand-tegen-een-boom-in-liessel",
-   "tekst": "Een auto is donderdag van de weg geraakt aan de Leenselweg in Liessel. Het voertuig reed een paaltje omver en kwam tegen een boom tot stilstand.",
+   "tekst": "",
    "datum": "2026-12-03T14:11:40.907863+00:00",
    "eerst_gezien": "2026-12-03T14:11:40.907863+00:00",
    "bron": "Omroep Brabant lokaal Deurne",
@@ -1658,6 +1658,23 @@
    "prio": false,
    "tijd": "27-11 18:47"
   },
+  "https://www.omroepbrabant.nl/nieuws/6036504/geen-school-voor-teun-dus-trekt-hij-direct-zijn-schaatsen-uit-het-vet": {
+   "titel": "Geen school voor Teun, dus trekt hij direct zijn schaatsen uit het vet",
+   "link": "https://www.omroepbrabant.nl/nieuws/6036504/geen-school-voor-teun-dus-trekt-hij-direct-zijn-schaatsen-uit-het-vet",
+   "tekst": "27 november 2026 Op natuurplas het Buntven in Deurne gleden de eerste schaatsers vrijdag al fanatiek over het krakende ijs. Door de aanhoudende kou lag er genoeg ijs om de eerste baantjes van deze winter te kunnen schaatsen.",
+   "datum": "2026-12-04T17:35:02.056022+00:00",
+   "eerst_gezien": "2026-12-04T17:35:02.056022+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "04-12 18:35"
+  },
   "https://www.omroepbrabant.nl/nieuws/6036496/bedrijfspand-aan-piet-mondriaanstraat-in-deurne-mag-deels-verhoogd-worden": {
    "titel": "Bedrijfspand aan Piet Mondriaanstraat in Deurne mag deels verhoogd worden",
    "link": "https://www.omroepbrabant.nl/nieuws/6036496/bedrijfspand-aan-piet-mondriaanstraat-in-deurne-mag-deels-verhoogd-worden",
@@ -1862,23 +1879,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 18:23"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6035684/straf-of-niet-dit-staat-kinderen-die-school-in-brand-staken-te-wachten": {
-   "titel": "Straf of niet? Dit staat kinderen die school in brand staken te wachten",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035684/straf-of-niet-dit-staat-kinderen-die-school-in-brand-staken-te-wachten",
-   "tekst": "21 november 2026 Twee lokalen van basisschool De Zeilberg in Deurne zijn vrijdagavond verwoest door een brand. Het vuur ontstond nadat kinderen onder de 12 jaar vuurwerk afstaken en op het dak gooiden. De school blijft voorlopig dicht. …",
-   "datum": "2026-11-28T20:34:37.112424+00:00",
-   "eerst_gezien": "2026-11-28T20:34:37.112424+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "28-11 21:34"
   },
   "https://www.omroepbrabant.nl/nieuws/6037304/open-dag-asielopvang-kanaalweg-in-asten": {
    "titel": "Open dag asielopvang Kanaalweg in Asten",
@@ -4540,7 +4540,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 18:13"
@@ -4557,7 +4557,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 18:01"
@@ -4574,7 +4574,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4989,7 +4989,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 17:59"
@@ -5379,6 +5379,57 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 23:55"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226183224a2helmondrit144861": {
+   "titel": "A2 Helmond Rit: 144861",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226183224a2helmondrit144861",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-04T18:32:24+01:00",
+   "eerst_gezien": "2026-12-04T17:35:02.056022+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "04-12 18:32"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226182209a2helmondrit144855": {
+   "titel": "A2 Helmond Rit: 144855",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226182209a2helmondrit144855",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-04T18:22:09+01:00",
+   "eerst_gezien": "2026-12-04T17:35:02.056022+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "04-12 18:22"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226181922ongevalwegvervoerletseluiverlaanhelmond": {
+   "titel": "Ongeval wegvervoer letsel Uiverlaan Helmond",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226181922ongevalwegvervoerletseluiverlaanhelmond",
+   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
+   "datum": "2026-12-04T18:19:22+01:00",
+   "eerst_gezien": "2026-12-04T17:35:02.056022+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 politie",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "04-12 18:19"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#041226175612a1helmondrit144844": {
    "titel": "A1 Helmond Rit: 144844",
@@ -5906,6 +5957,40 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.ed.nl/helmond/belastingdienst-komt-naar-de-mensen-toe-met-opening-van-steunpunt-in-helmond~a1be3693/": {
+   "titel": "Belastingdienst komt naar de mensen toe met opening van steunpunt in Helmond",
+   "link": "https://www.ed.nl/helmond/belastingdienst-komt-naar-de-mensen-toe-met-opening-van-steunpunt-in-helmond~a1be3693/",
+   "tekst": "De Belastingdienst sloot in 2012 zijn Helmondse kantoor. Nu keert hij terug in de stad met een steunpunt. Elke woensdag kunnen mensen terecht in het gebouw van Senzer. „Hier wonen relatief veel mensen die moeite hebben om rond te komen.”",
+   "datum": "2026-12-03T15:28:00+00:00",
+   "eerst_gezien": "2026-12-03T15:45:53.855410+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "03-12 16:28"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6035684/straf-of-niet-dit-staat-kinderen-die-school-in-brand-staken-te-wachten": {
+   "titel": "Straf of niet? Dit staat kinderen die school in brand staken te wachten",
+   "link": "https://www.omroepbrabant.nl/nieuws/6035684/straf-of-niet-dit-staat-kinderen-die-school-in-brand-staken-te-wachten",
+   "tekst": "21 november 2026 Twee lokalen van basisschool De Zeilberg in Deurne zijn vrijdagavond verwoest door een brand. Het vuur ontstond nadat kinderen onder de 12 jaar vuurwerk afstaken en op het dak gooiden. De school blijft voorlopig dicht. …",
+   "datum": "2026-11-28T20:34:37.112424+00:00",
+   "eerst_gezien": "2026-11-28T20:34:37.112424+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "28-11 21:34"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108803846/gemertse-voetballers-zijn-het-helemaal-zat-en-willen-snel-duidelijkheid.html": {
    "titel": "Gemertse voetballers zijn het helemaal zat en willen snel duidelijkheid",
@@ -17249,23 +17334,6 @@
    "prio": false,
    "tijd": "27-11 19:13"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108733489/veteraan-en-nieuwkomer-bodybuildsters-sjeanny-69-en-bo-22-nemen-het-tegen-elkaar-op-in-eindhoven.html": {
-   "titel": "Veteraan en nieuwkomer: bodybuildsters Sjeanny (69) en Bo (22) nemen het tegen elkaar op in Eindhoven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108733489/veteraan-en-nieuwkomer-bodybuildsters-sjeanny-69-en-bo-22-nemen-het-tegen-elkaar-op-in-eindhoven.html",
-   "tekst": "",
-   "datum": "2026-11-27T17:31:03+00:00",
-   "eerst_gezien": "2026-11-27T17:47:14.308577+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 18:31"
-  },
   "https://www.ed.nl/helmond/helmondse-zangeres-senna-scoort-met-hey-poes-maar-in-zuid-afrika-valt-de-tekst-niet-helemaal-goed~ad0a343e/": {
    "titel": "Helmondse zangeres Senna scoort met ‘Hey poes’, maar in Zuid-Afrika valt de tekst niet helemaal goed",
    "link": "https://www.ed.nl/helmond/helmondse-zangeres-senna-scoort-met-hey-poes-maar-in-zuid-afrika-valt-de-tekst-niet-helemaal-goed~ad0a343e/",
@@ -17319,7 +17387,7 @@
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 6,
+   "aantal": 5,
    "fout": ""
   },
   "ED Asten": {
@@ -17334,7 +17402,7 @@
   },
   "Omroep Brabant": {
    "ok": true,
-   "aantal": 3,
+   "aantal": 4,
    "fout": ""
   },
   "Omroep Brabant lokaal Helmond": {
@@ -17419,7 +17487,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 31,
    "fout": ""
   },
   "112Brabant": {
@@ -20803,11 +20871,23 @@
    "gem": [],
    "datum": "2026-09-09"
   },
+  "ECLI:NL:RVS:2026:5495": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5325": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5333": {
+  "ECLI:NL:RVS:2026:5327": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5331": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5332": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20815,81 +20895,21 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5335": {
+  "ECLI:NL:RVS:2026:5341": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5336": {
+  "ECLI:NL:RVS:2026:5342": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5338": {
+  "ECLI:NL:RVS:2026:5343": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5348": {
+  "ECLI:NL:RVS:2026:5344": {
    "gem": [],
    "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5352": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5354": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5500": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5284": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5365": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5518": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:528": {
-   "gem": [],
-   "datum": "2026-02-02"
-  },
-  "ECLI:NL:RVS:2026:4554": {
-   "gem": [],
-   "datum": "2026-08-06"
-  },
-  "ECLI:NL:RVS:2026:4615": {
-   "gem": [],
-   "datum": "2026-08-07"
-  },
-  "ECLI:NL:RVS:2026:4730": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4983": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:478": {
-   "gem": [],
-   "datum": "2026-01-28"
-  },
-  "ECLI:NL:RVS:2024:3150": {
-   "gem": [],
-   "datum": "2024-08-02"
-  },
-  "ECLI:NL:RVS:2026:4267": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:4272": {
-   "gem": [],
-   "datum": "2026-07-22"
   }
  }
 }
