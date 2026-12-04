@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "04-12-2026 06:41",
+ "bijgewerkt": "04-12-2026 06:59",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65060/una-sono-uit-liessel-luidt-kerstperiode-muzikaal-in": {
    "titel": "Una Sono uit Liessel luidt kerstperiode muzikaal in",
@@ -5809,23 +5809,6 @@
    "prio": false,
    "tijd": "03-12 11:02"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226094703a2helmondrit144168": {
-   "titel": "A2 Helmond Rit: 144168",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226094703a2helmondrit144168",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-03T09:47:03+01:00",
-   "eerst_gezien": "2026-12-03T08:56:21.752533+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "03-12 09:47"
-  },
   "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/": {
    "titel": "Auto raakt van de weg bij verkeersdrempel en botst tegen boom",
    "link": "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/",
@@ -5876,6 +5859,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226094703a2helmondrit144168": {
+   "titel": "A2 Helmond Rit: 144168",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226094703a2helmondrit144168",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-03T09:47:03+01:00",
+   "eerst_gezien": "2026-12-03T08:56:21.752533+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "03-12 09:47"
   },
   "https://www.omroepbrabant.nl/nieuws/6035465/over-dit-fietspad-werd-ruim-dertig-jaar-gesteggeld-eindelijk-klaar": {
    "titel": "Over dit fietspad werd ruim dertig jaar gesteggeld: 'Eindelijk klaar'",
@@ -17479,7 +17479,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 39,
+   "aantal": 38,
    "fout": ""
   },
   "112Brabant": {
@@ -20839,14 +20839,6 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5319": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5494": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5323": {
    "gem": [],
    "datum": "2026-09-09"
@@ -20859,41 +20851,73 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5327": {
+  "ECLI:NL:RVS:2026:5332": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5336": {
+  "ECLI:NL:RVS:2026:5338": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5341": {
+  "ECLI:NL:RVS:2026:5352": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5342": {
+  "ECLI:NL:RVS:2026:5353": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5344": {
+  "ECLI:NL:RVS:2026:5278": {
    "gem": [],
-   "datum": "2026-09-09"
+   "datum": "2026-09-10"
   },
-  "ECLI:NL:RVS:2026:5348": {
+  "ECLI:NL:RVS:2026:5300": {
    "gem": [],
-   "datum": "2026-09-09"
+   "datum": "2026-09-11"
   },
-  "ECLI:NL:RVS:2026:5349": {
+  "ECLI:NL:RVS:2026:5512": {
    "gem": [],
-   "datum": "2026-09-09"
+   "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5359": {
+  "ECLI:NL:RVS:2026:5408": {
    "gem": [],
-   "datum": "2026-09-09"
+   "datum": "2026-09-14"
   },
-  "ECLI:NL:RVS:2026:5361": {
+  "ECLI:NL:RVS:2026:5410": {
    "gem": [],
-   "datum": "2026-09-09"
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:4563": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:4631": {
+   "gem": [],
+   "datum": "2026-08-06"
+  },
+  "ECLI:NL:RVS:2026:4728": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2026:4735": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2026:4825": {
+   "gem": [],
+   "datum": "2026-08-21"
+  },
+  "ECLI:NL:RVS:2026:4910": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4076": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:5925": {
+   "gem": [],
+   "datum": "2026-10-07"
   }
  }
 }
