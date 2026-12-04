@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "04-12-2026 01:17",
+ "bijgewerkt": "04-12-2026 01:36",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65060/una-sono-uit-liessel-luidt-kerstperiode-muzikaal-in": {
    "titel": "Una Sono uit Liessel luidt kerstperiode muzikaal in",
@@ -3662,7 +3662,7 @@
    ],
    "soort": "bekendmaking",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 01:00"
@@ -3696,7 +3696,7 @@
    ],
    "soort": "bekendmaking",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 01:00"
@@ -3713,7 +3713,7 @@
    ],
    "soort": "bekendmaking",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 01:00"
@@ -20854,7 +20854,11 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5336": {
+  "ECLI:NL:RVS:2026:5331": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5340": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20862,15 +20866,23 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5343": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5344": {
+  "ECLI:NL:RVS:2026:5342": {
    "gem": [],
    "datum": "2026-09-09"
   },
   "ECLI:NL:RVS:2026:5345": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5348": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5352": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5354": {
    "gem": [],
    "datum": "2026-09-09"
   }
