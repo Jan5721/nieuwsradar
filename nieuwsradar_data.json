@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "04-12-2026 22:11",
+ "bijgewerkt": "04-12-2026 22:49",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65076/heerlijk-avondje": {
    "titel": "Heerlijk avondje",
@@ -869,7 +869,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 22:03"
@@ -1315,23 +1315,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 10:26"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6035639/helmond-sport-wint-met-5-1-van-fc-dordrecht": {
-   "titel": "Helmond Sport wint met 5-1 van FC Dordrecht",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035639/helmond-sport-wint-met-5-1-van-fc-dordrecht",
-   "tekst": "20 november 2026 Helmond Sport heeft vrijdagavond FC Dordrecht met 5-1 verslagen in het MySteel Stadion. De ploeg uit Helmond leidde bij rust al met 3-0 dankzij treffers van Bajrami, Van der Velde en Essakkati. In de tweede helft maakten …",
-   "datum": "2026-11-27T22:06:01.458381+00:00",
-   "eerst_gezien": "2026-11-27T22:06:01.458381+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-11 23:06"
   },
   "https://www.omroepbrabant.nl/nieuws/6037400/waterstoring-rond-de-biesdeel-in-vlierden": {
    "titel": "Waterstoring rond de Biesdeel in Vlierden",
@@ -2305,57 +2288,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 10:08"
-  },
-  "https://www.helmond.nl/1/nieuws/2026/december/gratis-hulp-bij-belasting-en-toeslagen": {
-   "titel": "Gratis hulp bij belasting en toeslagen",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/gratis-hulp-bij-belasting-en-toeslagen",
-   "tekst": "Vanaf woensdag 9 december kunt u gratis hulp krijgen bij het nieuwe steunpunt van de Belastingdienst in Helmond. Het steunpunt zit in het gebouw van Senzer. Iedereen die in Helmond-De Peel woont, kan er terecht. Het maakt niet uit hoeveel u verdient of hoeveel spaargeld of bezit …",
-   "datum": "2026-12-03T14:12:37+00:00",
-   "eerst_gezien": "2026-12-03T13:16:58.005679+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "03-12 15:12"
-  },
-  "https://www.helmond.nl/1/nieuws/2026/december/komt-u-ook-naar-de-nieuwjaarsontmoeting-op-maandag-4-januari": {
-   "titel": "Komt u ook naar de nieuwjaarsontmoeting op maandag 4 januari?",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/komt-u-ook-naar-de-nieuwjaarsontmoeting-op-maandag-4-januari",
-   "tekst": "Maandag 4 januari 2027 organiseren we een nieuwjaarsontmoeting. Iedereen is van harte welkom! Het college van burgemeester en wethouders van Helmond nodigt inwoners, ondernemers, maatschappelijke organisaties en verenigingen uit voor deze avond De nieuwjaarsontmoeting is maandag …",
-   "datum": "2026-12-02T13:17:15+00:00",
-   "eerst_gezien": "2026-12-02T12:34:41.806789+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 14:17"
-  },
-  "https://www.helmond.nl/1/nieuws/2026/december/belangrijke-stap-in-ontwikkeling-berkendonk-ontwerp-voor-fase-1-vastgesteld": {
-   "titel": "Belangrijke stap in ontwikkeling Berkendonk: Ontwerp voor fase 1 vastgesteld",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/belangrijke-stap-in-ontwikkeling-berkendonk-ontwerp-voor-fase-1-vastgesteld",
-   "tekst": "Berkendonk groeit de komende jaren tot een groen, aantrekkelijk en veelzijdig recreatiegebied aan de oostkant van de stad. Helmonders kunnen er het hele jaar door terecht. Het gebied wordt in verschillende fasen ontwikkeld. Voor fase 1 is het ontwerp nu klaar. We verwachten eind …",
-   "datum": "2026-12-02T08:24:10+00:00",
-   "eerst_gezien": "2026-12-02T08:11:55.464964+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 09:24"
   },
   "https://www.deurne.nl/nieuws/overheden-versterken-samenwerking-in-de-peel": {
    "titel": "Overheden versterken samenwerking in De Peel",
@@ -4494,6 +4426,23 @@
    "prio": false,
    "tijd": "04-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108807510/helmond-sport-dankt-hattrickheld-labinot-bajrami-en-mag-weer-voorzichtig-naar-boven-kijken.html": {
+   "titel": "Helmond Sport dankt hattrickheld Labinot Bajrami en mag weer voorzichtig naar boven kijken",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108807510/helmond-sport-dankt-hattrickheld-labinot-bajrami-en-mag-weer-voorzichtig-naar-boven-kijken.html",
+   "tekst": "",
+   "datum": "2026-12-04T21:36:06+00:00",
+   "eerst_gezien": "2026-12-04T21:46:54.974286+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "04-12 22:36"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108807307/eindhoven-kiest-kant-van-afgewezen-asielzoekers-in-strijd-voor-bed-bad-broodopvang.html": {
    "titel": "Eindhoven kiest kant van afgewezen asielzoekers in strijd voor bed-bad-broodopvang",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108807307/eindhoven-kiest-kant-van-afgewezen-asielzoekers-in-strijd-voor-bed-bad-broodopvang.html",
@@ -4506,7 +4455,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 21:49"
@@ -4746,22 +4695,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 17:01"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108805373/bewoners-in-stratum-willen-dat-gemeente-nu-ingrijpt-bij-renovatie-van-104-huizen.html": {
-   "titel": "Bewoners in Stratum willen dat gemeente nu ingrijpt bij renovatie van 104 huizen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108805373/bewoners-in-stratum-willen-dat-gemeente-nu-ingrijpt-bij-renovatie-van-104-huizen.html",
-   "tekst": "",
-   "datum": "2026-12-04T16:01:05+00:00",
-   "eerst_gezien": "2026-12-04T16:20:09.578523+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108799869/blunder-met-boxtel-boorde-deurne-geen-19-miljoen-door-de-neus.html": {
    "titel": "`Blunder met Boxtel boorde Deurne geen 19 miljoen door de neus`",
@@ -5333,6 +5266,23 @@
    "prio": false,
    "tijd": "30-11 23:55"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226220945a2helmondrit144942": {
+   "titel": "A2 Helmond Rit: 144942",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226220945a2helmondrit144942",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-04T22:09:45+01:00",
+   "eerst_gezien": "2026-12-04T21:46:54.974286+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "04-12 22:09"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#041226204009a1helmondrit144907": {
    "titel": "A1 Helmond Rit: 144907",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226204009a1helmondrit144907",
@@ -5860,23 +5810,6 @@
    "prio": false,
    "tijd": "04-12 08:20"
   },
-  "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/": {
-   "titel": "Auto raakt van de weg bij verkeersdrempel en botst tegen boom",
-   "link": "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/",
-   "tekst": "LIESSEL – In Liessel is donderdag een auto van de weg geraakt ter hoogte van een verkeersdrempel. Daarbij werd een paaltje omvergereden, waarna de auto tegen een boom tot stilstand kwam.",
-   "datum": "2026-12-03T14:01:04+00:00",
-   "eerst_gezien": "2026-12-03T14:11:40.907863+00:00",
-   "bron": "112Brabant",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112-nieuws",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "03-12 15:01"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
    "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
@@ -5910,6 +5843,107 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6035639/helmond-sport-wint-met-5-1-van-fc-dordrecht": {
+   "titel": "Helmond Sport wint met 5-1 van FC Dordrecht",
+   "link": "https://www.omroepbrabant.nl/nieuws/6035639/helmond-sport-wint-met-5-1-van-fc-dordrecht",
+   "tekst": "20 november 2026 Helmond Sport heeft vrijdagavond FC Dordrecht met 5-1 verslagen in het MySteel Stadion. De ploeg uit Helmond leidde bij rust al met 3-0 dankzij treffers van Bajrami, Van der Velde en Essakkati. In de tweede helft maakten …",
+   "datum": "2026-11-27T22:06:01.458381+00:00",
+   "eerst_gezien": "2026-11-27T22:06:01.458381+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-11 23:06"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/gratis-hulp-bij-belasting-en-toeslagen": {
+   "titel": "Gratis hulp bij belasting en toeslagen",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/gratis-hulp-bij-belasting-en-toeslagen",
+   "tekst": "Vanaf woensdag 9 december kunt u gratis hulp krijgen bij het nieuwe steunpunt van de Belastingdienst in Helmond. Het steunpunt zit in het gebouw van Senzer. Iedereen die in Helmond-De Peel woont, kan er terecht. Het maakt niet uit hoeveel u verdient of hoeveel spaargeld of bezit …",
+   "datum": "2026-12-03T14:12:37+00:00",
+   "eerst_gezien": "2026-12-03T13:16:58.005679+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "03-12 15:12"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/komt-u-ook-naar-de-nieuwjaarsontmoeting-op-maandag-4-januari": {
+   "titel": "Komt u ook naar de nieuwjaarsontmoeting op maandag 4 januari?",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/komt-u-ook-naar-de-nieuwjaarsontmoeting-op-maandag-4-januari",
+   "tekst": "Maandag 4 januari 2027 organiseren we een nieuwjaarsontmoeting. Iedereen is van harte welkom! Het college van burgemeester en wethouders van Helmond nodigt inwoners, ondernemers, maatschappelijke organisaties en verenigingen uit voor deze avond De nieuwjaarsontmoeting is maandag …",
+   "datum": "2026-12-02T13:17:15+00:00",
+   "eerst_gezien": "2026-12-02T12:34:41.806789+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 14:17"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/belangrijke-stap-in-ontwikkeling-berkendonk-ontwerp-voor-fase-1-vastgesteld": {
+   "titel": "Belangrijke stap in ontwikkeling Berkendonk: Ontwerp voor fase 1 vastgesteld",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/belangrijke-stap-in-ontwikkeling-berkendonk-ontwerp-voor-fase-1-vastgesteld",
+   "tekst": "Berkendonk groeit de komende jaren tot een groen, aantrekkelijk en veelzijdig recreatiegebied aan de oostkant van de stad. Helmonders kunnen er het hele jaar door terecht. Het gebied wordt in verschillende fasen ontwikkeld. Voor fase 1 is het ontwerp nu klaar. We verwachten eind …",
+   "datum": "2026-12-02T08:24:10+00:00",
+   "eerst_gezien": "2026-12-02T08:11:55.464964+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 09:24"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108805373/bewoners-in-stratum-willen-dat-gemeente-nu-ingrijpt-bij-renovatie-van-104-huizen.html": {
+   "titel": "Bewoners in Stratum willen dat gemeente nu ingrijpt bij renovatie van 104 huizen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108805373/bewoners-in-stratum-willen-dat-gemeente-nu-ingrijpt-bij-renovatie-van-104-huizen.html",
+   "tekst": "",
+   "datum": "2026-12-04T16:01:05+00:00",
+   "eerst_gezien": "2026-12-04T16:20:09.578523+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/": {
+   "titel": "Auto raakt van de weg bij verkeersdrempel en botst tegen boom",
+   "link": "https://112brabant.nl/2026/12/03/auto-raakt-van-de-weg-bij-verkeersdrempel-en-botst-tegen-boom/",
+   "tekst": "LIESSEL – In Liessel is donderdag een auto van de weg geraakt ter hoogte van een verkeersdrempel. Daarbij werd een paaltje omvergereden, waarna de auto tegen een boom tot stilstand kwam.",
+   "datum": "2026-12-03T14:01:04+00:00",
+   "eerst_gezien": "2026-12-03T14:11:40.907863+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "03-12 15:01"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108805370/opnieuw-slecht-nieuws-voor-omwonenden-n69-geluidsschermen-door-stikstofregels-niet-mogelijk.html": {
    "titel": "Opnieuw slecht nieuws voor omwonenden N69: geluidsschermen door stikstofregels niet mogelijk",
@@ -17121,22 +17155,6 @@
    "prio": false,
    "tijd": "27-11 23:06"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108734699/willem-ii-geeft-zege-weg-tegen-groningen-en-breekt-negatief-eredivisierecord.html": {
-   "titel": "Willem II geeft zege weg tegen Groningen en breekt negatief eredivisierecord",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108734699/willem-ii-geeft-zege-weg-tegen-groningen-en-breekt-negatief-eredivisierecord.html",
-   "tekst": "Willem II heeft door een late tegentreffer naast zijn eerste zege van het seizoen gegrepen. Op bezoek bij FC Groningen werd het 1-1....",
-   "datum": "2026-11-27T21:16:02+00:00",
-   "eerst_gezien": "2026-11-27T21:26:41.472034+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108739055/lapjes-uit-hele-land-worden-warme-knuffels-voor-vrouwen-in-eindhovense-opvang-dankzij-lotte-en-diana.html": {
    "titel": "Lapjes uit hele land worden `warme knuffels` voor vrouwen in Eindhovense opvang, dankzij Lotte en Diana",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108739055/lapjes-uit-hele-land-worden-warme-knuffels-voor-vrouwen-in-eindhovense-opvang-dankzij-lotte-en-diana.html",
@@ -17210,7 +17228,7 @@
   },
   "Omroep Brabant lokaal Helmond": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 27,
    "fout": ""
   },
   "Omroep Brabant lokaal Deurne": {
@@ -17229,9 +17247,9 @@
    "fout": ""
   },
   "Gemeente Helmond": {
-   "ok": true,
-   "aantal": 3,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "ParseError: no element found: line 2, column 0"
   },
   "Gemeente Deurne": {
    "ok": true,
@@ -17290,12 +17308,12 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 31,
+   "aantal": 32,
    "fout": ""
   },
   "112Brabant": {
    "ok": true,
-   "aantal": 1,
+   "aantal": 0,
    "fout": ""
   },
   "Raad van State": {
@@ -20650,37 +20668,9 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5314": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5315": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5319": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5494": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5322": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5323": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5324": {
    "gem": [],
    "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5495": {
-   "gem": [],
-   "datum": "2026-09-16"
   },
   "ECLI:NL:RVS:2026:5325": {
    "gem": [],
@@ -20691,18 +20681,6 @@
    "datum": "2026-09-09"
   },
   "ECLI:NL:RVS:2026:5331": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5332": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5333": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5334": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20718,43 +20696,7 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5338": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5340": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5341": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5342": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5343": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5344": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5345": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5348": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5349": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5352": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20762,37 +20704,9 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5354": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5356": {
    "gem": [],
    "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5359": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5361": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5363": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5496": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5267": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5273": {
-   "gem": [],
-   "datum": "2026-09-10"
   },
   "ECLI:NL:RVS:2026:5275": {
    "gem": [],
@@ -20802,103 +20716,11 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5278": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5281": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5500": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5282": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5284": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5288": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5285": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5501": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5504": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5286": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5294": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5300": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
   "ECLI:NL:RVS:2026:5302": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5506": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5507": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5508": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5304": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5365": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5367": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5370": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5371": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5372": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5373": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5375": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5376": {
    "gem": [],
    "datum": "2026-09-11"
   }
