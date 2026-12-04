@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "04-12-2026 02:14",
+ "bijgewerkt": "04-12-2026 02:39",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65060/una-sono-uit-liessel-luidt-kerstperiode-muzikaal-in": {
    "titel": "Una Sono uit Liessel luidt kerstperiode muzikaal in",
@@ -5192,7 +5192,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "04-12 02:03"
@@ -9753,23 +9753,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#021226022705a2helmondrit143541": {
-   "titel": "A2 Helmond Rit: 143541",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#021226022705a2helmondrit143541",
-   "tekst": "Ambulance 22-109 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-02T02:27:05+01:00",
-   "eerst_gezien": "2026-12-02T01:43:49.616392+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "02-12 02:27"
   },
   "https://www.ed.nl/asten/zorgboerderij-de-veluwse-hoeve-houdt-mini-kerstmarkt-in-heusden~adb14e52/": {
    "titel": "Zorgboerderij De Veluwse Hoeve houdt mini-kerstmarkt in Heusden",
@@ -20879,7 +20862,11 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5335": {
+  "ECLI:NL:RVS:2026:5333": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5334": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20887,7 +20874,7 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5341": {
+  "ECLI:NL:RVS:2026:5337": {
    "gem": [],
    "datum": "2026-09-09"
   }
