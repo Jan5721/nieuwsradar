@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "05-12-2026 16:08",
+ "bijgewerkt": "05-12-2026 16:28",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65085/de-bladblazerterrorist": {
    "titel": "De bladblazerterrorist",
@@ -665,7 +665,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "05-12 16:00"
@@ -835,7 +835,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "05-12 16:04"
@@ -1141,7 +1141,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "05-12 16:04"
@@ -4443,12 +4443,12 @@
    "prio": false,
    "tijd": "04-12 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108814322/nice-dit-appartement-in-een-van-de-mooiste-straatjes-van-helmond-heeft-een-fijn-extraatje.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/108814393/nice-dit-appartement-in-een-van-de-mooiste-straatjes-van-helmond-heeft-een-fijn-extraatje.html": {
    "titel": "Nice! Dit appartement in een van de mooiste straatjes van Helmond heeft een fijn extraatje",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108814322/nice-dit-appartement-in-een-van-de-mooiste-straatjes-van-helmond-heeft-een-fijn-extraatje.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108814393/nice-dit-appartement-in-een-van-de-mooiste-straatjes-van-helmond-heeft-een-fijn-extraatje.html",
    "tekst": "",
-   "datum": "2026-12-05T15:01:04+00:00",
-   "eerst_gezien": "2026-12-05T15:04:57.119217+00:00",
+   "datum": "2026-12-05T15:13:23+00:00",
+   "eerst_gezien": "2026-12-05T15:24:16.430542+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -4707,22 +4707,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "05-12 10:36"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108812718/veldhoven-handelde-terecht-zegt-rechter-maar-raadslid-van-hulst-zet-door-ik-ben-een-straatvechter.html": {
-   "titel": "Veldhoven handelde terecht, zegt rechter, maar raadslid Van Hulst zet door: `Ik ben een straatvechter`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108812718/veldhoven-handelde-terecht-zegt-rechter-maar-raadslid-van-hulst-zet-door-ik-ben-een-straatvechter.html",
-   "tekst": "",
-   "datum": "2026-12-05T09:31:04+00:00",
-   "eerst_gezien": "2026-12-05T09:42:43.422552+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108808770/boer-uit-deurne-zat-in-appgroep-met-instructies-voor-spoorsabotage.html": {
    "titel": "Boer uit Deurne zat in appgroep met instructies voor spoorsabotage",
@@ -5071,7 +5055,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "05-12 15:53"
@@ -5753,23 +5737,6 @@
    "prio": true,
    "tijd": "04-12 17:56"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226164153a2helmondrit144818": {
-   "titel": "A2 Helmond Rit: 144818",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226164153a2helmondrit144818",
-   "tekst": "Ambulance 22-112 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-04T16:41:53+01:00",
-   "eerst_gezien": "2026-12-04T15:51:34.157402+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "04-12 16:41"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
    "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
@@ -5786,6 +5753,55 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108814322/nice-dit-appartement-in-een-van-de-mooiste-straatjes-van-helmond-heeft-een-fijn-extraatje.html": {
+   "titel": "Nice! Dit appartement in een van de mooiste straatjes van Helmond heeft een fijn extraatje",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108814322/nice-dit-appartement-in-een-van-de-mooiste-straatjes-van-helmond-heeft-een-fijn-extraatje.html",
+   "tekst": "",
+   "datum": "2026-12-05T15:01:04+00:00",
+   "eerst_gezien": "2026-12-05T15:04:57.119217+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108812718/veldhoven-handelde-terecht-zegt-rechter-maar-raadslid-van-hulst-zet-door-ik-ben-een-straatvechter.html": {
+   "titel": "Veldhoven handelde terecht, zegt rechter, maar raadslid Van Hulst zet door: `Ik ben een straatvechter`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108812718/veldhoven-handelde-terecht-zegt-rechter-maar-raadslid-van-hulst-zet-door-ik-ben-een-straatvechter.html",
+   "tekst": "",
+   "datum": "2026-12-05T09:31:04+00:00",
+   "eerst_gezien": "2026-12-05T09:42:43.422552+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226164153a2helmondrit144818": {
+   "titel": "A2 Helmond Rit: 144818",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226164153a2helmondrit144818",
+   "tekst": "Ambulance 22-112 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-04T16:41:53+01:00",
+   "eerst_gezien": "2026-12-04T15:51:34.157402+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "04-12 16:41"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108812679/meerdere-overlastgevers-opgepakt-in-eindhoven-tijdens-uitgaansnacht-heeft-ons-wel-1000-keer-uitgescholden.html": {
    "titel": "Meerdere overlastgevers opgepakt in Eindhoven tijdens uitgaansnacht: `Heeft ons wel 1000 keer uitgescholden`",
@@ -8051,40 +8067,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "03-12 16:34"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226161937a2lieroprit144375": {
-   "titel": "A2 Lierop Rit: 144375",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226161937a2lieroprit144375",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-03T16:19:37+01:00",
-   "eerst_gezien": "2026-12-03T15:26:38.581628+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "03-12 16:19"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226161739a1helmondrit144373": {
-   "titel": "A1 Helmond Rit: 144373",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226161739a1helmondrit144373",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-03T16:17:39+01:00",
-   "eerst_gezien": "2026-12-03T15:26:38.581628+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "03-12 16:17"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108803740/gemertse-voetballers-zijn-het-helemaal-zat-en-willen-snel-duidelijkheid.html": {
    "titel": "Gemertse voetballers zijn het helemaal zat en willen snel duidelijkheid",
@@ -16848,56 +16830,6 @@
    "prio": false,
    "tijd": "28-11 18:31"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108741814/knuffelkont-en-stuiterbal-nougat-zoekt-een-gezin-met-kinderen.html": {
-   "titel": "Knuffelkont en stuiterbal: Nougat zoekt een gezin met kinderen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108741814/knuffelkont-en-stuiterbal-nougat-zoekt-een-gezin-met-kinderen.html",
-   "tekst": "",
-   "datum": "2026-11-28T15:19:10+00:00",
-   "eerst_gezien": "2026-11-28T15:34:18.774191+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "28-11 16:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108741813/soms-swingt-het-soms-blijft-het-in-de-maat-bij-sax-and-jazz-in-veghel.html": {
-   "titel": "Soms swingt het, soms blijft het in de maat bij Sax and Jazz in Veghel",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108741813/soms-swingt-het-soms-blijft-het-in-de-maat-bij-sax-and-jazz-in-veghel.html",
-   "tekst": "",
-   "datum": "2026-11-28T15:19:10+00:00",
-   "eerst_gezien": "2026-11-28T15:34:18.774191+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "28-11 16:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108741797/knuffelkont-en-stuiterbal-nougat-zoekt-een-gezin-met-kinderen.html": {
-   "titel": "Knuffelkont en stuiterbal: Nougat zoekt een gezin met kinderen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108741797/knuffelkont-en-stuiterbal-nougat-zoekt-een-gezin-met-kinderen.html",
-   "tekst": "",
-   "datum": "2026-11-28T15:13:25+00:00",
-   "eerst_gezien": "2026-11-28T15:16:03.434838+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108746699/restafvalberg-gemiddelde-inwoner-helmond-in-tien-jaar-tijd-103-kilo-kleiner.html": {
    "titel": "Restafvalberg gemiddelde inwoner Helmond in tien jaar tijd 103 kilo kleiner",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108746699/restafvalberg-gemiddelde-inwoner-helmond-in-tien-jaar-tijd-103-kilo-kleiner.html",
@@ -17030,7 +16962,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 17,
+   "aantal": 16,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -17050,7 +16982,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 27,
    "fout": ""
   },
   "112Brabant": {
@@ -20222,11 +20154,39 @@
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:3972": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
   "ECLI:NL:RVS:2026:3974": {
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:3977": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3978": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:5109": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5411": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5475": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5479": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5480": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -20234,15 +20194,63 @@
    "gem": [],
    "datum": "2026-09-16"
   },
+  "ECLI:NL:RVS:2026:5482": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5487": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5490": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5493": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5125": {
+  "ECLI:NL:RVS:2026:5123": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5246": {
+  "ECLI:NL:RVS:2026:5233": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5234": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5239": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5306": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5312": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5314": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5319": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5494": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5323": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5336": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20250,21 +20258,45 @@
    "gem": [],
    "datum": "2026-09-09"
   },
+  "ECLI:NL:RVS:2026:5359": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5498": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5282": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
   "ECLI:NL:RVS:2026:5288": {
    "gem": [],
    "datum": "2026-09-10"
   },
-  "ECLI:NL:RVS:2026:5511": {
+  "ECLI:NL:RVS:2026:5504": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5512": {
+  "ECLI:NL:RVS:2026:4850": {
    "gem": [],
-   "datum": "2026-09-16"
+   "datum": "2026-08-19"
   },
-  "ECLI:NL:RVS:2026:4505": {
+  "ECLI:NL:RVS:2026:4715": {
    "gem": [],
-   "datum": "2026-08-05"
+   "datum": "2026-08-10"
+  },
+  "ECLI:NL:RVS:2026:4797": {
+   "gem": [],
+   "datum": "2026-08-18"
+  },
+  "ECLI:NL:RVS:2026:4225": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:4300": {
+   "gem": [],
+   "datum": "2026-07-22"
   }
  }
 }
