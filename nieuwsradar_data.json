@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "05-12-2026 23:50",
+ "bijgewerkt": "06-12-2026 00:08",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65085/de-bladblazerterrorist": {
    "titel": "De bladblazerterrorist",
@@ -843,7 +843,7 @@
   "https://www.omroepbrabant.nl/nieuws/6037454/waterstoring-rond-laagveld-in-helmond": {
    "titel": "Waterstoring rond Laagveld in Helmond",
    "link": "https://www.omroepbrabant.nl/nieuws/6037454/waterstoring-rond-laagveld-in-helmond",
-   "tekst": "",
+   "tekst": "vrijdag De waterstoring in en rond de Laagveld in Helmond is opgelost. Door een lekkage hadden bewoners sinds vrijdagochtend mogelijk last van geen water, lage waterdruk of bruin water.",
    "datum": "2026-12-04T10:35:59.953735+00:00",
    "eerst_gezien": "2026-12-04T10:35:59.953735+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -860,7 +860,7 @@
   "https://www.omroepbrabant.nl/nieuws/6037452/stroomstoring-in-helmond": {
    "titel": "Stroomstoring in Helmond",
    "link": "https://www.omroepbrabant.nl/nieuws/6037452/stroomstoring-in-helmond",
-   "tekst": "",
+   "tekst": "vrijdag De stroomstoring in Helmond is voorbij. Minder dan 100 adressen zaten sinds vrijdagochtend zonder stroom door graafschade. De storing begon om zestien minuten over elf en was opgelost om vijf voor half één.",
    "datum": "2026-12-04T10:35:59.953735+00:00",
    "eerst_gezien": "2026-12-04T10:35:59.953735+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -877,7 +877,7 @@
   "https://www.omroepbrabant.nl/nieuws/6037424/omgevingsplan-helmond-gewijzigd-voor-burgemeester-krollaan-101": {
    "titel": "Omgevingsplan Helmond gewijzigd voor Burgemeester Krollaan 101",
    "link": "https://www.omroepbrabant.nl/nieuws/6037424/omgevingsplan-helmond-gewijzigd-voor-burgemeester-krollaan-101",
-   "tekst": "",
+   "tekst": "vrijdag De gemeenteraad van Helmond heeft op 1 december 2026 een wijziging van het Omgevingsplan vastgesteld. Het perceel aan de Burgemeester Krollaan 101 verandert van agrarische functie naar wonen, met een bedrijf aan huis in de loods.",
    "datum": "2026-12-04T09:22:50.725543+00:00",
    "eerst_gezien": "2026-12-04T09:22:50.725543+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -4455,7 +4455,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5690,23 +5690,6 @@
    "prio": false,
    "tijd": "04-12 22:09"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226204009a1helmondrit144907": {
-   "titel": "A1 Helmond Rit: 144907",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226204009a1helmondrit144907",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-04T20:40:09+01:00",
-   "eerst_gezien": "2026-12-04T19:45:57.063114+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "04-12 20:40"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
    "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
@@ -5723,6 +5706,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226204009a1helmondrit144907": {
+   "titel": "A1 Helmond Rit: 144907",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226204009a1helmondrit144907",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-04T20:40:09+01:00",
+   "eerst_gezien": "2026-12-04T19:45:57.063114+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "04-12 20:40"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108816862/vrouwen-uit-de-opvang-lopen-ook-in-eindhoven-en-helmond-vast-op-onwettige-regels.html": {
    "titel": "Vrouwen uit de opvang lopen ook in Eindhoven en Helmond vast op onwettige regels",
@@ -13812,23 +13812,6 @@
    "prio": false,
    "tijd": "29-11 09:59"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108745927/club-zer00s-brengt-muziek-uit-de-jaren-2000-naar-someren.html": {
-   "titel": "Club Zer00s brengt muziek uit de jaren 2000 naar Someren",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108745927/club-zer00s-brengt-muziek-uit-de-jaren-2000-naar-someren.html",
-   "tekst": "De Ruchte in Someren introduceert in december een nieuw dansfeest. Muziek en videoclips uit de jaren 2000 staan tijdens deze avond...",
-   "datum": "2026-11-28T22:55:02+00:00",
-   "eerst_gezien": "2026-11-28T23:02:57.015830+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "28-11 23:55"
-  },
   "https://www.ed.nl/deurne/deurne-maakt-zich-op-voor-42ste-editie-van-de-zandboscross~a916b9b1/": {
    "titel": "Deurne maakt zich op voor 42ste editie van de Zandboscross",
    "link": "https://www.ed.nl/deurne/deurne-maakt-zich-op-voor-42ste-editie-van-de-zandboscross~a916b9b1/",
@@ -16844,7 +16827,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 27,
    "fout": ""
   },
   "112Brabant": {
@@ -20064,7 +20047,7 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5490": {
+  "ECLI:NL:RVS:2026:5491": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -20072,93 +20055,17 @@
    "gem": [],
    "datum": "2026-09-16"
   },
+  "ECLI:NL:RVS:2026:5108": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:5233": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5297": {
+  "ECLI:NL:RVS:2026:5246": {
    "gem": [],
    "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5306": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5311": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5314": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5323": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5332": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5336": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5341": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5356": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5267": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5498": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5507": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5516": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5530": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:4850": {
-   "gem": [],
-   "datum": "2026-08-19"
-  },
-  "ECLI:NL:RVS:2026:4623": {
-   "gem": [],
-   "datum": "2026-08-07"
-  },
-  "ECLI:NL:RVS:2024:5431": {
-   "gem": [],
-   "datum": "2024-12-24"
-  },
-  "ECLI:NL:RVS:2026:4225": {
-   "gem": [],
-   "datum": "2026-07-16"
-  },
-  "ECLI:NL:RVS:2026:4999": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:5955": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:4286": {
-   "gem": [],
-   "datum": "2026-07-22"
   }
  }
 }
