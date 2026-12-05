@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "05-12-2026 22:13",
+ "bijgewerkt": "05-12-2026 22:33",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65085/de-bladblazerterrorist": {
    "titel": "De bladblazerterrorist",
@@ -789,23 +789,6 @@
    "prio": false,
    "tijd": "04-12 10:00"
   },
-  "https://www.omroepbrabant.nl/nieuws/6037481/boer-uit-deurne-zat-in-appgroep-met-instructies-voor-spoorsabotage": {
-   "titel": "Boer uit Deurne zat in appgroep met instructies voor spoorsabotage",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037481/boer-uit-deurne-zat-in-appgroep-met-instructies-voor-spoorsabotage",
-   "tekst": "Een melkveehouder uit Deurne zat in een WhatsAppgroep waarin instructies werden gedeeld over hoe het treinspoor ontregeld moest worden op Prinsjesdag. Dat blijkt uit berichten die zijn ingezien door Nieuwsuur . Op de derde dinsdag van september werd het treinverkeer in heel …",
-   "datum": "2026-12-04T17:30:00+00:00",
-   "eerst_gezien": "2026-12-04T18:12:11.109968+00:00",
-   "bron": "Omroep Brabant",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 18:30"
-  },
   "https://www.omroepbrabant.nl/nieuws/6037541/daar-gaan-we-weer-opnieuw-frustratie-over-hulp-aan-zieke-nederlander": {
    "titel": "'Daar gaan we weer': opnieuw frustratie over hulp aan zieke Nederlander",
    "link": "https://www.omroepbrabant.nl/nieuws/6037541/daar-gaan-we-weer-opnieuw-frustratie-over-hulp-aan-zieke-nederlander",
@@ -1281,6 +1264,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 10:26"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6037481/boer-uit-deurne-zat-in-appgroep-met-instructies-voor-spoorsabotage": {
+   "titel": "Boer uit Deurne zat in appgroep met instructies voor spoorsabotage",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037481/boer-uit-deurne-zat-in-appgroep-met-instructies-voor-spoorsabotage",
+   "tekst": "",
+   "datum": "2026-12-04T18:12:11.109968+00:00",
+   "eerst_gezien": "2026-12-04T18:12:11.109968+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "04-12 19:12"
   },
   "https://www.omroepbrabant.nl/nieuws/6037400/waterstoring-rond-de-biesdeel-in-vlierden": {
    "titel": "Waterstoring rond de Biesdeel in Vlierden",
@@ -16778,7 +16778,7 @@
   },
   "Omroep Brabant": {
    "ok": true,
-   "aantal": 1,
+   "aantal": 0,
    "fout": ""
   },
   "Omroep Brabant lokaal Helmond": {
@@ -16788,7 +16788,7 @@
   },
   "Omroep Brabant lokaal Deurne": {
    "ok": true,
-   "aantal": 29,
+   "aantal": 30,
    "fout": ""
   },
   "Omroep Brabant lokaal Asten": {
@@ -20091,10 +20091,6 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5492": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5493": {
    "gem": [],
    "datum": "2026-09-16"
@@ -20107,15 +20103,11 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5125": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5232": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5234": {
+  "ECLI:NL:RVS:2026:5233": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20127,11 +20119,15 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5297": {
+  "ECLI:NL:RVS:2026:5254": {
    "gem": [],
    "datum": "2026-09-09"
   },
   "ECLI:NL:RVS:2026:5310": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5311": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20147,9 +20143,101 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5495": {
+  "ECLI:NL:RVS:2026:5319": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5323": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5324": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5327": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5331": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5333": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5334": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5336": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5338": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5341": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5344": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5348": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5349": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5352": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5359": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5361": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5496": {
    "gem": [],
    "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5273": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5275": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5498": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5278": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5500": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5284": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5288": {
+   "gem": [],
+   "datum": "2026-09-10"
   }
  }
 }
