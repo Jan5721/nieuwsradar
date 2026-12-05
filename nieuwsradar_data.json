@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "05-12-2026 07:17",
+ "bijgewerkt": "05-12-2026 07:36",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65076/heerlijk-avondje": {
    "titel": "Heerlijk avondje",
@@ -631,7 +631,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "05-12 07:00"
@@ -4477,12 +4477,12 @@
    "prio": false,
    "tijd": "04-12 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108811797/vrouwen-uit-de-opvang-lopen-ook-in-eindhoven-en-helmond-vast-op-onwettige-regels.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/108811816/vrouwen-uit-de-opvang-lopen-ook-in-eindhoven-en-helmond-vast-op-onwettige-regels.html": {
    "titel": "Vrouwen uit de opvang lopen ook in Eindhoven en Helmond vast op onwettige regels",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108811797/vrouwen-uit-de-opvang-lopen-ook-in-eindhoven-en-helmond-vast-op-onwettige-regels.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108811816/vrouwen-uit-de-opvang-lopen-ook-in-eindhoven-en-helmond-vast-op-onwettige-regels.html",
    "tekst": "",
-   "datum": "2026-12-05T06:13:26+00:00",
-   "eerst_gezien": "2026-12-05T06:14:34.278569+00:00",
+   "datum": "2026-12-05T06:19:03+00:00",
+   "eerst_gezien": "2026-12-05T06:33:16.417318+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -4709,23 +4709,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 19:36"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108806505/franse-problemen-geen-nieuwe-ceo-en-geen-orders-de-zorgen-rond-ebusco-worden-niet-kleiner.html": {
-   "titel": "Franse problemen, geen nieuwe ceo en geen orders: de zorgen rond Ebusco worden niet kleiner",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108806505/franse-problemen-geen-nieuwe-ceo-en-geen-orders-de-zorgen-rond-ebusco-worden-niet-kleiner.html",
-   "tekst": "",
-   "datum": "2026-12-04T18:19:03+00:00",
-   "eerst_gezien": "2026-12-04T18:31:06.334628+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 19:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108808770/boer-uit-deurne-zat-in-appgroep-met-instructies-voor-spoorsabotage.html": {
    "titel": "Boer uit Deurne zat in appgroep met instructies voor spoorsabotage",
@@ -5888,6 +5871,39 @@
    "dagen": 30,
    "prio": false,
    "tijd": "11-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108811797/vrouwen-uit-de-opvang-lopen-ook-in-eindhoven-en-helmond-vast-op-onwettige-regels.html": {
+   "titel": "Vrouwen uit de opvang lopen ook in Eindhoven en Helmond vast op onwettige regels",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108811797/vrouwen-uit-de-opvang-lopen-ook-in-eindhoven-en-helmond-vast-op-onwettige-regels.html",
+   "tekst": "",
+   "datum": "2026-12-05T06:13:26+00:00",
+   "eerst_gezien": "2026-12-05T06:14:34.278569+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108806505/franse-problemen-geen-nieuwe-ceo-en-geen-orders-de-zorgen-rond-ebusco-worden-niet-kleiner.html": {
+   "titel": "Franse problemen, geen nieuwe ceo en geen orders: de zorgen rond Ebusco worden niet kleiner",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108806505/franse-problemen-geen-nieuwe-ceo-en-geen-orders-de-zorgen-rond-ebusco-worden-niet-kleiner.html",
+   "tekst": "",
+   "datum": "2026-12-04T18:19:03+00:00",
+   "eerst_gezien": "2026-12-04T18:31:06.334628+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "04-12 19:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108806329/vijf-bussen-als-teken-van-leven-maar-frans-hoofdpijndossier-en-leeg-orderboek-blijven-ebusco-kwellen.html": {
    "titel": "Vijf bussen als teken van leven, maar Frans hoofdpijndossier en leeg orderboek blijven Ebusco kwellen",
@@ -8516,40 +8532,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 18:49"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226073218a2helmondrit144117": {
-   "titel": "A2 Helmond Rit: 144117",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226073218a2helmondrit144117",
-   "tekst": "Ambulance 22-102 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-03T07:32:18+01:00",
-   "eerst_gezien": "2026-12-03T06:45:35.990230+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "03-12 07:32"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226073137a2helmondrit144115": {
-   "titel": "A2 Helmond Rit: 144115",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226073137a2helmondrit144115",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-03T07:31:37+01:00",
-   "eerst_gezien": "2026-12-03T06:45:35.990230+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "03-12 07:31"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108794135/asml-brengt-ontslagen-terug-tot-honderden.html": {
    "titel": "ASML brengt ontslagen terug tot honderden",
@@ -17133,7 +17115,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 15,
+   "aantal": 14,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -20389,19 +20371,11 @@
    "gem": [],
    "datum": "2026-09-09"
   },
+  "ECLI:NL:RVS:2026:5239": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:5245": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5254": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5306": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5312": {
    "gem": [],
    "datum": "2026-09-09"
   }
