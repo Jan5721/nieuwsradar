@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "05-12-2026 21:16",
+ "bijgewerkt": "05-12-2026 21:35",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65085/de-bladblazerterrorist": {
    "titel": "De bladblazerterrorist",
@@ -805,23 +805,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 18:30"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6037427/gestolen-boodschappen-in-vakantiehuis-het-gebeurt-vaker-en-zo-werkt-het": {
-   "titel": "Gestolen boodschappen in vakantiehuis: het gebeurt vaker en zo werkt het",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037427/gestolen-boodschappen-in-vakantiehuis-het-gebeurt-vaker-en-zo-werkt-het",
-   "tekst": "Donderdag vond de politie in een vakantiehuis in Someren tientallen repen chocolade, enorm veel blikken vis en bussen wasmiddel. Een week eerder was het ook al raak in Loon op Zand: daar werden in een vakantiehuis chocoladerepen, kaas en nootjes ter waarde van 10.000 euro …",
-   "datum": "2026-12-04T16:30:00+00:00",
-   "eerst_gezien": "2026-12-04T16:38:41.461537+00:00",
-   "bron": "Omroep Brabant",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 17:30"
   },
   "https://www.omroepbrabant.nl/nieuws/6037541/daar-gaan-we-weer-opnieuw-frustratie-over-hulp-aan-zieke-nederlander": {
    "titel": "'Daar gaan we weer': opnieuw frustratie over hulp aan zieke Nederlander",
@@ -1964,6 +1947,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 10:08"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6037427/gestolen-boodschappen-in-vakantiehuis-het-gebeurt-vaker-en-zo-werkt-het": {
+   "titel": "Gestolen boodschappen in vakantiehuis: het gebeurt vaker en zo werkt het",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037427/gestolen-boodschappen-in-vakantiehuis-het-gebeurt-vaker-en-zo-werkt-het",
+   "tekst": "",
+   "datum": "2026-12-04T16:38:41.461537+00:00",
+   "eerst_gezien": "2026-12-04T16:38:41.461537+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "04-12 17:38"
   },
   "https://www.omroepbrabant.nl/nieuws/6037370/grote-stapels-gestolen-boodschappen-ontdekt-in-vakantiehuisje-in-someren": {
    "titel": "Grote stapels gestolen boodschappen ontdekt in vakantiehuisje in Someren",
@@ -5264,6 +5264,23 @@
    "prio": false,
    "tijd": "02-12 06:59"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#051226212106a2helmondrit145298": {
+   "titel": "A2 Helmond Rit: 145298",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#051226212106a2helmondrit145298",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-05T21:21:06+01:00",
+   "eerst_gezien": "2026-12-05T20:31:52.399825+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "05-12 21:21"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#051226210058a1helmondrit145295": {
    "titel": "A1 Helmond Rit: 145295",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#051226210058a1helmondrit145295",
@@ -5276,7 +5293,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "05-12 21:00"
@@ -16795,7 +16812,7 @@
   },
   "Omroep Brabant": {
    "ok": true,
-   "aantal": 2,
+   "aantal": 1,
    "fout": ""
   },
   "Omroep Brabant lokaal Helmond": {
@@ -16815,7 +16832,7 @@
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 17,
+   "aantal": 18,
    "fout": ""
   },
   "Gemeente Helmond": {
@@ -16880,7 +16897,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 29,
    "fout": ""
   },
   "112Brabant": {
@@ -20044,6 +20061,14 @@
    "gem": [],
    "datum": "2026-10-05"
   },
+  "ECLI:NL:RVS:2026:5854": {
+   "gem": [],
+   "datum": "2026-10-06"
+  },
+  "ECLI:NL:RVS:2026:3967": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
   "ECLI:NL:RVS:2026:3972": {
    "gem": [],
    "datum": "2026-07-08"
@@ -20060,11 +20085,19 @@
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:5109": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5411": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5475": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5480": {
+  "ECLI:NL:RVS:2026:5479": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -20073,10 +20106,6 @@
    "datum": "2026-09-16"
   },
   "ECLI:NL:RVS:2026:5491": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5492": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -20092,23 +20121,7 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5233": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5297": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5306": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5310": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5313": {
+  "ECLI:NL:RVS:2026:5246": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20116,21 +20129,17 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5323": {
+  "ECLI:NL:RVS:2026:5319": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5352": {
+  "ECLI:NL:RVS:2026:5334": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5894": {
+  "ECLI:NL:RVS:2026:5508": {
    "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:6151": {
-   "gem": [],
-   "datum": "2026-10-21"
+   "datum": "2026-09-16"
   }
  }
 }
