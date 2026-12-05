@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "05-12-2026 15:10",
+ "bijgewerkt": "05-12-2026 15:29",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65085/de-bladblazerterrorist": {
    "titel": "De bladblazerterrorist",
@@ -1094,23 +1094,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 05:58"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6036605/waterstoring-rond-de-binnen-parallelweg-in-helmond": {
-   "titel": "Waterstoring rond de Binnen Parallelweg in Helmond",
-   "link": "https://www.omroepbrabant.nl/nieuws/6036605/waterstoring-rond-de-binnen-parallelweg-in-helmond",
-   "tekst": "28 november 2026 De waterstoring rond de Binnen Parallelweg in Helmond is verholpen. Door een lekkage hadden bewoners zaterdagmiddag last van geen water, bruin water of lage waterdruk.",
-   "datum": "2026-11-28T14:18:45.243924+00:00",
-   "eerst_gezien": "2026-11-28T14:18:45.243924+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "28-11 15:18"
   },
   "https://www.omroepbrabant.nl/nieuws/6036550/bestuurder-opgevoerde-fatbike-vlucht-voor-handhaving-in-helmond": {
    "titel": "Bestuurder opgevoerde fatbike vlucht voor handhaving in Helmond",
@@ -4421,7 +4404,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "05-12 14:49"
@@ -5753,6 +5736,23 @@
    "prio": false,
    "tijd": "04-12 16:16"
   },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#041226160441a2helmondrit144800": {
    "titel": "A2 Helmond Rit: 144800",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226160441a2helmondrit144800",
@@ -5803,23 +5803,6 @@
    "dagen": 2,
    "prio": true,
    "tijd": "04-12 15:57"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "18-11 01:00"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108812661/dubbel-zoveel-kattenliefde-davy-en-advy-zoeken-samen-een-baasje.html": {
    "titel": "Dubbel zoveel kattenliefde: Davy en Advy zoeken samen een baasje",
@@ -16919,7 +16902,7 @@
   },
   "Omroep Brabant lokaal Helmond": {
    "ok": true,
-   "aantal": 27,
+   "aantal": 26,
    "fout": ""
   },
   "Omroep Brabant lokaal Deurne": {
@@ -16999,7 +16982,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 32,
+   "aantal": 29,
    "fout": ""
   },
   "112Brabant": {
@@ -20230,6 +20213,14 @@
   "ECLI:NL:RVS:2026:5492": {
    "gem": [],
    "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5108": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5125": {
+   "gem": [],
+   "datum": "2026-09-09"
   }
  }
 }
