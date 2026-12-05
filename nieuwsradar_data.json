@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "05-12-2026 00:43",
+ "bijgewerkt": "05-12-2026 01:01",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65076/heerlijk-avondje": {
    "titel": "Heerlijk avondje",
@@ -5313,6 +5313,23 @@
    "prio": false,
    "tijd": "01-12 06:59"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#051226004741a2helmondrit144976": {
+   "titel": "A2 Helmond Rit: 144976",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#051226004741a2helmondrit144976",
+   "tekst": "Ambulance 22-105 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-05T00:47:41+01:00",
+   "eerst_gezien": "2026-12-04T23:58:43.099724+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "05-12 00:47"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#051226001842a2helmondrit144969": {
    "titel": "A2 Helmond Rit: 144969",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#051226001842a2helmondrit144969",
@@ -8717,23 +8734,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "03-12 02:02"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#031226004155a1helmondrit144048": {
-   "titel": "A1 Helmond Rit: 144048",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#031226004155a1helmondrit144048",
-   "tekst": "Ambulance 22-103 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-03T00:41:55+01:00",
-   "eerst_gezien": "2026-12-02T23:55:31.385670+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "03-12 00:41"
   },
   "https://www.ed.nl/deurne/jongen-zorg-ervoor-dat-ik-op-mijn-sterfbed-niet-lijd-zei-rob-in-zorginstelling-deurne-tegen-zijn-vriend-die-nu-12-jaar-cel-boven-het-hoofd-hangt~aa76ab1c/": {
    "titel": "‘Jongen, zorg ervoor dat ik op mijn sterfbed niet lijd’, zei Rob in zorginstelling Deurne tegen zijn vriend, die nu 12 jaar cel boven het hoofd hangt",
@@ -17201,7 +17201,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 30,
+   "aantal": 31,
    "fout": ""
   },
   "112Brabant": {
@@ -20617,101 +20617,13 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5336": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5340": {
+  "ECLI:NL:RVS:2026:5337": {
    "gem": [],
    "datum": "2026-09-09"
   },
   "ECLI:NL:RVS:2026:5341": {
    "gem": [],
    "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5342": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5344": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5345": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5349": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5356": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5359": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5267": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5275": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5278": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5284": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5285": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5506": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5365": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5371": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5372": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5385": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5521": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5408": {
-   "gem": [],
-   "datum": "2026-09-14"
-  },
-  "ECLI:NL:RVS:2026:1840": {
-   "gem": [],
-   "datum": "2026-04-01"
-  },
-  "ECLI:NL:RVS:2026:4723": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:5021": {
-   "gem": [],
-   "datum": "2026-08-26"
   }
  }
 }
