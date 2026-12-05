@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "06-12-2026 00:27",
+ "bijgewerkt": "06-12-2026 00:47",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65085/de-bladblazerterrorist": {
    "titel": "De bladblazerterrorist",
@@ -4996,6 +4996,22 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108818983/bouwgrond-in-someren-wordt-vanaf-2027-flink-duurder-vooral-voor-tussen-en-hoekwoningen.html": {
+   "titel": "Bouwgrond in Someren wordt vanaf 2027 flink duurder, vooral voor tussen- en hoekwoningen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108818983/bouwgrond-in-someren-wordt-vanaf-2027-flink-duurder-vooral-voor-tussen-en-hoekwoningen.html",
+   "tekst": "",
+   "datum": "2026-12-05T23:42:07+00:00",
+   "eerst_gezien": "2026-12-05T23:43:24.226207+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108814296/mannenkoor-de-nachtegaal-gaat-samenwerking-met-somerens-dameskoor-opnieuw-aan-burgemeester-geeft-toespraak.html": {
    "titel": "Mannenkoor De Nachtegaal gaat samenwerking met Somerens Dameskoor opnieuw aan, burgemeester geeft toespraak",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108814296/mannenkoor-de-nachtegaal-gaat-samenwerking-met-somerens-dameskoor-opnieuw-aan-burgemeester-geeft-toespraak.html",
@@ -5243,7 +5259,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "06-12 00:20"
@@ -7664,23 +7680,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226002727a2astenrit144525": {
-   "titel": "A2 Asten Rit: 144525",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226002727a2astenrit144525",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-04T00:27:27+01:00",
-   "eerst_gezien": "2026-12-03T23:36:07.165521+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "04-12 00:27"
   },
   "https://www.omroepbrabant.nl/nieuws/6037481/boer-uit-deurne-zat-in-appgroep-met-sabotage-instructies-prinsjesdag": {
    "titel": "Boer uit Deurne zat in appgroep met sabotage-instructies Prinsjesdag",
@@ -16822,7 +16821,7 @@
   },
   "Drimble Someren": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 15,
    "fout": ""
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
@@ -20015,15 +20014,7 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:5109": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5411": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5475": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -20035,19 +20026,7 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5481": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5482": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5487": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5490": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -20055,13 +20034,13 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5493": {
+  "ECLI:NL:RVS:2026:5492": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5108": {
+  "ECLI:NL:RVS:2026:5493": {
    "gem": [],
-   "datum": "2026-09-09"
+   "datum": "2026-09-16"
   },
   "ECLI:NL:RVS:2026:5125": {
    "gem": [],
@@ -20071,17 +20050,97 @@
    "gem": [],
    "datum": "2026-09-09"
   },
+  "ECLI:NL:RVS:2026:5234": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:5245": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5246": {
+  "ECLI:NL:RVS:2026:5315": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5254": {
+  "ECLI:NL:RVS:2026:5319": {
    "gem": [],
    "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5494": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5322": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5323": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5324": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5331": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5340": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5343": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5344": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5353": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5498": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5278": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5302": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5304": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5516": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5406": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:5528": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5529": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:4536": {
+   "gem": [],
+   "datum": "2026-08-06"
+  },
+  "ECLI:NL:RVS:2026:4554": {
+   "gem": [],
+   "datum": "2026-08-06"
   }
  }
 }
