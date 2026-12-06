@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "06-12-2026 08:18",
+ "bijgewerkt": "06-12-2026 08:37",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65085/de-bladblazerterrorist": {
    "titel": "De bladblazerterrorist",
@@ -665,7 +665,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "06-12 08:00"
@@ -4443,12 +4443,12 @@
    "prio": false,
    "tijd": "04-12 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108819625/na-vier-jaar-werk-kan-helmond-dan-nu-zijn-eigen-whisky-proeven.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/108819636/na-vier-jaar-werk-kan-helmond-dan-nu-zijn-eigen-whisky-proeven.html": {
    "titel": "Na vier jaar werk kan Helmond dan nu zijn eigen whisky proeven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108819625/na-vier-jaar-werk-kan-helmond-dan-nu-zijn-eigen-whisky-proeven.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108819636/na-vier-jaar-werk-kan-helmond-dan-nu-zijn-eigen-whisky-proeven.html",
    "tekst": "",
-   "datum": "2026-12-06T07:13:25+00:00",
-   "eerst_gezien": "2026-12-06T07:15:25.463229+00:00",
+   "datum": "2026-12-06T07:19:03+00:00",
+   "eerst_gezien": "2026-12-06T07:34:19.639998+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -5208,7 +5208,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "06-12 07:57"
@@ -5654,6 +5654,22 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108819625/na-vier-jaar-werk-kan-helmond-dan-nu-zijn-eigen-whisky-proeven.html": {
+   "titel": "Na vier jaar werk kan Helmond dan nu zijn eigen whisky proeven",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108819625/na-vier-jaar-werk-kan-helmond-dan-nu-zijn-eigen-whisky-proeven.html",
+   "tekst": "",
+   "datum": "2026-12-06T07:13:25+00:00",
+   "eerst_gezien": "2026-12-06T07:15:25.463229+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.ed.nl/helmond/voor-in-je-schoen-5-x-hier-in-helmond-koop-je-een-ambachtelijke-chocoladeletter~aeafc426/": {
    "titel": "Voor in je schoen: 5 x hier in Helmond koop je een ambachtelijke chocoladeletter",
@@ -7547,57 +7563,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 23:55"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226082243a2astenrit144587": {
-   "titel": "A2 Asten Rit: 144587",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226082243a2astenrit144587",
-   "tekst": "Ambulance 22-119 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-04T08:22:43+01:00",
-   "eerst_gezien": "2026-12-04T07:28:11.508787+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "04-12 08:22"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226082052ongevalwegvervoerletselwitvrouwenbergwegkanaalst": {
-   "titel": "Ongeval wegvervoer letsel Witvrouwenbergweg Kanaalstraat Someren",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226082052ongevalwegvervoerletselwitvrouwenbergwegkanaalst",
-   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
-   "datum": "2026-12-04T08:20:52+01:00",
-   "eerst_gezien": "2026-12-04T07:28:11.508787+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 politie",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "04-12 08:20"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226082003a2somerenrit144583": {
-   "titel": "A2 Someren Rit: 144583",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226082003a2somerenrit144583",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-04T08:20:03+01:00",
-   "eerst_gezien": "2026-12-04T07:28:11.508787+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "04-12 08:20"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108805373/bewoners-in-stratum-willen-dat-gemeente-nu-ingrijpt-bij-renovatie-van-104-huizen.html": {
    "titel": "Bewoners in Stratum willen dat gemeente nu ingrijpt bij renovatie van 104 huizen",
@@ -16572,23 +16537,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 09:01"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108747206/oranjebuurtbewoners-bakel-moeten-toch-afscheid-nemen-van-oude-bomen.html": {
-   "titel": "Oranjebuurtbewoners Bakel moeten toch afscheid nemen van oude bomen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108747206/oranjebuurtbewoners-bakel-moeten-toch-afscheid-nemen-van-oude-bomen.html",
-   "tekst": "",
-   "datum": "2026-11-29T07:31:04+00:00",
-   "eerst_gezien": "2026-11-29T07:45:33.848043+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-11 08:31"
   }
  },
  "bronnen": {
@@ -19837,10 +19785,6 @@
    "gem": [],
    "datum": "2026-10-02"
   },
-  "ECLI:NL:RVS:2026:5943": {
-   "gem": [],
-   "datum": "2026-10-02"
-  },
   "ECLI:NL:RVS:2026:6155": {
    "gem": [],
    "datum": "2026-10-05"
@@ -19857,15 +19801,7 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3974": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
   "ECLI:NL:RVS:2026:3977": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3978": {
    "gem": [],
    "datum": "2026-07-08"
   },
@@ -19873,7 +19809,19 @@
    "gem": [],
    "datum": "2026-09-09"
   },
+  "ECLI:NL:RVS:2026:5411": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5475": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5480": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5482": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -19881,15 +19829,23 @@
    "gem": [],
    "datum": "2026-09-16"
   },
+  "ECLI:NL:RVS:2026:5491": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5492": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5493": {
+  "ECLI:NL:RVS:2026:5125": {
    "gem": [],
-   "datum": "2026-09-16"
+   "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5108": {
+  "ECLI:NL:RVS:2026:5232": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5234": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -19897,45 +19853,13 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5311": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5313": {
+  "ECLI:NL:RVS:2026:5314": {
    "gem": [],
    "datum": "2026-09-09"
   },
   "ECLI:NL:RVS:2026:5319": {
    "gem": [],
    "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5335": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5344": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5496": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5507": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:4721": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4265": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:4282": {
-   "gem": [],
-   "datum": "2026-07-22"
   }
  }
 }
