@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "06-12-2026 11:08",
+ "bijgewerkt": "06-12-2026 11:27",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65085/de-bladblazerterrorist": {
    "titel": "De bladblazerterrorist",
@@ -664,7 +664,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "06-12 11:00"
@@ -804,6 +804,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 15:17"
+  },
+  "https://www.ed.nl/someren/heb-jij-goof-gezien-dit-huisdier-wordt-in-someren-vermist~adfa6886/": {
+   "titel": "Heb jij Goof gezien? Dit huisdier wordt in Someren vermist",
+   "link": "https://www.ed.nl/someren/heb-jij-goof-gezien-dit-huisdier-wordt-in-someren-vermist~adfa6886/",
+   "tekst": "Afgelopen week is Goof bij Amivedi als vermist opgegeven. Heb jij deze kat gezien?",
+   "datum": "2026-12-06T10:11:24+00:00",
+   "eerst_gezien": "2026-12-06T10:23:41.928750+00:00",
+   "bron": "ED Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "06-12 11:11"
   },
   "https://www.omroepbrabant.nl/nieuws/6037541/daar-gaan-we-weer-opnieuw-frustratie-over-hulp-aan-zieke-nederlander": {
    "titel": "'Daar gaan we weer': opnieuw frustratie over hulp aan zieke Nederlander",
@@ -4442,6 +4459,22 @@
    "prio": false,
    "tijd": "04-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108820470/deurne-moet-subsidies-voortaan-openbaar-aanbieden-als-het-geld-opraakt.html": {
+   "titel": "Deurne moet subsidies voortaan openbaar aanbieden als het geld opraakt",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108820470/deurne-moet-subsidies-voortaan-openbaar-aanbieden-als-het-geld-opraakt.html",
+   "tekst": "",
+   "datum": "2026-12-06T10:19:03+00:00",
+   "eerst_gezien": "2026-12-06T10:23:41.928750+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108820333/na-zijn-hartstilstand-keert-hugo-van-rooij-terug-bij-zijn-diner-voor-mensen-met-een-kleine-beurs.html": {
    "titel": "Na zijn hartstilstand keert Hugo van Rooij terug bij zijn diner voor mensen met een kleine beurs",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108820333/na-zijn-hartstilstand-keert-hugo-van-rooij-terug-bij-zijn-diner-voor-mensen-met-een-kleine-beurs.html",
@@ -4454,7 +4487,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "06-12 10:49"
@@ -4540,23 +4573,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108815822/eikenprocessierups-kan-volgend-jaar-voor-extra-ellende-gaan-zorgen-dat-zit-zo.html": {
-   "titel": "Eikenprocessierups kan volgend jaar voor extra ellende gaan zorgen: dat zit zo",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108815822/eikenprocessierups-kan-volgend-jaar-voor-extra-ellende-gaan-zorgen-dat-zit-zo.html",
-   "tekst": "",
-   "datum": "2026-12-05T19:13:26+00:00",
-   "eerst_gezien": "2026-12-05T19:16:25.893180+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "05-12 20:13"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108815701/meeste-drugslabs-van-nederland-opgerold-in-noord-brabant-waarvan-acht-in-peelregio.html": {
    "titel": "Meeste drugslabs van Nederland opgerold in Noord-Brabant, waarvan acht in Peelregio",
@@ -4700,38 +4716,6 @@
    "tekst": "",
    "datum": "2026-12-02T23:59:10+00:00",
    "eerst_gezien": "2026-12-03T00:14:38.966489+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108788045/jongen-zorg-ervoor-dat-ik-op-mijn-sterfbed-niet-lijd-zei-rob-in-zorginstelling-deurne-tegen-zijn-vriend-die-nu-12-jaar.html": {
-   "titel": "`Jongen, zorg ervoor dat ik op mijn sterfbed niet lijd`, zei Rob in zorginstelling Deurne tegen zijn vriend, die nu 12 jaar...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108788045/jongen-zorg-ervoor-dat-ik-op-mijn-sterfbed-niet-lijd-zei-rob-in-zorginstelling-deurne-tegen-zijn-vriend-die-nu-12-jaar.html",
-   "tekst": "",
-   "datum": "2026-12-02T23:42:07+00:00",
-   "eerst_gezien": "2026-12-02T23:55:31.385670+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108787857/eis-12-jaar-voor-moord-op-zieke-stiefvader-van-partner-in-deurne.html": {
-   "titel": "Eis 12 jaar voor moord op zieke stiefvader van partner in Deurne",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108787857/eis-12-jaar-voor-moord-op-zieke-stiefvader-van-partner-in-deurne.html",
-   "tekst": "Het Openbaar Ministerie heeft woensdag bij de rechtbank in Den Bosch twaalf jaar cel geëist tegen de 36-jarige Marc K. voor de moord...",
-   "datum": "2026-12-02T23:12:04+00:00",
-   "eerst_gezien": "2026-12-02T23:17:40.342904+00:00",
    "bron": "Drimble Deurne",
    "gemeenten": [
     "Deurne"
@@ -5672,6 +5656,55 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108815822/eikenprocessierups-kan-volgend-jaar-voor-extra-ellende-gaan-zorgen-dat-zit-zo.html": {
+   "titel": "Eikenprocessierups kan volgend jaar voor extra ellende gaan zorgen: dat zit zo",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108815822/eikenprocessierups-kan-volgend-jaar-voor-extra-ellende-gaan-zorgen-dat-zit-zo.html",
+   "tekst": "",
+   "datum": "2026-12-05T19:13:26+00:00",
+   "eerst_gezien": "2026-12-05T19:16:25.893180+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "05-12 20:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108788045/jongen-zorg-ervoor-dat-ik-op-mijn-sterfbed-niet-lijd-zei-rob-in-zorginstelling-deurne-tegen-zijn-vriend-die-nu-12-jaar.html": {
+   "titel": "`Jongen, zorg ervoor dat ik op mijn sterfbed niet lijd`, zei Rob in zorginstelling Deurne tegen zijn vriend, die nu 12 jaar...",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108788045/jongen-zorg-ervoor-dat-ik-op-mijn-sterfbed-niet-lijd-zei-rob-in-zorginstelling-deurne-tegen-zijn-vriend-die-nu-12-jaar.html",
+   "tekst": "",
+   "datum": "2026-12-02T23:42:07+00:00",
+   "eerst_gezien": "2026-12-02T23:55:31.385670+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108787857/eis-12-jaar-voor-moord-op-zieke-stiefvader-van-partner-in-deurne.html": {
+   "titel": "Eis 12 jaar voor moord op zieke stiefvader van partner in Deurne",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108787857/eis-12-jaar-voor-moord-op-zieke-stiefvader-van-partner-in-deurne.html",
+   "tekst": "Het Openbaar Ministerie heeft woensdag bij de rechtbank in Den Bosch twaalf jaar cel geëist tegen de 36-jarige Marc K. voor de moord...",
+   "datum": "2026-12-02T23:12:04+00:00",
+   "eerst_gezien": "2026-12-02T23:17:40.342904+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108820267/na-zijn-hartstilstand-keert-hugo-van-rooij-terug-bij-zijn-diner-voor-mensen-met-een-kleine-beurs.html": {
    "titel": "Na zijn hartstilstand keert Hugo van Rooij terug bij zijn diner voor mensen met een kleine beurs",
@@ -7459,23 +7492,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 11:59"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226111712p2bob01ongevalwegvervoeroranjelaanhelmond223231": {
-   "titel": "P 2 BOB-01 Ongeval wegvervoer Oranjelaan Helmond 223231",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226111712p2bob01ongevalwegvervoeroranjelaanhelmond223231",
-   "tekst": "Centrum monitorcode Brandweer Helmond BrabantZuidOost",
-   "datum": "2026-12-04T11:17:12+01:00",
-   "eerst_gezien": "2026-12-04T10:35:59.953735+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 brandweer",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "04-12 11:17"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108811797/vrouwen-uit-de-opvang-lopen-ook-in-eindhoven-en-helmond-vast-op-onwettige-regels.html": {
    "titel": "Vrouwen uit de opvang lopen ook in Eindhoven en Helmond vast op onwettige regels",
@@ -16563,7 +16579,7 @@
   },
   "ED Someren": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 1,
    "fout": ""
   },
   "Omroep Brabant": {
@@ -16638,7 +16654,7 @@
   },
   "Drimble Deurne": {
    "ok": true,
-   "aantal": 11,
+   "aantal": 9,
    "fout": ""
   },
   "Drimble Asten": {
@@ -19825,15 +19841,7 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5479": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5480": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5481": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -19841,11 +19849,11 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5491": {
+  "ECLI:NL:RVS:2026:5487": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5492": {
+  "ECLI:NL:RVS:2026:5490": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -19853,7 +19861,15 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5254": {
+  "ECLI:NL:RVS:2026:5233": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5234": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5245": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -19861,11 +19877,7 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5311": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5313": {
+  "ECLI:NL:RVS:2026:5306": {
    "gem": [],
    "datum": "2026-09-09"
   }
