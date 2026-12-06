@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "06-12-2026 17:05",
+ "bijgewerkt": "06-12-2026 17:24",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65090/de-mooiste-lezersfotos-van-deze-week": {
    "titel": "De mooiste lezersfoto’s van deze week",
@@ -4992,7 +4992,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "06-12 16:53"
@@ -5231,39 +5231,39 @@
    "prio": false,
    "tijd": "02-12 12:29"
   },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226171802a2helmondrit145631": {
+   "titel": "A2 Helmond Rit: 145631",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226171802a2helmondrit145631",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-06T17:18:02+01:00",
+   "eerst_gezien": "2026-12-06T16:21:10.521629+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
    "gemeenten": [
-    "Someren"
+    "Helmond"
    ],
-   "soort": "Raad van State",
+   "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
+   "nieuw": true,
+   "dagen": 2,
    "prio": false,
-   "tijd": "18-11 01:00"
+   "tijd": "06-12 17:18"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108777635/video-prinsenpaar-van-de-meerpoel-uit-someren-kijkt-uit-naar-carnaval-niet-te-zat-worden.html": {
-   "titel": "[VIDEO] Prinsenpaar van De Meerpoel uit Someren kijkt uit naar carnaval: ´Niet te zat worden´",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108777635/video-prinsenpaar-van-de-meerpoel-uit-someren-kijkt-uit-naar-carnaval-niet-te-zat-worden.html",
-   "tekst": "Het is inmiddels bekend dat Twan Relou en Danielle Relou-Bouten samen het nieuwe prinsenpaar van De Meerpoel vormen. SIRIS zocht het duo op en sprak...",
-   "datum": "2026-12-02T05:59:04+00:00",
-   "eerst_gezien": "2026-12-02T06:01:18.563851+00:00",
-   "bron": "Drimble Someren",
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226171332a2astenrit145629": {
+   "titel": "A2 Asten Rit: 145629",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226171332a2astenrit145629",
+   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-06T17:13:32+01:00",
+   "eerst_gezien": "2026-12-06T16:21:10.521629+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
    "gemeenten": [
-    "Someren"
+    "Asten"
    ],
-   "soort": "verzamelsite",
+   "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
+   "nieuw": true,
+   "dagen": 2,
    "prio": false,
-   "tijd": "02-12 06:59"
+   "tijd": "06-12 17:13"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#061226160140a1helmondrit145610": {
    "titel": "A1 Helmond Rit: 145610",
@@ -5808,6 +5808,40 @@
    "dagen": 2,
    "prio": false,
    "tijd": "05-12 17:02"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108777635/video-prinsenpaar-van-de-meerpoel-uit-someren-kijkt-uit-naar-carnaval-niet-te-zat-worden.html": {
+   "titel": "[VIDEO] Prinsenpaar van De Meerpoel uit Someren kijkt uit naar carnaval: ´Niet te zat worden´",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108777635/video-prinsenpaar-van-de-meerpoel-uit-someren-kijkt-uit-naar-carnaval-niet-te-zat-worden.html",
+   "tekst": "Het is inmiddels bekend dat Twan Relou en Danielle Relou-Bouten samen het nieuwe prinsenpaar van De Meerpoel vormen. SIRIS zocht het duo op en sprak...",
+   "datum": "2026-12-02T05:59:04+00:00",
+   "eerst_gezien": "2026-12-02T06:01:18.563851+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 06:59"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#051226163436a2deurnerit145200": {
    "titel": "A2 Deurne Rit: 145200",
@@ -16437,23 +16471,6 @@
    "prio": false,
    "tijd": "29-11 17:30"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108750202/zinderende-ontknoping-ex-psver-jesper-uneken-kampioen-van-zweden-met-het-kleine-sirius-ik.html": {
-   "titel": "Zinderende ontknoping: ex-PSV`er Jesper Uneken kampioen van Zweden met het kleine Sirius IK",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108750202/zinderende-ontknoping-ex-psver-jesper-uneken-kampioen-van-zweden-met-het-kleine-sirius-ik.html",
-   "tekst": "",
-   "datum": "2026-11-29T16:19:03+00:00",
-   "eerst_gezien": "2026-11-29T16:27:11.975993+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-11 17:19"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108751309/fanfare-wilhelmina-in-de-prijzen-op-bbm-concours.html": {
    "titel": "Fanfare Wilhelmina in de prijzen op BBM-concours",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108751309/fanfare-wilhelmina-in-de-prijzen-op-bbm-concours.html",
@@ -16607,7 +16624,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 34,
    "fout": ""
   },
   "112Brabant": {
@@ -19791,39 +19808,31 @@
    "gem": [],
    "datum": "2026-09-16"
   },
+  "ECLI:NL:RVS:2026:5482": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5487": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5490": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5491": {
+  "ECLI:NL:RVS:2026:5493": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5232": {
+  "ECLI:NL:RVS:2026:5108": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5233": {
+  "ECLI:NL:RVS:2026:5123": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5239": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5246": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5297": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5306": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5310": {
+  "ECLI:NL:RVS:2026:5125": {
    "gem": [],
    "datum": "2026-09-09"
   }
