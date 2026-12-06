@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "06-12-2026 10:49",
+ "bijgewerkt": "06-12-2026 11:08",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65085/de-bladblazerterrorist": {
    "titel": "De bladblazerterrorist",
@@ -425,7 +425,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "06-12 10:32"
@@ -651,6 +651,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 10:06"
+  },
+  "https://www.ed.nl/deurne/deurne-moet-subsidies-voortaan-openbaar-aanbieden-als-het-geld-opraakt~a3136ab9/": {
+   "titel": "Deurne moet subsidies voortaan openbaar aanbieden als het geld opraakt",
+   "link": "https://www.ed.nl/deurne/deurne-moet-subsidies-voortaan-openbaar-aanbieden-als-het-geld-opraakt~a3136ab9/",
+   "tekst": "Verenigingen en maatschappelijke clubs in Deurne moeten een gelijke kans krijgen op een subsidie wanneer de gemeente niet genoeg geld heeft om iedereen te ondersteunen.",
+   "datum": "2026-12-06T10:00:52+00:00",
+   "eerst_gezien": "2026-12-06T10:05:24.303321+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "06-12 11:00"
   },
   "https://www.ed.nl/helmond/winkel-failliet-maar-de-whisky-komt-toch-mark-van-den-bogaard-zet-helmond-op-de-drankkaart~a1624282/": {
    "titel": "Winkel failliet, maar de whisky komt toch: Mark van den Bogaard zet Helmond op de drankkaart",
@@ -2086,7 +2103,7 @@
   "https://www.omroepbrabant.nl/nieuws/6036683/stroomstoring-in-someren-herstel-duurt-tot-na-middernacht": {
    "titel": "Stroomstoring in Someren: herstel duurt tot na middernacht",
    "link": "https://www.omroepbrabant.nl/nieuws/6036683/stroomstoring-in-someren-herstel-duurt-tot-na-middernacht",
-   "tekst": "zondag De stroomstoring in Someren is ingetrokken. Het is niet bekend of en wanneer de storing voorbij is.",
+   "tekst": "29 november 2026 De stroomstoring in Someren is ingetrokken. Het is niet bekend of en wanneer de storing voorbij is.",
    "datum": "2026-11-29T20:29:20.527103+00:00",
    "eerst_gezien": "2026-11-29T20:29:20.527103+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -4425,12 +4442,12 @@
    "prio": false,
    "tijd": "04-12 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108820267/na-zijn-hartstilstand-keert-hugo-van-rooij-terug-bij-zijn-diner-voor-mensen-met-een-kleine-beurs.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/108820333/na-zijn-hartstilstand-keert-hugo-van-rooij-terug-bij-zijn-diner-voor-mensen-met-een-kleine-beurs.html": {
    "titel": "Na zijn hartstilstand keert Hugo van Rooij terug bij zijn diner voor mensen met een kleine beurs",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108820267/na-zijn-hartstilstand-keert-hugo-van-rooij-terug-bij-zijn-diner-voor-mensen-met-een-kleine-beurs.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108820333/na-zijn-hartstilstand-keert-hugo-van-rooij-terug-bij-zijn-diner-voor-mensen-met-een-kleine-beurs.html",
    "tekst": "",
-   "datum": "2026-12-06T09:37:06+00:00",
-   "eerst_gezien": "2026-12-06T09:46:36.527306+00:00",
+   "datum": "2026-12-06T09:49:07+00:00",
+   "eerst_gezien": "2026-12-06T10:05:24.303321+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -4440,7 +4457,7 @@
    "nieuw": true,
    "dagen": 7,
    "prio": false,
-   "tijd": "06-12 10:37"
+   "tijd": "06-12 10:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108820186/mysterie-opgelost-achter-dit-vrolijke-beeld-in-de-kasteeltuin-schuilt-een-duister-verhaal.html": {
    "titel": "Mysterie opgelost: achter dit vrolijke beeld in de Kasteeltuin schuilt een duister verhaal",
@@ -4454,7 +4471,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "06-12 10:19"
@@ -4527,23 +4544,6 @@
   "https://drimble.nl/regio/noord-brabant/helmond/108815822/eikenprocessierups-kan-volgend-jaar-voor-extra-ellende-gaan-zorgen-dat-zit-zo.html": {
    "titel": "Eikenprocessierups kan volgend jaar voor extra ellende gaan zorgen: dat zit zo",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108815822/eikenprocessierups-kan-volgend-jaar-voor-extra-ellende-gaan-zorgen-dat-zit-zo.html",
-   "tekst": "",
-   "datum": "2026-12-05T19:13:26+00:00",
-   "eerst_gezien": "2026-12-05T19:16:25.893180+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "05-12 20:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108815821/opeens-stond-ze-bij-mij-voor-de-deur-ricky-91-ving-in-1982-de-ontvoerde-toos-van-der-valk-op.html": {
-   "titel": "`Opeens stond ze bij mij voor de deur`: Ricky (91) ving in 1982 de ontvoerde Toos van der Valk op",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108815821/opeens-stond-ze-bij-mij-voor-de-deur-ricky-91-ving-in-1982-de-ontvoerde-toos-van-der-valk-op.html",
    "tekst": "",
    "datum": "2026-12-05T19:13:26+00:00",
    "eerst_gezien": "2026-12-05T19:16:25.893180+00:00",
@@ -5158,7 +5158,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "06-12 10:28"
@@ -5672,6 +5672,40 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108820267/na-zijn-hartstilstand-keert-hugo-van-rooij-terug-bij-zijn-diner-voor-mensen-met-een-kleine-beurs.html": {
+   "titel": "Na zijn hartstilstand keert Hugo van Rooij terug bij zijn diner voor mensen met een kleine beurs",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108820267/na-zijn-hartstilstand-keert-hugo-van-rooij-terug-bij-zijn-diner-voor-mensen-met-een-kleine-beurs.html",
+   "tekst": "",
+   "datum": "2026-12-06T09:37:06+00:00",
+   "eerst_gezien": "2026-12-06T09:46:36.527306+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "06-12 10:37"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108815821/opeens-stond-ze-bij-mij-voor-de-deur-ricky-91-ving-in-1982-de-ontvoerde-toos-van-der-valk-op.html": {
+   "titel": "`Opeens stond ze bij mij voor de deur`: Ricky (91) ving in 1982 de ontvoerde Toos van der Valk op",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108815821/opeens-stond-ze-bij-mij-voor-de-deur-ricky-91-ving-in-1982-de-ontvoerde-toos-van-der-valk-op.html",
+   "tekst": "",
+   "datum": "2026-12-05T19:13:26+00:00",
+   "eerst_gezien": "2026-12-05T19:16:25.893180+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "05-12 20:13"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108815750/eikenprocessierups-kan-volgend-jaar-voor-extra-ellende-gaan-zorgen-dat-zit-zo.html": {
    "titel": "Eikenprocessierups kan volgend jaar voor extra ellende gaan zorgen: dat zit zo",
@@ -7442,23 +7476,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "04-12 11:17"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226110033a1deurnerit144661": {
-   "titel": "A1 Deurne Rit: 144661",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226110033a1deurnerit144661",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-04T11:00:33+01:00",
-   "eerst_gezien": "2026-12-04T10:35:59.953735+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "04-12 11:00"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108811797/vrouwen-uit-de-opvang-lopen-ook-in-eindhoven-en-helmond-vast-op-onwettige-regels.html": {
    "titel": "Vrouwen uit de opvang lopen ook in Eindhoven en Helmond vast op onwettige regels",
@@ -16467,23 +16484,6 @@
    "prio": false,
    "tijd": "29-11 11:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108747871/eindelijk-ook-een-grasmat-van-champions-league-niveau-hoe-psv-het-beste-veld-van-de-eredivisie-kreeg.html": {
-   "titel": "Eindelijk ook een grasmat van Champions League niveau: hoe PSV het beste veld van de Eredivisie kreeg",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108747871/eindelijk-ook-een-grasmat-van-champions-league-niveau-hoe-psv-het-beste-veld-van-de-eredivisie-kreeg.html",
-   "tekst": "",
-   "datum": "2026-11-29T10:01:04+00:00",
-   "eerst_gezien": "2026-11-29T10:14:07.681379+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-11 11:01"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108749492/dennis-geraerts-uit-someren-strijdt-tegen-japanse-duizendknoop-elke-dag-is-het-een-ander-feest.html": {
    "titel": "Dennis Geraerts uit Someren strijdt tegen Japanse duizendknoop: `Elke dag is het een ander feest`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108749492/dennis-geraerts-uit-someren-strijdt-tegen-japanse-duizendknoop-elke-dag-is-het-een-ander-feest.html",
@@ -16548,7 +16548,7 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 6,
+   "aantal": 7,
    "fout": ""
   },
   "ED Deurne": {
@@ -16633,7 +16633,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 8,
+   "aantal": 7,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -19833,11 +19833,11 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5487": {
+  "ECLI:NL:RVS:2026:5481": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5490": {
+  "ECLI:NL:RVS:2026:5482": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -19849,19 +19849,23 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5123": {
+  "ECLI:NL:RVS:2026:5232": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5306": {
+  "ECLI:NL:RVS:2026:5254": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5310": {
+  "ECLI:NL:RVS:2026:5297": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5312": {
+  "ECLI:NL:RVS:2026:5311": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5313": {
    "gem": [],
    "datum": "2026-09-09"
   }
