@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "06-12-2026 13:02",
+ "bijgewerkt": "06-12-2026 13:20",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65085/de-bladblazerterrorist": {
    "titel": "De bladblazerterrorist",
@@ -412,6 +412,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "29-11 13:31"
+  },
+  "https://www.peelbelangonline.nl/nieuws/algemeen/65089/harmonie-st-cecilia-houdt-jaarlijkse-kerststerrenactie": {
+   "titel": "Harmonie St. Cecilia houdt jaarlijkse Kerststerrenactie",
+   "link": "https://www.peelbelangonline.nl/nieuws/algemeen/65089/harmonie-st-cecilia-houdt-jaarlijkse-kerststerrenactie",
+   "tekst": "ASTEN - Leden van Harmonie St. Cecilia gaan maandag en woensdag langs de deuren in Asten voor de jaarlijkse Kerststerrenactie. Ook kunnen er weer sterren worden gedoneerd.",
+   "datum": "2026-12-06T13:02:00+01:00",
+   "eerst_gezien": "2026-12-06T12:17:48.360101+00:00",
+   "bron": "Peelbelang",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "lokale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "06-12 13:02"
   },
   "https://www.peelbelangonline.nl/nieuws/sport/65087/nwc-sluit-2026-af-met-thuisduel-tegen-rpc": {
    "titel": "NWC sluit 2026 af met thuisduel tegen RPC",
@@ -5079,6 +5096,23 @@
    "prio": false,
    "tijd": "02-12 06:59"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226125935a2helmondrit145535": {
+   "titel": "A2 Helmond Rit: 145535",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226125935a2helmondrit145535",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-06T12:59:35+01:00",
+   "eerst_gezien": "2026-12-06T12:17:48.360101+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "06-12 12:59"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#061226125709a2helmondrit145533": {
    "titel": "A2 Helmond Rit: 145533",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226125709a2helmondrit145533",
@@ -5091,7 +5125,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "06-12 12:57"
@@ -5108,7 +5142,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "06-12 12:42"
@@ -7375,23 +7409,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 23:17"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226130704a2somerenrit144720": {
-   "titel": "A2 Someren Rit: 144720",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226130704a2somerenrit144720",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-04T13:07:04+01:00",
-   "eerst_gezien": "2026-12-04T12:08:52.793393+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "04-12 13:07"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108808614/voor-in-je-schoen-5-x-hier-in-helmond-koop-je-een-ambachtelijke-chocoladeletter.html": {
    "titel": "Voor in je schoen: 5 x hier in Helmond koop je een ambachtelijke chocoladeletter",
@@ -16574,7 +16591,7 @@
   },
   "Peelbelang": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 15,
    "fout": ""
   },
   "ED Helmond": {
@@ -16684,7 +16701,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 27,
+   "aantal": 28,
    "fout": ""
   },
   "112Brabant": {
@@ -19880,11 +19897,7 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5123": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5125": {
+  "ECLI:NL:RVS:2026:5232": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -19896,7 +19909,7 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5239": {
+  "ECLI:NL:RVS:2026:5245": {
    "gem": [],
    "datum": "2026-09-09"
   }
