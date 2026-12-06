@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "06-12-2026 07:04",
+ "bijgewerkt": "06-12-2026 07:23",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65085/de-bladblazerterrorist": {
    "titel": "De bladblazerterrorist",
@@ -5723,6 +5723,23 @@
    "prio": false,
    "tijd": "05-12 01:06"
   },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#051226004741a2helmondrit144976": {
    "titel": "A2 Helmond Rit: 144976",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#051226004741a2helmondrit144976",
@@ -5756,23 +5773,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "05-12 00:18"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "18-11 01:00"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#051226001712a2deurnerit144967": {
    "titel": "A2 Deurne Rit: 144967",
@@ -16726,7 +16726,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 30,
+   "aantal": 28,
    "fout": ""
   },
   "112Brabant": {
@@ -19906,6 +19906,18 @@
    "gem": [],
    "datum": "2026-09-16"
   },
+  "ECLI:NL:RVS:2026:5481": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5482": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5487": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5490": {
    "gem": [],
    "datum": "2026-09-16"
@@ -19918,35 +19930,15 @@
    "gem": [],
    "datum": "2026-09-16"
   },
+  "ECLI:NL:RVS:2026:5493": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5108": {
    "gem": [],
    "datum": "2026-09-09"
   },
   "ECLI:NL:RVS:2026:5123": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5234": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5239": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5306": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5313": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5322": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5323": {
    "gem": [],
    "datum": "2026-09-09"
   }
