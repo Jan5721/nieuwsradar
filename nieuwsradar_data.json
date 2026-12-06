@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "06-12-2026 23:29",
+ "bijgewerkt": "06-12-2026 23:48",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65081/groen-blauwe-handdruk-voor-stichting-leefbaar-peelland": {
    "titel": "Groen-blauwe handdruk voor Stichting Leefbaar Peelland",
@@ -4487,7 +4487,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4503,7 +4503,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5005,7 +5005,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "06-12 23:08"
@@ -5244,6 +5244,23 @@
    "prio": false,
    "tijd": "03-12 12:27"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226233649p2bob01stankhindluchtbinnenmetingwalvisstraathel": {
+   "titel": "P 2 BOB-01 Stank/hind. lucht (binnen) (meting) Walvisstraat Helmond 223231",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226233649p2bob01stankhindluchtbinnenmetingwalvisstraathel",
+   "tekst": "Centrum monitorcode Brandweer Helmond BrabantZuidOost",
+   "datum": "2026-12-06T23:36:49+01:00",
+   "eerst_gezien": "2026-12-06T22:44:42.326560+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 brandweer",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "06-12 23:36"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#061226231524a2helmondrit145732": {
    "titel": "A2 Helmond Rit: 145732",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226231524a2helmondrit145732",
@@ -5256,7 +5273,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "06-12 23:15"
@@ -16669,7 +16686,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 34,
+   "aantal": 35,
    "fout": ""
   },
   "112Brabant": {
@@ -19857,37 +19874,53 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5487": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5490": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5491": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5492": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5108": {
+  "ECLI:NL:RVS:2026:5234": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5123": {
+  "ECLI:NL:RVS:2026:5239": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5125": {
+  "ECLI:NL:RVS:2026:5245": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5232": {
+  "ECLI:NL:RVS:2026:5246": {
    "gem": [],
    "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5306": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5327": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5335": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5336": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5267": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5273": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:4742": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2026:4982": {
+   "gem": [],
+   "datum": "2026-08-26"
   }
  }
 }
