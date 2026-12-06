@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "06-12-2026 15:14",
+ "bijgewerkt": "06-12-2026 15:33",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65090/de-mooiste-lezersfotos-van-deze-week": {
    "titel": "De mooiste lezersfoto’s van deze week",
@@ -786,23 +786,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "05-12 07:00"
-  },
-  "https://www.ed.nl/helmond/nog-een-maand-koopjes-scoren-bij-tuin-en-sfeer-outlet-de-zaak-gaat-sluiten~ad5c954c/": {
-   "titel": "Nog een maand koopjes scoren bij Tuin & Sfeer Outlet: de zaak gaat sluiten",
-   "link": "https://www.ed.nl/helmond/nog-een-maand-koopjes-scoren-bij-tuin-en-sfeer-outlet-de-zaak-gaat-sluiten~ad5c954c/",
-   "tekst": "De deuren van Tuin & Sfeer Outlet in Helmond zijn nog een paar weken open. Eigenaar Bas van der Velden (50) heeft de knoop doorgehakt: hij stopt met de outlet.",
-   "datum": "2026-12-04T15:00:00+00:00",
-   "eerst_gezien": "2026-12-04T15:14:43.233590+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 16:00"
   },
   "https://www.ed.nl/someren/heb-jij-goof-gezien-dit-huisdier-wordt-in-someren-vermist~adfa6886/": {
    "titel": "Heb jij Goof gezien? Dit huisdier wordt in Someren vermist",
@@ -5180,6 +5163,57 @@
    "prio": false,
    "tijd": "02-12 06:59"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226152533a1somerenrit145590": {
+   "titel": "A1 Someren Rit: 145590",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226152533a1somerenrit145590",
+   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-06T15:25:33+01:00",
+   "eerst_gezien": "2026-12-06T14:30:17.674802+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "06-12 15:25"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226152524ongevalwegvervoerletselnachtegaallaanterhofstadl": {
+   "titel": "Ongeval wegvervoer letsel Nachtegaallaan Ter Hofstadlaan Someren",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226152524ongevalwegvervoerletselnachtegaallaanterhofstadl",
+   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
+   "datum": "2026-12-06T15:25:24+01:00",
+   "eerst_gezien": "2026-12-06T14:30:17.674802+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 politie",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "06-12 15:25"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226151159a2astenrit145584": {
+   "titel": "A2 Asten Rit: 145584",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226151159a2astenrit145584",
+   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-06T15:11:59+01:00",
+   "eerst_gezien": "2026-12-06T14:30:17.674802+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "06-12 15:11"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#061226150940a2helmondrit145583": {
    "titel": "A2 Helmond Rit: 145583",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226150940a2helmondrit145583",
@@ -5192,7 +5226,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "06-12 15:09"
@@ -5209,7 +5243,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "06-12 15:06"
@@ -5226,7 +5260,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "06-12 15:01"
@@ -5243,7 +5277,7 @@
    ],
    "soort": "112 brandweer",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "06-12 14:52"
@@ -5689,6 +5723,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.ed.nl/helmond/nog-een-maand-koopjes-scoren-bij-tuin-en-sfeer-outlet-de-zaak-gaat-sluiten~ad5c954c/": {
+   "titel": "Nog een maand koopjes scoren bij Tuin & Sfeer Outlet: de zaak gaat sluiten",
+   "link": "https://www.ed.nl/helmond/nog-een-maand-koopjes-scoren-bij-tuin-en-sfeer-outlet-de-zaak-gaat-sluiten~ad5c954c/",
+   "tekst": "De deuren van Tuin & Sfeer Outlet in Helmond zijn nog een paar weken open. Eigenaar Bas van der Velden (50) heeft de knoop doorgehakt: hij stopt met de outlet.",
+   "datum": "2026-12-04T15:00:00+00:00",
+   "eerst_gezien": "2026-12-04T15:14:43.233590+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "04-12 16:00"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#051226131500a1astenrit145125": {
    "titel": "A1 Asten Rit: 145125",
@@ -6910,23 +6961,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226152234a2astenrit144780": {
-   "titel": "A2 Asten Rit: 144780",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226152234a2astenrit144780",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-04T15:22:34+01:00",
-   "eerst_gezien": "2026-12-04T14:38:34.936297+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "04-12 15:22"
   },
   "https://www.ed.nl/helmond/stroomstoring-op-mierloseweg-in-helmond-opgelost~afc33db5/": {
    "titel": "Stroomstoring op Mierloseweg in Helmond opgelost",
@@ -10484,7 +10518,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "29-11 23:15"
   },
   "https://www.ed.nl/helmond/opnieuw-verdachte-aangehouden-in-onderzoek-naar-spoorsabotage-prinsjesdag~af12eb51/": {
    "titel": "Opnieuw verdachte aangehouden in onderzoek naar spoorsabotage Prinsjesdag",
@@ -14042,23 +14077,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108749477/elf-nieuwe-parkeerplekken-voor-elektrische-autos-in-de-gemeente-someren.html": {
-   "titel": "Elf nieuwe parkeerplekken voor elektrische auto´s in de gemeente Someren",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108749477/elf-nieuwe-parkeerplekken-voor-elektrische-autos-in-de-gemeente-someren.html",
-   "tekst": "De gemeente Someren heeft elf nieuwe oplaadpunten voor elektrische auto´s aangewezen voor in Someren (10) en Lierop (1). De gemeente...",
-   "datum": "2026-11-29T14:29:07+00:00",
-   "eerst_gezien": "2026-11-29T14:34:31.584288+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-11 15:29"
-  },
   "https://www.ed.nl/someren/kerstconcert-in-someren-met-koren-orkest-en-simone-slegers~a2d2e752/": {
    "titel": "Kerstconcert in Someren met koren, orkest en Simone Slegers",
    "link": "https://www.ed.nl/someren/kerstconcert-in-someren-met-koren-orkest-en-simone-slegers~a2d2e752/",
@@ -15191,23 +15209,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.ed.nl/best/dennis-geraerts-uit-someren-strijdt-tegen-japanse-duizendknoop-elke-dag-is-het-een-ander-feest~ab4b4d02/": {
-   "titel": "Dennis Geraerts uit Someren strijdt tegen Japanse duizend­knoop: ‘Elke dag is het een ander feest’",
-   "link": "https://www.ed.nl/best/dennis-geraerts-uit-someren-strijdt-tegen-japanse-duizendknoop-elke-dag-is-het-een-ander-feest~ab4b4d02/",
-   "tekst": "Wat begint als een onschuldig plantje in de tuin, kan uitgroeien tot een enorm probleem. De Japanse duizendknoop staat bekend om zijn vernietigende aard en is bijzonder lastig te bestrijden. Ook in de winter weet Dennis Geraerts (48) uit Someren er alles van.",
-   "datum": "2026-11-29T14:30:00+00:00",
-   "eerst_gezien": "2026-11-29T14:34:31.584288+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-11 15:30"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108759550/ondernemer-peter-gillis-stapt-weer-naar-de-rechter-om-persoonsgegevens.html": {
    "titel": "Ondernemer Peter Gillis stapt weer naar de rechter om persoonsgegevens",
@@ -16386,22 +16387,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108749384/vrijwilligerspenning-voor-henk-vaes-mede-dankzij-hem-gingen-300-mensen-in-helmond-volleyen.html": {
-   "titel": "Vrijwilligerspenning voor Henk Vaes: `Mede dankzij hem gingen 300 mensen in Helmond volleyen`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108749384/vrijwilligerspenning-voor-henk-vaes-mede-dankzij-hem-gingen-300-mensen-in-helmond-volleyen.html",
-   "tekst": "",
-   "datum": "2026-11-29T14:13:25+00:00",
-   "eerst_gezien": "2026-11-29T14:16:24.691187+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108751309/fanfare-wilhelmina-in-de-prijzen-op-bbm-concours.html": {
    "titel": "Fanfare Wilhelmina in de prijzen op BBM-concours",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108751309/fanfare-wilhelmina-in-de-prijzen-op-bbm-concours.html",
@@ -16471,7 +16456,7 @@
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 1,
+   "aantal": 0,
    "fout": ""
   },
   "ED Asten": {
@@ -16571,7 +16556,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 29,
+   "aantal": 32,
    "fout": ""
   },
   "112Brabant": {
@@ -19759,6 +19744,14 @@
    "gem": [],
    "datum": "2026-09-16"
   },
+  "ECLI:NL:RVS:2026:5487": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5490": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5492": {
    "gem": [],
    "datum": "2026-09-16"
@@ -19767,10 +19760,6 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5108": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5123": {
    "gem": [],
    "datum": "2026-09-09"
@@ -19778,118 +19767,6 @@
   "ECLI:NL:RVS:2026:5125": {
    "gem": [],
    "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5232": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5234": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5239": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5245": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5297": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5312": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5313": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5314": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5315": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5327": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5331": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5333": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5334": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5337": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5340": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5341": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5342": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5345": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5359": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5496": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5273": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5275": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5498": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5278": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5500": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5282": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5288": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5285": {
-   "gem": [],
-   "datum": "2026-09-11"
   }
  }
 }
