@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "06-12-2026 22:11",
+ "bijgewerkt": "06-12-2026 22:31",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65081/groen-blauwe-handdruk-voor-stichting-leefbaar-peelland": {
    "titel": "Groen-blauwe handdruk voor Stichting Leefbaar Peelland",
@@ -2145,7 +2145,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "06-12 22:05"
@@ -5246,6 +5246,23 @@
    "prio": false,
    "tijd": "03-12 12:27"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226222351a2helmondrit145717": {
+   "titel": "A2 Helmond Rit: 145717",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226222351a2helmondrit145717",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-06T22:23:51+01:00",
+   "eerst_gezien": "2026-12-06T21:26:59.072363+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "06-12 22:23"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#061226203335a1lieroprit145688": {
    "titel": "A1 Lierop Rit: 145688",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226203335a1lieroprit145688",
@@ -5807,23 +5824,6 @@
    "prio": false,
    "tijd": "06-12 00:20"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#051226223410a2helmondrit145319": {
-   "titel": "A2 Helmond Rit: 145319",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#051226223410a2helmondrit145319",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-05T22:34:10+01:00",
-   "eerst_gezien": "2026-12-05T21:48:48.852756+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "05-12 22:34"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
    "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
@@ -5840,6 +5840,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#051226223410a2helmondrit145319": {
+   "titel": "A2 Helmond Rit: 145319",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#051226223410a2helmondrit145319",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-05T22:34:10+01:00",
+   "eerst_gezien": "2026-12-05T21:48:48.852756+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "05-12 22:34"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108823488/oud-prof-jordy-thomassen-helpt-hvv-helmond-met-heerlijke-treffer-aan-de-koppositie-nu-is-hij-los.html": {
    "titel": "Oud-prof Jordy Thomassen helpt HVV Helmond met heerlijke treffer aan de koppositie: `Nu is hij los`",
@@ -7201,23 +7218,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "05-12 00:17"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226220945a2helmondrit144942": {
-   "titel": "A2 Helmond Rit: 144942",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226220945a2helmondrit144942",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-04T22:09:45+01:00",
-   "eerst_gezien": "2026-12-04T21:46:54.974286+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "04-12 22:09"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108816862/vrouwen-uit-de-opvang-lopen-ook-in-eindhoven-en-helmond-vast-op-onwettige-regels.html": {
    "titel": "Vrouwen uit de opvang lopen ook in Eindhoven en Helmond vast op onwettige regels",
@@ -16539,23 +16539,6 @@
    "prio": false,
    "tijd": "29-11 23:13"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108751783/politie-zoekt-met-spoed-naar-vermiste-chinese-vrouw-67-in-eindhoven.html": {
-   "titel": "Politie zoekt met spoed naar vermiste Chinese vrouw (67) in Eindhoven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108751783/politie-zoekt-met-spoed-naar-vermiste-chinese-vrouw-67-in-eindhoven.html",
-   "tekst": "",
-   "datum": "2026-11-29T21:13:23+00:00",
-   "eerst_gezien": "2026-11-29T21:27:12.074281+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-11 22:13"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108755672/vogelvereniging-zang-en-kleur-houdt-vogelbeurs-in-asten.html": {
    "titel": "Vogelvereniging Zang en Kleur houdt vogelbeurs in Asten",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108755672/vogelvereniging-zang-en-kleur-houdt-vogelbeurs-in-asten.html",
@@ -19899,35 +19882,11 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5480": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5481": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5482": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5487": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5490": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5491": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5492": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5493": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -19936,22 +19895,6 @@
    "datum": "2026-09-09"
   },
   "ECLI:NL:RVS:2026:5123": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5125": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5232": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5233": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5234": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -19967,27 +19910,7 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5254": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5297": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5306": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5310": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5311": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5312": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -19995,115 +19918,19 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5314": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5315": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5319": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5494": {
    "gem": [],
    "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5322": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5323": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5324": {
-   "gem": [],
-   "datum": "2026-09-09"
   },
   "ECLI:NL:RVS:2026:5495": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5325": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5327": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5331": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5332": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5333": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5334": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5335": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5336": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5337": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5338": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5340": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5341": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5342": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5343": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5344": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5345": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5348": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5349": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5352": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5353": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20115,21 +19942,53 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5359": {
+  "ECLI:NL:RVS:2026:5275": {
    "gem": [],
-   "datum": "2026-09-09"
+   "datum": "2026-09-10"
   },
-  "ECLI:NL:RVS:2026:5361": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5363": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5496": {
+  "ECLI:NL:RVS:2026:5501": {
    "gem": [],
    "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5508": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5512": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5516": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5519": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5406": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:6143": {
+   "gem": [],
+   "datum": "2026-10-20"
+  },
+  "ECLI:NL:RVS:2026:4850": {
+   "gem": [],
+   "datum": "2026-08-19"
+  },
+  "ECLI:NL:RVS:2026:4731": {
+   "gem": [
+    "Deurne"
+   ],
+   "titel": "Bij besluit van 6 december 2023 heeft het college van burgemeester en wethouders van Deurne aan [belanghebbende A] en [belanghebbende B] medegedeeld dat van rechtswege een omgevingsvergunning is …",
+   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:4731",
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2026:4263": {
+   "gem": [],
+   "datum": "2026-07-22"
   }
  }
 }
