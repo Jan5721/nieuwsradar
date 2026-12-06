@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "06-12-2026 21:30",
+ "bijgewerkt": "06-12-2026 21:50",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65081/groen-blauwe-handdruk-voor-stichting-leefbaar-peelland": {
    "titel": "Groen-blauwe handdruk voor Stichting Leefbaar Peelland",
@@ -2132,23 +2132,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 19:07"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6036683/stroomstoring-in-someren-herstel-duurt-tot-na-middernacht": {
-   "titel": "Stroomstoring in Someren: herstel duurt tot na middernacht",
-   "link": "https://www.omroepbrabant.nl/nieuws/6036683/stroomstoring-in-someren-herstel-duurt-tot-na-middernacht",
-   "tekst": "29 november 2026 De stroomstoring in Someren is ingetrokken. Het is niet bekend of en wanneer de storing voorbij is.",
-   "datum": "2026-11-29T20:29:20.527103+00:00",
-   "eerst_gezien": "2026-11-29T20:29:20.527103+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-11 21:29"
   },
   "https://www.omroepbrabant.nl/nieuws/6036676/stroomstoring-treft-someren-herstel-verwacht-om-elf-uur": {
    "titel": "Stroomstoring treft Someren, herstel verwacht om elf uur",
@@ -4487,7 +4470,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4503,7 +4486,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "06-12 21:19"
@@ -4520,7 +4503,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "06-12 21:13"
@@ -4537,7 +4520,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4553,7 +4536,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -16658,7 +16641,7 @@
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 18,
+   "aantal": 17,
    "fout": ""
   },
   "Gemeente Helmond": {
@@ -19907,18 +19890,6 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5482": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5487": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5490": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5491": {
    "gem": [],
    "datum": "2026-09-16"
@@ -19927,19 +19898,35 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5493": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5108": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5123": {
    "gem": [],
    "datum": "2026-09-09"
   },
   "ECLI:NL:RVS:2026:5125": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5232": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5233": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5297": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5312": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5319": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5341": {
    "gem": [],
    "datum": "2026-09-09"
   }
