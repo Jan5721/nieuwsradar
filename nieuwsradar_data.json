@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "06-12-2026 14:36",
+ "bijgewerkt": "06-12-2026 14:54",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65090/de-mooiste-lezersfotos-van-deze-week": {
    "titel": "De mooiste lezersfoto’s van deze week",
@@ -13,7 +13,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "06-12 14:15"
@@ -4470,7 +4470,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "06-12 14:25"
@@ -5192,7 +5192,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "06-12 14:26"
@@ -7024,23 +7024,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#041226144042a2helmondrit144756": {
-   "titel": "A2 Helmond Rit: 144756",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#041226144042a2helmondrit144756",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-04T14:40:42+01:00",
-   "eerst_gezien": "2026-12-04T13:43:21.619034+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "04-12 14:40"
   },
   "https://www.ed.nl/helmond/het-leven-van-een-wisselspeler-verhalen-uit-programmablad-helmond-sport-gebundeld~a529d89e/": {
    "titel": "Het leven van een wisselspeler: verhalen uit programmablad Helmond Sport gebundeld",
@@ -19672,23 +19655,11 @@
    "gem": [],
    "datum": "2026-10-05"
   },
-  "ECLI:NL:RVS:2026:5854": {
-   "gem": [],
-   "datum": "2026-10-06"
-  },
-  "ECLI:NL:RVS:2026:3967": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
   "ECLI:NL:RVS:2026:3972": {
    "gem": [],
    "datum": "2026-07-08"
   },
   "ECLI:NL:RVS:2026:3974": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3977": {
    "gem": [],
    "datum": "2026-07-08"
   },
@@ -19704,15 +19675,7 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5475": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5479": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5480": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -19720,19 +19683,7 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5482": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5487": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5490": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5491": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -19740,13 +19691,65 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5493": {
+  "ECLI:NL:RVS:2026:5123": {
    "gem": [],
-   "datum": "2026-09-16"
+   "datum": "2026-09-09"
   },
   "ECLI:NL:RVS:2026:5125": {
    "gem": [],
    "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5245": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5310": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5312": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5323": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5341": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5372": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:4723": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2026:4728": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2026:4737": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2026:4742": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2026:4341": {
+   "gem": [],
+   "datum": "2026-07-27"
+  },
+  "ECLI:NL:RVS:2026:4991": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4177": {
+   "gem": [],
+   "datum": "2026-07-17"
   }
  }
 }
