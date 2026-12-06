@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "06-12-2026 05:30",
+ "bijgewerkt": "06-12-2026 05:48",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65085/de-bladblazerterrorist": {
    "titel": "De bladblazerterrorist",
@@ -5246,6 +5246,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 06:59"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226053630a2somerenrit145412": {
+   "titel": "A2 Someren Rit: 145412",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226053630a2somerenrit145412",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-06T05:36:30+01:00",
+   "eerst_gezien": "2026-12-06T04:45:37.314945+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "06-12 05:36"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#061226030035a2somerenrit145385": {
    "titel": "A2 Someren Rit: 145385",
@@ -16826,7 +16843,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 29,
+   "aantal": 30,
    "fout": ""
   },
   "112Brabant": {
@@ -20002,7 +20019,19 @@
    "gem": [],
    "datum": "2026-09-16"
   },
+  "ECLI:NL:RVS:2026:5480": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5481": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5482": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5487": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -20010,15 +20039,23 @@
    "gem": [],
    "datum": "2026-09-16"
   },
+  "ECLI:NL:RVS:2026:5493": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5108": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5232": {
+  "ECLI:NL:RVS:2026:5123": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5233": {
+  "ECLI:NL:RVS:2026:5125": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5232": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20027,18 +20064,6 @@
    "datum": "2026-09-09"
   },
   "ECLI:NL:RVS:2026:5239": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5246": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5319": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5323": {
    "gem": [],
    "datum": "2026-09-09"
   }
