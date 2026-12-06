@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "06-12-2026 12:43",
+ "bijgewerkt": "06-12-2026 13:02",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65085/de-bladblazerterrorist": {
    "titel": "De bladblazerterrorist",
@@ -4403,7 +4403,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "06-12 12:31"
@@ -5079,6 +5079,40 @@
    "prio": false,
    "tijd": "02-12 06:59"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226125709a2helmondrit145533": {
+   "titel": "A2 Helmond Rit: 145533",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226125709a2helmondrit145533",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-06T12:57:09+01:00",
+   "eerst_gezien": "2026-12-06T11:58:50.059086+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "06-12 12:57"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226124229a1helmondrit145526": {
+   "titel": "A1 Helmond Rit: 145526",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226124229a1helmondrit145526",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-06T12:42:29+01:00",
+   "eerst_gezien": "2026-12-06T11:58:50.059086+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "06-12 12:42"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#061226102851a2somerenrit145483": {
    "titel": "A2 Someren Rit: 145483",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226102851a2somerenrit145483",
@@ -5504,23 +5538,6 @@
    "prio": true,
    "tijd": "05-12 11:30"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#051226104857a2helmondrit145082": {
-   "titel": "A2 Helmond Rit: 145082",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#051226104857a2helmondrit145082",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-05T10:48:57+01:00",
-   "eerst_gezien": "2026-12-05T10:01:07.851519+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "05-12 10:48"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
    "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
@@ -5537,6 +5554,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#051226104857a2helmondrit145082": {
+   "titel": "A2 Helmond Rit: 145082",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#051226104857a2helmondrit145082",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-05T10:48:57+01:00",
+   "eerst_gezien": "2026-12-05T10:01:07.851519+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "05-12 10:48"
   },
   "https://www.helmond.nl/1/nieuws/2026/december/gratis-hulp-bij-belasting-en-toeslagen": {
    "titel": "Gratis hulp bij belasting en toeslagen",
@@ -16515,23 +16549,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108748486/in-de-ban-van-black-friday-de-laatste-sinterklaascadeautjes-inslaan-ik-word-hebberig-van-al-die-kortingen.html": {
-   "titel": "In de ban van Black Friday de laatste sinterklaascadeautjes inslaan: `Ik word hebberig van al die kortingen`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108748486/in-de-ban-van-black-friday-de-laatste-sinterklaascadeautjes-inslaan-ik-word-hebberig-van-al-die-kortingen.html",
-   "tekst": "",
-   "datum": "2026-11-29T11:49:08+00:00",
-   "eerst_gezien": "2026-11-29T12:06:55.723098+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-11 12:49"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108749492/dennis-geraerts-uit-someren-strijdt-tegen-japanse-duizendknoop-elke-dag-is-het-een-ander-feest.html": {
    "titel": "Dennis Geraerts uit Someren strijdt tegen Japanse duizendknoop: `Elke dag is het een ander feest`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108749492/dennis-geraerts-uit-someren-strijdt-tegen-japanse-duizendknoop-elke-dag-is-het-een-ander-feest.html",
@@ -16667,7 +16684,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 26,
+   "aantal": 27,
    "fout": ""
   },
   "112Brabant": {
@@ -19851,27 +19868,35 @@
    "gem": [],
    "datum": "2026-09-16"
   },
+  "ECLI:NL:RVS:2026:5482": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5487": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5490": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5493": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5108": {
+  "ECLI:NL:RVS:2026:5123": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5297": {
+  "ECLI:NL:RVS:2026:5125": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5306": {
+  "ECLI:NL:RVS:2026:5233": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5311": {
+  "ECLI:NL:RVS:2026:5234": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5239": {
    "gem": [],
    "datum": "2026-09-09"
   }
