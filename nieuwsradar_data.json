@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "07-12-2026 15:09",
+ "bijgewerkt": "07-12-2026 15:27",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65105/cinema-het-witte-doek-vertoont-the-only-living-pickpocket-in-": {
    "titel": "Cinema Het Witte Doek vertoont The only living Pickpocket in New York",
@@ -715,7 +715,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 15:00"
@@ -1796,23 +1796,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 19:07"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6035850/eerste-projectie-ons-dorp-in-de-schijnwerpers-in-vlierden": {
-   "titel": "Eerste projectie 'Ons dorp in de schijnwerpers' in Vlierden",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035850/eerste-projectie-ons-dorp-in-de-schijnwerpers-in-vlierden",
-   "tekst": "23 november 2026 Woensdagavond 25 november start het project 'Ons dorp in de schijnwerpers' in Vlierden. Om 18.30 uur wordt de eerste lichtprojectie op de Sint Willibrorduskerk onthuld. Burgemeester en kinderen geven samen het startsein.",
-   "datum": "2026-11-30T16:36:03.484868+00:00",
-   "eerst_gezien": "2026-11-30T16:36:03.484868+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 17:36"
   },
   "https://www.omroepbrabant.nl/nieuws/6037304/open-dag-asielopvang-kanaalweg-in-asten": {
    "titel": "Open dag asielopvang Kanaalweg in Asten",
@@ -4413,6 +4396,40 @@
    "prio": false,
    "tijd": "04-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108831903/buurtbewoners-mainelaan-in-eindhoven-zien-groot-parkeerprobleem-woningstichting-trudo-denkt-er-anders-over.html": {
+   "titel": "Buurtbewoners Mainelaan in Eindhoven zien groot parkeerprobleem, woningstichting Trudo denkt er anders over",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108831903/buurtbewoners-mainelaan-in-eindhoven-zien-groot-parkeerprobleem-woningstichting-trudo-denkt-er-anders-over.html",
+   "tekst": "",
+   "datum": "2026-12-07T14:19:03+00:00",
+   "eerst_gezien": "2026-12-07T14:24:59.410035+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "07-12 15:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108831839/brabant-bokaal-is-voor-willy-koppens-eerbetoon-aan-alle-vrijwilligers-voor-hun-culturele-inzet.html": {
+   "titel": "Brabant Bokaal is voor Willy Koppens `eerbetoon aan alle vrijwilligers voor hun culturele inzet`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108831839/brabant-bokaal-is-voor-willy-koppens-eerbetoon-aan-alle-vrijwilligers-voor-hun-culturele-inzet.html",
+   "tekst": "",
+   "datum": "2026-12-07T14:13:26+00:00",
+   "eerst_gezien": "2026-12-07T14:24:59.410035+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Deurne",
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108831700/buurtbewoners-mainelaan-zien-groot-parkeerprobleem-trudo-denkt-er-anders-over.html": {
    "titel": "Buurtbewoners Mainelaan zien groot parkeerprobleem, Trudo denkt er anders over",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108831700/buurtbewoners-mainelaan-zien-groot-parkeerprobleem-trudo-denkt-er-anders-over.html",
@@ -4425,7 +4442,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 15:01"
@@ -4442,7 +4459,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4655,39 +4672,6 @@
    "soort": "verzamelsite",
    "betaald": false,
    "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108830627/deelscooter-en-deelfiets-populair-in-eindhoven-mede-door-gehalveerde-ritprijs-nu-overlast-nog-oplossen.html": {
-   "titel": "Deelscooter en deelfiets populair in Eindhoven mede door gehalveerde ritprijs: nu overlast nog oplossen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108830627/deelscooter-en-deelfiets-populair-in-eindhoven-mede-door-gehalveerde-ritprijs-nu-overlast-nog-oplossen.html",
-   "tekst": "",
-   "datum": "2026-12-07T11:49:08+00:00",
-   "eerst_gezien": "2026-12-07T11:53:22.827551+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 12:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108831759/brabant-bokaal-is-voor-willy-koppens-eerbetoon-aan-alle-vrijwilligers-voor-hun-culturele-inzet.html": {
-   "titel": "Brabant Bokaal is voor Willy Koppens `eerbetoon aan alle vrijwilligers voor hun culturele inzet`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108831759/brabant-bokaal-is-voor-willy-koppens-eerbetoon-aan-alle-vrijwilligers-voor-hun-culturele-inzet.html",
-   "tekst": "",
-   "datum": "2026-12-07T14:05:11+00:00",
-   "eerst_gezien": "2026-12-07T14:05:41.546737+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": true,
    "dagen": 7,
    "prio": false
   },
@@ -5179,6 +5163,23 @@
    "prio": false,
    "tijd": "05-12 15:53"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#071226151548a2astenrit146102": {
+   "titel": "A2 Asten Rit: 146102",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226151548a2astenrit146102",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-07T15:15:48+01:00",
+   "eerst_gezien": "2026-12-07T14:24:59.410035+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "07-12 15:15"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#071226144243a2helmondrit146084": {
    "titel": "A2 Helmond Rit: 146084",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226144243a2helmondrit146084",
@@ -5655,6 +5656,73 @@
    "prio": false,
    "tijd": "06-12 22:23"
   },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6035850/eerste-projectie-ons-dorp-in-de-schijnwerpers-in-vlierden": {
+   "titel": "Eerste projectie 'Ons dorp in de schijnwerpers' in Vlierden",
+   "link": "https://www.omroepbrabant.nl/nieuws/6035850/eerste-projectie-ons-dorp-in-de-schijnwerpers-in-vlierden",
+   "tekst": "23 november 2026 Woensdagavond 25 november start het project 'Ons dorp in de schijnwerpers' in Vlierden. Om 18.30 uur wordt de eerste lichtprojectie op de Sint Willibrorduskerk onthuld. Burgemeester en kinderen geven samen het startsein.",
+   "datum": "2026-11-30T16:36:03.484868+00:00",
+   "eerst_gezien": "2026-11-30T16:36:03.484868+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 17:36"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108830627/deelscooter-en-deelfiets-populair-in-eindhoven-mede-door-gehalveerde-ritprijs-nu-overlast-nog-oplossen.html": {
+   "titel": "Deelscooter en deelfiets populair in Eindhoven mede door gehalveerde ritprijs: nu overlast nog oplossen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108830627/deelscooter-en-deelfiets-populair-in-eindhoven-mede-door-gehalveerde-ritprijs-nu-overlast-nog-oplossen.html",
+   "tekst": "",
+   "datum": "2026-12-07T11:49:08+00:00",
+   "eerst_gezien": "2026-12-07T11:53:22.827551+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "07-12 12:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108831759/brabant-bokaal-is-voor-willy-koppens-eerbetoon-aan-alle-vrijwilligers-voor-hun-culturele-inzet.html": {
+   "titel": "Brabant Bokaal is voor Willy Koppens `eerbetoon aan alle vrijwilligers voor hun culturele inzet`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108831759/brabant-bokaal-is-voor-willy-koppens-eerbetoon-aan-alle-vrijwilligers-voor-hun-culturele-inzet.html",
+   "tekst": "",
+   "datum": "2026-12-07T14:05:11+00:00",
+   "eerst_gezien": "2026-12-07T14:05:41.546737+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#061226203335a1lieroprit145688": {
    "titel": "A1 Lierop Rit: 145688",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226203335a1lieroprit145688",
@@ -5739,23 +5807,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "06-12 20:02"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "18-11 01:00"
   },
   "https://www.ed.nl/helmond/winkel-failliet-maar-de-whisky-komt-toch-mark-van-den-bogaard-zet-helmond-op-de-drankkaart~a1624282/": {
    "titel": "Winkel failliet, maar de whisky komt toch: Mark van den Bogaard zet Helmond op de drankkaart",
@@ -6245,23 +6296,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 10:03"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6035833/deurne-verdeelt-subsidies-vanaf-2029-op-nieuwe-manier": {
-   "titel": "Deurne verdeelt subsidies vanaf 2029 op nieuwe manier",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035833/deurne-verdeelt-subsidies-vanaf-2029-op-nieuwe-manier",
-   "tekst": "23 november 2026 De gemeente Deurne gaat vanaf 1 januari 2029 subsidies voor professionele organisaties anders verdelen. Volgens een uitspraak van de Raad van State moeten deze schaarse subsidies eerlijk worden verdeeld. De overgang naar …",
-   "datum": "2026-11-30T14:07:57.337750+00:00",
-   "eerst_gezien": "2026-11-30T14:07:57.337750+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 15:07"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108829120/21e-kerstshow-mierlose-rolschaatsvereniging.html": {
    "titel": "21e kerstshow Mierlose rolschaatsvereniging",
@@ -15401,23 +15435,6 @@
    "prio": false,
    "tijd": "01-12 12:25"
   },
-  "https://www.ed.nl/asten/gratis-energiespreekuur-in-asten-over-isoleren-en-verduurzamen~a730bedf/": {
-   "titel": "Gratis energiespreekuur in Asten over isoleren en verduurzamen",
-   "link": "https://www.ed.nl/asten/gratis-energiespreekuur-in-asten-over-isoleren-en-verduurzamen~a730bedf/",
-   "tekst": "Deskundigen geven in KlusWijs Heusden gratis advies over isoleren, energiebesparing en verduurzamen. Zaterdag 12 december is het energiespreekuur van 10.30 tot 12.30 uur aan Voorste Heusden 45 in Asten.",
-   "datum": "2026-11-30T14:24:00+00:00",
-   "eerst_gezien": "2026-11-30T14:27:43.953375+00:00",
-   "bron": "ED Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 15:24"
-  },
   "https://www.omroepbrabant.nl/nieuws/6036959/man-31-opgepakt-voor-explosie-bij-huis-in-helmond": {
    "titel": "Man (31) opgepakt voor explosie bij huis in Helmond",
    "link": "https://www.omroepbrabant.nl/nieuws/6036959/man-31-opgepakt-voor-explosie-bij-huis-in-helmond",
@@ -16599,39 +16616,6 @@
    "prio": false,
    "tijd": "30-11 15:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108759081/voedselverwerker-krijgt-100000-euro-boete-om-dodelijk-ongeluk.html": {
-   "titel": "Voedselverwerker krijgt 100.000 euro boete om dodelijk ongeluk",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108759081/voedselverwerker-krijgt-100000-euro-boete-om-dodelijk-ongeluk.html",
-   "tekst": "Het Openbaar Ministerie (OM) heeft een boete van 100.000 euro opgelegd aan een voedselverwerkingsbedrijf in Helmond, nadat een werknemer...",
-   "datum": "2026-11-30T14:21:08+00:00",
-   "eerst_gezien": "2026-11-30T14:27:43.953375+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 15:21"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108759065/wagenbouwers-kunnen-dit-jaar-in-helmond-zonder-boete-naar-de-optocht-rijden-dankzij-een-nieuwe-ontheffing.html": {
-   "titel": "Wagenbouwers kunnen dit jaar in Helmond zonder boete naar de optocht rijden dankzij een nieuwe ontheffing",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108759065/wagenbouwers-kunnen-dit-jaar-in-helmond-zonder-boete-naar-de-optocht-rijden-dankzij-een-nieuwe-ontheffing.html",
-   "tekst": "",
-   "datum": "2026-11-30T14:19:03+00:00",
-   "eerst_gezien": "2026-11-30T14:27:43.953375+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108759720/raadsleden-willen-opheldering-over-uitspraken-van-burgemeester-dijsselbloem-over-asml-in-buitenhof.html": {
    "titel": "Raadsleden willen opheldering over uitspraken van burgemeester Dijsselbloem over ASML in Buitenhof",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108759720/raadsleden-willen-opheldering-over-uitspraken-van-burgemeester-dijsselbloem-over-asml-in-buitenhof.html",
@@ -16693,7 +16677,7 @@
   },
   "Omroep Brabant lokaal Deurne": {
    "ok": true,
-   "aantal": 21,
+   "aantal": 20,
    "fout": ""
   },
   "Omroep Brabant lokaal Asten": {
@@ -16748,12 +16732,12 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 16,
+   "aantal": 17,
    "fout": ""
   },
   "Drimble Deurne": {
    "ok": true,
-   "aantal": 9,
+   "aantal": 8,
    "fout": ""
   },
   "Drimble Asten": {
@@ -16768,7 +16752,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 33,
+   "aantal": 29,
    "fout": ""
   },
   "112Brabant": {
@@ -19956,33 +19940,13 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5490": {
+  "ECLI:NL:RVS:2026:5491": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5232": {
+  "ECLI:NL:RVS:2026:5492": {
    "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5233": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5234": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5323": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5023": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:6237": {
-   "gem": [],
-   "datum": "2026-10-23"
+   "datum": "2026-09-16"
   }
  }
 }
