@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "07-12-2026 14:31",
+ "bijgewerkt": "07-12-2026 14:50",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65105/cinema-het-witte-doek-vertoont-the-only-living-pickpocket-in-": {
    "titel": "Cinema Het Witte Doek vertoont The only living Pickpocket in New York",
@@ -458,7 +458,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -2494,23 +2494,6 @@
    "prio": false,
    "tijd": "01-12 14:34"
   },
-  "https://www.someren.nl/nieuws/artikel/openbare-hoorzitting-commissie-bezwaar": {
-   "titel": "Openbare hoorzitting commissie bezwaar",
-   "link": "https://www.someren.nl/nieuws/artikel/openbare-hoorzitting-commissie-bezwaar",
-   "tekst": "Op donderdag 10 december 2026 is er een openbare hoorzitting van de bezwaarschriftencommissie. De hoorzitting vindt plaats in het gemeentehuis van Someren, Wilhelminaplein 1 en begint om 19.30 uur.",
-   "datum": "2026-11-30T13:36:11+00:00",
-   "eerst_gezien": "2026-11-30T13:48:25.298892+00:00",
-   "bron": "Gemeente Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 14:36"
-  },
   "https://zoek.officielebekendmakingen.nl/gmb-2026-556372.html": {
    "titel": "Verordening onroerende-zaakbelastingen Helmond 2027",
    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-556372.html",
@@ -4458,7 +4441,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 14:25"
@@ -4475,7 +4458,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4491,7 +4474,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5197,6 +5180,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "05-12 15:53"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#071226144243a2helmondrit146084": {
+   "titel": "A2 Helmond Rit: 146084",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226144243a2helmondrit146084",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-07T14:42:43+01:00",
+   "eerst_gezien": "2026-12-07T13:47:34.018324+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "07-12 14:42"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#071226133123a1deurnerit146037": {
    "titel": "A1 Deurne Rit: 146037",
@@ -15535,23 +15535,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.ed.nl/someren/kerstconcert-in-someren-met-koren-orkest-en-simone-slegers~a2d2e752/": {
-   "titel": "Kerstconcert in Someren met koren, orkest en Simone Slegers",
-   "link": "https://www.ed.nl/someren/kerstconcert-in-someren-met-koren-orkest-en-simone-slegers~a2d2e752/",
-   "tekst": "Mannenkoor De Nachtegaal en Somerens Dameskoor houden samen de 37e editie van het kerstconcert in Someren. Zaterdag 12 december begint het concert om 15.00 uur in de Lambertuskerk.",
-   "datum": "2026-11-30T13:32:04+00:00",
-   "eerst_gezien": "2026-11-30T13:48:25.298892+00:00",
-   "bron": "ED Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 14:32"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108767294/krijgen-we-sneeuw-dit-is-het-weerbericht-voor-december-in-helmond.html": {
    "titel": "Krijgen we sneeuw' Dit is het weerbericht voor december in Helmond",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108767294/krijgen-we-sneeuw-dit-is-het-weerbericht-voor-december-in-helmond.html",
@@ -16682,39 +16665,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108758801/voedselverwerker-krijgt-100000-euro-boete-om-dodelijk-ongeluk.html": {
-   "titel": "Voedselverwerker krijgt 100.000 euro boete om dodelijk ongeluk",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108758801/voedselverwerker-krijgt-100000-euro-boete-om-dodelijk-ongeluk.html",
-   "tekst": "Het Openbaar Ministerie (OM) heeft een boete van 100.000 euro opgelegd aan een voedselverwerkingsbedrijf in Helmond, nadat een werknemer...",
-   "datum": "2026-11-30T13:35:07+00:00",
-   "eerst_gezien": "2026-11-30T13:48:25.298892+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108758766/bij-ons-in-brabant-ook-in-2027-in-eindhoven-maar-niet-in-philips-stadion.html": {
-   "titel": "Bij Ons In Brabant ook in 2027 in Eindhoven, maar niet in Philips Stadion",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108758766/bij-ons-in-brabant-ook-in-2027-in-eindhoven-maar-niet-in-philips-stadion.html",
-   "tekst": "",
-   "datum": "2026-11-30T13:31:03+00:00",
-   "eerst_gezien": "2026-11-30T13:48:25.298892+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 14:31"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108758989/wagenbouwers-kunnen-dit-jaar-in-helmond-zonder-boete-naar-de-optocht-rijden-dankzij-een-nieuwe-ontheffing.html": {
    "titel": "Wagenbouwers kunnen dit jaar in Helmond zonder boete naar de optocht rijden dankzij een nieuwe ontheffing",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108758989/wagenbouwers-kunnen-dit-jaar-in-helmond-zonder-boete-naar-de-optocht-rijden-dankzij-een-nieuwe-ontheffing.html",
@@ -16805,7 +16755,7 @@
   },
   "Gemeente Someren": {
    "ok": true,
-   "aantal": 3,
+   "aantal": 2,
    "fout": ""
   },
   "Bekendmakingen Helmond": {
@@ -16850,7 +16800,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 34,
+   "aantal": 35,
    "fout": ""
   },
   "112Brabant": {
@@ -20094,11 +20044,7 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5306": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5310": {
+  "ECLI:NL:RVS:2026:5297": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20106,17 +20052,9 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5313": {
+  "ECLI:NL:RVS:2026:5314": {
    "gem": [],
    "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5319": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5494": {
-   "gem": [],
-   "datum": "2026-09-16"
   },
   "ECLI:NL:RVS:2026:5324": {
    "gem": [],
@@ -20126,19 +20064,35 @@
    "gem": [],
    "datum": "2026-09-16"
   },
+  "ECLI:NL:RVS:2026:5325": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:5327": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5331": {
+  "ECLI:NL:RVS:2026:5332": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5336": {
+  "ECLI:NL:RVS:2026:5333": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5343": {
+  "ECLI:NL:RVS:2026:5337": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5341": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5342": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5344": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20146,17 +20100,105 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5275": {
+  "ECLI:NL:RVS:2026:5348": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5353": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5354": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5496": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5281": {
    "gem": [],
    "datum": "2026-09-10"
   },
-  "ECLI:NL:RVS:2026:5288": {
+  "ECLI:NL:RVS:2026:5282": {
    "gem": [],
    "datum": "2026-09-10"
   },
-  "ECLI:NL:RVS:2026:4254": {
+  "ECLI:NL:RVS:2026:5284": {
    "gem": [],
-   "datum": "2026-07-20"
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5285": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5501": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5504": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5294": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5302": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5508": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5304": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5370": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5371": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5372": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5373": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5376": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5378": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5380": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5515": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5516": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5519": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5521": {
+   "gem": [],
+   "datum": "2026-09-16"
   }
  }
 }
