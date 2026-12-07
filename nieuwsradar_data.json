@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "07-12-2026 06:38",
+ "bijgewerkt": "07-12-2026 07:16",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65081/groen-blauwe-handdruk-voor-stichting-leefbaar-peelland": {
    "titel": "Groen-blauwe handdruk voor Stichting Leefbaar Peelland",
@@ -803,23 +803,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "05-12 11:30"
-  },
-  "https://www.ed.nl/helmond/willy-skiet-de-kermis-open-wie-heeft-herinneringen-aan-deze-helmondse-voetbalheld-buiten-het-veld~a247283f/": {
-   "titel": "Willy skiet de kermis open: wie heeft herinneringen aan deze Helmondse voetbalheld buiten het veld",
-   "link": "https://www.ed.nl/helmond/willy-skiet-de-kermis-open-wie-heeft-herinneringen-aan-deze-helmondse-voetbalheld-buiten-het-veld~a247283f/",
-   "tekst": "Willy van der Kuijlen was een held op het veld en werd daarnaast voor van alles gevraagd. Zo opent hij hier de Helmondse voorjaarskermis, samen met wethouder Piet van Alphen. En wie kent niet de sportzaak van Willy, eerst in de Heistraat en later op de Markt.",
-   "datum": "2026-12-05T08:30:19+00:00",
-   "eerst_gezien": "2026-12-05T08:46:02.367529+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "05-12 09:30"
   },
   "https://www.ed.nl/someren/heb-jij-goof-gezien-dit-huisdier-wordt-in-someren-vermist~adfa6886/": {
    "titel": "Heb jij Goof gezien? Dit huisdier wordt in Someren vermist",
@@ -4273,6 +4256,23 @@
    "prio": false,
    "tijd": "04-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108827820/arrestatieteam-valt-vroeg-in-de-ochtend-woning-in-eindhoven-binnen-verdachte-aangehouden-op-zolder.html": {
+   "titel": "Arrestatieteam valt vroeg in de ochtend woning in Eindhoven binnen, verdachte aangehouden op zolder",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108827820/arrestatieteam-valt-vroeg-in-de-ochtend-woning-in-eindhoven-binnen-verdachte-aangehouden-op-zolder.html",
+   "tekst": "",
+   "datum": "2026-12-07T06:01:06+00:00",
+   "eerst_gezien": "2026-12-07T06:13:02.704359+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "07-12 07:01"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108827693/amateurvoetballer-mishandeld-in-kleedkamer-en-zwaargewond-afgevoerd-naar-ziekenhuis.html": {
    "titel": "Amateurvoetballer mishandeld in kleedkamer en zwaargewond afgevoerd naar ziekenhuis",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108827693/amateurvoetballer-mishandeld-in-kleedkamer-en-zwaargewond-afgevoerd-naar-ziekenhuis.html",
@@ -5008,6 +5008,40 @@
    "prio": false,
    "tijd": "03-12 12:27"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#071226071313a2helmondrit145810": {
+   "titel": "A2 Helmond Rit: 145810",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226071313a2helmondrit145810",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-132)",
+   "datum": "2026-12-07T07:13:13+01:00",
+   "eerst_gezien": "2026-12-07T06:13:02.704359+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "07-12 07:13"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#071226065922a2helmondrit145803": {
+   "titel": "A2 Helmond Rit: 145803",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226065922a2helmondrit145803",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-07T06:59:22+01:00",
+   "eerst_gezien": "2026-12-07T06:13:02.704359+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "07-12 06:59"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#071226054708a1helmondrit145793": {
    "titel": "A1 Helmond Rit: 145793",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226054708a1helmondrit145793",
@@ -5620,6 +5654,40 @@
    "prio": false,
    "tijd": "06-12 07:57"
   },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
+  },
+  "https://www.ed.nl/helmond/willy-skiet-de-kermis-open-wie-heeft-herinneringen-aan-deze-helmondse-voetbalheld-buiten-het-veld~a247283f/": {
+   "titel": "Willy skiet de kermis open: wie heeft herinneringen aan deze Helmondse voetbalheld buiten het veld",
+   "link": "https://www.ed.nl/helmond/willy-skiet-de-kermis-open-wie-heeft-herinneringen-aan-deze-helmondse-voetbalheld-buiten-het-veld~a247283f/",
+   "tekst": "Willy van der Kuijlen was een held op het veld en werd daarnaast voor van alles gevraagd. Zo opent hij hier de Helmondse voorjaarskermis, samen met wethouder Piet van Alphen. En wie kent niet de sportzaak van Willy, eerst in de Heistraat en later op de Markt.",
+   "datum": "2026-12-05T08:30:19+00:00",
+   "eerst_gezien": "2026-12-05T08:46:02.367529+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "05-12 09:30"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#061226072314a2helmondrit145430": {
    "titel": "A2 Helmond Rit: 145430",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226072314a2helmondrit145430",
@@ -5653,23 +5721,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "06-12 06:29"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "18-11 01:00"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108824001/jaren-na-de-grote-flatbrand-in-eindhoven-moet-er-een-toren-met-215-appartementen-komen.html": {
    "titel": "Jaren na de grote flatbrand in Eindhoven moet er een toren met 215 appartementen komen",
@@ -15073,23 +15124,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.ed.nl/helmond/helmond-kan-nieuw-pand-voor-verwarde-mensen-niet-op-tijd-openen-door-gebrek-aan-specialisten~aa3c34aa/": {
-   "titel": "Helmond kan nieuw pand voor verwarde mensen niet op tijd openen door gebrek aan specialisten",
-   "link": "https://www.ed.nl/helmond/helmond-kan-nieuw-pand-voor-verwarde-mensen-niet-op-tijd-openen-door-gebrek-aan-specialisten~aa3c34aa/",
-   "tekst": "Het bouwen van een opvangplek voor verwarde mensen in Helmond blijkt een stuk langer te duren dan verwacht. De geplande opening volgend jaar wordt zeker niet gehaald. De gemeente kampt onder meer met een gebrek aan gespecialiseerd personeel om alles uit te werken.",
-   "datum": "2026-11-30T06:00:18+00:00",
-   "eerst_gezien": "2026-11-30T06:02:23.022264+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 07:00"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108761034/een-week-voor-zn-dood-stond-vader-nog-te-knippen-ronald-52-is-derde-generatie-bij-100-jarige-kapsalon.html": {
    "titel": "`Een week voor z`n dood stond vader nog te knippen`: Ronald (52) is derde generatie bij 100-jarige kapsalon",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108761034/een-week-voor-zn-dood-stond-vader-nog-te-knippen-ronald-52-is-derde-generatie-bij-100-jarige-kapsalon.html",
@@ -16299,7 +16333,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "30-11 07:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108755489/deze-week-in-helmond-wie-is-als-eerste-in-de-spits-in-eindhoven-de-snelfietser-de-treinforens-of-de-filerijder.html": {
    "titel": "Deze week in Helmond: wie is als eerste in de spits in Eindhoven, de (snel)fietser, de treinforens of de filerijder'",
@@ -16307,22 +16342,6 @@
    "tekst": "",
    "datum": "2026-11-30T06:49:07+00:00",
    "eerst_gezien": "2026-11-30T06:58:33.951225+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108755345/helmond-kan-nieuw-pand-voor-verwarde-mensen-niet-op-tijd-openen-door-gebrek-aan-specialisten.html": {
-   "titel": "Helmond kan nieuw pand voor verwarde mensen niet op tijd openen door gebrek aan specialisten",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108755345/helmond-kan-nieuw-pand-voor-verwarde-mensen-niet-op-tijd-openen-door-gebrek-aan-specialisten.html",
-   "tekst": "",
-   "datum": "2026-11-30T06:11:18+00:00",
-   "eerst_gezien": "2026-11-30T06:39:35.955370+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -16380,22 +16399,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108755256/helmond-kan-nieuw-pand-voor-verwarde-mensen-niet-op-tijd-openen-door-gebrek-aan-specialisten.html": {
-   "titel": "Helmond kan nieuw pand voor verwarde mensen niet op tijd openen door gebrek aan specialisten",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108755256/helmond-kan-nieuw-pand-voor-verwarde-mensen-niet-op-tijd-openen-door-gebrek-aan-specialisten.html",
-   "tekst": "",
-   "datum": "2026-11-30T06:01:05+00:00",
-   "eerst_gezien": "2026-11-30T06:02:23.022264+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   }
  },
  "bronnen": {
@@ -16416,7 +16419,7 @@
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 1,
+   "aantal": 0,
    "fout": ""
   },
   "ED Asten": {
@@ -16496,7 +16499,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 11,
+   "aantal": 12,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -19644,23 +19647,7 @@
    "gem": [],
    "datum": "2026-10-05"
   },
-  "ECLI:NL:RVS:2026:5854": {
-   "gem": [],
-   "datum": "2026-10-06"
-  },
-  "ECLI:NL:RVS:2026:3967": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3972": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
   "ECLI:NL:RVS:2026:3974": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3977": {
    "gem": [],
    "datum": "2026-07-08"
   },
@@ -19668,39 +19655,11 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:5109": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5411": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5475": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5479": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5480": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5481": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5482": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5487": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5490": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -19712,29 +19671,57 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5108": {
+  "ECLI:NL:RVS:2026:5493": {
    "gem": [],
-   "datum": "2026-09-09"
+   "datum": "2026-09-16"
   },
   "ECLI:NL:RVS:2026:5123": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5125": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5232": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5233": {
    "gem": [],
    "datum": "2026-09-09"
   },
   "ECLI:NL:RVS:2026:5234": {
    "gem": [],
    "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5314": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5325": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5341": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5361": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5302": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:4504": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:4719": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2026:4790": {
+   "gem": [],
+   "datum": "2026-08-18"
+  },
+  "ECLI:NL:RVS:2026:4930": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:1379": {
+   "gem": [],
+   "datum": "2026-03-11"
   }
  }
 }
