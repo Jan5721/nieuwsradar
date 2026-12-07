@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "07-12-2026 02:35",
+ "bijgewerkt": "07-12-2026 02:53",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65081/groen-blauwe-handdruk-voor-stichting-leefbaar-peelland": {
    "titel": "Groen-blauwe handdruk voor Stichting Leefbaar Peelland",
@@ -5007,6 +5007,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 12:27"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#071226024215a2deurnerit145773": {
+   "titel": "A2 Deurne Rit: 145773",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226024215a2deurnerit145773",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-07T02:42:15+01:00",
+   "eerst_gezien": "2026-12-07T01:50:56.946101+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "07-12 02:42"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#071226013342a2helmondrit145766": {
    "titel": "A2 Helmond Rit: 145766",
@@ -16431,7 +16448,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 35,
+   "aantal": 36,
    "fout": ""
   },
   "112Brabant": {
@@ -19583,11 +19600,35 @@
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:5109": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5411": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5475": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5479": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5480": {
    "gem": [],
    "datum": "2026-09-16"
   },
+  "ECLI:NL:RVS:2026:5481": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5482": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5487": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -19603,31 +19644,15 @@
    "gem": [],
    "datum": "2026-09-16"
   },
+  "ECLI:NL:RVS:2026:5493": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5108": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:5123": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5125": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5233": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5297": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5311": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5312": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5323": {
    "gem": [],
    "datum": "2026-09-09"
   }
