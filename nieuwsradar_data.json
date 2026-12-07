@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "07-12-2026 09:27",
+ "bijgewerkt": "07-12-2026 09:45",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65081/groen-blauwe-handdruk-voor-stichting-leefbaar-peelland": {
    "titel": "Groen-blauwe handdruk voor Stichting Leefbaar Peelland",
@@ -851,7 +851,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 09:17"
@@ -872,6 +872,24 @@
    "dagen": 7,
    "prio": false,
    "tijd": "05-12 11:30"
+  },
+  "https://www.ed.nl/asten/tijdelijke-asielopvang-aan-kanaalweg-in-asten-opent-deuren-voor-publiek~ad686bc0/": {
+   "titel": "Tijdelijke asielopvang aan Kanaalweg in Asten opent deuren voor publiek",
+   "link": "https://www.ed.nl/asten/tijdelijke-asielopvang-aan-kanaalweg-in-asten-opent-deuren-voor-publiek~ad686bc0/",
+   "tekst": "De tijdelijke asielopvang aan de Kanaalweg in Asten opent de deuren voor omwonenden en inwoners van Asten en Someren. Woensdag 16 december is de locatie van 17.00 tot 20.00 uur te bekijken.",
+   "datum": "2026-12-07T08:30:00+00:00",
+   "eerst_gezien": "2026-12-07T08:42:58.242624+00:00",
+   "bron": "ED Asten",
+   "gemeenten": [
+    "Asten",
+    "Someren"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "07-12 09:30"
   },
   "https://www.ed.nl/someren/heb-jij-goof-gezien-dit-huisdier-wordt-in-someren-vermist~adfa6886/": {
    "titel": "Heb jij Goof gezien? Dit huisdier wordt in Someren vermist",
@@ -1178,23 +1196,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 10:11"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6036710/helmond-stelt-nieuwe-verordening-hondenbelasting-2027-vast": {
-   "titel": "Helmond stelt nieuwe verordening hondenbelasting 2027 vast",
-   "link": "https://www.omroepbrabant.nl/nieuws/6036710/helmond-stelt-nieuwe-verordening-hondenbelasting-2027-vast",
-   "tekst": "30 november 2026 De gemeenteraad van Helmond heeft op 3 november 2026 de Verordening hondenbelasting Helmond 2027 vastgesteld. De belasting geldt vanaf 1 januari 2027 en wordt geheven voor het houden van honden binnen de gemeente.",
-   "datum": "2026-11-30T08:29:52.917817+00:00",
-   "eerst_gezien": "2026-11-30T08:29:52.917817+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 09:29"
   },
   "https://www.omroepbrabant.nl/nieuws/6036656/waterstoring-rond-de-klaverhof-in-helmond": {
    "titel": "Waterstoring rond de Klaverhof in Helmond",
@@ -2031,23 +2032,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 12:56"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6035763/vergunning-voor-bredere-inrit-en-verplaatsen-lichtmast-in-asten": {
-   "titel": "Vergunning voor bredere inrit en verplaatsen lichtmast in Asten",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035763/vergunning-voor-bredere-inrit-en-verplaatsen-lichtmast-in-asten",
-   "tekst": "23 november 2026 De gemeente Asten heeft een vergunning verleend voor het verbreden van de inrit en het verplaatsen van een lichtmast aan de Polderweg 26 in Asten. Het besluit is op 19 november 2026 verzonden.",
-   "datum": "2026-11-30T09:08:04.216093+00:00",
-   "eerst_gezien": "2026-11-30T09:08:04.216093+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 10:08"
   },
   "https://www.omroepbrabant.nl/nieuws/6037593/fietser-gewond-bij-aanrijding-in-someren": {
    "titel": "Fietser gewond bij aanrijding in Someren",
@@ -4354,7 +4338,7 @@
    ],
    "soort": "bekendmaking",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 01:00"
@@ -4405,7 +4389,7 @@
    ],
    "soort": "bekendmaking",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 01:00"
@@ -4473,7 +4457,7 @@
    ],
    "soort": "bekendmaking",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 01:00"
@@ -4524,7 +4508,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 09:13"
@@ -4542,7 +4526,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5081,6 +5065,23 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#071226092641a2deurnerit145861": {
+   "titel": "A2 Deurne Rit: 145861",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226092641a2deurnerit145861",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-07T09:26:41+01:00",
+   "eerst_gezien": "2026-12-07T08:42:58.242624+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "07-12 09:26"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#071226090511a1helmondrit145850": {
    "titel": "A1 Helmond Rit: 145850",
@@ -5762,23 +5763,6 @@
    "prio": true,
    "tijd": "06-12 12:42"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226102851a2somerenrit145483": {
-   "titel": "A2 Someren Rit: 145483",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226102851a2somerenrit145483",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-06T10:28:51+01:00",
-   "eerst_gezien": "2026-12-06T09:46:36.527306+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "06-12 10:28"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
    "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
@@ -5795,6 +5779,40 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6035763/vergunning-voor-bredere-inrit-en-verplaatsen-lichtmast-in-asten": {
+   "titel": "Vergunning voor bredere inrit en verplaatsen lichtmast in Asten",
+   "link": "https://www.omroepbrabant.nl/nieuws/6035763/vergunning-voor-bredere-inrit-en-verplaatsen-lichtmast-in-asten",
+   "tekst": "23 november 2026 De gemeente Asten heeft een vergunning verleend voor het verbreden van de inrit en het verplaatsen van een lichtmast aan de Polderweg 26 in Asten. Het besluit is op 19 november 2026 verzonden.",
+   "datum": "2026-11-30T09:08:04.216093+00:00",
+   "eerst_gezien": "2026-11-30T09:08:04.216093+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-11 10:08"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226102851a2somerenrit145483": {
+   "titel": "A2 Someren Rit: 145483",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226102851a2somerenrit145483",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-06T10:28:51+01:00",
+   "eerst_gezien": "2026-12-06T09:46:36.527306+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "06-12 10:28"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108828446/waarom-brainport-oost-steeds-verder-weg-lijkt-te-raken-zes-gemeenten-zetten-de-handrem-erop.html": {
    "titel": "Waarom Brainport-Oost steeds verder weg lijkt te raken: zes gemeenten zetten de handrem erop",
@@ -7293,23 +7311,6 @@
    "prio": true,
    "tijd": "05-12 10:09"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#051226094155a1helmondrit145051": {
-   "titel": "A1 Helmond Rit: 145051",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#051226094155a1helmondrit145051",
-   "tekst": "Ambulance 22-109 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-05T09:41:55+01:00",
-   "eerst_gezien": "2026-12-05T08:46:02.367529+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "05-12 09:41"
-  },
   "https://www.ed.nl/deurne/rots-en-watertraining-helpt-kinderen-in-deurne-steviger-in-hun-schoenen-staan~ad5de5ba/": {
    "titel": "Rots en Watertraining helpt kinderen in Deurne steviger in hun schoenen staan",
    "link": "https://www.ed.nl/deurne/rots-en-watertraining-helpt-kinderen-in-deurne-steviger-in-hun-schoenen-staan~ad5de5ba/",
@@ -7326,23 +7327,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 15:17"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#051226093351a2helmondrit145047": {
-   "titel": "A2 Helmond Rit: 145047",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#051226093351a2helmondrit145047",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-05T09:33:51+01:00",
-   "eerst_gezien": "2026-12-05T08:46:02.367529+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "05-12 09:33"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108818340/vrouwen-uit-de-opvang-lopen-ook-in-eindhoven-en-helmond-vast-op-onwettige-regels.html": {
    "titel": "Vrouwen uit de opvang lopen ook in Eindhoven en Helmond vast op onwettige regels",
@@ -16785,7 +16769,7 @@
   },
   "ED Asten": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 1,
    "fout": ""
   },
   "ED Someren": {
@@ -16800,7 +16784,7 @@
   },
   "Omroep Brabant lokaal Helmond": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 27,
    "fout": ""
   },
   "Omroep Brabant lokaal Deurne": {
@@ -16810,7 +16794,7 @@
   },
   "Omroep Brabant lokaal Asten": {
    "ok": true,
-   "aantal": 10,
+   "aantal": 9,
    "fout": ""
   },
   "Omroep Brabant lokaal Someren": {
@@ -20036,15 +20020,7 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5411": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5475": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5479": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -20052,15 +20028,7 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5481": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5482": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5487": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -20068,31 +20036,7 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5491": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5492": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5493": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5108": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5123": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5125": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5232": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20100,75 +20044,11 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5234": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5239": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5245": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5246": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5254": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5297": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5306": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5310": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5311": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5312": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5313": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5314": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5315": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5319": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5494": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5322": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5323": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5324": {
    "gem": [],
    "datum": "2026-09-09"
   },
@@ -20183,102 +20063,6 @@
   "ECLI:NL:RVS:2026:5327": {
    "gem": [],
    "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5331": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5332": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5333": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5334": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5335": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5336": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5337": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5338": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5340": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5341": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5342": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5343": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5344": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5345": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5348": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5349": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5352": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5353": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5354": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5356": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5359": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5361": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5363": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5496": {
-   "gem": [],
-   "datum": "2026-09-16"
   }
  }
 }
