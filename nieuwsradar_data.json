@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "07-12-2026 10:43",
+ "bijgewerkt": "07-12-2026 11:03",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65081/groen-blauwe-handdruk-voor-stichting-leefbaar-peelland": {
    "titel": "Groen-blauwe handdruk voor Stichting Leefbaar Peelland",
@@ -783,7 +783,7 @@
     "Deurne"
    ],
    "soort": "regionale pers",
-   "betaald": false,
+   "betaald": true,
    "nieuw": false,
    "dagen": 7,
    "prio": false,
@@ -2561,23 +2561,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 14:36"
-  },
-  "https://www.someren.nl/nieuws/artikel/webinar-puberteit-zonder-strijd": {
-   "titel": "Webinar: Puberteit zonder strijd",
-   "link": "https://www.someren.nl/nieuws/artikel/webinar-puberteit-zonder-strijd",
-   "tekst": "De puberteit kan soms een achtbaan zijn. Voor je kind én voor jou. In het webinar op dinsdag 8 december van 19.30-20.45 uur nemen we je mee in de wereld van je puber.",
-   "datum": "2026-11-30T09:41:41+00:00",
-   "eerst_gezien": "2026-11-30T10:03:55.545429+00:00",
-   "bron": "Gemeente Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 10:41"
   },
   "https://zoek.officielebekendmakingen.nl/gmb-2026-556372.html": {
    "titel": "Verordening onroerende-zaakbelastingen Helmond 2027",
@@ -4514,6 +4497,23 @@
    "prio": false,
    "tijd": "04-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108829438/video-belastingdienst-opent-steunpunt-voor-peelregio-stap-dichter-bij-inwoners-die-hulp-nodig-hebben.html": {
+   "titel": "[VIDEO] Belastingdienst opent steunpunt voor Peelregio: ‘Stap dichter bij inwoners die hulp nodig hebben’",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108829438/video-belastingdienst-opent-steunpunt-voor-peelregio-stap-dichter-bij-inwoners-die-hulp-nodig-hebben.html",
+   "tekst": "Inwoners van de Peelregio kunnen sinds afgelopen donderdag voortaan terecht bij een nieuw steunpunt van de Belastingdienst in het gebouw...",
+   "datum": "2026-12-07T09:53:03+00:00",
+   "eerst_gezien": "2026-12-07T09:59:23.746397+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "07-12 10:53"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108829183/scooterrijder-61-rijdt-onder-invloed-van-verdovende-middelen-door-helmond.html": {
    "titel": "Scooterrijder (61) rijdt onder invloed van verdovende middelen door Helmond",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108829183/scooterrijder-61-rijdt-onder-invloed-van-verdovende-middelen-door-helmond.html",
@@ -5133,6 +5133,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#071226104603a2deurnerit145907": {
+   "titel": "A2 Deurne Rit: 145907",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226104603a2deurnerit145907",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-07T10:46:03+01:00",
+   "eerst_gezien": "2026-12-07T09:59:23.746397+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "07-12 10:46"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#071226103555a2helmondrit145899": {
    "titel": "A2 Helmond Rit: 145899",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226103555a2helmondrit145899",
@@ -5145,7 +5162,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "07-12 10:35"
@@ -5830,23 +5847,6 @@
    "prio": false,
    "tijd": "06-12 12:57"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226124229a1helmondrit145526": {
-   "titel": "A1 Helmond Rit: 145526",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226124229a1helmondrit145526",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-06T12:42:29+01:00",
-   "eerst_gezien": "2026-12-06T11:58:50.059086+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "06-12 12:42"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
    "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
@@ -5863,6 +5863,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226124229a1helmondrit145526": {
+   "titel": "A1 Helmond Rit: 145526",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226124229a1helmondrit145526",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-06T12:42:29+01:00",
+   "eerst_gezien": "2026-12-06T11:58:50.059086+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "06-12 12:42"
   },
   "https://www.ed.nl/helmond/bestuurder-scooter-rijdt-onder-invloed-van-verdovende-middelen-door-helmond~ae099415/": {
    "titel": "Bestuurder scooter rijdt onder invloed van verdovende middelen door Helmond",
@@ -7408,23 +7425,6 @@
    "dagen": 2,
    "prio": true,
    "tijd": "05-12 11:30"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#051226104857a2helmondrit145082": {
-   "titel": "A2 Helmond Rit: 145082",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#051226104857a2helmondrit145082",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-05T10:48:57+01:00",
-   "eerst_gezien": "2026-12-05T10:01:07.851519+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "05-12 10:48"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108820764/tot-het-einde-blijven-jagen-is-niet-alleen-de-filosofie-van-bosz-maar-inmiddels-het-dna-van-heel-psv.html": {
    "titel": "Tot het einde blijven jagen is niet alleen de filosofie van Bosz, maar inmiddels het DNA van heel PSV",
@@ -16743,23 +16743,6 @@
    "prio": false,
    "tijd": "30-11 12:36"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108756754/sportcampus-de-braak-heeft-een-cafetaria-scholen-en-zwemmers-maar-ook-vuurwerk-dealers-en-onrust.html": {
-   "titel": "Sportcampus De Braak heeft een cafetaria, scholen en zwemmers, maar ook... vuurwerk, dealers en onrust",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108756754/sportcampus-de-braak-heeft-een-cafetaria-scholen-en-zwemmers-maar-ook-vuurwerk-dealers-en-onrust.html",
-   "tekst": "",
-   "datum": "2026-11-30T09:49:21+00:00",
-   "eerst_gezien": "2026-11-30T10:03:55.545429+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 10:49"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108757159/marjan-berger-scoorde-mysterieuze-hit-met-frank-mirella-we-weten-nog-altijd-niet-hoe-het-afloopt.html": {
    "titel": "Marjan Berger scoorde mysterieuze hit met Frank & Mirella: `We weten nog altijd niet hoe het afloopt`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108757159/marjan-berger-scoorde-mysterieuze-hit-met-frank-mirella-we-weten-nog-altijd-niet-hoe-het-afloopt.html",
@@ -16866,7 +16849,7 @@
   },
   "Gemeente Someren": {
    "ok": true,
-   "aantal": 4,
+   "aantal": 3,
    "fout": ""
   },
   "Bekendmakingen Helmond": {
@@ -16891,7 +16874,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 13,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -20063,29 +20046,25 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:5480": {
+  "ECLI:NL:RVS:2026:5109": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5479": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5487": {
+  "ECLI:NL:RVS:2026:5481": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5491": {
+  "ECLI:NL:RVS:2026:5490": {
    "gem": [],
    "datum": "2026-09-16"
   },
   "ECLI:NL:RVS:2026:5493": {
    "gem": [],
    "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5108": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5123": {
-   "gem": [],
-   "datum": "2026-09-09"
   },
   "ECLI:NL:RVS:2026:5125": {
    "gem": [],
@@ -20095,21 +20074,61 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5233": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5245": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5297": {
+  "ECLI:NL:RVS:2026:5246": {
    "gem": [],
    "datum": "2026-09-09"
   },
   "ECLI:NL:RVS:2026:5306": {
    "gem": [],
    "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5310": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5331": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5332": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5334": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5354": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5498": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5300": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5511": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:4850": {
+   "gem": [],
+   "datum": "2026-08-19"
+  },
+  "ECLI:NL:RVS:2026:4341": {
+   "gem": [],
+   "datum": "2026-07-27"
+  },
+  "ECLI:NL:RVS:2026:4823": {
+   "gem": [],
+   "datum": "2026-08-18"
+  },
+  "ECLI:NL:RVS:2026:4816": {
+   "gem": [],
+   "datum": "2026-08-20"
   }
  }
 }
