@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "07-12-2026 11:40",
+ "bijgewerkt": "07-12-2026 11:59",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65081/groen-blauwe-handdruk-voor-stichting-leefbaar-peelland": {
    "titel": "Groen-blauwe handdruk voor Stichting Leefbaar Peelland",
@@ -4491,7 +4491,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 11:25"
@@ -4508,7 +4508,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 11:19"
@@ -4525,7 +4525,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5164,6 +5164,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#071226115121a2helmondrit145967": {
+   "titel": "A2 Helmond Rit: 145967",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226115121a2helmondrit145967",
+   "tekst": "Ambulance 22-104 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-07T11:51:21+01:00",
+   "eerst_gezien": "2026-12-07T10:56:13.400458+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "07-12 11:51"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#071226112609a1helmondrit145951": {
    "titel": "A1 Helmond Rit: 145951",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226112609a1helmondrit145951",
@@ -5176,7 +5193,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "07-12 11:26"
@@ -5193,7 +5210,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "07-12 11:21"
@@ -14550,23 +14567,6 @@
    "prio": false,
    "tijd": "01-12 20:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108757238/eindelijk-nieuwe-roeden-zodat-holtens-molen-in-deurne-weer-echt-kan-draaien.html": {
-   "titel": "Eindelijk nieuwe roeden zodat Holten`s Molen in Deurne weer `echt` kan draaien",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108757238/eindelijk-nieuwe-roeden-zodat-holtens-molen-in-deurne-weer-echt-kan-draaien.html",
-   "tekst": "",
-   "datum": "2026-11-30T10:49:07+00:00",
-   "eerst_gezien": "2026-11-30T10:59:57.827797+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 11:49"
-  },
   "https://112brabant.nl/2026/11/30/vier-voertuigen-botsen-achterop-elkaar-weg-wordt-afgesloten/": {
    "titel": "Vier voertuigen botsen achterop elkaar, weg wordt afgesloten",
    "link": "https://112brabant.nl/2026/11/30/vier-voertuigen-botsen-achterop-elkaar-weg-wordt-afgesloten/",
@@ -15314,23 +15314,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.ed.nl/helmond/kunsthal-helmond-houdt-gratis-rondleidingen-bij-deep-rooted-en-urban-matterz~ad0d45a9/": {
-   "titel": "Kunsthal Helmond houdt gratis rondleidingen bij Deep Rooted en Urban Matterz",
-   "link": "https://www.ed.nl/helmond/kunsthal-helmond-houdt-gratis-rondleidingen-bij-deep-rooted-en-urban-matterz~ad0d45a9/",
-   "tekst": "Museum Helmond houdt in december gratis mini-rondleidingen in de Kunsthal. Zondag 6 en zondag 13 december is tussen 14.00 en 16.00 uur een museumdocent aanwezig en begint om 14.30 uur een rondleiding van 30 minuten.",
-   "datum": "2026-11-30T10:54:44+00:00",
-   "eerst_gezien": "2026-11-30T10:59:57.827797+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 11:54"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108765480/wagenbouwers-kunnen-dit-jaar-in-helmond-zonder-boete-naar-de-optocht-rijden-dankzij-een-nieuwe-ontheffing.html": {
    "titel": "Wagenbouwers kunnen dit jaar in Helmond zonder boete naar de optocht rijden dankzij een nieuwe ontheffing",
@@ -16543,7 +16526,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "30-11 12:13"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108758432/voedselverwerker-krijgt-100000-euro-boete-om-dodelijk-ongeluk.html": {
    "titel": "Voedselverwerker krijgt 100.000 euro boete om dodelijk ongeluk",
@@ -16562,89 +16546,6 @@
    "prio": false,
    "tijd": "30-11 13:58"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108757241/het-nieuwe-zwembad-trekt-baantjestrekkers-maar-ook-een-hoop-ellende-tegenwoordig-wachten-ze-tot-er-meerdere-ramen-kapot.html": {
-   "titel": "Het nieuwe zwembad trekt baantjestrekkers, maar ook een hoop ellende: `Tegenwoordig wachten ze tot er meerdere ramen kapot...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108757241/het-nieuwe-zwembad-trekt-baantjestrekkers-maar-ook-een-hoop-ellende-tegenwoordig-wachten-ze-tot-er-meerdere-ramen-kapot.html",
-   "tekst": "",
-   "datum": "2026-11-30T10:49:08+00:00",
-   "eerst_gezien": "2026-11-30T10:59:57.827797+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 11:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108757240/bekende-ierse-band-verrast-bezoekers-van-pub-in-eindhoven-met-kort-optreden-nederlanders-zijn-savage.html": {
-   "titel": "Bekende Ierse band verrast bezoekers van pub in Eindhoven met kort optreden: `Nederlanders zijn savage`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108757240/bekende-ierse-band-verrast-bezoekers-van-pub-in-eindhoven-met-kort-optreden-nederlanders-zijn-savage.html",
-   "tekst": "",
-   "datum": "2026-11-30T10:49:08+00:00",
-   "eerst_gezien": "2026-11-30T10:59:57.827797+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 11:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108757237/marjan-berger-scoorde-mysterieuze-hit-met-frank-mirella-we-weten-nog-altijd-niet-hoe-het-afloopt.html": {
-   "titel": "Marjan Berger scoorde mysterieuze hit met Frank & Mirella: `We weten nog altijd niet hoe het afloopt`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108757237/marjan-berger-scoorde-mysterieuze-hit-met-frank-mirella-we-weten-nog-altijd-niet-hoe-het-afloopt.html",
-   "tekst": "",
-   "datum": "2026-11-30T10:49:07+00:00",
-   "eerst_gezien": "2026-11-30T10:59:57.827797+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108757235/wat-jammer-dat-zon-prachtig-bedrijf-vertrekt-weemoed-over-vertrek-maison-van-den-boer-uit-veghel.html": {
-   "titel": "`Wat jammer dat zo`n prachtig bedrijf vertrekt`, weemoed over vertrek Maison van den Boer uit Veghel",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108757235/wat-jammer-dat-zon-prachtig-bedrijf-vertrekt-weemoed-over-vertrek-maison-van-den-boer-uit-veghel.html",
-   "tekst": "",
-   "datum": "2026-11-30T10:49:07+00:00",
-   "eerst_gezien": "2026-11-30T10:59:57.827797+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-11 11:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108757175/marjan-berger-scoorde-mysterieuze-hit-met-frank-mirella-we-weten-nog-altijd-niet-hoe-het-afloopt.html": {
-   "titel": "Marjan Berger scoorde mysterieuze hit met Frank & Mirella: `We weten nog altijd niet hoe het afloopt`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108757175/marjan-berger-scoorde-mysterieuze-hit-met-frank-mirella-we-weten-nog-altijd-niet-hoe-het-afloopt.html",
-   "tekst": "",
-   "datum": "2026-11-30T10:41:08+00:00",
-   "eerst_gezien": "2026-11-30T10:59:57.827797+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.peelbelangonline.nl/nieuws/algemeen/64964/de-mooiste-lezersfotos-van-de-week": {
    "titel": "De mooiste lezersfoto’s van de week",
    "link": "https://www.peelbelangonline.nl/nieuws/algemeen/64964/de-mooiste-lezersfotos-van-de-week",
@@ -16661,38 +16562,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-11 12:36"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108757159/marjan-berger-scoorde-mysterieuze-hit-met-frank-mirella-we-weten-nog-altijd-niet-hoe-het-afloopt.html": {
-   "titel": "Marjan Berger scoorde mysterieuze hit met Frank & Mirella: `We weten nog altijd niet hoe het afloopt`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108757159/marjan-berger-scoorde-mysterieuze-hit-met-frank-mirella-we-weten-nog-altijd-niet-hoe-het-afloopt.html",
-   "tekst": "",
-   "datum": "2026-11-30T10:40:06+00:00",
-   "eerst_gezien": "2026-11-30T10:41:29.589866+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108757160/eindelijk-nieuwe-roeden-zodat-holtens-molen-in-deurne-weer-echt-kan-draaien.html": {
-   "titel": "Eindelijk nieuwe roeden zodat Holten`s Molen in Deurne weer `echt` kan draaien",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108757160/eindelijk-nieuwe-roeden-zodat-holtens-molen-in-deurne-weer-echt-kan-draaien.html",
-   "tekst": "",
-   "datum": "2026-11-30T10:40:06+00:00",
-   "eerst_gezien": "2026-11-30T10:41:29.589866+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   }
  },
  "bronnen": {
@@ -16813,7 +16682,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 41,
+   "aantal": 42,
    "fout": ""
   },
   "112Brabant": {
@@ -19613,6 +19482,10 @@
    "gem": [],
    "datum": "2026-11-03"
   },
+  "ECLI:NL:RVS:2026:5905": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
   "ECLI:NL:RVS:2025:6327": {
    "gem": [],
    "datum": "2025-12-24"
@@ -19989,27 +19862,11 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5482": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5487": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5490": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5491": {
    "gem": [],
    "datum": "2026-09-16"
   },
   "ECLI:NL:RVS:2026:5492": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5493": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -20021,26 +19878,6 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5125": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5232": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5233": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5234": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5239": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:5245": {
    "gem": [],
    "datum": "2026-09-09"
@@ -20048,170 +19885,6 @@
   "ECLI:NL:RVS:2026:5246": {
    "gem": [],
    "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5254": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5297": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5306": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5310": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5311": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5312": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5315": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5494": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5323": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5324": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5495": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5325": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5331": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5332": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5335": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5336": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5341": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5348": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5352": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5353": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5359": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5361": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5267": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5275": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5501": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5506": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5302": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5507": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5508": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5304": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5365": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5367": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5370": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5371": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5376": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5378": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5385": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5512": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5515": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5519": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5523": {
-   "gem": [],
-   "datum": "2026-09-16"
   }
  }
 }
