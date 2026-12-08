@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "08-12-2026 17:48",
+ "bijgewerkt": "08-12-2026 18:53",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65161/ondernemerscafe-bespreekt-energievraagstukken": {
    "titel": "Ondernemerscafé bespreekt energievraagstukken",
@@ -782,7 +782,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 17:33"
@@ -799,7 +799,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 17:05"
@@ -926,23 +926,6 @@
    "prio": false,
    "tijd": "08-12 09:58"
   },
-  "https://www.ed.nl/asten/lego-muziek-en-kinderactiviteiten-tijdens-museum-in-wintersfeer-in-asten~a0b8f800/": {
-   "titel": "Lego, muziek en kinderactiviteiten tijdens Museum in Wintersfeer in Asten",
-   "link": "https://www.ed.nl/asten/lego-muziek-en-kinderactiviteiten-tijdens-museum-in-wintersfeer-in-asten~a0b8f800/",
-   "tekst": "Museum Klok & Peel in Asten houdt in de kerstvakantie Museum in Wintersfeer. Het evenement is van 21 december tot en met 3 januari in het museum aan de Ostaderstraat 23.",
-   "datum": "2026-12-08T07:42:24+00:00",
-   "eerst_gezien": "2026-12-08T08:40:15.865810+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 08:42"
-  },
   "https://www.ed.nl/deurne/aantal-arme-inwoners-deurne-daalt-sinds-2023-amper-nog~a2fbc517/": {
    "titel": "Aantal arme inwoners Deurne daalt sinds 2023 amper nog",
    "link": "https://www.ed.nl/deurne/aantal-arme-inwoners-deurne-daalt-sinds-2023-amper-nog~a2fbc517/",
@@ -954,8 +937,8 @@
     "Deurne"
    ],
    "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": true,
+   "betaald": false,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 17:33"
@@ -976,6 +959,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 14:12"
+  },
+  "https://www.ed.nl/asten/lego-muziek-en-kinderactiviteiten-tijdens-museum-in-wintersfeer-in-asten~a0b8f800/": {
+   "titel": "Lego, muziek en kinderactiviteiten tijdens Museum in Wintersfeer in Asten",
+   "link": "https://www.ed.nl/asten/lego-muziek-en-kinderactiviteiten-tijdens-museum-in-wintersfeer-in-asten~a0b8f800/",
+   "tekst": "Museum Klok & Peel in Asten houdt in de kerstvakantie Museum in Wintersfeer. Het evenement is van 21 december tot en met 3 januari in het museum aan de Ostaderstraat 23.",
+   "datum": "2026-12-08T07:42:24+00:00",
+   "eerst_gezien": "2026-12-08T08:40:15.865810+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "08-12 08:42"
   },
   "https://www.ed.nl/asten/eerst-vergeten-nu-collectors-item-van-600-euro-eerste-en-tevens-laatste-plaat-van-the-after-five-opnieuw-uitgebracht~acf7949a/": {
    "titel": "Eerst vergeten, nu collector’s item van 600 euro: eerste én tevens laatste plaat van The After Five opnieuw uitgebracht",
@@ -1006,8 +1006,8 @@
     "Asten"
    ],
    "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": true,
+   "betaald": false,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 17:33"
@@ -1040,8 +1040,8 @@
     "Someren"
    ],
    "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": true,
+   "betaald": false,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 17:33"
@@ -1432,7 +1432,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 17:44"
@@ -1797,7 +1797,7 @@
   "https://www.omroepbrabant.nl/nieuws/6037106/spoorsabotage-op-prinsjesdag-man-56-uit-deurne-aangehouden": {
    "titel": "Spoorsabotage op Prinsjesdag: man (56) uit Deurne aangehouden",
    "link": "https://www.omroepbrabant.nl/nieuws/6037106/spoorsabotage-op-prinsjesdag-man-56-uit-deurne-aangehouden",
-   "tekst": "woensdag Voor de spoorsabotage op Prinsjesdag heeft de politie dinsdag een 56-jarige man uit Deurne opgepakt. Op de derde dinsdag van september werden in het buitengebied van Deurne spullen op het spoor gelegd. De man wordt ervan verdacht …",
+   "tekst": "2 december 2026 Voor de spoorsabotage op Prinsjesdag heeft de politie dinsdag een 56-jarige man uit Deurne opgepakt. Op de derde dinsdag van september werden in het buitengebied van Deurne spullen op het spoor gelegd. De man wordt ervan …",
    "datum": "2026-12-02T12:16:14.360782+00:00",
    "eerst_gezien": "2026-12-02T12:16:14.360782+00:00",
    "bron": "Omroep Brabant lokaal Deurne",
@@ -1841,7 +1841,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 17:44"
@@ -2187,6 +2187,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 13:38"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6036967/someren-pakt-groenvakken-aan-voor-groenere-wijken": {
+   "titel": "Someren pakt groenvakken aan voor groenere wijken",
+   "link": "https://www.omroepbrabant.nl/nieuws/6036967/someren-pakt-groenvakken-aan-voor-groenere-wijken",
+   "tekst": "1 december 2026 De gemeente Someren start binnenkort met het vernieuwen en opnieuw inrichten van plantvakken op verschillende locaties. De werkzaamheden worden gefaseerd uitgevoerd.",
+   "datum": "2026-12-08T17:50:04.490140+00:00",
+   "eerst_gezien": "2026-12-08T17:50:04.490140+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "08-12 18:50"
   },
   "https://www.omroepbrabant.nl/nieuws/6036950/kerstmarkt-in-someren-eind-op-vrijdag-11-december": {
    "titel": "Kerstmarkt in Someren-Eind op vrijdag 11 december",
@@ -4364,6 +4381,138 @@
    "prio": false,
    "tijd": "04-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108844674/bij-buurthuizen-kom-je-uit-je-isolement-maar-lia-en-hans-weten-ook-in-hun-eentje-komen-mensen-niet.html": {
+   "titel": "Bij buurthuizen kom je uit je isolement, maar Lia en Hans weten ook: `In hun eentje komen mensen niet`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108844674/bij-buurthuizen-kom-je-uit-je-isolement-maar-lia-en-hans-weten-ook-in-hun-eentje-komen-mensen-niet.html",
+   "tekst": "",
+   "datum": "2026-12-08T17:25:13+00:00",
+   "eerst_gezien": "2026-12-08T17:50:04.490140+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "08-12 18:25"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108844607/wethouder-samir-toub-legt-werk-tijdelijk-neer-na-vragen-over-zijn-integriteit.html": {
+   "titel": "Wethouder Samir Toub legt werk tijdelijk neer na vragen over zijn integriteit",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108844607/wethouder-samir-toub-legt-werk-tijdelijk-neer-na-vragen-over-zijn-integriteit.html",
+   "tekst": "",
+   "datum": "2026-12-08T17:19:04+00:00",
+   "eerst_gezien": "2026-12-08T17:50:04.490140+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "08-12 18:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108844605/bij-buurthuizen-kom-je-uit-je-isolement-maar-lia-en-hans-weten-ook-in-hun-eentje-komen-mensen-niet.html": {
+   "titel": "Bij buurthuizen kom je uit je isolement, maar Lia en Hans weten ook: `In hun eentje komen mensen niet`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108844605/bij-buurthuizen-kom-je-uit-je-isolement-maar-lia-en-hans-weten-ook-in-hun-eentje-komen-mensen-niet.html",
+   "tekst": "",
+   "datum": "2026-12-08T17:19:04+00:00",
+   "eerst_gezien": "2026-12-08T17:50:04.490140+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108844569/zoveel-kans-heeft-psv-volgens-supercomputer-op-het-bereiken-van-de-volgende-ronde-in-de-champions-league.html": {
+   "titel": "Zoveel kans heeft PSV volgens supercomputer op het bereiken van de volgende ronde in de Champions League",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108844569/zoveel-kans-heeft-psv-volgens-supercomputer-op-het-bereiken-van-de-volgende-ronde-in-de-champions-league.html",
+   "tekst": "",
+   "datum": "2026-12-08T17:13:26+00:00",
+   "eerst_gezien": "2026-12-08T17:50:04.490140+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "08-12 18:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108844567/wethouder-samir-toub-legt-werk-tijdelijk-neer-na-vragen-over-zijn-integriteit.html": {
+   "titel": "Wethouder Samir Toub legt werk tijdelijk neer na vragen over zijn integriteit",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108844567/wethouder-samir-toub-legt-werk-tijdelijk-neer-na-vragen-over-zijn-integriteit.html",
+   "tekst": "",
+   "datum": "2026-12-08T17:13:26+00:00",
+   "eerst_gezien": "2026-12-08T17:50:04.490140+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108844448/zoveel-kans-heeft-psv-volgens-supercomputer-op-het-bereiken-van-de-volgende-ronde-in-de-champions-league.html": {
+   "titel": "Zoveel kans heeft PSV volgens supercomputer op het bereiken van de volgende ronde in de Champions League",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108844448/zoveel-kans-heeft-psv-volgens-supercomputer-op-het-bereiken-van-de-volgende-ronde-in-de-champions-league.html",
+   "tekst": "",
+   "datum": "2026-12-08T17:01:04+00:00",
+   "eerst_gezien": "2026-12-08T17:50:04.490140+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108844325/agenten-in-kogelwerende-vesten-trekken-vuurwapens-bij-aanhouding-bestuurder-op-a58.html": {
+   "titel": "Agenten in kogelwerende vesten trekken vuurwapens bij aanhouding bestuurder op A58",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108844325/agenten-in-kogelwerende-vesten-trekken-vuurwapens-bij-aanhouding-bestuurder-op-a58.html",
+   "tekst": "",
+   "datum": "2026-12-08T16:49:10+00:00",
+   "eerst_gezien": "2026-12-08T17:50:04.490140+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "08-12 17:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108844324/aantal-arme-inwoners-helmond-daalt-sinds-2023-amper-nog.html": {
+   "titel": "Aantal arme inwoners Helmond daalt sinds 2023 amper nog",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108844324/aantal-arme-inwoners-helmond-daalt-sinds-2023-amper-nog.html",
+   "tekst": "",
+   "datum": "2026-12-08T16:49:10+00:00",
+   "eerst_gezien": "2026-12-08T17:50:04.490140+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108844019/stephan-60-uit-eindhoven-voor-vier-briefjes-van-50-euro-doodgestoken-op-de-filipijnen.html": {
    "titel": "Stephan (60) uit Eindhoven voor vier briefjes van 50 euro doodgestoken op de Filipijnen",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108844019/stephan-60-uit-eindhoven-voor-vier-briefjes-van-50-euro-doodgestoken-op-de-filipijnen.html",
@@ -4376,7 +4525,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 17:19"
@@ -4393,7 +4542,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 17:19"
@@ -4410,7 +4559,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4426,7 +4575,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4442,7 +4591,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4458,7 +4607,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4474,7 +4623,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 16:55"
@@ -4491,124 +4640,10 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 16:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108843762/top-2000-kerstconcert-met-harmonie-phileutonia-in-helmond.html": {
-   "titel": "Top 2000 Kerstconcert met harmonie Phileutonia in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108843762/top-2000-kerstconcert-met-harmonie-phileutonia-in-helmond.html",
-   "tekst": "",
-   "datum": "2026-12-08T15:49:09+00:00",
-   "eerst_gezien": "2026-12-08T16:44:05.755517+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": true,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108843647/van-rooij-van-den-bogaard-en-lemkes-krijgen-eretitel-voor-jarenlange-inzet-voor-van-gogh-in-nuenen.html": {
-   "titel": "Van Rooij, Van den Bogaard en Lemkes krijgen eretitel voor jarenlange inzet voor Van Gogh in Nuenen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108843647/van-rooij-van-den-bogaard-en-lemkes-krijgen-eretitel-voor-jarenlange-inzet-voor-van-gogh-in-nuenen.html",
-   "tekst": "",
-   "datum": "2026-12-08T15:31:03+00:00",
-   "eerst_gezien": "2026-12-08T15:39:49.706800+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108843588/cadeautjes-shoppen-en-workshops-volgen-tijdens-de-fashion-fair-in-de-cacaofabriek.html": {
-   "titel": "Cadeautjes shoppen en workshops volgen tijdens de Fashion Fair in De Cacaofabriek",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108843588/cadeautjes-shoppen-en-workshops-volgen-tijdens-de-fashion-fair-in-de-cacaofabriek.html",
-   "tekst": "",
-   "datum": "2026-12-08T15:19:03+00:00",
-   "eerst_gezien": "2026-12-08T15:39:49.706800+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108843550/vader-verkoopt-17-jarige-dochter-daarna-belandt-ze-in-de-prostitutie-hoe-angstig-moet-zij-zich-hebben-gevoeld.html": {
-   "titel": "Vader verkoopt 17-jarige dochter, daarna belandt ze in de prostitutie: `Hoe angstig moet zij zich hebben gevoeld'`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108843550/vader-verkoopt-17-jarige-dochter-daarna-belandt-ze-in-de-prostitutie-hoe-angstig-moet-zij-zich-hebben-gevoeld.html",
-   "tekst": "",
-   "datum": "2026-12-08T15:13:25+00:00",
-   "eerst_gezien": "2026-12-08T15:39:49.706800+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 16:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108843549/cadeautjes-shoppen-en-workshops-volgen-tijdens-de-fashion-fair-in-de-cacaofabriek.html": {
-   "titel": "Cadeautjes shoppen en workshops volgen tijdens de Fashion Fair in De Cacaofabriek",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108843549/cadeautjes-shoppen-en-workshops-volgen-tijdens-de-fashion-fair-in-de-cacaofabriek.html",
-   "tekst": "",
-   "datum": "2026-12-08T15:13:25+00:00",
-   "eerst_gezien": "2026-12-08T15:39:49.706800+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108843416/vader-verkoopt-17-jarige-dochter-daarna-belandt-ze-in-de-prostitutie-hoe-angstig-moet-zij-zich-hebben-gevoeld.html": {
-   "titel": "Vader verkoopt 17-jarige dochter, daarna belandt ze in de prostitutie: `Hoe angstig moet zij zich hebben gevoeld'`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108843416/vader-verkoopt-17-jarige-dochter-daarna-belandt-ze-in-de-prostitutie-hoe-angstig-moet-zij-zich-hebben-gevoeld.html",
-   "tekst": "",
-   "datum": "2026-12-08T15:01:05+00:00",
-   "eerst_gezien": "2026-12-08T15:39:49.706800+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108843288/vorig-jaar-een-hartstilstand-nu-ereburger-van-eindhoven-hugo-van-rooij-emotioneel-bij-zijn-grand-diner.html": {
-   "titel": "Vorig jaar een hartstilstand, nu ereburger van Eindhoven. Hugo van Rooij emotioneel bij `zijn` Grand Diner",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108843288/vorig-jaar-een-hartstilstand-nu-ereburger-van-eindhoven-hugo-van-rooij-emotioneel-bij-zijn-grand-diner.html",
-   "tekst": "",
-   "datum": "2026-12-08T14:49:07+00:00",
-   "eerst_gezien": "2026-12-08T15:39:49.706800+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 15:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108840343/deurnes-gemengd-koor-sluit-jubileumjaar-af-met-kerstconcert.html": {
    "titel": "Deurnes Gemengd Koor sluit jubileumjaar af met kerstconcert",
@@ -4912,7 +4947,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 16:53"
@@ -5083,6 +5118,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#081226174638a2helmondrit146571": {
+   "titel": "A2 Helmond Rit: 146571",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#081226174638a2helmondrit146571",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-08T17:46:38+01:00",
+   "eerst_gezien": "2026-12-08T17:50:04.490140+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "08-12 17:46"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#081226173837a2deurnerit146567": {
    "titel": "A2 Deurne Rit: 146567",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#081226173837a2deurnerit146567",
@@ -5095,7 +5147,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "08-12 17:38"
@@ -5112,7 +5164,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "08-12 17:09"
@@ -5129,7 +5181,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "08-12 17:08"
@@ -5146,7 +5198,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "08-12 17:06"
@@ -5163,7 +5215,7 @@
    ],
    "soort": "112 brandweer",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "08-12 16:57"
@@ -5491,23 +5543,6 @@
    "prio": false,
    "tijd": "07-12 23:09"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#071226213015a1ommelrit146218": {
-   "titel": "A1 Ommel Rit: 146218",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226213015a1ommelrit146218",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-07T21:30:15+01:00",
-   "eerst_gezien": "2026-12-07T22:25:06.906903+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "07-12 21:30"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
    "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
@@ -5524,6 +5559,137 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108843762/top-2000-kerstconcert-met-harmonie-phileutonia-in-helmond.html": {
+   "titel": "Top 2000 Kerstconcert met harmonie Phileutonia in Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108843762/top-2000-kerstconcert-met-harmonie-phileutonia-in-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-08T15:49:09+00:00",
+   "eerst_gezien": "2026-12-08T16:44:05.755517+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108843647/van-rooij-van-den-bogaard-en-lemkes-krijgen-eretitel-voor-jarenlange-inzet-voor-van-gogh-in-nuenen.html": {
+   "titel": "Van Rooij, Van den Bogaard en Lemkes krijgen eretitel voor jarenlange inzet voor Van Gogh in Nuenen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108843647/van-rooij-van-den-bogaard-en-lemkes-krijgen-eretitel-voor-jarenlange-inzet-voor-van-gogh-in-nuenen.html",
+   "tekst": "",
+   "datum": "2026-12-08T15:31:03+00:00",
+   "eerst_gezien": "2026-12-08T15:39:49.706800+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108843588/cadeautjes-shoppen-en-workshops-volgen-tijdens-de-fashion-fair-in-de-cacaofabriek.html": {
+   "titel": "Cadeautjes shoppen en workshops volgen tijdens de Fashion Fair in De Cacaofabriek",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108843588/cadeautjes-shoppen-en-workshops-volgen-tijdens-de-fashion-fair-in-de-cacaofabriek.html",
+   "tekst": "",
+   "datum": "2026-12-08T15:19:03+00:00",
+   "eerst_gezien": "2026-12-08T15:39:49.706800+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108843550/vader-verkoopt-17-jarige-dochter-daarna-belandt-ze-in-de-prostitutie-hoe-angstig-moet-zij-zich-hebben-gevoeld.html": {
+   "titel": "Vader verkoopt 17-jarige dochter, daarna belandt ze in de prostitutie: `Hoe angstig moet zij zich hebben gevoeld'`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108843550/vader-verkoopt-17-jarige-dochter-daarna-belandt-ze-in-de-prostitutie-hoe-angstig-moet-zij-zich-hebben-gevoeld.html",
+   "tekst": "",
+   "datum": "2026-12-08T15:13:25+00:00",
+   "eerst_gezien": "2026-12-08T15:39:49.706800+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "08-12 16:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108843549/cadeautjes-shoppen-en-workshops-volgen-tijdens-de-fashion-fair-in-de-cacaofabriek.html": {
+   "titel": "Cadeautjes shoppen en workshops volgen tijdens de Fashion Fair in De Cacaofabriek",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108843549/cadeautjes-shoppen-en-workshops-volgen-tijdens-de-fashion-fair-in-de-cacaofabriek.html",
+   "tekst": "",
+   "datum": "2026-12-08T15:13:25+00:00",
+   "eerst_gezien": "2026-12-08T15:39:49.706800+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108843416/vader-verkoopt-17-jarige-dochter-daarna-belandt-ze-in-de-prostitutie-hoe-angstig-moet-zij-zich-hebben-gevoeld.html": {
+   "titel": "Vader verkoopt 17-jarige dochter, daarna belandt ze in de prostitutie: `Hoe angstig moet zij zich hebben gevoeld'`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108843416/vader-verkoopt-17-jarige-dochter-daarna-belandt-ze-in-de-prostitutie-hoe-angstig-moet-zij-zich-hebben-gevoeld.html",
+   "tekst": "",
+   "datum": "2026-12-08T15:01:05+00:00",
+   "eerst_gezien": "2026-12-08T15:39:49.706800+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108843288/vorig-jaar-een-hartstilstand-nu-ereburger-van-eindhoven-hugo-van-rooij-emotioneel-bij-zijn-grand-diner.html": {
+   "titel": "Vorig jaar een hartstilstand, nu ereburger van Eindhoven. Hugo van Rooij emotioneel bij `zijn` Grand Diner",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108843288/vorig-jaar-een-hartstilstand-nu-ereburger-van-eindhoven-hugo-van-rooij-emotioneel-bij-zijn-grand-diner.html",
+   "tekst": "",
+   "datum": "2026-12-08T14:49:07+00:00",
+   "eerst_gezien": "2026-12-08T15:39:49.706800+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "08-12 15:49"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#071226213015a1ommelrit146218": {
+   "titel": "A1 Ommel Rit: 146218",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226213015a1ommelrit146218",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-07T21:30:15+01:00",
+   "eerst_gezien": "2026-12-07T22:25:06.906903+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "07-12 21:30"
   },
   "https://www.ed.nl/deurne/brabant-bokaal-is-voor-willy-koppens-eerbetoon-aan-alle-vrijwilligers-voor-hun-culturele-inzet~a34a8a39/": {
    "titel": "Brabant Bokaal is voor Willy Koppens ‘eerbetoon aan alle vrijwilligers voor hun culturele inzet’",
@@ -7655,24 +7821,6 @@
    "prio": false,
    "tijd": "01-12 23:39"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108771368/verschillende-kerstmarkten-dienen-zich-aan-in-de-gemeenten-asten-en-someren.html": {
-   "titel": "Verschillende kerstmarkten dienen zich aan in de gemeenten Asten en Someren",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108771368/verschillende-kerstmarkten-dienen-zich-aan-in-de-gemeenten-asten-en-someren.html",
-   "tekst": "De liefhebbers van lokale kerstmarkten hebben geluk: zowel in de gemeente Asten als in Someren is er een te vinden. Bezoekers zijn...",
-   "datum": "2026-12-01T16:59:05+00:00",
-   "eerst_gezien": "2026-12-01T17:09:19.514293+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 17:59"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108832006/brandevoort-oog-voor-elkaar-houdt-informatieavond-in-helmond.html": {
    "titel": "Brandevoort Oog voor Elkaar houdt informatieavond in Helmond",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108832006/brandevoort-oog-voor-elkaar-houdt-informatieavond-in-helmond.html",
@@ -8440,40 +8588,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 12:19"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226184523a2helmondrit145658": {
-   "titel": "A2 Helmond Rit: 145658",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226184523a2helmondrit145658",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-06T18:45:23+01:00",
-   "eerst_gezien": "2026-12-06T17:53:25.737543+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "06-12 18:45"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226183921a2astenrit145654": {
-   "titel": "A2 Asten Rit: 145654",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226183921a2astenrit145654",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-06T18:39:21+01:00",
-   "eerst_gezien": "2026-12-06T17:53:25.737543+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "06-12 18:39"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108830355/drie-koren-uit-mierlo-zingen-weer-samen-en-geven-kersttraditie-nieuw-vervolg.html": {
    "titel": "Drie koren uit Mierlo zingen weer samen en geven kersttraditie nieuw vervolg",
@@ -14697,23 +14811,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.ed.nl/helmond/sint-moet-ook-op-de-portemonnee-letten-we-willen-niet-dat-de-rekening-bij-de-bezoeker-komt-te-liggen~a4fa9d76/": {
-   "titel": "Sint moet ook op de portemonnee letten: ‘We willen niet dat de rekening bij de bezoeker komt te liggen’",
-   "link": "https://www.ed.nl/helmond/sint-moet-ook-op-de-portemonnee-letten-we-willen-niet-dat-de-rekening-bij-de-bezoeker-komt-te-liggen~a4fa9d76/",
-   "tekst": "Wegwijspiet gidst dagelijks groepen kinderen rond door het Kasteel waar Sinterklaas in Helmond verblijft. Tussendoor krijgt hij uitbetaald in tekeningen en dikke knuffels van dankbare kinderen. Maar hoe warm de lach van een kind kan zijn, van de liefde alleen kan de schoorsteen …",
-   "datum": "2026-12-01T17:30:07+00:00",
-   "eerst_gezien": "2026-12-01T17:46:46.228165+00:00",
-   "bron": "ED Someren",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 18:30"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108782517/man-36-was-eerst-trots-maar-hoort-nu-12-jaar-cel-eisen-voor-moord-op-vriend-rob-in-zorginstelling-deurne.html": {
    "titel": "Man (36) was eerst trots, maar hoort nu 12 jaar cel eisen voor moord op vriend Rob in zorginstelling Deurne",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108782517/man-36-was-eerst-trots-maar-hoort-nu-12-jaar-cel-eisen-voor-moord-op-vriend-rob-in-zorginstelling-deurne.html",
@@ -16330,7 +16427,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "02-12 00:42"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108775924/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven.html": {
    "titel": "Ook vanuit Helmond, Nuenen en Woensel bus naar ASML in Eindhoven",
@@ -16583,55 +16681,6 @@
    "prio": false,
    "tijd": "01-12 19:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108771785/sint-moet-ook-op-de-portemonnee-letten-we-willen-niet-dat-de-rekening-bij-de-bezoeker-komt-te-liggen.html": {
-   "titel": "Sint moet ook op de portemonnee letten: `We willen niet dat de rekening bij de bezoeker komt te liggen`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108771785/sint-moet-ook-op-de-portemonnee-letten-we-willen-niet-dat-de-rekening-bij-de-bezoeker-komt-te-liggen.html",
-   "tekst": "",
-   "datum": "2026-12-01T17:49:07+00:00",
-   "eerst_gezien": "2026-12-01T18:05:23.361466+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108771296/rijden-in-donker-in-helmond-wolfsputter-baan-afgelopen-jaren-plek-met-meeste-ongelukken.html": {
-   "titel": "Rijden in donker in Helmond: Wolfsputter Baan afgelopen jaren plek met meeste ongelukken",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108771296/rijden-in-donker-in-helmond-wolfsputter-baan-afgelopen-jaren-plek-met-meeste-ongelukken.html",
-   "tekst": "",
-   "datum": "2026-12-01T16:49:05+00:00",
-   "eerst_gezien": "2026-12-01T17:09:19.514293+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 17:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108771743/sint-moet-ook-op-de-portemonnee-letten-we-willen-niet-dat-de-rekening-bij-de-bezoeker-komt-te-liggen.html": {
-   "titel": "Sint moet ook op de portemonnee letten: `We willen niet dat de rekening bij de bezoeker komt te liggen`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108771743/sint-moet-ook-op-de-portemonnee-letten-we-willen-niet-dat-de-rekening-bij-de-bezoeker-komt-te-liggen.html",
-   "tekst": "",
-   "datum": "2026-12-01T17:41:12+00:00",
-   "eerst_gezien": "2026-12-01T17:46:46.228165+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten",
@@ -16663,12 +16712,12 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 10,
+   "aantal": 9,
    "fout": ""
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 3,
+   "aantal": 4,
    "fout": ""
   },
   "ED Asten": {
@@ -16703,7 +16752,7 @@
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 20,
+   "aantal": 21,
    "fout": ""
   },
   "Gemeente Helmond": {
@@ -16748,7 +16797,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 15,
+   "aantal": 16,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -19572,6 +19621,10 @@
    "gem": [],
    "datum": "2026-10-28"
   },
+  "ECLI:NL:RVS:2026:5900": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
   "ECLI:NL:RVS:2026:4444": {
    "gem": [],
    "datum": "2026-07-29"
@@ -19904,11 +19957,19 @@
    "gem": [],
    "datum": "2026-10-02"
   },
+  "ECLI:NL:RVS:2026:6155": {
+   "gem": [],
+   "datum": "2026-10-05"
+  },
   "ECLI:NL:RVS:2026:5854": {
    "gem": [],
    "datum": "2026-10-06"
   },
   "ECLI:NL:RVS:2026:3967": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3972": {
    "gem": [],
    "datum": "2026-07-08"
   },
@@ -19932,7 +19993,7 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5479": {
+  "ECLI:NL:RVS:2026:5480": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -19940,41 +20001,21 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5232": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5233": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5245": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5319": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5323": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5495": {
+  "ECLI:NL:RVS:2026:5490": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5342": {
+  "ECLI:NL:RVS:2026:5491": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5108": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5275": {
+  "ECLI:NL:RVS:2026:5125": {
    "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5304": {
-   "gem": [],
-   "datum": "2026-09-11"
+   "datum": "2026-09-09"
   }
  }
 }
