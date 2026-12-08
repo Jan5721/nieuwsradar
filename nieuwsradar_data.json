@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "08-12-2026 21:29",
+ "bijgewerkt": "08-12-2026 21:49",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65161/ondernemerscafe-bespreekt-energievraagstukken": {
    "titel": "Ondernemerscafé bespreekt energievraagstukken",
@@ -4360,7 +4360,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 21:13"
@@ -5131,7 +5131,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "08-12 21:18"
@@ -20064,6 +20064,14 @@
    "gem": [],
    "datum": "2026-09-30"
   },
+  "ECLI:NL:RVS:2026:5816": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5939": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
   "ECLI:NL:RVS:2026:5940": {
    "gem": [],
    "datum": "2026-10-02"
@@ -20072,11 +20080,39 @@
    "gem": [],
    "datum": "2026-10-02"
   },
+  "ECLI:NL:RVS:2026:5942": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
   "ECLI:NL:RVS:2026:5943": {
    "gem": [],
    "datum": "2026-10-02"
   },
+  "ECLI:NL:RVS:2026:6155": {
+   "gem": [],
+   "datum": "2026-10-05"
+  },
+  "ECLI:NL:RVS:2026:5854": {
+   "gem": [],
+   "datum": "2026-10-06"
+  },
   "ECLI:NL:RVS:2026:3967": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3972": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3974": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3977": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3978": {
    "gem": [],
    "datum": "2026-07-08"
   },
@@ -20084,7 +20120,7 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5481": {
+  "ECLI:NL:RVS:2026:5475": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -20092,25 +20128,89 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5239": {
+  "ECLI:NL:RVS:2026:5487": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5492": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5493": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5108": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5297": {
+  "ECLI:NL:RVS:2026:5123": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5352": {
+  "ECLI:NL:RVS:2026:5246": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:6148": {
+  "ECLI:NL:RVS:2026:5254": {
    "gem": [],
-   "datum": "2026-10-21"
+   "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:4301": {
+  "ECLI:NL:RVS:2026:5312": {
    "gem": [],
-   "datum": "2026-07-22"
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5313": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5314": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5319": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5334": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5337": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5338": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5349": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5496": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5500": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5284": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5286": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5406": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:4600": {
+   "gem": [],
+   "datum": "2026-08-05"
   }
  }
 }
