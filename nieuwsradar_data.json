@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "08-12-2026 04:57",
+ "bijgewerkt": "08-12-2026 06:01",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65122/sjvv-blijft-aan-kop-na-ruime-overwinning-op-mvc19": {
    "titel": "SJVV blijft aan kop na ruime overwinning op MVC’19",
@@ -1537,23 +1537,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 11:42"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6035884/politie-zoekt-baasjes-van-loslopende-honden-in-helmond": {
-   "titel": "Politie zoekt baasjes van loslopende honden in Helmond",
-   "link": "https://www.omroepbrabant.nl/nieuws/6035884/politie-zoekt-baasjes-van-loslopende-honden-in-helmond",
-   "tekst": "24 november 2026 Agenten van de politie Helmond zijn op zoek naar het baasje of de baasjes van twee loslopende honden. Die liepen rond elf uur op de rijbaan van de N270, vlakbij de kruising met de Raktweg.",
-   "datum": "2026-12-01T05:49:54.922513+00:00",
-   "eerst_gezien": "2026-12-01T05:49:54.922513+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 06:49"
   },
   "https://www.omroepbrabant.nl/nieuws/6037731/deelfietsen-verbinden-brainportgemeenten-vanaf-2028": {
    "titel": "Deelfietsen verbinden Brainportgemeenten vanaf 2028",
@@ -4914,6 +4897,23 @@
    "prio": false,
    "tijd": "06-12 18:53"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#081226055733a2helmondrit146294": {
+   "titel": "A2 Helmond Rit: 146294",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#081226055733a2helmondrit146294",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-08T05:57:33+01:00",
+   "eerst_gezien": "2026-12-08T04:57:55.888007+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "08-12 05:57"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#071226230914a2helmondrit146233": {
    "titel": "A2 Helmond Rit: 146233",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226230914a2helmondrit146233",
@@ -5338,6 +5338,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6035884/politie-zoekt-baasjes-van-loslopende-honden-in-helmond": {
+   "titel": "Politie zoekt baasjes van loslopende honden in Helmond",
+   "link": "https://www.omroepbrabant.nl/nieuws/6035884/politie-zoekt-baasjes-van-loslopende-honden-in-helmond",
+   "tekst": "24 november 2026 Agenten van de politie Helmond zijn op zoek naar het baasje of de baasjes van twee loslopende honden. Die liepen rond elf uur op de rijbaan van de N270, vlakbij de kruising met de Raktweg.",
+   "datum": "2026-12-01T05:49:54.922513+00:00",
+   "eerst_gezien": "2026-12-01T05:49:54.922513+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-12 06:49"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#071226092641a2deurnerit145861": {
    "titel": "A2 Deurne Rit: 145861",
@@ -7784,23 +7801,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "06-12 20:49"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226053630a2somerenrit145412": {
-   "titel": "A2 Someren Rit: 145412",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226053630a2somerenrit145412",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-06T05:36:30+01:00",
-   "eerst_gezien": "2026-12-06T04:45:37.314945+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "06-12 05:36"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108826566/bestuurder-scooter-rijdt-onder-invloed-van-verdovende-middelen-door-helmond.html": {
    "titel": "Bestuurder scooter rijdt onder invloed van verdovende middelen door Helmond",
@@ -16144,7 +16144,7 @@
   },
   "Omroep Brabant lokaal Helmond": {
    "ok": true,
-   "aantal": 30,
+   "aantal": 29,
    "fout": ""
   },
   "Omroep Brabant lokaal Deurne": {
@@ -16224,7 +16224,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 24,
+   "aantal": 25,
    "fout": ""
   },
   "112Brabant": {
@@ -19412,23 +19412,31 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5490": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5491": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5492": {
+  "ECLI:NL:RVS:2026:5108": {
    "gem": [],
-   "datum": "2026-09-16"
+   "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5493": {
+  "ECLI:NL:RVS:2026:5125": {
    "gem": [],
-   "datum": "2026-09-16"
+   "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5123": {
+  "ECLI:NL:RVS:2026:5232": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5233": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5234": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5245": {
    "gem": [],
    "datum": "2026-09-09"
   }
