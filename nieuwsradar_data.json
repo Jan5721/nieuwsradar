@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "08-12-2026 07:00",
+ "bijgewerkt": "08-12-2026 08:15",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65122/sjvv-blijft-aan-kop-na-ruime-overwinning-op-mvc19": {
    "titel": "SJVV blijft aan kop na ruime overwinning op MVC’19",
@@ -907,23 +907,6 @@
    "prio": false,
    "tijd": "07-12 07:30"
   },
-  "https://www.ed.nl/helmond/scooterrijder-61-rijdt-onder-invloed-van-verdovende-middelen-door-helmond~ae099415/": {
-   "titel": "Scooterrijder (61) rijdt onder invloed van verdovende middelen door Helmond",
-   "link": "https://www.ed.nl/helmond/scooterrijder-61-rijdt-onder-invloed-van-verdovende-middelen-door-helmond~ae099415/",
-   "tekst": "Een 61-jarige scooterrijder uit Helmond is zondag in zijn woonplaats aangehouden op verdenking van rijden onder invloed. De man testte positief op meerdere verdovende middelen.",
-   "datum": "2026-12-06T22:48:00+00:00",
-   "eerst_gezien": "2026-12-07T09:21:08.601679+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "06-12 23:48"
-  },
   "https://www.ed.nl/deurne/informatieavond-in-deurne-over-gevolgen-van-nieuwe-stikstofregels~a0d8987a/": {
    "titel": "Informatieavond in Deurne over gevolgen van nieuwe stikstofregels",
    "link": "https://www.ed.nl/deurne/informatieavond-in-deurne-over-gevolgen-van-nieuwe-stikstofregels~a0d8987a/",
@@ -957,6 +940,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 09:17"
+  },
+  "https://www.ed.nl/helmond/scooterrijder-61-rijdt-onder-invloed-van-verdovende-middelen-door-helmond~ae099415/": {
+   "titel": "Scooterrijder (61) rijdt onder invloed van verdovende middelen door Helmond",
+   "link": "https://www.ed.nl/helmond/scooterrijder-61-rijdt-onder-invloed-van-verdovende-middelen-door-helmond~ae099415/",
+   "tekst": "Een 61-jarige scooterrijder uit Helmond is zondag in zijn woonplaats aangehouden op verdenking van rijden onder invloed. De man testte positief op meerdere verdovende middelen.",
+   "datum": "2026-12-06T22:48:00+00:00",
+   "eerst_gezien": "2026-12-07T09:21:08.601679+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "06-12 23:48"
   },
   "https://www.ed.nl/helmond/nostalgie-ten-top-in-helmondse-kerst-revue~a0b53c3a/": {
    "titel": "Nostalgie ten top in Helmondse Kerst Revue",
@@ -1057,7 +1057,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 06:45"
@@ -1354,7 +1354,7 @@
   "https://www.omroepbrabant.nl/nieuws/6036959/politie-houdt-man-31-zonder-woonplaats-aan-voor-explosie-in-helmond": {
    "titel": "Politie houdt man (31) zonder woonplaats aan voor explosie in Helmond",
    "link": "https://www.omroepbrabant.nl/nieuws/6036959/politie-houdt-man-31-zonder-woonplaats-aan-voor-explosie-in-helmond",
-   "tekst": "dinsdag De politie heeft dinsdagochtend een man (31) zonder vaste woon- of verblijfplaats aangehouden. De verdachte heeft mogelijk iets te maken met een explosie in Helmond in oktober.",
+   "tekst": "1 december 2026 De politie heeft dinsdagochtend een man (31) zonder vaste woon- of verblijfplaats aangehouden. De verdachte heeft mogelijk iets te maken met een explosie in Helmond in oktober.",
    "datum": "2026-12-01T15:38:17.254682+00:00",
    "eerst_gezien": "2026-12-01T15:38:17.254682+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -1555,12 +1555,12 @@
    "prio": false,
    "tijd": "01-12 11:42"
   },
-  "https://www.omroepbrabant.nl/nieuws/6037728/op-de-deelfiets-tussen-200-nieuwe-knooppunten-wegen-slibben-dicht": {
-   "titel": "Op de deelfiets tussen 200 nieuwe knooppunten: 'Wegen slibben dicht'",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037728/op-de-deelfiets-tussen-200-nieuwe-knooppunten-wegen-slibben-dicht",
+  "https://www.omroepbrabant.nl/nieuws/6037728/nieuw-netwerk-voor-de-elektrische-deelfiets-wegen-slibben-dicht": {
+   "titel": "Nieuw netwerk voor de elektrische deelfiets: 'Wegen slibben dicht'",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037728/nieuw-netwerk-voor-de-elektrische-deelfiets-wegen-slibben-dicht",
    "tekst": "",
-   "datum": "2026-12-08T05:57:52.745105+00:00",
-   "eerst_gezien": "2026-12-08T05:57:52.745105+00:00",
+   "datum": "2026-12-08T07:11:20.829963+00:00",
+   "eerst_gezien": "2026-12-08T07:11:20.829963+00:00",
    "bron": "Omroep Brabant lokaal Deurne",
    "gemeenten": [
     "Deurne"
@@ -1570,7 +1570,7 @@
    "nieuw": true,
    "dagen": 7,
    "prio": false,
-   "tijd": "08-12 06:57"
+   "tijd": "08-12 08:11"
   },
   "https://www.omroepbrabant.nl/nieuws/6037731/deelfietsen-verbinden-brainportgemeenten-vanaf-2028": {
    "titel": "Deelfietsen verbinden Brainportgemeenten vanaf 2028",
@@ -1779,7 +1779,7 @@
   "https://www.omroepbrabant.nl/nieuws/6036943/300-kids-eindelijk-weer-naar-school-na-grote-brand-plekje-weer-vinden": {
    "titel": "300 kids eindelijk weer naar school na grote brand: 'Plekje weer vinden'",
    "link": "https://www.omroepbrabant.nl/nieuws/6036943/300-kids-eindelijk-weer-naar-school-na-grote-brand-plekje-weer-vinden",
-   "tekst": "VIDEO dinsdag Met vier bussen vertrokken ruim driehonderd leerlingen van basisschool De Zeilberg in Deurne dinsdagochtend naar hun tijdelijke school, in Someren. Hun eigen school ging anderhalve week geleden grotendeels in vlammen op. Het …",
+   "tekst": "VIDEO 1 december 2026 Met vier bussen vertrokken ruim driehonderd leerlingen van basisschool De Zeilberg in Deurne dinsdagochtend naar hun tijdelijke school, in Someren. Hun eigen school ging anderhalve week geleden grotendeels in vlammen …",
    "datum": "2026-12-01T15:01:52.193095+00:00",
    "eerst_gezien": "2026-12-01T15:01:52.193095+00:00",
    "bron": "Omroep Brabant lokaal Deurne",
@@ -2207,7 +2207,7 @@
   "https://www.omroepbrabant.nl/nieuws/6036950/kerstmarkt-in-someren-eind-op-vrijdag-11-december": {
    "titel": "Kerstmarkt in Someren-Eind op vrijdag 11 december",
    "link": "https://www.omroepbrabant.nl/nieuws/6036950/kerstmarkt-in-someren-eind-op-vrijdag-11-december",
-   "tekst": "dinsdag Op vrijdag 11 december wordt in de Pastorietuin in Someren-Eind een kerstmarkt georganiseerd. Meer dan 25 kramen bieden kerstdecoratie, cadeautjes en lekkernijen aan. De markt is gratis toegankelijk.",
+   "tekst": "1 december 2026 Op vrijdag 11 december wordt in de Pastorietuin in Someren-Eind een kerstmarkt georganiseerd. Meer dan 25 kramen bieden kerstdecoratie, cadeautjes en lekkernijen aan. De markt is gratis toegankelijk.",
    "datum": "2026-12-01T14:06:49.562939+00:00",
    "eerst_gezien": "2026-12-01T14:06:49.562939+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -4175,6 +4175,40 @@
    "prio": false,
    "tijd": "04-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108839449/zonder-ingrijpen-leidt-zuidoost-brabant-komende-jaren-78-miljard-euro-schade-door-problemen-stroomnet.html": {
+   "titel": "Zonder ingrijpen leidt Zuidoost-Brabant komende jaren 78 miljard euro schade door problemen stroomnet",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108839449/zonder-ingrijpen-leidt-zuidoost-brabant-komende-jaren-78-miljard-euro-schade-door-problemen-stroomnet.html",
+   "tekst": "",
+   "datum": "2026-12-08T07:01:06+00:00",
+   "eerst_gezien": "2026-12-08T07:11:20.829963+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "08-12 08:01"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108839221/onderzoek-naar-impact-stroomproblemen-bedrijven-in-zuidoost-brabant-lijden-jaarlijks-67-miljard-euro-schade.html": {
+   "titel": "Onderzoek naar impact stroomproblemen: bedrijven in Zuidoost-Brabant lijden jaarlijks 6,7 miljard euro schade",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108839221/onderzoek-naar-impact-stroomproblemen-bedrijven-in-zuidoost-brabant-lijden-jaarlijks-67-miljard-euro-schade.html",
+   "tekst": "",
+   "datum": "2026-12-08T06:19:03+00:00",
+   "eerst_gezien": "2026-12-08T07:11:20.829963+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "08-12 07:19"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108838988/uitfaseren-van-lawaaikisten-op-eindhoven-airport-kan-sneller-gaan-dan-verwacht.html": {
    "titel": "Uitfaseren van `lawaaikisten` op Eindhoven Airport kan sneller gaan dan verwacht",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108838988/uitfaseren-van-lawaaikisten-op-eindhoven-airport-kan-sneller-gaan-dan-verwacht.html",
@@ -4187,7 +4221,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 06:19"
@@ -4365,72 +4399,6 @@
    "tekst": "",
    "datum": "2026-12-07T19:13:25+00:00",
    "eerst_gezien": "2026-12-07T20:07:14.176931+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108834257/zuidoost-brabant-krijgt-1000-elektrische-deelfietsen-op-200-plekken-altijd-een-fiets-beschikbaar.html": {
-   "titel": "Zuidoost-Brabant krijgt 1000 elektrische deelfietsen op 200 plekken: `Altijd een fiets beschikbaar`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108834257/zuidoost-brabant-krijgt-1000-elektrische-deelfietsen-op-200-plekken-altijd-een-fiets-beschikbaar.html",
-   "tekst": "",
-   "datum": "2026-12-07T19:01:04+00:00",
-   "eerst_gezien": "2026-12-07T19:10:46.466966+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 20:01"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108834256/leo-en-leon-strijden-tegen-vuil-stickers-en-graffiti-we-hebben-een-lange-adem.html": {
-   "titel": "Leo en Leon strijden tegen vuil, stickers en graffiti: `We hebben een lange adem`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108834256/leo-en-leon-strijden-tegen-vuil-stickers-en-graffiti-we-hebben-een-lange-adem.html",
-   "tekst": "",
-   "datum": "2026-12-07T19:01:04+00:00",
-   "eerst_gezien": "2026-12-07T19:10:46.466966+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 20:01"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108834217/zuidoost-brabant-krijgt-1000-elektrische-deelfietsen-op-200-plekken-altijd-een-fiets-beschikbaar.html": {
-   "titel": "Zuidoost-Brabant krijgt 1000 elektrische deelfietsen op 200 plekken: `Altijd een fiets beschikbaar`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108834217/zuidoost-brabant-krijgt-1000-elektrische-deelfietsen-op-200-plekken-altijd-een-fiets-beschikbaar.html",
-   "tekst": "",
-   "datum": "2026-12-07T18:49:08+00:00",
-   "eerst_gezien": "2026-12-07T18:51:53.084495+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108834216/leo-en-leon-strijden-tegen-vuil-stickers-en-graffiti-we-hebben-een-lange-adem.html": {
-   "titel": "Leo en Leon strijden tegen vuil, stickers en graffiti: `We hebben een lange adem`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108834216/leo-en-leon-strijden-tegen-vuil-stickers-en-graffiti-we-hebben-een-lange-adem.html",
-   "tekst": "",
-   "datum": "2026-12-07T18:49:08+00:00",
-   "eerst_gezien": "2026-12-07T18:51:53.084495+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -4914,6 +4882,23 @@
    "prio": false,
    "tijd": "06-12 18:53"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#081226075830a2astenrit146318": {
+   "titel": "A2 Asten Rit: 146318",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#081226075830a2astenrit146318",
+   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-08T07:58:30+01:00",
+   "eerst_gezien": "2026-12-08T07:11:20.829963+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "08-12 07:58"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#081226055952a2deurnerit146295": {
    "titel": "A2 Deurne Rit: 146295",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#081226055952a2deurnerit146295",
@@ -4926,7 +4911,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "08-12 05:59"
@@ -5322,23 +5307,6 @@
    "prio": true,
    "tijd": "07-12 11:21"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#071226104603a2deurnerit145907": {
-   "titel": "A2 Deurne Rit: 145907",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226104603a2deurnerit145907",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-07T10:46:03+01:00",
-   "eerst_gezien": "2026-12-07T09:59:23.746397+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "07-12 10:46"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
    "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
@@ -5355,6 +5323,106 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6037728/op-de-deelfiets-tussen-200-nieuwe-knooppunten-wegen-slibben-dicht": {
+   "titel": "Op de deelfiets tussen 200 nieuwe knooppunten: 'Wegen slibben dicht'",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037728/op-de-deelfiets-tussen-200-nieuwe-knooppunten-wegen-slibben-dicht",
+   "tekst": "",
+   "datum": "2026-12-08T05:57:52.745105+00:00",
+   "eerst_gezien": "2026-12-08T05:57:52.745105+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "08-12 06:57"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108834257/zuidoost-brabant-krijgt-1000-elektrische-deelfietsen-op-200-plekken-altijd-een-fiets-beschikbaar.html": {
+   "titel": "Zuidoost-Brabant krijgt 1000 elektrische deelfietsen op 200 plekken: `Altijd een fiets beschikbaar`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108834257/zuidoost-brabant-krijgt-1000-elektrische-deelfietsen-op-200-plekken-altijd-een-fiets-beschikbaar.html",
+   "tekst": "",
+   "datum": "2026-12-07T19:01:04+00:00",
+   "eerst_gezien": "2026-12-07T19:10:46.466966+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "07-12 20:01"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108834256/leo-en-leon-strijden-tegen-vuil-stickers-en-graffiti-we-hebben-een-lange-adem.html": {
+   "titel": "Leo en Leon strijden tegen vuil, stickers en graffiti: `We hebben een lange adem`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108834256/leo-en-leon-strijden-tegen-vuil-stickers-en-graffiti-we-hebben-een-lange-adem.html",
+   "tekst": "",
+   "datum": "2026-12-07T19:01:04+00:00",
+   "eerst_gezien": "2026-12-07T19:10:46.466966+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "07-12 20:01"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108834217/zuidoost-brabant-krijgt-1000-elektrische-deelfietsen-op-200-plekken-altijd-een-fiets-beschikbaar.html": {
+   "titel": "Zuidoost-Brabant krijgt 1000 elektrische deelfietsen op 200 plekken: `Altijd een fiets beschikbaar`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108834217/zuidoost-brabant-krijgt-1000-elektrische-deelfietsen-op-200-plekken-altijd-een-fiets-beschikbaar.html",
+   "tekst": "",
+   "datum": "2026-12-07T18:49:08+00:00",
+   "eerst_gezien": "2026-12-07T18:51:53.084495+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108834216/leo-en-leon-strijden-tegen-vuil-stickers-en-graffiti-we-hebben-een-lange-adem.html": {
+   "titel": "Leo en Leon strijden tegen vuil, stickers en graffiti: `We hebben een lange adem`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108834216/leo-en-leon-strijden-tegen-vuil-stickers-en-graffiti-we-hebben-een-lange-adem.html",
+   "tekst": "",
+   "datum": "2026-12-07T18:49:08+00:00",
+   "eerst_gezien": "2026-12-07T18:51:53.084495+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#071226104603a2deurnerit145907": {
+   "titel": "A2 Deurne Rit: 145907",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226104603a2deurnerit145907",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-07T10:46:03+01:00",
+   "eerst_gezien": "2026-12-07T09:59:23.746397+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "07-12 10:46"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108833841/imponerende-max-verstappen-laat-kenners-verbaasd-achter-is-hij-nu-al-de-favoriet-voor-2027.html": {
    "titel": "Imponerende Max Verstappen laat kenners verbaasd achter: is hij nu al dé favoriet voor 2027'",
@@ -7735,23 +7803,6 @@
    "prio": false,
    "tijd": "03-12 12:27"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226075726a2vlierdenrit145437": {
-   "titel": "A2 Vlierden Rit: 145437",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226075726a2vlierdenrit145437",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-06T07:57:26+01:00",
-   "eerst_gezien": "2026-12-06T07:15:25.463229+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "06-12 07:57"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108824045/heet-van-de-herdgang-poll-welk-resultaat-gaat-psv-boeken-tegen-atletico-madrid.html": {
    "titel": "Heet van de Herdgang | Poll: Welk resultaat gaat PSV boeken tegen Atlético Madrid'",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108824045/heet-van-de-herdgang-poll-welk-resultaat-gaat-psv-boeken-tegen-atletico-madrid.html",
@@ -7801,23 +7852,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "05-12 09:30"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#061226072314a2helmondrit145430": {
-   "titel": "A2 Helmond Rit: 145430",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#061226072314a2helmondrit145430",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-06T07:23:14+01:00",
-   "eerst_gezien": "2026-12-06T06:38:48.135471+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "06-12 07:23"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108824001/jaren-na-de-grote-flatbrand-in-eindhoven-moet-er-een-toren-met-215-appartementen-komen.html": {
    "titel": "Jaren na de grote flatbrand in Eindhoven moet er een toren met 215 appartementen komen",
@@ -9898,24 +9932,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 18:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108765878/sv-lierop-herovert-koppositie-svsh-vermorzelt-laagvlieger-liessel-en-sv-someren-dendert-door.html": {
-   "titel": "SV Lierop herovert koppositie, SVSH vermorzelt laagvlieger Liessel en SV Someren dendert door",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108765878/sv-lierop-herovert-koppositie-svsh-vermorzelt-laagvlieger-liessel-en-sv-someren-dendert-door.html",
-   "tekst": "Veel wedstrijden vonden afgelopen weekend geen doorgang in verband met de koude weersomstandigheden. De duels van NWC, SV Someren,...",
-   "datum": "2026-12-01T05:59:03+00:00",
-   "eerst_gezien": "2026-12-01T06:07:36.182151+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Deurne",
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 06:59"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108805871/willem-ii-loot-almere-city-in-achtste-finale-knvb-beker-psv-speelt-misschien-tegen-fc-eindhoven.html": {
    "titel": "Willem II loot Almere City in achtste finale KNVB Beker, PSV speelt (misschien) tegen FC Eindhoven",
@@ -14733,23 +14749,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.ed.nl/eindhoven/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven~a9c88f66/": {
-   "titel": "Ook vanuit Helmond, Nuenen en Woensel bus naar ASML in Eindhoven",
-   "link": "https://www.ed.nl/eindhoven/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven~a9c88f66/",
-   "tekst": "Ook vanuit Helmond gaat er vanaf 2029 een rechtstreekse bus rijden naar de nieuwe ASML-campus in Eindhoven. De nieuwe buslijn loopt van het station in Helmond, via Nuenen en winkelcentrum Woensel naar het nieuwe busstation op de ASML-campus.",
-   "datum": "2026-12-01T06:00:00+00:00",
-   "eerst_gezien": "2026-12-01T06:07:36.182151+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 07:00"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108780935/als-toptalent-kan-dakota-eindelijk-iets-terugdoen-voor-het-osse-museum-dat-haar-zo-dierbaar-is.html": {
    "titel": "Als toptalent kan Dakota eindelijk iets terugdoen voor het Osse museum dat haar zo dierbaar is",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108780935/als-toptalent-kan-dakota-eindelijk-iets-terugdoen-voor-het-osse-museum-dat-haar-zo-dierbaar-is.html",
@@ -15197,7 +15196,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "01-12 23:45"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108775916/brand-pal-naast-toren-van-kasteel-helmond-roept-vragen-op.html": {
    "titel": "Brand pal naast toren van Kasteel Helmond roept vragen op",
@@ -15957,39 +15957,6 @@
    "prio": false,
    "tijd": "01-12 08:13"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108766174/uittips-december-2026-dit-is-er-deze-maand-te-doen-in-eindhoven.html": {
-   "titel": "Uittips december 2026: dit is er deze maand te doen in Eindhoven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108766174/uittips-december-2026-dit-is-er-deze-maand-te-doen-in-eindhoven.html",
-   "tekst": "",
-   "datum": "2026-12-01T06:49:06+00:00",
-   "eerst_gezien": "2026-12-01T07:02:31.710187+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 07:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108765978/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven.html": {
-   "titel": "Ook vanuit Helmond, Nuenen en Woensel bus naar ASML in Eindhoven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108765978/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven.html",
-   "tekst": "",
-   "datum": "2026-12-01T06:13:25+00:00",
-   "eerst_gezien": "2026-12-01T06:26:00.918374+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108767420/niemand-sluit-iemand-voor-zijn-plezier-op-hoogleraar-kijkt-hoe-dwang-in-de-ggz-minder-kan.html": {
    "titel": "`Niemand sluit iemand voor zijn plezier op`, hoogleraar kijkt hoe dwang in de ggz minder kan",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108767420/niemand-sluit-iemand-voor-zijn-plezier-op-hoogleraar-kijkt-hoe-dwang-in-de-ggz-minder-kan.html",
@@ -16006,56 +15973,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "01-12 10:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108766239/van-daklozenopvang-naar-profvoetbalclub-thijs-eradus-aan-de-slag-bij-fc-eindhoven.html": {
-   "titel": "Van daklozenopvang naar profvoetbalclub: Thijs Eradus aan de slag bij FC Eindhoven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108766239/van-daklozenopvang-naar-profvoetbalclub-thijs-eradus-aan-de-slag-bij-fc-eindhoven.html",
-   "tekst": "",
-   "datum": "2026-12-01T07:01:05+00:00",
-   "eerst_gezien": "2026-12-01T07:02:31.710187+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 08:01"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108766139/uittips-december-2026-dit-is-er-deze-maand-te-doen-in-eindhoven.html": {
-   "titel": "Uittips december 2026: dit is er deze maand te doen in Eindhoven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108766139/uittips-december-2026-dit-is-er-deze-maand-te-doen-in-eindhoven.html",
-   "tekst": "",
-   "datum": "2026-12-01T06:43:18+00:00",
-   "eerst_gezien": "2026-12-01T06:43:53.367020+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-12 07:43"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108765917/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven.html": {
-   "titel": "Ook vanuit Helmond, Nuenen en Woensel bus naar ASML in Eindhoven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108765917/ook-vanuit-helmond-nuenen-en-woensel-bus-naar-asml-in-eindhoven.html",
-   "tekst": "",
-   "datum": "2026-12-01T06:04:20+00:00",
-   "eerst_gezien": "2026-12-01T06:07:36.182151+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
@@ -16088,12 +16005,12 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 10,
+   "aantal": 9,
    "fout": ""
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 3,
+   "aantal": 4,
    "fout": ""
   },
   "ED Asten": {
@@ -16173,7 +16090,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 16,
+   "aantal": 14,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -19401,15 +19318,111 @@
    "gem": [],
    "datum": "2026-09-09"
   },
+  "ECLI:NL:RVS:2026:5123": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5125": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5232": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:5233": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5245": {
+  "ECLI:NL:RVS:2026:5234": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5246": {
+  "ECLI:NL:RVS:2026:5254": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5311": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5312": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5314": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5494": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5324": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5495": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5325": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5327": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5331": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5332": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5335": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5336": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5337": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5340": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5342": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5343": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5348": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5349": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5352": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5353": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5354": {
    "gem": [],
    "datum": "2026-09-09"
   }
