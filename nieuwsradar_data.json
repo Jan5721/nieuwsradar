@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "09-12-2026 10:08",
+ "bijgewerkt": "09-12-2026 10:28",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65194/gemeente-deurne-bedankt-vrijwillige-beheerders-deurne-alert-v": {
    "titel": "Gemeente Deurne bedankt vrijwillige beheerders Deurne Alert voor hun inzet",
@@ -782,7 +782,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 10:00"
@@ -1822,7 +1822,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 10:05"
@@ -2012,7 +2012,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 10:05"
@@ -4307,7 +4307,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5062,6 +5062,23 @@
    "prio": false,
    "tijd": "07-12 13:05"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226100823a2helmondrit146780": {
+   "titel": "A2 Helmond Rit: 146780",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226100823a2helmondrit146780",
+   "tekst": "Ambulance 22-107 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-09T10:08:23+01:00",
+   "eerst_gezien": "2026-12-09T09:23:51.066142+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "09-12 10:08"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#091226100238a2deurnerit146772": {
    "titel": "A2 Deurne Rit: 146772",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226100238a2deurnerit146772",
@@ -5074,7 +5091,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "09-12 10:02"
@@ -16514,23 +16531,6 @@
    "prio": false,
    "tijd": "02-12 10:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108778807/petitie-voor-behoud-ah-supermarkt-aan-eindhovenseweg-in-geldrop.html": {
-   "titel": "Petitie voor behoud AH-supermarkt aan Eindhovenseweg in Geldrop",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108778807/petitie-voor-behoud-ah-supermarkt-aan-eindhovenseweg-in-geldrop.html",
-   "tekst": "",
-   "datum": "2026-12-02T09:19:03+00:00",
-   "eerst_gezien": "2026-12-02T09:25:23.122227+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 10:19"
-  },
   "https://www.omroepbrabant.nl/nieuws/6037106/man-56-uit-deurne-aangehouden-voor-saboteren-spoor-op-prinsjesdag": {
    "titel": "Man (56) uit Deurne aangehouden voor saboteren spoor op Prinsjesdag",
    "link": "https://www.omroepbrabant.nl/nieuws/6037106/man-56-uit-deurne-aangehouden-voor-saboteren-spoor-op-prinsjesdag",
@@ -16564,39 +16564,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 13:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108778773/wereldlichtjesdag-2026-hier-branden-de-kaarsjes-in-helmond.html": {
-   "titel": "Wereldlichtjesdag 2026: hier branden de kaarsjes in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108778773/wereldlichtjesdag-2026-hier-branden-de-kaarsjes-in-helmond.html",
-   "tekst": "",
-   "datum": "2026-12-02T09:13:26+00:00",
-   "eerst_gezien": "2026-12-02T09:25:23.122227+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 10:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108778772/petitie-voor-behoud-ah-supermarkt-aan-eindhovenseweg-in-geldrop.html": {
-   "titel": "Petitie voor behoud AH-supermarkt aan Eindhovenseweg in Geldrop",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108778772/petitie-voor-behoud-ah-supermarkt-aan-eindhovenseweg-in-geldrop.html",
-   "tekst": "",
-   "datum": "2026-12-02T09:13:25+00:00",
-   "eerst_gezien": "2026-12-02T09:25:23.122227+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108780343/derde-verdachte-aangehouden-na-saboteren-spoor-op-prinsjesdag.html": {
    "titel": "Derde verdachte aangehouden na saboteren spoor op Prinsjesdag",
@@ -16785,7 +16752,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 24,
+   "aantal": 25,
    "fout": ""
   },
   "112Brabant": {
@@ -19589,13 +19556,69 @@
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2024:5438": {
+  "ECLI:NL:RVS:2026:5992": {
    "gem": [],
-   "datum": "2024-12-24"
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5993": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:6003": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6004": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6006": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6007": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6010": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6017": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6019": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6025": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6036": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6037": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6043": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6044": {
+   "gem": [],
+   "datum": "2026-10-15"
   },
   "ECLI:NL:RVS:2024:4624": {
    "gem": [],
    "datum": "2024-11-13"
+  },
+  "ECLI:NL:RVS:2024:5438": {
+   "gem": [],
+   "datum": "2024-12-24"
   },
   "ECLI:NL:RVS:2024:1174": {
    "gem": [],
@@ -19605,13 +19628,13 @@
    "gem": [],
    "datum": "2026-10-15"
   },
-  "ECLI:NL:RVS:2026:3010": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3192": {
    "gem": [],
    "datum": "2026-06-03"
+  },
+  "ECLI:NL:RVS:2026:3010": {
+   "gem": [],
+   "datum": "2026-05-27"
   },
   "ECLI:NL:RVS:2026:3033": {
    "gem": [],
@@ -19965,6 +19988,10 @@
    "gem": [],
    "datum": "2026-09-30"
   },
+  "ECLI:NL:RVS:2026:5813": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
   "ECLI:NL:RVS:2026:5814": {
    "gem": [],
    "datum": "2026-09-30"
@@ -19973,17 +20000,141 @@
    "gem": [],
    "datum": "2026-09-30"
   },
+  "ECLI:NL:RVS:2026:5939": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
+  "ECLI:NL:RVS:2026:5940": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
+  "ECLI:NL:RVS:2026:5941": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
+  "ECLI:NL:RVS:2026:5942": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
   "ECLI:NL:RVS:2026:5854": {
    "gem": [],
    "datum": "2026-10-06"
   },
-  "ECLI:NL:RVS:2026:3967": {
+  "ECLI:NL:RVS:2026:3974": {
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:5479": {
+  "ECLI:NL:RVS:2026:3977": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3978": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:5411": {
    "gem": [],
    "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5475": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5480": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5481": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5491": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5125": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5233": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5234": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5246": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5254": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5312": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5313": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5319": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5494": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5332": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5336": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5340": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5345": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5354": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5419": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5401": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:4540": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2026:4730": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2026:4992": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4224": {
+   "gem": [],
+   "datum": "2026-07-14"
+  },
+  "ECLI:NL:RVS:2026:4303": {
+   "gem": [],
+   "datum": "2026-07-22"
   }
  }
 }
