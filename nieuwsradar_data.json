@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "09-12-2026 18:21",
+ "bijgewerkt": "09-12-2026 18:41",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65197/werk-van-stefan-bleekrode-te-zien-in-museum-de-wieger": {
    "titel": "Werk van Stefan Bleekrode te zien in museum De Wieger",
@@ -765,7 +765,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 18:11"
@@ -902,7 +902,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 18:11"
@@ -1022,7 +1022,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 18:11"
@@ -1107,7 +1107,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 18:11"
@@ -4499,6 +4499,73 @@
    "prio": false,
    "tijd": "04-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108855982/politie-vindt-43-kilo-vuurwerk-en-zelfgemaakte-explosieven-in-gemert-twee-jongeren-aangehouden.html": {
+   "titel": "Politie vindt 43 kilo vuurwerk en zelfgemaakte explosieven in Gemert: twee jongeren aangehouden",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855982/politie-vindt-43-kilo-vuurwerk-en-zelfgemaakte-explosieven-in-gemert-twee-jongeren-aangehouden.html",
+   "tekst": "",
+   "datum": "2026-12-09T17:31:03+00:00",
+   "eerst_gezien": "2026-12-09T17:37:11.572176+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 18:31"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108855980/groen-licht-voor-metamorfose-de-run-meer-details-volgend-jaar-bekend.html": {
+   "titel": "Groen licht voor metamorfose De Run; meer details volgend jaar bekend",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855980/groen-licht-voor-metamorfose-de-run-meer-details-volgend-jaar-bekend.html",
+   "tekst": "",
+   "datum": "2026-12-09T17:31:03+00:00",
+   "eerst_gezien": "2026-12-09T17:37:11.572176+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 18:31"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108855902/ijspret-in-centrum-geldrop-schaatsbaan-op-horecaplein-bij-opening-meteen-vol.html": {
+   "titel": "IJspret in centrum Geldrop; schaatsbaan op horecaplein bij opening meteen vol",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855902/ijspret-in-centrum-geldrop-schaatsbaan-op-horecaplein-bij-opening-meteen-vol.html",
+   "tekst": "",
+   "datum": "2026-12-09T17:19:05+00:00",
+   "eerst_gezien": "2026-12-09T17:37:11.572176+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 18:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108855900/ruim-negen-op-de-tien-inwoners-van-helmond-ademen-lucht-onder-strengere-europese-norm-voor-stikstofdioxide.html": {
+   "titel": "Ruim negen op de tien inwoners van Helmond ademen lucht onder strengere Europese norm voor stikstofdioxide",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855900/ruim-negen-op-de-tien-inwoners-van-helmond-ademen-lucht-onder-strengere-europese-norm-voor-stikstofdioxide.html",
+   "tekst": "",
+   "datum": "2026-12-09T17:19:05+00:00",
+   "eerst_gezien": "2026-12-09T17:37:11.572176+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108855848/ijspret-in-centrum-geldrop-schaatsbaan-op-horecaplein-bij-opening-meteen-vol.html": {
    "titel": "IJspret in centrum Geldrop; schaatsbaan op horecaplein bij opening meteen vol",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108855848/ijspret-in-centrum-geldrop-schaatsbaan-op-horecaplein-bij-opening-meteen-vol.html",
@@ -4511,10 +4578,9 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 18:13"
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108855846/talenten-psv-onderuit-tegen-leeftijdsgenoten-atletico-madrid-maar-wel-door-naar-knock-outfase.html": {
    "titel": "Talenten PSV onderuit tegen leeftijdsgenoten Atlético Madrid, maar wel door naar knock-outfase",
@@ -4528,7 +4594,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 18:13"
@@ -4545,7 +4611,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4561,7 +4627,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 18:01"
@@ -4579,7 +4645,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4595,7 +4661,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 18:01"
@@ -4749,90 +4815,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 17:25"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855311/fietser-steekt-weg-over-in-lierop-en-wordt-aangereden-door-auto.html": {
-   "titel": "Fietser steekt weg over in Lierop en wordt aangereden door auto",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855311/fietser-steekt-weg-over-in-lierop-en-wordt-aangereden-door-auto.html",
-   "tekst": "",
-   "datum": "2026-12-09T16:13:25+00:00",
-   "eerst_gezien": "2026-12-09T16:19:49.721793+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 17:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855162/live-youth-league-talenten-psv-weer-naast-leeftijdsgenoten-atletico-ditmer-scoort-met-zijn-rug.html": {
-   "titel": "LIVE Youth League | Talenten PSV weer naast leeftijdsgenoten Atlético: Ditmer scoort met zijn rug",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855162/live-youth-league-talenten-psv-weer-naast-leeftijdsgenoten-atletico-ditmer-scoort-met-zijn-rug.html",
-   "tekst": "",
-   "datum": "2026-12-09T15:55:06+00:00",
-   "eerst_gezien": "2026-12-09T15:59:19.671243+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 16:55"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855160/politie-vindt-43-kilo-vuurwerk-en-zelfgemaakte-explosieven-in-gemert-twee-jongeren-aangehouden.html": {
-   "titel": "Politie vindt 43 kilo vuurwerk en zelfgemaakte explosieven in Gemert: twee jongeren aangehouden",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855160/politie-vindt-43-kilo-vuurwerk-en-zelfgemaakte-explosieven-in-gemert-twee-jongeren-aangehouden.html",
-   "tekst": "",
-   "datum": "2026-12-09T15:55:06+00:00",
-   "eerst_gezien": "2026-12-09T15:59:19.671243+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 16:55"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855127/live-youth-league-talenten-psv-geven-voorsprong-uit-handen-tegen-leeftijdsgenoten-atletico.html": {
-   "titel": "LIVE Youth League | Talenten PSV geven voorsprong uit handen tegen leeftijdsgenoten Atlético",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855127/live-youth-league-talenten-psv-geven-voorsprong-uit-handen-tegen-leeftijdsgenoten-atletico.html",
-   "tekst": "",
-   "datum": "2026-12-09T15:49:10+00:00",
-   "eerst_gezien": "2026-12-09T15:59:19.671243+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 16:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855125/ggd-opent-nieuwe-jeugdgezondheidslocatie-in-helmond.html": {
-   "titel": "GGD opent nieuwe jeugdgezondheidslocatie in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855125/ggd-opent-nieuwe-jeugdgezondheidslocatie-in-helmond.html",
-   "tekst": "",
-   "datum": "2026-12-09T15:49:10+00:00",
-   "eerst_gezien": "2026-12-09T15:59:19.671243+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108848626/boer-henk-teelt-frambozen-zonder-gif-maar-krijgt-toch-een-waarschuwing-van-de-overheid.html": {
    "titel": "Boer Henk teelt frambozen zonder gif, maar krijgt tóch een waarschuwing van de overheid",
@@ -5290,6 +5272,57 @@
    "prio": false,
    "tijd": "07-12 16:53"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226183416p2bob02stankhindluchtbinnennieuwveldhelmond22323": {
+   "titel": "P 2 BOB-02 Stank/hind. lucht (binnen) Nieuwveld Helmond 223231",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226183416p2bob02stankhindluchtbinnennieuwveldhelmond22323",
+   "tekst": "Centrum monitorcode Brandweer Helmond BrabantZuidOost",
+   "datum": "2026-12-09T18:34:16+01:00",
+   "eerst_gezien": "2026-12-09T17:37:11.572176+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 brandweer",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "09-12 18:34"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226183024a1helmondrit147020": {
+   "titel": "A1 Helmond Rit: 147020",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226183024a1helmondrit147020",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-09T18:30:24+01:00",
+   "eerst_gezien": "2026-12-09T17:37:11.572176+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "09-12 18:30"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226182350a2deurnerit147014": {
+   "titel": "A2 Deurne Rit: 147014",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226182350a2deurnerit147014",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-09T18:23:50+01:00",
+   "eerst_gezien": "2026-12-09T17:37:11.572176+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "09-12 18:23"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#091226180823a2helmondrit147013": {
    "titel": "A2 Helmond Rit: 147013",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226180823a2helmondrit147013",
@@ -5302,7 +5335,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "09-12 18:08"
@@ -5799,6 +5832,90 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108855311/fietser-steekt-weg-over-in-lierop-en-wordt-aangereden-door-auto.html": {
+   "titel": "Fietser steekt weg over in Lierop en wordt aangereden door auto",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855311/fietser-steekt-weg-over-in-lierop-en-wordt-aangereden-door-auto.html",
+   "tekst": "",
+   "datum": "2026-12-09T16:13:25+00:00",
+   "eerst_gezien": "2026-12-09T16:19:49.721793+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 17:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108855162/live-youth-league-talenten-psv-weer-naast-leeftijdsgenoten-atletico-ditmer-scoort-met-zijn-rug.html": {
+   "titel": "LIVE Youth League | Talenten PSV weer naast leeftijdsgenoten Atlético: Ditmer scoort met zijn rug",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855162/live-youth-league-talenten-psv-weer-naast-leeftijdsgenoten-atletico-ditmer-scoort-met-zijn-rug.html",
+   "tekst": "",
+   "datum": "2026-12-09T15:55:06+00:00",
+   "eerst_gezien": "2026-12-09T15:59:19.671243+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 16:55"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108855160/politie-vindt-43-kilo-vuurwerk-en-zelfgemaakte-explosieven-in-gemert-twee-jongeren-aangehouden.html": {
+   "titel": "Politie vindt 43 kilo vuurwerk en zelfgemaakte explosieven in Gemert: twee jongeren aangehouden",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855160/politie-vindt-43-kilo-vuurwerk-en-zelfgemaakte-explosieven-in-gemert-twee-jongeren-aangehouden.html",
+   "tekst": "",
+   "datum": "2026-12-09T15:55:06+00:00",
+   "eerst_gezien": "2026-12-09T15:59:19.671243+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 16:55"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108855127/live-youth-league-talenten-psv-geven-voorsprong-uit-handen-tegen-leeftijdsgenoten-atletico.html": {
+   "titel": "LIVE Youth League | Talenten PSV geven voorsprong uit handen tegen leeftijdsgenoten Atlético",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855127/live-youth-league-talenten-psv-geven-voorsprong-uit-handen-tegen-leeftijdsgenoten-atletico.html",
+   "tekst": "",
+   "datum": "2026-12-09T15:49:10+00:00",
+   "eerst_gezien": "2026-12-09T15:59:19.671243+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 16:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108855125/ggd-opent-nieuwe-jeugdgezondheidslocatie-in-helmond.html": {
+   "titel": "GGD opent nieuwe jeugdgezondheidslocatie in Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855125/ggd-opent-nieuwe-jeugdgezondheidslocatie-in-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-09T15:49:10+00:00",
+   "eerst_gezien": "2026-12-09T15:59:19.671243+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108855124/huisgenoot-zwaargewond-na-steekpartij-in-eindhoven-dader-moet-7-maanden-de-cel-in.html": {
    "titel": "Huisgenoot zwaargewond na steekpartij in Eindhoven, dader moet 7 maanden de cel in",
@@ -16536,40 +16653,6 @@
    "prio": false,
    "tijd": "02-12 18:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108783035/aangekondigde-stakingen-busvervoer-van-de-baan-rust-keert-nu-voorlopig-weer-terug.html": {
-   "titel": "Aangekondigde stakingen busvervoer van de baan: ‘Rust keert nu voorlopig weer terug’",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108783035/aangekondigde-stakingen-busvervoer-van-de-baan-rust-keert-nu-voorlopig-weer-terug.html",
-   "tekst": "De vakbonden en werkgevers hebben een onderhandelingsresultaat bereikt over een nieuwe cao voor het streekvervoer. Hierdoor gaan de voor...",
-   "datum": "2026-12-02T17:29:09+00:00",
-   "eerst_gezien": "2026-12-02T17:33:29.945258+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 18:29"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108782996/helmondse-juwelier-bram-vecht-door-na-nederlaag-tegen-amerikaanse-internetgigant.html": {
-   "titel": "Helmondse juwelier Bram vecht door na nederlaag tegen Amerikaanse internetgigant",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108782996/helmondse-juwelier-bram-vecht-door-na-nederlaag-tegen-amerikaanse-internetgigant.html",
-   "tekst": "",
-   "datum": "2026-12-02T17:19:03+00:00",
-   "eerst_gezien": "2026-12-02T17:33:29.945258+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 18:19"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108784591/derde-verdachte-aangehouden-na-saboteren-spoor-op-prinsjesdag.html": {
    "titel": "Derde verdachte aangehouden na saboteren spoor op Prinsjesdag",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108784591/derde-verdachte-aangehouden-na-saboteren-spoor-op-prinsjesdag.html",
@@ -16736,7 +16819,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 20,
+   "aantal": 19,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -16756,7 +16839,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 29,
+   "aantal": 32,
    "fout": ""
   },
   "112Brabant": {
@@ -20376,9 +20459,25 @@
    "gem": [],
    "datum": "2026-07-29"
   },
+  "ECLI:NL:RVS:2026:5905": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2025:6327": {
+   "gem": [],
+   "datum": "2025-12-24"
+  },
+  "ECLI:NL:RVS:2026:4589": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
   "ECLI:NL:RVS:2026:4486": {
    "gem": [],
    "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:3871": {
+   "gem": [],
+   "datum": "2026-07-02"
   },
   "ECLI:NL:RVS:2026:5489": {
    "gem": [],
@@ -20388,23 +20487,19 @@
    "gem": [],
    "datum": "2026-10-19"
   },
+  "ECLI:NL:RVS:2026:6157": {
+   "gem": [],
+   "datum": "2026-10-19"
+  },
+  "ECLI:NL:RVS:2026:6029": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
   "ECLI:NL:RVS:2026:6030": {
    "gem": [],
    "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:6031": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6032": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
   "ECLI:NL:RVS:2026:6199": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6200": {
    "gem": [],
    "datum": "2026-10-21"
   }
