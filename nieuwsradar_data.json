@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "09-12-2026 03:30",
+ "bijgewerkt": "09-12-2026 03:49",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65161/ondernemerscafe-bespreekt-energievraagstukken": {
    "titel": "Ondernemerscafé bespreekt energievraagstukken",
@@ -4892,7 +4892,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "09-12 03:19"
@@ -19807,6 +19807,22 @@
    "gem": [],
    "datum": "2026-09-16"
   },
+  "ECLI:NL:RVS:2026:5481": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5482": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5487": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5490": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
   "ECLI:NL:RVS:2026:5491": {
    "gem": [],
    "datum": "2026-09-16"
@@ -19814,26 +19830,6 @@
   "ECLI:NL:RVS:2026:5492": {
    "gem": [],
    "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5493": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5108": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5123": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5125": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5232": {
-   "gem": [],
-   "datum": "2026-09-09"
   }
  }
 }
