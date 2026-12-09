@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "09-12-2026 13:23",
+ "bijgewerkt": "09-12-2026 13:44",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65196/hub-van-doornecollege-bezoekt-ruim-dertig-bedrijven": {
    "titel": "Hub van Doornecollege bezoekt ruim dertig bedrijven",
@@ -461,23 +461,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 08:44"
-  },
-  "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65046/deurnenaar-aangehouden-voor-spoorsabotage-op-prinsjesdag": {
-   "titel": "Deurnenaar aangehouden voor spoorsabotage op Prinsjesdag",
-   "link": "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65046/deurnenaar-aangehouden-voor-spoorsabotage-op-prinsjesdag",
-   "tekst": "DEURNE - Een 56-jarige man uit de gemeente Deurne is dinsdag aangehouden in het onderzoek naar de spoorsabotage op Prinsjesdag. De politie verdenkt hem van directe betrokkenheid bij de verstoringen op het spoor in Noord-Brabant. De man is dezelfde dag weer vrijgelaten, maar …",
-   "datum": "2026-12-02T13:37:00+01:00",
-   "eerst_gezien": "2026-12-02T12:53:02.589530+00:00",
-   "bron": "Weekblad voor Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "lokale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 13:37"
   },
   "https://www.peelbelangonline.nl/nieuws/algemeen/65133/kleurloze-jaarwisseling-in-asten-en-someren-er-komt-geen-vuur": {
    "titel": "Kleurloze jaarwisseling in Asten en Someren? ‘Er komt geen vuurwerkshow’",
@@ -1858,6 +1841,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 17:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6037106/spoorsabotage-op-prinsjesdag-man-56-uit-deurne-aangehouden": {
+   "titel": "Spoorsabotage op Prinsjesdag: man (56) uit Deurne aangehouden",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037106/spoorsabotage-op-prinsjesdag-man-56-uit-deurne-aangehouden",
+   "tekst": "2 december 2026 Voor de spoorsabotage op Prinsjesdag heeft de politie dinsdag een 56-jarige man uit Deurne opgepakt. Op de derde dinsdag van september werden in het buitengebied van Deurne spullen op het spoor gelegd. De man wordt ervan …",
+   "datum": "2026-12-09T12:39:16.271858+00:00",
+   "eerst_gezien": "2026-12-09T12:39:16.271858+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 13:39"
   },
   "https://www.omroepbrabant.nl/nieuws/6037024/nieuwe-huisregels-voor-opvanglocaties-oekraiense-ontheemden-in-deurne": {
    "titel": "Nieuwe huisregels voor opvanglocaties Oekraïense ontheemden in Deurne",
@@ -4391,7 +4391,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4407,7 +4407,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 13:13"
@@ -4424,7 +4424,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5130,38 +5130,39 @@
    "prio": false,
    "tijd": "07-12 13:09"
   },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226131338a2helmondrit146871": {
+   "titel": "A2 Helmond Rit: 146871",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226131338a2helmondrit146871",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-09T13:13:38+01:00",
+   "eerst_gezien": "2026-12-09T12:39:16.271858+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
    "gemeenten": [
-    "Someren"
+    "Helmond"
    ],
-   "soort": "Raad van State",
+   "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
+   "nieuw": true,
+   "dagen": 2,
    "prio": false,
-   "tijd": "18-11 01:00"
+   "tijd": "09-12 13:13"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850713/werknemer-valt-van-pallet-en-sterft-in-lierop-transportbedrijf-moet-nu-35000-euro-betalen.html": {
-   "titel": "Werknemer valt van pallet en sterft in Lierop, transportbedrijf moet nu 35.000 euro betalen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850713/werknemer-valt-van-pallet-en-sterft-in-lierop-transportbedrijf-moet-nu-35000-euro-betalen.html",
-   "tekst": "",
-   "datum": "2026-12-09T07:19:04+00:00",
-   "eerst_gezien": "2026-12-09T07:31:29.308225+00:00",
-   "bron": "Drimble Helmond",
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226131238a2helmondrit146870": {
+   "titel": "A2 Helmond Rit: 146870",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226131238a2helmondrit146870",
+   "tekst": "Ambulance 22-103 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-09T13:12:38+01:00",
+   "eerst_gezien": "2026-12-09T12:39:16.271858+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
    "gemeenten": [
-    "Someren"
+    "Helmond"
    ],
-   "soort": "verzamelsite",
+   "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "09-12 13:12"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#091226124838a2somerenrit146855": {
    "titel": "A2 Someren Rit: 146855",
@@ -5672,6 +5673,39 @@
    "dagen": 2,
    "prio": false,
    "tijd": "08-12 13:31"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108850713/werknemer-valt-van-pallet-en-sterft-in-lierop-transportbedrijf-moet-nu-35000-euro-betalen.html": {
+   "titel": "Werknemer valt van pallet en sterft in Lierop, transportbedrijf moet nu 35.000 euro betalen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850713/werknemer-valt-van-pallet-en-sterft-in-lierop-transportbedrijf-moet-nu-35000-euro-betalen.html",
+   "tekst": "",
+   "datum": "2026-12-09T07:19:04+00:00",
+   "eerst_gezien": "2026-12-09T07:31:29.308225+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.ed.nl/someren/carnavalsvereniging-de-kaauw-voetjes-haalt-kerstbomen-aan-huis-op-in-lierop-en-omgeving~acb32fc7/": {
    "titel": "Carnavalsvereniging De Kaauw Voetjes haalt kerstbomen aan huis op in Lierop en omgeving",
@@ -8761,23 +8795,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "06-12 18:53"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#071226133123a1deurnerit146037": {
-   "titel": "A1 Deurne Rit: 146037",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226133123a1deurnerit146037",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-07T13:31:23+01:00",
-   "eerst_gezien": "2026-12-07T12:31:00.336140+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "07-12 13:31"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108834384/leo-en-leon-scoren-punten-in-eindhovense-binnenstad-wat-we-zien-proberen-we-op-te-lossen.html": {
    "titel": "Leo en Leon scoren punten in Eindhovense binnenstad: `Wat we zien, proberen we op te lossen`",
@@ -16589,7 +16606,7 @@
  "bronnen": {
   "Weekblad voor Deurne": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 27,
    "fout": ""
   },
   "Peelbelang": {
@@ -16629,7 +16646,7 @@
   },
   "Omroep Brabant lokaal Deurne": {
    "ok": true,
-   "aantal": 22,
+   "aantal": 23,
    "fout": ""
   },
   "Omroep Brabant lokaal Asten": {
@@ -16704,7 +16721,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 32,
    "fout": ""
   },
   "112Brabant": {
@@ -19960,6 +19977,10 @@
    "gem": [],
    "datum": "2026-12-09"
   },
+  "ECLI:NL:RVS:2026:629": {
+   "gem": [],
+   "datum": "2026-02-04"
+  },
   "ECLI:NL:RVS:2026:2964": {
    "gem": [],
    "datum": "2026-05-13"
@@ -20288,19 +20309,7 @@
    "gem": [],
    "datum": "2026-10-16"
   },
-  "ECLI:NL:RVS:2026:6106": {
-   "gem": [],
-   "datum": "2026-10-16"
-  },
-  "ECLI:NL:RVS:2026:6107": {
-   "gem": [],
-   "datum": "2026-10-16"
-  },
   "ECLI:NL:RVS:2026:6109": {
-   "gem": [],
-   "datum": "2026-10-16"
-  },
-  "ECLI:NL:RVS:2026:6110": {
    "gem": [],
    "datum": "2026-10-16"
   },
@@ -20316,14 +20325,6 @@
    "gem": [],
    "datum": "2026-10-07"
   },
-  "ECLI:NL:RVS:2026:4444": {
-   "gem": [],
-   "datum": "2026-07-29"
-  },
-  "ECLI:NL:RVS:2026:5905": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
   "ECLI:NL:RVS:2025:6327": {
    "gem": [],
    "datum": "2025-12-24"
@@ -20332,29 +20333,49 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:4486": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:3871": {
-   "gem": [],
-   "datum": "2026-07-02"
-  },
-  "ECLI:NL:RVS:2026:5489": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:6130": {
-   "gem": [],
-   "datum": "2026-10-19"
-  },
   "ECLI:NL:RVS:2026:6157": {
    "gem": [],
    "datum": "2026-10-19"
   },
-  "ECLI:NL:RVS:2026:6029": {
+  "ECLI:NL:RVS:2026:6031": {
    "gem": [],
    "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6206": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6212": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5822": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
+  "ECLI:NL:RVS:2026:5783": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5807": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5816": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5479": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5345": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:4930": {
+   "gem": [],
+   "datum": "2026-08-26"
   }
  }
 }
