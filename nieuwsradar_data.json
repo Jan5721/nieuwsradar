@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "09-12-2026 12:25",
+ "bijgewerkt": "09-12-2026 12:44",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65196/hub-van-doornecollege-bezoekt-ruim-dertig-bedrijven": {
    "titel": "Hub van Doornecollege bezoekt ruim dertig bedrijven",
@@ -924,23 +924,6 @@
    "prio": false,
    "tijd": "08-12 16:00"
   },
-  "https://www.ed.nl/helmond/helmond-zoekt-duurzame-ondernemers-voor-de-groene-pluim~a4a69bc8/": {
-   "titel": "Helmond zoekt duurzame ondernemers voor De Groene Pluim",
-   "link": "https://www.ed.nl/helmond/helmond-zoekt-duurzame-ondernemers-voor-de-groene-pluim~a4a69bc8/",
-   "tekst": "De gemeente Helmond roept ondernemers op zich aan te melden voor De Groene Pluim. Aanmelden kan tot 8 januari. Eén organisatie ontvangt de waardering tijdens de Week van de Circulaire Economie van 11 tot en met 19 maart.",
-   "datum": "2026-12-08T13:46:18+00:00",
-   "eerst_gezien": "2026-12-08T14:35:37.906067+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 14:46"
-  },
   "https://www.ed.nl/deurne/afgelopen-week-11-meldingen-van-de-gemeente-over-onder-meer-bouw-in-deurne~a0954085/": {
    "titel": "Afgelopen week 11 meldingen van de gemeente over onder meer bouw in Deurne",
    "link": "https://www.ed.nl/deurne/afgelopen-week-11-meldingen-van-de-gemeente-over-onder-meer-bouw-in-deurne~a0954085/",
@@ -1077,6 +1060,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 11:35"
+  },
+  "https://www.ed.nl/someren/gratis-kerststukjes-maken-in-lierop~a4f40a40/": {
+   "titel": "Gratis kerststukjes maken in Lierop",
+   "link": "https://www.ed.nl/someren/gratis-kerststukjes-maken-in-lierop~a4f40a40/",
+   "tekst": "In de Huiskamer in Lierop is op dinsdag 15 december een middag om samen kerststukjes te maken. Iedereen is welkom.",
+   "datum": "2026-12-09T11:25:52+00:00",
+   "eerst_gezien": "2026-12-09T11:40:43.341531+00:00",
+   "bron": "ED Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 12:25"
   },
   "https://www.ed.nl/someren/kerstruil-bij-ruil-someren-voor-tweedehands-kerstdecoratie~a1f3dac7/": {
    "titel": "KerstRUIL bij RUIL Someren voor tweedehands kerstdecoratie",
@@ -1604,23 +1604,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 10:59"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6036136/aangepaste-openingstijden-milieustraat-helmond-in-december": {
-   "titel": "Aangepaste openingstijden milieustraat Helmond in december",
-   "link": "https://www.omroepbrabant.nl/nieuws/6036136/aangepaste-openingstijden-milieustraat-helmond-in-december",
-   "tekst": "25 november 2026 De milieustraat in Helmond heeft in december aangepaste openingstijden. Rond de feestdagen zijn er wijzigingen in de tijden waarop afval kan worden gebracht.",
-   "datum": "2026-12-02T14:28:07.817432+00:00",
-   "eerst_gezien": "2026-12-02T14:28:07.817432+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 15:28"
   },
   "https://www.omroepbrabant.nl/nieuws/6037908/aangepaste-openingstijden-in-deurne-tijdens-feestdagen": {
    "titel": "Aangepaste openingstijden in Deurne tijdens feestdagen",
@@ -5126,7 +5109,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "09-12 12:04"
@@ -5640,6 +5623,40 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.ed.nl/helmond/helmond-zoekt-duurzame-ondernemers-voor-de-groene-pluim~a4a69bc8/": {
+   "titel": "Helmond zoekt duurzame ondernemers voor De Groene Pluim",
+   "link": "https://www.ed.nl/helmond/helmond-zoekt-duurzame-ondernemers-voor-de-groene-pluim~a4a69bc8/",
+   "tekst": "De gemeente Helmond roept ondernemers op zich aan te melden voor De Groene Pluim. Aanmelden kan tot 8 januari. Eén organisatie ontvangt de waardering tijdens de Week van de Circulaire Economie van 11 tot en met 19 maart.",
+   "datum": "2026-12-08T13:46:18+00:00",
+   "eerst_gezien": "2026-12-08T14:35:37.906067+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "08-12 14:46"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6036136/aangepaste-openingstijden-milieustraat-helmond-in-december": {
+   "titel": "Aangepaste openingstijden milieustraat Helmond in december",
+   "link": "https://www.omroepbrabant.nl/nieuws/6036136/aangepaste-openingstijden-milieustraat-helmond-in-december",
+   "tekst": "25 november 2026 De milieustraat in Helmond heeft in december aangepaste openingstijden. Rond de feestdagen zijn er wijzigingen in de tijden waarop afval kan worden gebracht.",
+   "datum": "2026-12-02T14:28:07.817432+00:00",
+   "eerst_gezien": "2026-12-02T14:28:07.817432+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-12 15:28"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#081226115954a1deurnerit146418": {
    "titel": "A1 Deurne Rit: 146418",
@@ -8645,23 +8662,6 @@
    "prio": true,
    "tijd": "07-12 13:31"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#071226123625a2helenaveenrit145996": {
-   "titel": "A2 Helenaveen Rit: 145996",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226123625a2helenaveenrit145996",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-07T12:36:25+01:00",
-   "eerst_gezien": "2026-12-07T11:53:22.827551+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "07-12 12:36"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108834384/leo-en-leon-scoren-punten-in-eindhovense-binnenstad-wat-we-zien-proberen-we-op-te-lossen.html": {
    "titel": "Leo en Leon scoren punten in Eindhovense binnenstad: `Wat we zien, proberen we op te lossen`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108834384/leo-en-leon-scoren-punten-in-eindhovense-binnenstad-wat-we-zien-proberen-we-op-te-lossen.html",
@@ -10925,23 +10925,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 04:30"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108780065/music-unlimited-brengt-jonge-en-oude-muzikanten-samen-ter-afsluiting-van-muziekfeesten.html": {
-   "titel": "Music Unlimited brengt jonge en oude muzikanten samen ter afsluiting van Muziekfeesten",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108780065/music-unlimited-brengt-jonge-en-oude-muzikanten-samen-ter-afsluiting-van-muziekfeesten.html",
-   "tekst": "Music Unlimited is dit jaar de afsluiting van de Muziekfeesten in Someren-Eind. Het wordt een spetterend concert waarbij er zo´n honderdvijftien...",
-   "datum": "2026-12-02T11:29:05+00:00",
-   "eerst_gezien": "2026-12-02T11:39:13.056094+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 12:29"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108820186/mysterie-opgelost-achter-dit-vrolijke-beeld-in-de-kasteeltuin-schuilt-een-duister-verhaal.html": {
    "titel": "Mysterie opgelost: achter dit vrolijke beeld in de Kasteeltuin schuilt een duister verhaal",
@@ -15904,22 +15887,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108780067/opnieuw-verdachte-aangehouden-in-onderzoek-naar-spoorsabotage-prinsjesdag.html": {
-   "titel": "Opnieuw verdachte aangehouden in onderzoek naar spoorsabotage Prinsjesdag",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108780067/opnieuw-verdachte-aangehouden-in-onderzoek-naar-spoorsabotage-prinsjesdag.html",
-   "tekst": "",
-   "datum": "2026-12-02T11:29:07+00:00",
-   "eerst_gezien": "2026-12-02T11:39:13.056094+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108782967/aanrijding-op-spoor-in-brandevoort-geen-treinen-tussen-eindhoven-en-helmond.html": {
    "titel": "Aanrijding op spoor in Brandevoort: geen treinen tussen Eindhoven en Helmond",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108782967/aanrijding-op-spoor-in-brandevoort-geen-treinen-tussen-eindhoven-en-helmond.html",
@@ -16331,22 +16298,6 @@
    "prio": false,
    "tijd": "02-12 15:13"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108779980/derde-verdachte-aangehouden-na-saboteren-spoor-op-prinsjesdag.html": {
-   "titel": "Derde verdachte aangehouden na saboteren spoor op Prinsjesdag",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108779980/derde-verdachte-aangehouden-na-saboteren-spoor-op-prinsjesdag.html",
-   "tekst": "Den Haag - Er is een derde verdachte aangehouden in het onderzoek naar de incidenten op het spoor op Prinsjesdag. Het betreft een 56-jarige...",
-   "datum": "2026-12-02T11:22:05+00:00",
-   "eerst_gezien": "2026-12-02T11:39:13.056094+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.ed.nl/deurne/man-36-was-eerst-trots-maar-hoort-nu-12-jaar-cel-eisen-voor-moord-op-vriend-rob-in-zorginstelling-deurne~aa76ab1c/": {
    "titel": "Man (36) was eerst trots, maar hoort nu 12 jaar cel eisen voor moord op vriend Rob in zorginstelling Deurne",
    "link": "https://www.ed.nl/deurne/man-36-was-eerst-trots-maar-hoort-nu-12-jaar-cel-eisen-voor-moord-op-vriend-rob-in-zorginstelling-deurne~aa76ab1c/",
@@ -16482,22 +16433,6 @@
    "prio": false,
    "tijd": "02-12 12:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108780028/opnieuw-verdachte-aangehouden-in-onderzoek-naar-spoorsabotage-prinsjesdag.html": {
-   "titel": "Opnieuw verdachte aangehouden in onderzoek naar spoorsabotage Prinsjesdag",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108780028/opnieuw-verdachte-aangehouden-in-onderzoek-naar-spoorsabotage-prinsjesdag.html",
-   "tekst": "",
-   "datum": "2026-12-02T11:25:25+00:00",
-   "eerst_gezien": "2026-12-02T11:39:13.056094+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108781674/zo-zorgt-martijn-51-ervoor-dat-zijn-zoons-respect-voor-vrouwen-hebben-dat-heb-ik-ook-van-mijn-vader-geleerd.html": {
    "titel": "Zo zorgt Martijn (51) ervoor dat zijn zoons respect voor vrouwen hebben: `Dat heb ik ook van mijn vader geleerd`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108781674/zo-zorgt-martijn-51-ervoor-dat-zijn-zoons-respect-voor-vrouwen-hebben-dat-heb-ik-ook-van-mijn-vader-geleerd.html",
@@ -16616,23 +16551,6 @@
    "prio": false,
    "tijd": "02-12 12:51"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108780091/derde-verdachte-aangehouden-na-saboteren-spoor-op-prinsjesdag.html": {
-   "titel": "Derde verdachte aangehouden na saboteren spoor op Prinsjesdag",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108780091/derde-verdachte-aangehouden-na-saboteren-spoor-op-prinsjesdag.html",
-   "tekst": "Er is een derde verdachte aangehouden in het onderzoek naar de incidenten op het spoor op Prinsjesdag. Het betreft een 56-jarige man uit de gemeente...",
-   "datum": "2026-12-02T11:31:01+00:00",
-   "eerst_gezien": "2026-12-02T11:39:13.056094+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 12:31"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten",
@@ -16664,7 +16582,7 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 10,
+   "aantal": 9,
    "fout": ""
   },
   "ED Deurne": {
@@ -16679,7 +16597,7 @@
   },
   "ED Someren": {
    "ok": true,
-   "aantal": 5,
+   "aantal": 6,
    "fout": ""
   },
   "Omroep Brabant": {
@@ -16689,7 +16607,7 @@
   },
   "Omroep Brabant lokaal Helmond": {
    "ok": true,
-   "aantal": 27,
+   "aantal": 26,
    "fout": ""
   },
   "Omroep Brabant lokaal Deurne": {
@@ -20373,10 +20291,6 @@
    "gem": [],
    "datum": "2026-10-16"
   },
-  "ECLI:NL:RVS:2026:6119": {
-   "gem": [],
-   "datum": "2026-10-19"
-  },
   "ECLI:NL:RVS:2026:5900": {
    "gem": [],
    "datum": "2026-10-07"
@@ -20385,29 +20299,9 @@
    "gem": [],
    "datum": "2026-07-29"
   },
-  "ECLI:NL:RVS:2026:5905": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2025:6327": {
-   "gem": [],
-   "datum": "2025-12-24"
-  },
   "ECLI:NL:RVS:2026:4589": {
    "gem": [],
    "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:4486": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:3871": {
-   "gem": [],
-   "datum": "2026-07-02"
-  },
-  "ECLI:NL:RVS:2026:5489": {
-   "gem": [],
-   "datum": "2026-09-16"
   },
   "ECLI:NL:RVS:2026:6130": {
    "gem": [],
@@ -20422,6 +20316,26 @@
    "datum": "2026-10-21"
   },
   "ECLI:NL:RVS:2026:6030": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6031": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6199": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6209": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6210": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6211": {
    "gem": [],
    "datum": "2026-10-21"
   }
