@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "09-12-2026 11:07",
+ "bijgewerkt": "09-12-2026 11:26",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65196/hub-van-doornecollege-bezoekt-ruim-dertig-bedrijven": {
    "titel": "Hub van Doornecollege bezoekt ruim dertig bedrijven",
@@ -13,7 +13,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 10:54"
@@ -479,23 +479,6 @@
    "prio": false,
    "tijd": "02-12 13:37"
   },
-  "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65045/de-hasselbraam-neemt-vernieuwd-groen-schoolplein-in-gebruik": {
-   "titel": "De Hasselbraam neemt vernieuwd groen schoolplein in gebruik",
-   "link": "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65045/de-hasselbraam-neemt-vernieuwd-groen-schoolplein-in-gebruik",
-   "tekst": "DEURNE - De leerlingen van obs De Hasselbraam kunnen voortaan spelen op een vernieuwd, groen schoolplein. Na maanden van voorbereiding en overleg is het grotendeels betegelde plein veranderd in een groene speelomgeving met ruimte voor avontuur en ontdekking.",
-   "datum": "2026-12-02T11:19:00+01:00",
-   "eerst_gezien": "2026-12-02T10:23:08.809873+00:00",
-   "bron": "Weekblad voor Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "lokale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 11:19"
-  },
   "https://www.peelbelangonline.nl/nieuws/algemeen/65133/kleurloze-jaarwisseling-in-asten-en-someren-er-komt-geen-vuur": {
    "titel": "Kleurloze jaarwisseling in Asten en Someren? ‘Er komt geen vuurwerkshow’",
    "link": "https://www.peelbelangonline.nl/nieuws/algemeen/65133/kleurloze-jaarwisseling-in-asten-en-someren-er-komt-geen-vuur",
@@ -799,7 +782,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 11:01"
@@ -821,19 +804,19 @@
    "prio": false,
    "tijd": "09-12 10:00"
   },
-  "https://www.ed.nl/someren/werknemer-valt-van-pallet-en-sterft-in-lierop-transportbedrijf-moet-nu-35-000-euro-betalen~ad48d885/": {
-   "titel": "Werknemer valt van pallet en sterft in Lierop, transportbedrijf moet nu 35.000 euro betalen",
-   "link": "https://www.ed.nl/someren/werknemer-valt-van-pallet-en-sterft-in-lierop-transportbedrijf-moet-nu-35-000-euro-betalen~ad48d885/",
-   "tekst": "Een dodelijke val in Lierop tijdens het schuren en schilderen van een container komt Rutom Cargo op een boete van 35.000 euro te staan.",
+  "https://www.ed.nl/someren/werknemer-valt-van-pallet-en-sterft-in-lierop-transportbedrijf-moet-nu-90-000-euro-betalen~ad48d885/": {
+   "titel": "Werknemer valt van pallet en sterft in Lierop, transportbedrijf moet nu 90.000 euro betalen",
+   "link": "https://www.ed.nl/someren/werknemer-valt-van-pallet-en-sterft-in-lierop-transportbedrijf-moet-nu-90-000-euro-betalen~ad48d885/",
+   "tekst": "Een dodelijke val in Lierop tijdens het schuren en schilderen van een container komt Rutom Cargo op een boete van 90.000 euro te staan.",
    "datum": "2026-12-09T06:30:00+00:00",
-   "eerst_gezien": "2026-12-09T07:12:34.958014+00:00",
+   "eerst_gezien": "2026-12-09T10:23:14.746064+00:00",
    "bron": "ED Helmond",
    "gemeenten": [
     "Someren"
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 07:30"
@@ -970,7 +953,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 11:02"
@@ -991,6 +974,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 09:24"
+  },
+  "https://www.ed.nl/someren/werknemer-valt-van-pallet-en-sterft-in-lierop-transportbedrijf-moet-nu-35-000-euro-betalen~ad48d885/": {
+   "titel": "Werknemer valt van pallet en sterft in Lierop, transportbedrijf moet nu 35.000 euro betalen",
+   "link": "https://www.ed.nl/someren/werknemer-valt-van-pallet-en-sterft-in-lierop-transportbedrijf-moet-nu-35-000-euro-betalen~ad48d885/",
+   "tekst": "Een dodelijke val in Lierop tijdens het schuren en schilderen van een container komt Rutom Cargo op een boete van 90.000 euro te staan.",
+   "datum": "2026-12-09T06:30:00+00:00",
+   "eerst_gezien": "2026-12-09T07:12:34.958014+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 07:30"
   },
   "https://www.ed.nl/deurne/aantal-arme-inwoners-deurne-daalt-sinds-2023-amper-nog~a2fbc517/": {
    "titel": "Aantal arme inwoners Deurne daalt sinds 2023 amper nog",
@@ -1074,7 +1074,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 11:01"
@@ -1130,6 +1130,23 @@
    "prio": false,
    "tijd": "08-12 10:56"
   },
+  "https://www.ed.nl/someren/kerstruil-bij-ruil-someren-voor-tweedehands-kerstdecoratie~a1f3dac7/": {
+   "titel": "KerstRUIL bij RUIL Someren voor tweedehands kerstdecoratie",
+   "link": "https://www.ed.nl/someren/kerstruil-bij-ruil-someren-voor-tweedehands-kerstdecoratie~a1f3dac7/",
+   "tekst": "RUIL Someren houdt deze maand een speciale KerstRUIL voor kerstdecoratie. De ruilactie loopt van 2 tot en met 16 december in de winkel van RUIL Someren.",
+   "datum": "2026-12-09T10:21:25+00:00",
+   "eerst_gezien": "2026-12-09T10:23:14.746064+00:00",
+   "bron": "ED Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 11:21"
+  },
   "https://www.ed.nl/someren/afgelopen-week-16-meldingen-van-de-gemeente-over-bouw-bomenkap-en-verkeer-in-someren~a765ada5/": {
    "titel": "Afgelopen week 16 meldingen van de gemeente over bouw, bomenkap en verkeer in Someren",
    "link": "https://www.ed.nl/someren/afgelopen-week-16-meldingen-van-de-gemeente-over-bouw-bomenkap-en-verkeer-in-someren~a765ada5/",
@@ -1142,7 +1159,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 11:02"
@@ -1499,10 +1516,27 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 11:04"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6036988/nieuw-speeltoestel-geplaatst-in-helmondse-wijk-warande": {
+   "titel": "Nieuw speeltoestel geplaatst in Helmondse wijk Warande",
+   "link": "https://www.omroepbrabant.nl/nieuws/6036988/nieuw-speeltoestel-geplaatst-in-helmondse-wijk-warande",
+   "tekst": "1 december 2026 In de Helmondse wijk Warande is een nieuw speeltoestel geplaatst op het grasveld bij de Esdoornhof. Het initiatief kwam van buurtbewoners, die samenwerkten met de gemeente en de wijkraad. Na een jaar voorbereiding is de …",
+   "datum": "2026-12-09T10:23:14.746064+00:00",
+   "eerst_gezien": "2026-12-09T10:23:14.746064+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 11:23"
   },
   "https://www.omroepbrabant.nl/nieuws/6036959/politie-houdt-man-31-zonder-woonplaats-aan-voor-explosie-in-helmond": {
    "titel": "Politie houdt man (31) zonder woonplaats aan voor explosie in Helmond",
@@ -2034,15 +2068,33 @@
    "prio": false,
    "tijd": "03-12 15:30"
   },
+  "https://www.omroepbrabant.nl/nieuws/6038021/gillis-vecht-door-en-stapt-weer-naar-rechter-onderste-steen-moet-boven": {
+   "titel": "Gillis vecht door en stapt weer naar rechter: ‘Onderste steen moet boven’",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038021/gillis-vecht-door-en-stapt-weer-naar-rechter-onderste-steen-moet-boven",
+   "tekst": "",
+   "datum": "2026-12-09T10:23:14.746064+00:00",
+   "eerst_gezien": "2026-12-09T10:23:14.746064+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 11:23"
+  },
   "https://www.omroepbrabant.nl/nieuws/6037304/open-dag-asielopvang-kanaalweg-in-asten": {
    "titel": "Open dag asielopvang Kanaalweg in Asten",
    "link": "https://www.omroepbrabant.nl/nieuws/6037304/open-dag-asielopvang-kanaalweg-in-asten",
-   "tekst": "",
+   "tekst": "Op woensdag 16 december opent de tijdelijke asielopvang aan de Kanaalweg in Asten haar deuren voor omwonenden en inwoners van Asten en Someren. Van vijf tot acht uur ’s avonds kun je een kijkje nemen op de locatie. De opvang wordt pas na …",
    "datum": "2026-12-03T12:38:46.068743+00:00",
    "eerst_gezien": "2026-12-03T12:38:46.068743+00:00",
    "bron": "Omroep Brabant lokaal Asten",
    "gemeenten": [
-    "Asten"
+    "Asten",
+    "Someren"
    ],
    "soort": "regionale omroep",
    "betaald": false,
@@ -2071,7 +2123,7 @@
   "https://www.omroepbrabant.nl/nieuws/6036331/waterstoring-rond-de-logtenstraat-in-asten": {
    "titel": "Waterstoring rond de Logtenstraat in Asten",
    "link": "https://www.omroepbrabant.nl/nieuws/6036331/waterstoring-rond-de-logtenstraat-in-asten",
-   "tekst": "De waterstoring door een lekkage in en rond de Logtenstraat in Asten is opgelost. Bewoners hadden sinds vanochtend last van geen water, lage waterdruk of bruin water.",
+   "tekst": "26 november 2026 De waterstoring door een lekkage in en rond de Logtenstraat in Asten is opgelost. Bewoners hadden sinds vanochtend last van geen water, lage waterdruk of bruin water.",
    "datum": "2026-12-03T12:19:47.919087+00:00",
    "eerst_gezien": "2026-12-03T12:19:47.919087+00:00",
    "bron": "Omroep Brabant lokaal Asten",
@@ -4380,19 +4432,150 @@
    "prio": false,
    "tijd": "04-12 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108851433/weekendtips-deze-dingen-doe-je-in-helmond-11-13-december.html": {
-   "titel": "Weekendtips: deze dingen doe je in Helmond (11-13 december)",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108851433/weekendtips-deze-dingen-doe-je-in-helmond-11-13-december.html",
+  "https://drimble.nl/regio/noord-brabant/helmond/108852113/bram-17-neemt-het-vlierdense-jeugdtoneel-bij-laatste-uitvoering-dan-maar-zelf-op-sleeptouw.html": {
+   "titel": "Bram (17) neemt het Vlierdense jeugdtoneel bij laatste uitvoering dan maar zelf op sleeptouw",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108852113/bram-17-neemt-het-vlierdense-jeugdtoneel-bij-laatste-uitvoering-dan-maar-zelf-op-sleeptouw.html",
    "tekst": "",
-   "datum": "2026-12-09T09:04:23+00:00",
-   "eerst_gezien": "2026-12-09T09:05:21.692056+00:00",
+   "datum": "2026-12-09T10:19:05+00:00",
+   "eerst_gezien": "2026-12-09T10:23:14.746064+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 11:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108852112/afgelopen-week-19-meldingen-van-de-gemeente-over-onder-meer-bouw-in-helmond.html": {
+   "titel": "Afgelopen week 19 meldingen van de gemeente over onder meer bouw in Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108852112/afgelopen-week-19-meldingen-van-de-gemeente-over-onder-meer-bouw-in-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-09T10:19:05+00:00",
+   "eerst_gezien": "2026-12-09T10:23:14.746064+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108852069/bram-17-neemt-het-vlierdense-jeugdtoneel-bij-laatste-uitvoering-dan-maar-zelf-op-sleeptouw.html": {
+   "titel": "Bram (17) neemt het Vlierdense jeugdtoneel bij laatste uitvoering dan maar zelf op sleeptouw",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108852069/bram-17-neemt-het-vlierdense-jeugdtoneel-bij-laatste-uitvoering-dan-maar-zelf-op-sleeptouw.html",
+   "tekst": "",
+   "datum": "2026-12-09T10:13:25+00:00",
+   "eerst_gezien": "2026-12-09T10:23:14.746064+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108852068/afgelopen-week-19-meldingen-van-de-gemeente-over-onder-meer-bouw-in-helmond.html": {
+   "titel": "Afgelopen week 19 meldingen van de gemeente over onder meer bouw in Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108852068/afgelopen-week-19-meldingen-van-de-gemeente-over-onder-meer-bouw-in-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-09T10:13:25+00:00",
+   "eerst_gezien": "2026-12-09T10:23:14.746064+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108851809/van-de-tongelreep-tot-plopsaland-zo-houdt-sem-in-veldhoven-het-zwemwater-veilig-schoon-en-een-tikje-minder-chemisch.html": {
+   "titel": "Van de Tongelreep tot Plopsaland: zo houdt SEM in Veldhoven het zwemwater veilig, schoon en een tikje minder chemisch",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108851809/van-de-tongelreep-tot-plopsaland-zo-houdt-sem-in-veldhoven-het-zwemwater-veilig-schoon-en-een-tikje-minder-chemisch.html",
+   "tekst": "",
+   "datum": "2026-12-09T09:49:07+00:00",
+   "eerst_gezien": "2026-12-09T10:23:14.746064+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 10:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108851624/eindhovense-politiek-liever-meer-geld-voor-streekomroep-dan-nieuw-mediafonds.html": {
+   "titel": "Eindhovense politiek: liever meer geld voor streekomroep dan nieuw mediafonds",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108851624/eindhovense-politiek-liever-meer-geld-voor-streekomroep-dan-nieuw-mediafonds.html",
+   "tekst": "",
+   "datum": "2026-12-09T09:25:13+00:00",
+   "eerst_gezien": "2026-12-09T10:23:14.746064+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 10:25"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108851577/weekendtips-deze-dingen-doe-je-in-helmond-11-13-december.html": {
+   "titel": "Weekendtips: deze dingen doe je in Helmond (11-13 december)",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108851577/weekendtips-deze-dingen-doe-je-in-helmond-11-13-december.html",
+   "tekst": "",
+   "datum": "2026-12-09T09:19:04+00:00",
+   "eerst_gezien": "2026-12-09T10:23:14.746064+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108851576/eindhovense-politiek-liever-meer-geld-voor-streekomroep-dan-nieuw-mediafonds.html": {
+   "titel": "Eindhovense politiek: liever meer geld voor streekomroep dan nieuw mediafonds",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108851576/eindhovense-politiek-liever-meer-geld-voor-streekomroep-dan-nieuw-mediafonds.html",
+   "tekst": "",
+   "datum": "2026-12-09T09:19:04+00:00",
+   "eerst_gezien": "2026-12-09T10:23:14.746064+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108851533/weekendtips-deze-dingen-doe-je-in-helmond-11-13-december.html": {
+   "titel": "Weekendtips: deze dingen doe je in Helmond (11-13 december)",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108851533/weekendtips-deze-dingen-doe-je-in-helmond-11-13-december.html",
+   "tekst": "",
+   "datum": "2026-12-09T09:13:23+00:00",
+   "eerst_gezien": "2026-12-09T10:23:14.746064+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false
   },
@@ -4511,186 +4694,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 07:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850437/transportbedrijf-in-lierop-krijgt-boete-van-35000-euro-na-dodelijke-val-van-poolse-werknemer.html": {
-   "titel": "Transportbedrijf in Lierop krijgt boete van 35.000 euro na dodelijke val van Poolse werknemer",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850437/transportbedrijf-in-lierop-krijgt-boete-van-35000-euro-na-dodelijke-val-van-poolse-werknemer.html",
-   "tekst": "",
-   "datum": "2026-12-09T06:37:13+00:00",
-   "eerst_gezien": "2026-12-09T06:53:32.891259+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850397/atletico-trainer-simeone-complimenteert-moedig-psv-en-bedankt-bosz-voor-zijn-vriendelijke-woorden.html": {
-   "titel": "Atlético-trainer Simeone complimenteert `moedig` PSV en bedankt Bosz `voor zijn vriendelijke woorden`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850397/atletico-trainer-simeone-complimenteert-moedig-psv-en-bedankt-bosz-voor-zijn-vriendelijke-woorden.html",
-   "tekst": "",
-   "datum": "2026-12-09T06:31:03+00:00",
-   "eerst_gezien": "2026-12-09T06:33:58.700581+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850395/jip-30-vult-elke-dag-haar-taartenautomaat-met-honderden-brownies-koekjes-en-andere-lekkernijen-op-tiktok-is-het-ontploft.html": {
-   "titel": "Jip (30) vult elke dag haar taartenautomaat met honderden brownies, koekjes en andere lekkernijen: op TikTok is het `ontploft`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850395/jip-30-vult-elke-dag-haar-taartenautomaat-met-honderden-brownies-koekjes-en-andere-lekkernijen-op-tiktok-is-het-ontploft.html",
-   "tekst": "",
-   "datum": "2026-12-09T06:31:03+00:00",
-   "eerst_gezien": "2026-12-09T06:33:58.700581+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850394/transportbedrijf-in-lierop-krijgt-boete-van-35000-euro-na-dodelijke-val-van-poolse-werknemer.html": {
-   "titel": "Transportbedrijf in Lierop krijgt boete van 35.000 euro na dodelijke val van Poolse werknemer",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850394/transportbedrijf-in-lierop-krijgt-boete-van-35000-euro-na-dodelijke-val-van-poolse-werknemer.html",
-   "tekst": "",
-   "datum": "2026-12-09T06:31:03+00:00",
-   "eerst_gezien": "2026-12-09T06:33:58.700581+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850340/in-2012-viel-de-fiod-zijn-villa-in-eindhoven-binnen-na-veertien-jaar-moet-oud-directeur-laurentius-alsnog-de-cel-in.html": {
-   "titel": "In 2012 viel de FIOD zijn villa in Eindhoven binnen, na veertien jaar moet oud-directeur Laurentius alsnog de cel in",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850340/in-2012-viel-de-fiod-zijn-villa-in-eindhoven-binnen-na-veertien-jaar-moet-oud-directeur-laurentius-alsnog-de-cel-in.html",
-   "tekst": "",
-   "datum": "2026-12-09T06:19:04+00:00",
-   "eerst_gezien": "2026-12-09T06:33:58.700581+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 07:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850337/kerstman-foodplein-en-kerstboomwerpen-op-wintermarkt-in-neerkant.html": {
-   "titel": "Kerstman, foodplein en kerstboomwerpen op Wintermarkt in Neerkant",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850337/kerstman-foodplein-en-kerstboomwerpen-op-wintermarkt-in-neerkant.html",
-   "tekst": "",
-   "datum": "2026-12-09T06:19:04+00:00",
-   "eerst_gezien": "2026-12-09T06:33:58.700581+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850320/ex-man-ontdekt-dat-gemeente-veldhoven-zijn-ex-als-anonieme-bron-gebruikte-door-lakfout.html": {
-   "titel": "Ex-man ontdekt dat gemeente Veldhoven zijn ex als anonieme bron gebruikte door lakfout",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850320/ex-man-ontdekt-dat-gemeente-veldhoven-zijn-ex-als-anonieme-bron-gebruikte-door-lakfout.html",
-   "tekst": "",
-   "datum": "2026-12-09T06:13:25+00:00",
-   "eerst_gezien": "2026-12-09T06:14:56.147660+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 07:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850318/kerstman-foodplein-en-kerstboomwerpen-op-wintermarkt-in-neerkant.html": {
-   "titel": "Kerstman, foodplein en kerstboomwerpen op Wintermarkt in Neerkant",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850318/kerstman-foodplein-en-kerstboomwerpen-op-wintermarkt-in-neerkant.html",
-   "tekst": "",
-   "datum": "2026-12-09T06:13:25+00:00",
-   "eerst_gezien": "2026-12-09T06:14:56.147660+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850240/ex-man-ontdekt-dat-gemeente-veldhoven-zijn-ex-als-anonieme-bron-gebruikte-door-lakfout.html": {
-   "titel": "Ex-man ontdekt dat gemeente Veldhoven zijn ex als anonieme bron gebruikte door lakfout",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850240/ex-man-ontdekt-dat-gemeente-veldhoven-zijn-ex-als-anonieme-bron-gebruikte-door-lakfout.html",
-   "tekst": "",
-   "datum": "2026-12-09T06:01:04+00:00",
-   "eerst_gezien": "2026-12-09T06:14:56.147660+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850200/7-ton-in-de-kruipruimte-en-enveloppen-met-geld-oud-directeur-bredase-woningcorporatie-moet-na-veertien-jaar-alsnog-de-cel-in.html": {
-   "titel": "7 ton in de kruipruimte en enveloppen met geld: oud-directeur Bredase woningcorporatie moet na veertien jaar alsnog de cel in",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850200/7-ton-in-de-kruipruimte-en-enveloppen-met-geld-oud-directeur-bredase-woningcorporatie-moet-na-veertien-jaar-alsnog-de-cel-in.html",
-   "tekst": "",
-   "datum": "2026-12-09T05:49:07+00:00",
-   "eerst_gezien": "2026-12-09T05:54:52.106147+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 06:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850199/veldhoven-bracht-vrouw-mogelijk-in-gevaar-door-haar-naam-niet-goed-weg-te-lakken-in-adresonderzoek-ex-man.html": {
-   "titel": "Veldhoven bracht vrouw mogelijk in gevaar door haar naam niet goed weg te lakken in adresonderzoek ex-man",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850199/veldhoven-bracht-vrouw-mogelijk-in-gevaar-door-haar-naam-niet-goed-weg-te-lakken-in-adresonderzoek-ex-man.html",
-   "tekst": "",
-   "datum": "2026-12-09T05:49:07+00:00",
-   "eerst_gezien": "2026-12-09T05:54:52.106147+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 06:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108848626/boer-henk-teelt-frambozen-zonder-gif-maar-krijgt-toch-een-waarschuwing-van-de-overheid.html": {
    "titel": "Boer Henk teelt frambozen zonder gif, maar krijgt tóch een waarschuwing van de overheid",
@@ -4980,6 +4983,40 @@
    "prio": false,
    "tijd": "04-12 17:59"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108851837/steun-carnavalsverenigingen-uit-lierop-en-someren-eind-kaauw-voetjes-en-plattevonder-halen-kerstbomen-op.html": {
+   "titel": "Steun carnavalsverenigingen uit Lierop en Someren-Eind; Kaauw Voetjes en Plattevonder halen kerstbomen op",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108851837/steun-carnavalsverenigingen-uit-lierop-en-someren-eind-kaauw-voetjes-en-plattevonder-halen-kerstbomen-op.html",
+   "tekst": "Sinterklaas is het land net uit en dat betekent dat de kerstdagen voor de deur staan. In het nieuwe kalenderjaar helpen De Plattevonder...",
+   "datum": "2026-12-09T09:53:03+00:00",
+   "eerst_gezien": "2026-12-09T10:23:14.746064+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 10:53"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108851835/nieuwbouwproject-groeneweg-someren-heide-komt-steeds-dichterbij-inschrijven-mogelijk-vanaf-voorjaar-2027.html": {
+   "titel": "Nieuwbouwproject Groeneweg Someren-Heide komt steeds dichterbij: inschrijven mogelijk vanaf voorjaar 2027",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108851835/nieuwbouwproject-groeneweg-someren-heide-komt-steeds-dichterbij-inschrijven-mogelijk-vanaf-voorjaar-2027.html",
+   "tekst": "De plannen voor nieuwbouwproject Groeneweg in Someren-Heide worden steeds concreter. De Groeneweg, aan de rand van het dorp, krijgt...",
+   "datum": "2026-12-09T09:53:02+00:00",
+   "eerst_gezien": "2026-12-09T10:23:14.746064+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 10:53"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108843786/fotos-gemeente-someren-eert-vrijwilligers-tijdens-dag-van-de-vrijwilliger.html": {
    "titel": "[FOTO´S] Gemeente Someren eert vrijwilligers tijdens Dag van de Vrijwilliger",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108843786/fotos-gemeente-someren-eert-vrijwilligers-tijdens-dag-van-de-vrijwilliger.html",
@@ -5129,23 +5166,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 13:09"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108830758/nemelaer-deelt-de-punten-met-koploper-someren.html": {
-   "titel": "Nemelaer deelt de punten met koploper Someren",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108830758/nemelaer-deelt-de-punten-met-koploper-someren.html",
-   "tekst": "Haaren .nu plaatste het volgende bericht op hun website: Nemelaer deelt de punten met koploper Someren.",
-   "datum": "2026-12-07T12:05:03+00:00",
-   "eerst_gezien": "2026-12-07T12:13:25.153118+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 13:05"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#091226104256a1helmondrit146793": {
    "titel": "A1 Helmond Rit: 146793",
@@ -5622,6 +5642,219 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108851433/weekendtips-deze-dingen-doe-je-in-helmond-11-13-december.html": {
+   "titel": "Weekendtips: deze dingen doe je in Helmond (11-13 december)",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108851433/weekendtips-deze-dingen-doe-je-in-helmond-11-13-december.html",
+   "tekst": "",
+   "datum": "2026-12-09T09:04:23+00:00",
+   "eerst_gezien": "2026-12-09T09:05:21.692056+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108850437/transportbedrijf-in-lierop-krijgt-boete-van-35000-euro-na-dodelijke-val-van-poolse-werknemer.html": {
+   "titel": "Transportbedrijf in Lierop krijgt boete van 35.000 euro na dodelijke val van Poolse werknemer",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850437/transportbedrijf-in-lierop-krijgt-boete-van-35000-euro-na-dodelijke-val-van-poolse-werknemer.html",
+   "tekst": "",
+   "datum": "2026-12-09T06:37:13+00:00",
+   "eerst_gezien": "2026-12-09T06:53:32.891259+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108850397/atletico-trainer-simeone-complimenteert-moedig-psv-en-bedankt-bosz-voor-zijn-vriendelijke-woorden.html": {
+   "titel": "Atlético-trainer Simeone complimenteert `moedig` PSV en bedankt Bosz `voor zijn vriendelijke woorden`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850397/atletico-trainer-simeone-complimenteert-moedig-psv-en-bedankt-bosz-voor-zijn-vriendelijke-woorden.html",
+   "tekst": "",
+   "datum": "2026-12-09T06:31:03+00:00",
+   "eerst_gezien": "2026-12-09T06:33:58.700581+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108850395/jip-30-vult-elke-dag-haar-taartenautomaat-met-honderden-brownies-koekjes-en-andere-lekkernijen-op-tiktok-is-het-ontploft.html": {
+   "titel": "Jip (30) vult elke dag haar taartenautomaat met honderden brownies, koekjes en andere lekkernijen: op TikTok is het `ontploft`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850395/jip-30-vult-elke-dag-haar-taartenautomaat-met-honderden-brownies-koekjes-en-andere-lekkernijen-op-tiktok-is-het-ontploft.html",
+   "tekst": "",
+   "datum": "2026-12-09T06:31:03+00:00",
+   "eerst_gezien": "2026-12-09T06:33:58.700581+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108850394/transportbedrijf-in-lierop-krijgt-boete-van-35000-euro-na-dodelijke-val-van-poolse-werknemer.html": {
+   "titel": "Transportbedrijf in Lierop krijgt boete van 35.000 euro na dodelijke val van Poolse werknemer",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850394/transportbedrijf-in-lierop-krijgt-boete-van-35000-euro-na-dodelijke-val-van-poolse-werknemer.html",
+   "tekst": "",
+   "datum": "2026-12-09T06:31:03+00:00",
+   "eerst_gezien": "2026-12-09T06:33:58.700581+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108850340/in-2012-viel-de-fiod-zijn-villa-in-eindhoven-binnen-na-veertien-jaar-moet-oud-directeur-laurentius-alsnog-de-cel-in.html": {
+   "titel": "In 2012 viel de FIOD zijn villa in Eindhoven binnen, na veertien jaar moet oud-directeur Laurentius alsnog de cel in",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850340/in-2012-viel-de-fiod-zijn-villa-in-eindhoven-binnen-na-veertien-jaar-moet-oud-directeur-laurentius-alsnog-de-cel-in.html",
+   "tekst": "",
+   "datum": "2026-12-09T06:19:04+00:00",
+   "eerst_gezien": "2026-12-09T06:33:58.700581+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 07:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108850337/kerstman-foodplein-en-kerstboomwerpen-op-wintermarkt-in-neerkant.html": {
+   "titel": "Kerstman, foodplein en kerstboomwerpen op Wintermarkt in Neerkant",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850337/kerstman-foodplein-en-kerstboomwerpen-op-wintermarkt-in-neerkant.html",
+   "tekst": "",
+   "datum": "2026-12-09T06:19:04+00:00",
+   "eerst_gezien": "2026-12-09T06:33:58.700581+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108850320/ex-man-ontdekt-dat-gemeente-veldhoven-zijn-ex-als-anonieme-bron-gebruikte-door-lakfout.html": {
+   "titel": "Ex-man ontdekt dat gemeente Veldhoven zijn ex als anonieme bron gebruikte door lakfout",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850320/ex-man-ontdekt-dat-gemeente-veldhoven-zijn-ex-als-anonieme-bron-gebruikte-door-lakfout.html",
+   "tekst": "",
+   "datum": "2026-12-09T06:13:25+00:00",
+   "eerst_gezien": "2026-12-09T06:14:56.147660+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 07:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108850318/kerstman-foodplein-en-kerstboomwerpen-op-wintermarkt-in-neerkant.html": {
+   "titel": "Kerstman, foodplein en kerstboomwerpen op Wintermarkt in Neerkant",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850318/kerstman-foodplein-en-kerstboomwerpen-op-wintermarkt-in-neerkant.html",
+   "tekst": "",
+   "datum": "2026-12-09T06:13:25+00:00",
+   "eerst_gezien": "2026-12-09T06:14:56.147660+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108850240/ex-man-ontdekt-dat-gemeente-veldhoven-zijn-ex-als-anonieme-bron-gebruikte-door-lakfout.html": {
+   "titel": "Ex-man ontdekt dat gemeente Veldhoven zijn ex als anonieme bron gebruikte door lakfout",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850240/ex-man-ontdekt-dat-gemeente-veldhoven-zijn-ex-als-anonieme-bron-gebruikte-door-lakfout.html",
+   "tekst": "",
+   "datum": "2026-12-09T06:01:04+00:00",
+   "eerst_gezien": "2026-12-09T06:14:56.147660+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108850200/7-ton-in-de-kruipruimte-en-enveloppen-met-geld-oud-directeur-bredase-woningcorporatie-moet-na-veertien-jaar-alsnog-de-cel-in.html": {
+   "titel": "7 ton in de kruipruimte en enveloppen met geld: oud-directeur Bredase woningcorporatie moet na veertien jaar alsnog de cel in",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850200/7-ton-in-de-kruipruimte-en-enveloppen-met-geld-oud-directeur-bredase-woningcorporatie-moet-na-veertien-jaar-alsnog-de-cel-in.html",
+   "tekst": "",
+   "datum": "2026-12-09T05:49:07+00:00",
+   "eerst_gezien": "2026-12-09T05:54:52.106147+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 06:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108850199/veldhoven-bracht-vrouw-mogelijk-in-gevaar-door-haar-naam-niet-goed-weg-te-lakken-in-adresonderzoek-ex-man.html": {
+   "titel": "Veldhoven bracht vrouw mogelijk in gevaar door haar naam niet goed weg te lakken in adresonderzoek ex-man",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850199/veldhoven-bracht-vrouw-mogelijk-in-gevaar-door-haar-naam-niet-goed-weg-te-lakken-in-adresonderzoek-ex-man.html",
+   "tekst": "",
+   "datum": "2026-12-09T05:49:07+00:00",
+   "eerst_gezien": "2026-12-09T05:54:52.106147+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 06:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108830758/nemelaer-deelt-de-punten-met-koploper-someren.html": {
+   "titel": "Nemelaer deelt de punten met koploper Someren",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108830758/nemelaer-deelt-de-punten-met-koploper-someren.html",
+   "tekst": "Haaren .nu plaatste het volgende bericht op hun website: Nemelaer deelt de punten met koploper Someren.",
+   "datum": "2026-12-07T12:05:03+00:00",
+   "eerst_gezien": "2026-12-07T12:13:25.153118+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "07-12 13:05"
   },
   "https://www.ed.nl/helmond/baas-over-de-snoepzakken-jamin-helmond-zoekt-een-nieuwe-eigenaar~a24efc0f/": {
    "titel": "Baas over de snoepzakken: Jamin Helmond zoekt een nieuwe eigenaar",
@@ -8410,23 +8643,6 @@
    "dagen": 2,
    "prio": true,
    "tijd": "07-12 11:26"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#071226112152a1heusdenastenrit145946": {
-   "titel": "A1 Heusden Asten Rit: 145946",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226112152a1heusdenastenrit145946",
-   "tekst": "MKA Brabant-Zuidoost (Rapid Responder 22-340)",
-   "datum": "2026-12-07T11:21:52+01:00",
-   "eerst_gezien": "2026-12-07T10:37:42.470229+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "07-12 11:21"
   },
   "https://www.omroepbrabant.nl/nieuws/6037728/op-de-deelfiets-tussen-200-nieuwe-knooppunten-wegen-slibben-dicht": {
    "titel": "Op de deelfiets tussen 200 nieuwe knooppunten: 'Wegen slibben dicht'",
@@ -16364,39 +16580,6 @@
    "prio": false,
    "tijd": "02-12 11:31"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108779418/afgelopen-week-9-meldingen-van-de-gemeente-over-onder-meer-bouw-in-helmond.html": {
-   "titel": "Afgelopen week 9 meldingen van de gemeente over onder meer bouw in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108779418/afgelopen-week-9-meldingen-van-de-gemeente-over-onder-meer-bouw-in-helmond.html",
-   "tekst": "",
-   "datum": "2026-12-02T10:19:03+00:00",
-   "eerst_gezien": "2026-12-02T10:23:08.809873+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 11:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108779376/van-spanje-naar-een-succesvolle-baan-in-duizel-maar-toch-in-paniek-lena-32-dreigt-alles-kwijt-te-raken-door-haar-nederlands.html": {
-   "titel": "Van Spanje naar een succesvolle baan in Duizel, maar toch in paniek: Lena (32) dreigt alles kwijt te raken door haar Nederlands",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108779376/van-spanje-naar-een-succesvolle-baan-in-duizel-maar-toch-in-paniek-lena-32-dreigt-alles-kwijt-te-raken-door-haar-nederlands.html",
-   "tekst": "",
-   "datum": "2026-12-02T10:13:25+00:00",
-   "eerst_gezien": "2026-12-02T10:23:08.809873+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108781041/nieuw-veiligheidsplan-moet-eindhoven-ook-in-de-toekomst-op-koers-houden.html": {
    "titel": "Nieuw veiligheidsplan moet Eindhoven ook in de toekomst op koers houden",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108781041/nieuw-veiligheidsplan-moet-eindhoven-ook-in-de-toekomst-op-koers-houden.html",
@@ -16413,22 +16596,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 14:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108779374/afgelopen-week-9-meldingen-van-de-gemeente-over-onder-meer-bouw-in-helmond.html": {
-   "titel": "Afgelopen week 9 meldingen van de gemeente over onder meer bouw in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108779374/afgelopen-week-9-meldingen-van-de-gemeente-over-onder-meer-bouw-in-helmond.html",
-   "tekst": "",
-   "datum": "2026-12-02T10:13:25+00:00",
-   "eerst_gezien": "2026-12-02T10:23:08.809873+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108780935/als-toptalent-kan-dakota-eindelijk-iets-terugdoen-voor-het-osse-museum-dat-haar-zo-dierbaar-is.html": {
    "titel": "Als toptalent kan Dakota eindelijk iets terugdoen voor het Osse museum dat haar zo dierbaar is",
@@ -16553,7 +16720,7 @@
  "bronnen": {
   "Weekblad voor Deurne": {
    "ok": true,
-   "aantal": 29,
+   "aantal": 28,
    "fout": ""
   },
   "Peelbelang": {
@@ -16568,7 +16735,7 @@
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 6,
+   "aantal": 7,
    "fout": ""
   },
   "ED Asten": {
@@ -16578,7 +16745,7 @@
   },
   "ED Someren": {
    "ok": true,
-   "aantal": 4,
+   "aantal": 5,
    "fout": ""
   },
   "Omroep Brabant": {
@@ -16588,7 +16755,7 @@
   },
   "Omroep Brabant lokaal Helmond": {
    "ok": true,
-   "aantal": 26,
+   "aantal": 27,
    "fout": ""
   },
   "Omroep Brabant lokaal Deurne": {
@@ -16598,7 +16765,7 @@
   },
   "Omroep Brabant lokaal Asten": {
    "ok": true,
-   "aantal": 6,
+   "aantal": 7,
    "fout": ""
   },
   "Omroep Brabant lokaal Someren": {
@@ -16648,7 +16815,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 19,
+   "aantal": 16,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -16663,7 +16830,7 @@
   },
   "Drimble Someren": {
    "ok": true,
-   "aantal": 10,
+   "aantal": 11,
    "fout": ""
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
@@ -19924,6 +20091,54 @@
    "gem": [],
    "datum": "2026-12-09"
   },
+  "ECLI:NL:RVS:2026:3027": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3032": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3033": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3034": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3035": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3039": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3040": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3046": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3048": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3049": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3050": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3055": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3056": {
    "gem": [],
    "datum": "2026-05-27"
@@ -20016,17 +20231,13 @@
    "gem": [],
    "datum": "2026-10-15"
   },
-  "ECLI:NL:RVS:2026:3192": {
-   "gem": [],
-   "datum": "2026-06-03"
-  },
   "ECLI:NL:RVS:2026:3010": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3033": {
+  "ECLI:NL:RVS:2026:3192": {
    "gem": [],
-   "datum": "2026-05-27"
+   "datum": "2026-06-03"
   },
   "ECLI:NL:RVS:2026:5919": {
    "gem": [],
@@ -20280,6 +20491,10 @@
    "gem": [],
    "datum": "2026-09-30"
   },
+  "ECLI:NL:RVS:2026:5775": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
   "ECLI:NL:RVS:2026:5776": {
    "gem": [],
    "datum": "2026-09-30"
@@ -20288,7 +20503,23 @@
    "gem": [],
    "datum": "2026-09-30"
   },
+  "ECLI:NL:RVS:2026:5778": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5780": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5783": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
   "ECLI:NL:RVS:2026:5784": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5785": {
    "gem": [],
    "datum": "2026-09-30"
   },
@@ -20300,7 +20531,23 @@
    "gem": [],
    "datum": "2026-09-30"
   },
+  "ECLI:NL:RVS:2026:5788": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5791": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5792": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
   "ECLI:NL:RVS:2026:5794": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5796": {
    "gem": [],
    "datum": "2026-09-30"
   },
@@ -20308,7 +20555,23 @@
    "gem": [],
    "datum": "2026-09-30"
   },
+  "ECLI:NL:RVS:2026:5798": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5799": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5800": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
   "ECLI:NL:RVS:2026:5802": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5805": {
    "gem": [],
    "datum": "2026-09-30"
   },
@@ -20316,9 +20579,117 @@
    "gem": [],
    "datum": "2026-09-30"
   },
+  "ECLI:NL:RVS:2026:5809": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
   "ECLI:NL:RVS:2026:5812": {
    "gem": [],
    "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5813": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5814": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5816": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5939": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
+  "ECLI:NL:RVS:2026:5940": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
+  "ECLI:NL:RVS:2026:5941": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
+  "ECLI:NL:RVS:2026:5942": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
+  "ECLI:NL:RVS:2026:5943": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
+  "ECLI:NL:RVS:2026:6155": {
+   "gem": [],
+   "datum": "2026-10-05"
+  },
+  "ECLI:NL:RVS:2026:5854": {
+   "gem": [],
+   "datum": "2026-10-06"
+  },
+  "ECLI:NL:RVS:2026:3967": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3972": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3974": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3977": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3978": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:5109": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5411": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5475": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5479": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5480": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5481": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5482": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5491": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5492": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5493": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5108": {
+   "gem": [],
+   "datum": "2026-09-09"
   }
  }
 }
