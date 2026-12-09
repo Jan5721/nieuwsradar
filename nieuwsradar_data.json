@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "09-12-2026 07:38",
+ "bijgewerkt": "09-12-2026 07:57",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65161/ondernemerscafe-bespreekt-energievraagstukken": {
    "titel": "Ondernemerscafé bespreekt energievraagstukken",
@@ -782,7 +782,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 07:30"
@@ -1041,7 +1041,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 07:16"
@@ -4109,6 +4109,73 @@
    "prio": false,
    "tijd": "04-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108850529/er-werd-700000-euro-in-kruipruimte-van-zijn-eindhovense-villa-gevonden-na-veertien-jaar-moet-oud-directeur-laurentius-alsnog.html": {
+   "titel": "Er werd 700.000 euro in kruipruimte van zijn Eindhovense villa gevonden, na veertien jaar moet oud-directeur Laurentius alsnog...",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850529/er-werd-700000-euro-in-kruipruimte-van-zijn-eindhovense-villa-gevonden-na-veertien-jaar-moet-oud-directeur-laurentius-alsnog.html",
+   "tekst": "",
+   "datum": "2026-12-09T06:49:07+00:00",
+   "eerst_gezien": "2026-12-09T06:53:32.891259+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 07:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108850528/atletico-trainer-simeone-complimenteert-moedig-psv-en-bedankt-bosz-voor-zijn-vriendelijke-woorden.html": {
+   "titel": "Atlético-trainer Simeone complimenteert `moedig` PSV en bedankt Bosz `voor zijn vriendelijke woorden`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850528/atletico-trainer-simeone-complimenteert-moedig-psv-en-bedankt-bosz-voor-zijn-vriendelijke-woorden.html",
+   "tekst": "",
+   "datum": "2026-12-09T06:49:07+00:00",
+   "eerst_gezien": "2026-12-09T06:53:32.891259+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 07:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108850526/jip-30-vult-elke-dag-haar-taartenautomaat-met-honderden-brownies-koekjes-en-andere-lekkernijen-op-tiktok-is-het-ontploft.html": {
+   "titel": "Jip (30) vult elke dag haar taartenautomaat met honderden brownies, koekjes en andere lekkernijen: op TikTok is het `ontploft`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850526/jip-30-vult-elke-dag-haar-taartenautomaat-met-honderden-brownies-koekjes-en-andere-lekkernijen-op-tiktok-is-het-ontploft.html",
+   "tekst": "",
+   "datum": "2026-12-09T06:49:07+00:00",
+   "eerst_gezien": "2026-12-09T06:53:32.891259+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 07:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108850437/transportbedrijf-in-lierop-krijgt-boete-van-35000-euro-na-dodelijke-val-van-poolse-werknemer.html": {
+   "titel": "Transportbedrijf in Lierop krijgt boete van 35.000 euro na dodelijke val van Poolse werknemer",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850437/transportbedrijf-in-lierop-krijgt-boete-van-35000-euro-na-dodelijke-val-van-poolse-werknemer.html",
+   "tekst": "",
+   "datum": "2026-12-09T06:37:13+00:00",
+   "eerst_gezien": "2026-12-09T06:53:32.891259+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108850397/atletico-trainer-simeone-complimenteert-moedig-psv-en-bedankt-bosz-voor-zijn-vriendelijke-woorden.html": {
    "titel": "Atlético-trainer Simeone complimenteert `moedig` PSV en bedankt Bosz `voor zijn vriendelijke woorden`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108850397/atletico-trainer-simeone-complimenteert-moedig-psv-en-bedankt-bosz-voor-zijn-vriendelijke-woorden.html",
@@ -4121,10 +4188,9 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 07:31"
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108850395/jip-30-vult-elke-dag-haar-taartenautomaat-met-honderden-brownies-koekjes-en-andere-lekkernijen-op-tiktok-is-het-ontploft.html": {
    "titel": "Jip (30) vult elke dag haar taartenautomaat met honderden brownies, koekjes en andere lekkernijen: op TikTok is het `ontploft`",
@@ -4138,10 +4204,9 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 07:31"
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108850394/transportbedrijf-in-lierop-krijgt-boete-van-35000-euro-na-dodelijke-val-van-poolse-werknemer.html": {
    "titel": "Transportbedrijf in Lierop krijgt boete van 35.000 euro na dodelijke val van Poolse werknemer",
@@ -4155,7 +4220,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4171,7 +4236,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 07:19"
@@ -4188,7 +4253,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4356,72 +4421,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 23:56"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108848697/baas-over-de-snoepzakken-jamin-helmond-zoekt-een-nieuwe-eigenaar.html": {
-   "titel": "Baas over de snoepzakken: Jamin Helmond zoekt een nieuwe eigenaar",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108848697/baas-over-de-snoepzakken-jamin-helmond-zoekt-een-nieuwe-eigenaar.html",
-   "tekst": "",
-   "datum": "2026-12-08T22:45:04+00:00",
-   "eerst_gezien": "2026-12-08T22:45:30.084299+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108848054/nieuwe-aflevering-dicht-op-vitesse-nathan-markelo-de-vechtlust-is-er-niet-het-vertrouwen-is-er-niet.html": {
-   "titel": "Nieuwe aflevering Dicht op Vitesse • Nathan Markelo: `De vechtlust is er niet, het vertrouwen is er niet`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108848054/nieuwe-aflevering-dicht-op-vitesse-nathan-markelo-de-vechtlust-is-er-niet-het-vertrouwen-is-er-niet.html",
-   "tekst": "",
-   "datum": "2026-12-08T22:28:05+00:00",
-   "eerst_gezien": "2026-12-08T22:45:30.084299+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108847412/oude-lampen-van-capels-stadsplein-blijken-prima-helmond-neemt-ze-over.html": {
-   "titel": "Oude lampen van Capels Stadsplein blijken prima: Helmond neemt ze over",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108847412/oude-lampen-van-capels-stadsplein-blijken-prima-helmond-neemt-ze-over.html",
-   "tekst": "",
-   "datum": "2026-12-08T22:19:10+00:00",
-   "eerst_gezien": "2026-12-08T22:26:36.149355+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 23:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108847378/laatste-vlucht-van-hercules-strandt-door-dichte-mist-in-eindhoven-nieuwe-landingspoging-gepland.html": {
-   "titel": "Laatste vlucht van Hercules strandt door dichte mist in Eindhoven, nieuwe landingspoging gepland",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108847378/laatste-vlucht-van-hercules-strandt-door-dichte-mist-in-eindhoven-nieuwe-landingspoging-gepland.html",
-   "tekst": "",
-   "datum": "2026-12-08T22:19:02+00:00",
-   "eerst_gezien": "2026-12-08T22:26:36.149355+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 23:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108848626/boer-henk-teelt-frambozen-zonder-gif-maar-krijgt-toch-een-waarschuwing-van-de-overheid.html": {
    "titel": "Boer Henk teelt frambozen zonder gif, maar krijgt tóch een waarschuwing van de overheid",
@@ -4878,105 +4877,6 @@
    "prio": false,
    "tijd": "07-12 13:05"
   },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "18-11 01:00"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108847078/cadeautjes-shoppen-en-workshops-volgen-tijdens-de-fashion-fair-in-de-cacaofabriek.html": {
-   "titel": "Cadeautjes shoppen en workshops volgen tijdens de Fashion Fair in De Cacaofabriek",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108847078/cadeautjes-shoppen-en-workshops-volgen-tijdens-de-fashion-fair-in-de-cacaofabriek.html",
-   "tekst": "",
-   "datum": "2026-12-08T22:15:04+00:00",
-   "eerst_gezien": "2026-12-08T22:26:36.149355+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108847066/helmond-laat-kledingcontainers-vaker-legen-en-zet-handhavers-in-burger-in-tegen-diefstal.html": {
-   "titel": "Helmond laat kledingcontainers vaker legen en zet handhavers in burger in tegen diefstal",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108847066/helmond-laat-kledingcontainers-vaker-legen-en-zet-handhavers-in-burger-in-tegen-diefstal.html",
-   "tekst": "",
-   "datum": "2026-12-08T22:15:03+00:00",
-   "eerst_gezien": "2026-12-08T22:26:36.149355+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108846188/eindhovense-politiek-is-positief-psv-kan-rekenen-op-toestemming-voor-groter-stadion.html": {
-   "titel": "Eindhovense politiek is positief, PSV kan rekenen op toestemming voor groter stadion",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108846188/eindhovense-politiek-is-positief-psv-kan-rekenen-op-toestemming-voor-groter-stadion.html",
-   "tekst": "",
-   "datum": "2026-12-08T21:49:07+00:00",
-   "eerst_gezien": "2026-12-08T22:26:36.149355+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 22:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108846136/eindhovense-politiek-is-positief-psv-kan-rekenen-op-toestemming-voor-groter-stadion.html": {
-   "titel": "Eindhovense politiek is positief: PSV kan rekenen op toestemming voor groter stadion",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108846136/eindhovense-politiek-is-positief-psv-kan-rekenen-op-toestemming-voor-groter-stadion.html",
-   "tekst": "",
-   "datum": "2026-12-08T21:31:03+00:00",
-   "eerst_gezien": "2026-12-08T21:46:44.884490+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108846024/teruglezen-politiek-debatteert-over-uitbreiding-philips-stadion-geen-fietsenkerkhof-in-victoriapark.html": {
-   "titel": "TERUGLEZEN | Politiek debatteert over uitbreiding Philips Stadion: `Geen fietsenkerkhof in Victoriapark`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108846024/teruglezen-politiek-debatteert-over-uitbreiding-philips-stadion-geen-fietsenkerkhof-in-victoriapark.html",
-   "tekst": "",
-   "datum": "2026-12-08T21:01:05+00:00",
-   "eerst_gezien": "2026-12-08T21:05:26.757228+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 22:01"
-  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#091226031914a1helmondrit146693": {
    "titel": "A1 Helmond Rit: 146693",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226031914a1helmondrit146693",
@@ -5384,6 +5284,171 @@
    "dagen": 2,
    "prio": false,
    "tijd": "08-12 09:12"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108848697/baas-over-de-snoepzakken-jamin-helmond-zoekt-een-nieuwe-eigenaar.html": {
+   "titel": "Baas over de snoepzakken: Jamin Helmond zoekt een nieuwe eigenaar",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108848697/baas-over-de-snoepzakken-jamin-helmond-zoekt-een-nieuwe-eigenaar.html",
+   "tekst": "",
+   "datum": "2026-12-08T22:45:04+00:00",
+   "eerst_gezien": "2026-12-08T22:45:30.084299+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108848054/nieuwe-aflevering-dicht-op-vitesse-nathan-markelo-de-vechtlust-is-er-niet-het-vertrouwen-is-er-niet.html": {
+   "titel": "Nieuwe aflevering Dicht op Vitesse • Nathan Markelo: `De vechtlust is er niet, het vertrouwen is er niet`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108848054/nieuwe-aflevering-dicht-op-vitesse-nathan-markelo-de-vechtlust-is-er-niet-het-vertrouwen-is-er-niet.html",
+   "tekst": "",
+   "datum": "2026-12-08T22:28:05+00:00",
+   "eerst_gezien": "2026-12-08T22:45:30.084299+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108847412/oude-lampen-van-capels-stadsplein-blijken-prima-helmond-neemt-ze-over.html": {
+   "titel": "Oude lampen van Capels Stadsplein blijken prima: Helmond neemt ze over",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108847412/oude-lampen-van-capels-stadsplein-blijken-prima-helmond-neemt-ze-over.html",
+   "tekst": "",
+   "datum": "2026-12-08T22:19:10+00:00",
+   "eerst_gezien": "2026-12-08T22:26:36.149355+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "08-12 23:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108847378/laatste-vlucht-van-hercules-strandt-door-dichte-mist-in-eindhoven-nieuwe-landingspoging-gepland.html": {
+   "titel": "Laatste vlucht van Hercules strandt door dichte mist in Eindhoven, nieuwe landingspoging gepland",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108847378/laatste-vlucht-van-hercules-strandt-door-dichte-mist-in-eindhoven-nieuwe-landingspoging-gepland.html",
+   "tekst": "",
+   "datum": "2026-12-08T22:19:02+00:00",
+   "eerst_gezien": "2026-12-08T22:26:36.149355+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "08-12 23:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108847078/cadeautjes-shoppen-en-workshops-volgen-tijdens-de-fashion-fair-in-de-cacaofabriek.html": {
+   "titel": "Cadeautjes shoppen en workshops volgen tijdens de Fashion Fair in De Cacaofabriek",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108847078/cadeautjes-shoppen-en-workshops-volgen-tijdens-de-fashion-fair-in-de-cacaofabriek.html",
+   "tekst": "",
+   "datum": "2026-12-08T22:15:04+00:00",
+   "eerst_gezien": "2026-12-08T22:26:36.149355+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108847066/helmond-laat-kledingcontainers-vaker-legen-en-zet-handhavers-in-burger-in-tegen-diefstal.html": {
+   "titel": "Helmond laat kledingcontainers vaker legen en zet handhavers in burger in tegen diefstal",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108847066/helmond-laat-kledingcontainers-vaker-legen-en-zet-handhavers-in-burger-in-tegen-diefstal.html",
+   "tekst": "",
+   "datum": "2026-12-08T22:15:03+00:00",
+   "eerst_gezien": "2026-12-08T22:26:36.149355+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108846188/eindhovense-politiek-is-positief-psv-kan-rekenen-op-toestemming-voor-groter-stadion.html": {
+   "titel": "Eindhovense politiek is positief, PSV kan rekenen op toestemming voor groter stadion",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108846188/eindhovense-politiek-is-positief-psv-kan-rekenen-op-toestemming-voor-groter-stadion.html",
+   "tekst": "",
+   "datum": "2026-12-08T21:49:07+00:00",
+   "eerst_gezien": "2026-12-08T22:26:36.149355+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "08-12 22:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108846136/eindhovense-politiek-is-positief-psv-kan-rekenen-op-toestemming-voor-groter-stadion.html": {
+   "titel": "Eindhovense politiek is positief: PSV kan rekenen op toestemming voor groter stadion",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108846136/eindhovense-politiek-is-positief-psv-kan-rekenen-op-toestemming-voor-groter-stadion.html",
+   "tekst": "",
+   "datum": "2026-12-08T21:31:03+00:00",
+   "eerst_gezien": "2026-12-08T21:46:44.884490+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108846024/teruglezen-politiek-debatteert-over-uitbreiding-philips-stadion-geen-fietsenkerkhof-in-victoriapark.html": {
+   "titel": "TERUGLEZEN | Politiek debatteert over uitbreiding Philips Stadion: `Geen fietsenkerkhof in Victoriapark`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108846024/teruglezen-politiek-debatteert-over-uitbreiding-philips-stadion-geen-fietsenkerkhof-in-victoriapark.html",
+   "tekst": "",
+   "datum": "2026-12-08T21:01:05+00:00",
+   "eerst_gezien": "2026-12-08T21:05:26.757228+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "08-12 22:01"
   },
   "https://www.ed.nl/asten/eerst-vergeten-nu-collectors-item-van-600-euro-eerste-en-tevens-laatste-plaat-van-the-after-five-opnieuw-uitgebracht~acf7949a/": {
    "titel": "Eerst vergeten, nu collector’s item van 600 euro: eerste én tevens laatste plaat van The After Five opnieuw uitgebracht",
@@ -8209,23 +8274,6 @@
    "dagen": 2,
    "prio": true,
    "tijd": "07-12 08:13"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#071226074710a2helmondrit145819": {
-   "titel": "A2 Helmond Rit: 145819",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226074710a2helmondrit145819",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-132)",
-   "datum": "2026-12-07T07:47:10+01:00",
-   "eerst_gezien": "2026-12-07T06:50:34.495729+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "07-12 07:47"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108832682/vanaf-2028-elektrische-deelfietsen-in-alle-dorpen-van-zuidoost-brabant-voor-250-euro-naar-je-werk-peddelen.html": {
    "titel": "Vanaf 2028 elektrische deelfietsen in alle dorpen van Zuidoost-Brabant: voor 2,50 euro naar je werk peddelen",
@@ -16481,22 +16529,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108777935/eindhoven-eist-dat-hermes-snel-iets-doet-aan-volle-bussen-die-reizigers-laten-staan.html": {
-   "titel": "Eindhoven eist dat Hermes snel iets doet aan volle bussen die reizigers laten staan",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108777935/eindhoven-eist-dat-hermes-snel-iets-doet-aan-volle-bussen-die-reizigers-laten-staan.html",
-   "tekst": "",
-   "datum": "2026-12-02T06:49:07+00:00",
-   "eerst_gezien": "2026-12-02T06:56:55.617052+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108778046/de-wieger-in-deurne-opent-gratis-de-deuren-in-kerstsfeer.html": {
    "titel": "De Wieger in Deurne opent gratis de deuren in kerstsfeer",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108778046/de-wieger-in-deurne-opent-gratis-de-deuren-in-kerstsfeer.html",
@@ -16649,7 +16681,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 24,
    "fout": ""
   },
   "112Brabant": {
@@ -19813,7 +19845,31 @@
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:3978": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:5109": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:5411": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5475": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5479": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5480": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5481": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -19821,49 +19877,17 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5491": {
+  "ECLI:NL:RVS:2026:5487": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5493": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5232": {
+  "ECLI:NL:RVS:2026:5123": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5313": {
+  "ECLI:NL:RVS:2026:5125": {
    "gem": [],
    "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5332": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5340": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5275": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5371": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5516": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:6196": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:4483": {
-   "gem": [],
-   "datum": "2026-08-05"
   }
  }
 }
