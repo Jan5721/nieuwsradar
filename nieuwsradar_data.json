@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "09-12-2026 12:05",
+ "bijgewerkt": "09-12-2026 12:25",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65196/hub-van-doornecollege-bezoekt-ruim-dertig-bedrijven": {
    "titel": "Hub van Doornecollege bezoekt ruim dertig bedrijven",
@@ -2028,7 +2028,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 12:02"
@@ -4392,7 +4392,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 11:49"
@@ -4409,7 +4409,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 11:49"
@@ -4426,7 +4426,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4442,7 +4442,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5114,6 +5114,23 @@
    "prio": false,
    "tijd": "07-12 13:09"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226120426a1helmondrit146830": {
+   "titel": "A1 Helmond Rit: 146830",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226120426a1helmondrit146830",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-09T12:04:26+01:00",
+   "eerst_gezien": "2026-12-09T11:21:09.098925+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "09-12 12:04"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#091226114941p1bob01assambutilassistentiehollandhofhelmond223": {
    "titel": "P 1 BOB-01 Ass. Ambu (tilassistentie) Hollandhof Helmond 223231",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226114941p1bob01assambutilassistentiehollandhofhelmond223",
@@ -5126,7 +5143,7 @@
    ],
    "soort": "112 brandweer",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "09-12 11:49"
@@ -5143,7 +5160,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "09-12 11:49"
@@ -5607,23 +5624,6 @@
    "prio": false,
    "tijd": "08-12 12:49"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#081226115954a1deurnerit146418": {
-   "titel": "A1 Deurne Rit: 146418",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#081226115954a1deurnerit146418",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-08T11:59:54+01:00",
-   "eerst_gezien": "2026-12-08T10:59:08.353195+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "08-12 11:59"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
    "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
@@ -5640,6 +5640,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#081226115954a1deurnerit146418": {
+   "titel": "A1 Deurne Rit: 146418",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#081226115954a1deurnerit146418",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-08T11:59:54+01:00",
+   "eerst_gezien": "2026-12-08T10:59:08.353195+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "08-12 11:59"
   },
   "https://www.omroepbrabant.nl/nieuws/6038021/gillis-vecht-door-en-stapt-weer-naar-rechter-onderste-steen-moet-boven": {
    "titel": "Gillis vecht door en stapt weer naar rechter: ‘Onderste steen moet boven’",
@@ -8744,23 +8761,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#071226120641a2heusdenastenrit145975": {
-   "titel": "A2 Heusden Asten Rit: 145975",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#071226120641a2heusdenastenrit145975",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-07T12:06:41+01:00",
-   "eerst_gezien": "2026-12-07T11:14:30.798793+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "07-12 12:06"
-  },
   "https://www.omroepbrabant.nl/nieuws/6037728/op-de-deelfiets-tussen-200-nieuwe-knooppunten-wegen-slibben-dicht": {
    "titel": "Op de deelfiets tussen 200 nieuwe knooppunten: 'Wegen slibben dicht'",
    "link": "https://www.omroepbrabant.nl/nieuws/6037728/op-de-deelfiets-tussen-200-nieuwe-knooppunten-wegen-slibben-dicht",
@@ -11001,13 +11001,15 @@
    "eerst_gezien": "2026-12-03T00:14:38.966489+00:00",
    "bron": "Drimble Deurne",
    "gemeenten": [
-    "Deurne"
+    "Deurne",
+    "Helmond"
    ],
    "soort": "verzamelsite",
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "03-12 00:59"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108821952/na-jaren-komt-er-schot-in-de-bouw-van-appartementen-en-krijgt-mariahout-weer-een-supermarkt.html": {
    "titel": "Na jaren komt er schot in de bouw van appartementen én krijgt Mariahout weer een supermarkt",
@@ -14991,24 +14993,6 @@
    "prio": false,
    "tijd": "03-12 08:13"
   },
-  "https://www.ed.nl/helmond/opnieuw-verdachte-aangehouden-in-onderzoek-naar-spoorsabotage-prinsjesdag~af12eb51/": {
-   "titel": "Opnieuw verdachte aangehouden in onderzoek naar spoorsabotage Prinsjesdag",
-   "link": "https://www.ed.nl/helmond/opnieuw-verdachte-aangehouden-in-onderzoek-naar-spoorsabotage-prinsjesdag~af12eb51/",
-   "tekst": "De politie heeft dinsdag een 56-jarige man uit de gemeente Deurne aangehouden in het onderzoek naar de spoorsabotage op Prinsjesdag. Hij wordt verdacht van directe betrokkenheid bij de verstoringen in Noord-Brabant. De man is dezelfde dag nog vrijgelaten, maar blijft wel …",
-   "datum": "2026-12-02T11:12:00+00:00",
-   "eerst_gezien": "2026-12-02T11:20:07.955966+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Deurne",
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 12:12"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108789126/gemeenten-in-zuidoost-brabant-stevenen-af-op-financieel-ravijnjaar-2028-schulden-lopen-op-bezuinigen-is-troef.html": {
    "titel": "Gemeenten in Zuidoost-Brabant stevenen af op financieel ravijnjaar 2028: schulden lopen op, bezuinigen is troef",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108789126/gemeenten-in-zuidoost-brabant-stevenen-af-op-financieel-ravijnjaar-2028-schulden-lopen-op-bezuinigen-is-troef.html",
@@ -16363,55 +16347,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108779972/nieuwe-aanhouding-in-omvangrijk-onderzoek-naar-spoorverstoringen-op-prinsjesdag.html": {
-   "titel": "Nieuwe aanhouding in omvangrijk onderzoek naar spoorverstoringen op Prinsjesdag",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108779972/nieuwe-aanhouding-in-omvangrijk-onderzoek-naar-spoorverstoringen-op-prinsjesdag.html",
-   "tekst": "In het onderzoek naar de incidenten op het spoor op Prinsjesdag, dinsdag 15 september 2026, is dinsdag 1 december een nieuwe verdachte...",
-   "datum": "2026-12-02T11:20:06+00:00",
-   "eerst_gezien": "2026-12-02T11:39:13.056094+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 12:20"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108779968/derde-verdachte-aangehouden-na-saboteren-spoor-op-prinsjesdag.html": {
-   "titel": "Derde verdachte aangehouden na saboteren spoor op Prinsjesdag",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108779968/derde-verdachte-aangehouden-na-saboteren-spoor-op-prinsjesdag.html",
-   "tekst": "Den Haag - Er is een derde verdachte aangehouden in het onderzoek naar de incidenten op het spoor op Prinsjesdag. Het betreft een 56-jarige...",
-   "datum": "2026-12-02T11:20:05+00:00",
-   "eerst_gezien": "2026-12-02T11:39:13.056094+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108779960/opnieuw-verdachte-aangehouden-in-onderzoek-naar-spoorsabotage-prinsjesdag.html": {
-   "titel": "Opnieuw verdachte aangehouden in onderzoek naar spoorsabotage Prinsjesdag",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108779960/opnieuw-verdachte-aangehouden-in-onderzoek-naar-spoorsabotage-prinsjesdag.html",
-   "tekst": "",
-   "datum": "2026-12-02T11:19:03+00:00",
-   "eerst_gezien": "2026-12-02T11:20:07.955966+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.ed.nl/deurne/man-36-was-eerst-trots-maar-hoort-nu-12-jaar-cel-eisen-voor-moord-op-vriend-rob-in-zorginstelling-deurne~aa76ab1c/": {
    "titel": "Man (36) was eerst trots, maar hoort nu 12 jaar cel eisen voor moord op vriend Rob in zorginstelling Deurne",
    "link": "https://www.ed.nl/deurne/man-36-was-eerst-trots-maar-hoort-nu-12-jaar-cel-eisen-voor-moord-op-vriend-rob-in-zorginstelling-deurne~aa76ab1c/",
@@ -16579,23 +16514,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108779962/dit-is-volgens-thuisbezorgd-de-grootste-culinaire-hype-van-2026-in-brabant-zoekopdrachten-schieten-404-procent-omhoog.html": {
-   "titel": "Dit is volgens Thuisbezorgd de grootste culinaire hype van 2026 in Brabant: zoekopdrachten schieten 404 procent omhoog",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108779962/dit-is-volgens-thuisbezorgd-de-grootste-culinaire-hype-van-2026-in-brabant-zoekopdrachten-schieten-404-procent-omhoog.html",
-   "tekst": "",
-   "datum": "2026-12-02T11:19:03+00:00",
-   "eerst_gezien": "2026-12-02T11:20:07.955966+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 12:19"
-  },
   "https://www.omroepbrabant.nl/nieuws/6037140/vrouw-valt-na-botsing-met-fietsers-in-helmond": {
    "titel": "Vrouw valt na botsing met fietsers in Helmond",
    "link": "https://www.omroepbrabant.nl/nieuws/6037140/vrouw-valt-na-botsing-met-fietsers-in-helmond",
@@ -16612,22 +16530,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 15:28"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108779895/dit-is-volgens-thuisbezorgd-de-grootste-culinaire-hype-van-2026-in-brabant-zoekopdrachten-schieten-404-procent-omhoog.html": {
-   "titel": "Dit is volgens Thuisbezorgd de grootste culinaire hype van 2026 in Brabant: zoekopdrachten schieten 404 procent omhoog",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108779895/dit-is-volgens-thuisbezorgd-de-grootste-culinaire-hype-van-2026-in-brabant-zoekopdrachten-schieten-404-procent-omhoog.html",
-   "tekst": "",
-   "datum": "2026-12-02T11:13:25+00:00",
-   "eerst_gezien": "2026-12-02T11:20:07.955966+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108781374/eindhoven-wil-eigenaren-van-leegstaande-woningen-vanaf-2028-beboeten-maar-raad-is-kritisch.html": {
    "titel": "Eindhoven wil eigenaren van leegstaande woningen vanaf 2028 beboeten, maar raad is kritisch",
@@ -16680,23 +16582,6 @@
    "prio": false,
    "tijd": "02-12 14:13"
   },
-  "https://www.omroepbrabant.nl/nieuws/6037106/man-56-uit-deurne-aangehouden-voor-saboteren-spoor-op-prinsjesdag": {
-   "titel": "Man (56) uit Deurne aangehouden voor saboteren spoor op Prinsjesdag",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037106/man-56-uit-deurne-aangehouden-voor-saboteren-spoor-op-prinsjesdag",
-   "tekst": "Voor de spoorsabotage op Prinsjesdag heeft de politie dinsdag een 56-jarige man uit Deurne opgepakt. Op de derde dinsdag van september werden in het buitengebied van Deurne spullen op het spoor gelegd. De man wordt ervan verdacht daarbij betrokken te zijn geweest, zo maakte de …",
-   "datum": "2026-12-02T11:12:00+00:00",
-   "eerst_gezien": "2026-12-02T11:39:13.056094+00:00",
-   "bron": "Omroep Brabant",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 12:12"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108780566/anderhalf-jaar-zonder-ontmoetingscentrum-in-beek-en-donk-waar-kunnen-de-verenigingen-heen.html": {
    "titel": "Anderhalf jaar zonder Ontmoetingscentrum in Beek en Donk: waar kunnen de verenigingen heen'",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108780566/anderhalf-jaar-zonder-ontmoetingscentrum-in-beek-en-donk-waar-kunnen-de-verenigingen-heen.html",
@@ -16747,23 +16632,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "02-12 12:31"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6037106/man-56-uit-deurne-aangehouden-voor-spoorsabotage-op-prinsjesdag": {
-   "titel": "Man (56) uit Deurne aangehouden voor spoorsabotage op Prinsjesdag",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037106/man-56-uit-deurne-aangehouden-voor-spoorsabotage-op-prinsjesdag",
-   "tekst": "",
-   "datum": "2026-12-02T11:20:07.955966+00:00",
-   "eerst_gezien": "2026-12-02T11:20:07.955966+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-12 12:20"
   },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
@@ -20157,6 +20025,70 @@
    "gem": [],
    "datum": "2026-12-09"
   },
+  "ECLI:NL:RVS:2026:2964": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:2971": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:3004": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:2721": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2722": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2723": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2788": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2789": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2793": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2806": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2810": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2811": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2812": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2820": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2822": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2823": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
   "ECLI:NL:RVS:2026:2872": {
    "gem": [],
    "datum": "2026-05-20"
@@ -20492,270 +20424,6 @@
   "ECLI:NL:RVS:2026:6030": {
    "gem": [],
    "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6031": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6032": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6199": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6200": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6202": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6203": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6204": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6206": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6207": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6208": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6209": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6210": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6211": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6212": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6215": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6218": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6220": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6221": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6222": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6226": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6227": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6229": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6230": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:5753": {
-   "gem": [],
-   "datum": "2026-10-01"
-  },
-  "ECLI:NL:RVS:2026:5758": {
-   "gem": [],
-   "datum": "2026-10-01"
-  },
-  "ECLI:NL:RVS:2026:5834": {
-   "gem": [],
-   "datum": "2026-10-01"
-  },
-  "ECLI:NL:RVS:2026:5844": {
-   "gem": [],
-   "datum": "2026-10-01"
-  },
-  "ECLI:NL:RVS:2026:5824": {
-   "gem": [],
-   "datum": "2026-10-02"
-  },
-  "ECLI:NL:RVS:2026:5822": {
-   "gem": [],
-   "datum": "2026-10-02"
-  },
-  "ECLI:NL:RVS:2026:5826": {
-   "gem": [],
-   "datum": "2026-10-02"
-  },
-  "ECLI:NL:RVS:2026:5827": {
-   "gem": [],
-   "datum": "2026-10-02"
-  },
-  "ECLI:NL:RVS:2026:5839": {
-   "gem": [],
-   "datum": "2026-10-02"
-  },
-  "ECLI:NL:RVS:2026:5860": {
-   "gem": [],
-   "datum": "2026-10-06"
-  },
-  "ECLI:NL:RVS:2026:5869": {
-   "gem": [],
-   "datum": "2026-10-06"
-  },
-  "ECLI:NL:RVS:2026:5884": {
-   "gem": [],
-   "datum": "2026-10-06"
-  },
-  "ECLI:NL:RVS:2026:5875": {
-   "gem": [],
-   "datum": "2026-10-06"
-  },
-  "ECLI:NL:RVS:2026:5732": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5733": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5755": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5770": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5775": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5776": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5777": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5778": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5780": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5783": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5784": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5785": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5786": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5787": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5788": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5791": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5792": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5794": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5796": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5797": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5798": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5799": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5800": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5802": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5805": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5807": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5809": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5812": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5813": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5814": {
-   "gem": [],
-   "datum": "2026-09-30"
   }
  }
 }
