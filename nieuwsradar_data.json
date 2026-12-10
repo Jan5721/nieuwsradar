@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "10-12-2026 05:43",
+ "bijgewerkt": "10-12-2026 06:03",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65197/werk-van-stefan-bleekrode-te-zien-in-museum-de-wieger": {
    "titel": "Werk van Stefan Bleekrode te zien in museum De Wieger",
@@ -4136,6 +4136,23 @@
    "prio": false,
    "tijd": "07-12 16:53"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#101226055010a2deurnerit147144": {
+   "titel": "A2 Deurne Rit: 147144",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226055010a2deurnerit147144",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-10T05:50:10+01:00",
+   "eerst_gezien": "2026-12-10T04:58:39.832196+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "10-12 05:50"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#101226051831a2helmondrit147142": {
    "titel": "A2 Helmond Rit: 147142",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226051831a2helmondrit147142",
@@ -7937,23 +7954,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "08-12 05:59"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#081226055733a2helmondrit146294": {
-   "titel": "A2 Helmond Rit: 146294",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#081226055733a2helmondrit146294",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-08T05:57:33+01:00",
-   "eerst_gezien": "2026-12-08T04:57:55.888007+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "08-12 05:57"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108844325/agenten-in-kogelwerende-vesten-trekken-vuurwapens-bij-aanhouding-bestuurder-op-a58.html": {
    "titel": "Agenten in kogelwerende vesten trekken vuurwapens bij aanhouding bestuurder op A58",
@@ -15736,7 +15736,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 39,
+   "aantal": 40,
    "fout": ""
   },
   "112Brabant": {
@@ -19348,35 +19348,15 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:4486": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:3871": {
-   "gem": [],
-   "datum": "2026-07-02"
-  },
-  "ECLI:NL:RVS:2026:6157": {
-   "gem": [],
-   "datum": "2026-10-19"
-  },
-  "ECLI:NL:RVS:2026:6029": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6030": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
   "ECLI:NL:RVS:2026:6202": {
    "gem": [],
    "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:6203": {
+  "ECLI:NL:RVS:2026:6206": {
    "gem": [],
    "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:6204": {
+  "ECLI:NL:RVS:2026:6207": {
    "gem": [],
    "datum": "2026-10-21"
   },
@@ -19392,23 +19372,71 @@
    "gem": [],
    "datum": "2026-10-21"
   },
+  "ECLI:NL:RVS:2026:6215": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
   "ECLI:NL:RVS:2026:6221": {
    "gem": [],
    "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:6226": {
+  "ECLI:NL:RVS:2026:6222": {
    "gem": [],
    "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:6230": {
+  "ECLI:NL:RVS:2026:6227": {
    "gem": [],
    "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6229": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5753": {
+   "gem": [],
+   "datum": "2026-10-01"
+  },
+  "ECLI:NL:RVS:2026:5824": {
+   "gem": [],
+   "datum": "2026-10-02"
   },
   "ECLI:NL:RVS:2026:5822": {
    "gem": [],
    "datum": "2026-10-02"
   },
-  "ECLI:NL:RVS:2026:5733": {
+  "ECLI:NL:RVS:2026:5827": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
+  "ECLI:NL:RVS:2026:5869": {
+   "gem": [],
+   "datum": "2026-10-06"
+  },
+  "ECLI:NL:RVS:2026:5884": {
+   "gem": [],
+   "datum": "2026-10-06"
+  },
+  "ECLI:NL:RVS:2026:5732": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5778": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5785": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5786": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5791": {
    "gem": [],
    "datum": "2026-09-30"
   },
@@ -19416,25 +19444,93 @@
    "gem": [],
    "datum": "2026-09-30"
   },
+  "ECLI:NL:RVS:2026:5796": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5802": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5805": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5807": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5812": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5814": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5939": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
+  "ECLI:NL:RVS:2026:5941": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
+  "ECLI:NL:RVS:2026:5942": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
   "ECLI:NL:RVS:2026:5943": {
    "gem": [],
    "datum": "2026-10-02"
   },
-  "ECLI:NL:RVS:2026:5337": {
+  "ECLI:NL:RVS:2026:5854": {
+   "gem": [],
+   "datum": "2026-10-06"
+  },
+  "ECLI:NL:RVS:2026:3972": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:5109": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5352": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5267": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:5512": {
+  "ECLI:NL:RVS:2026:5411": {
    "gem": [],
    "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5479": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5487": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5490": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5492": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5493": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5108": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5123": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5233": {
+   "gem": [],
+   "datum": "2026-09-09"
   }
  }
 }
