@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "10-12-2026 22:11",
+ "bijgewerkt": "10-12-2026 22:31",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65209/tc-helenaveen-viert-40-jarig-jubileum": {
    "titel": "TC Helenaveen viert 40-jarig jubileum",
@@ -2235,23 +2235,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 17:38"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6037370/grote-stapels-gestolen-boodschappen-ontdekt-in-vakantiehuisje-in-someren": {
-   "titel": "Grote stapels gestolen boodschappen ontdekt in vakantiehuisje in Someren",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037370/grote-stapels-gestolen-boodschappen-ontdekt-in-vakantiehuisje-in-someren",
-   "tekst": "3 december 2026 Tientallen repen chocolade, een hoop blikken vis, bussen wasmiddel en nog veel meer boodschappen. Het leek even alsof agenten een supermarkt waren binnengevallen, maar de boodschappen die zij donderdag vonden in een …",
-   "datum": "2026-12-03T21:25:50.569510+00:00",
-   "eerst_gezien": "2026-12-03T21:25:50.569510+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "03-12 22:25"
   },
   "https://www.omroepbrabant.nl/nieuws/6037361/locomotion-in-someren-heeft-nieuwe-prins-levy-dn-urste": {
    "titel": "Locomotion in Someren heeft nieuwe prins: Levy d'n Urste",
@@ -4797,6 +4780,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 16:53"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#101226222117a2helmondrit147518": {
+   "titel": "A2 Helmond Rit: 147518",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226222117a2helmondrit147518",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-10T22:21:17+01:00",
+   "eerst_gezien": "2026-12-10T21:26:48.512850+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "10-12 22:21"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#101226212654a2helmondrit147500": {
    "titel": "A2 Helmond Rit: 147500",
@@ -13350,7 +13350,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "04-12 10:29"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108797342/grote-stapels-gestolen-boodschappen-ontdekt-in-vakantiehuisje-in-someren.html": {
    "titel": "Grote stapels gestolen boodschappen ontdekt in vakantiehuisje in Someren",
@@ -16543,7 +16544,7 @@
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 22,
+   "aantal": 21,
    "fout": ""
   },
   "Gemeente Helmond": {
@@ -16608,7 +16609,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 33,
+   "aantal": 34,
    "fout": ""
   },
   "112Brabant": {
@@ -20300,10 +20301,6 @@
    "gem": [],
    "datum": "2026-10-15"
   },
-  "ECLI:NL:RVS:2026:6044": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
   "ECLI:NL:RVS:2024:4624": {
    "gem": [],
    "datum": "2024-11-13"
@@ -20316,10 +20313,6 @@
    "gem": [],
    "datum": "2024-03-27"
   },
-  "ECLI:NL:RVS:2026:6049": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
   "ECLI:NL:RVS:2026:3192": {
    "gem": [],
    "datum": "2026-06-03"
@@ -20327,18 +20320,6 @@
   "ECLI:NL:RVS:2026:5919": {
    "gem": [],
    "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:6050": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6114": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6115": {
-   "gem": [],
-   "datum": "2026-10-15"
   },
   "ECLI:NL:RVS:2026:6062": {
    "gem": [],
@@ -20356,25 +20337,13 @@
    "gem": [],
    "datum": "2026-10-16"
   },
-  "ECLI:NL:RVS:2026:6110": {
-   "gem": [],
-   "datum": "2026-10-16"
-  },
   "ECLI:NL:RVS:2026:6118": {
    "gem": [],
    "datum": "2026-10-16"
   },
-  "ECLI:NL:RVS:2026:6119": {
-   "gem": [],
-   "datum": "2026-10-19"
-  },
   "ECLI:NL:RVS:2026:5900": {
    "gem": [],
    "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:4444": {
-   "gem": [],
-   "datum": "2026-07-29"
   },
   "ECLI:NL:RVS:2026:5905": {
    "gem": [],
@@ -20396,21 +20365,9 @@
    "gem": [],
    "datum": "2026-07-02"
   },
-  "ECLI:NL:RVS:2026:5489": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:6130": {
    "gem": [],
    "datum": "2026-10-19"
-  },
-  "ECLI:NL:RVS:2026:6157": {
-   "gem": [],
-   "datum": "2026-10-19"
-  },
-  "ECLI:NL:RVS:2026:6029": {
-   "gem": [],
-   "datum": "2026-10-21"
   },
   "ECLI:NL:RVS:2026:6030": {
    "gem": [],
@@ -20424,23 +20381,23 @@
    "gem": [],
    "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:6199": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6200": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
   "ECLI:NL:RVS:2026:6202": {
    "gem": [],
    "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:6203": {
+  "ECLI:NL:RVS:2026:6204": {
    "gem": [],
    "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:6204": {
+  "ECLI:NL:RVS:2026:6207": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6208": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6212": {
    "gem": [],
    "datum": "2026-10-21"
   }
