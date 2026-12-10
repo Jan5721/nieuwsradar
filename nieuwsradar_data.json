@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "10-12-2026 14:03",
+ "bijgewerkt": "10-12-2026 14:23",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65201/ijsfestijn-trapt-af-met-feestelijk-openingsweekend": {
    "titel": "IJsfestijn trapt af met feestelijk openingsweekend",
@@ -443,23 +443,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 15:13"
-  },
-  "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65056/cor-van-mierlo-uitgeroepen-tot-walsbergse-mens-2026": {
-   "titel": "Cor van Mierlo uitgeroepen tot Walsbergse Mens 2026",
-   "link": "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65056/cor-van-mierlo-uitgeroepen-tot-walsbergse-mens-2026",
-   "tekst": "WALSBERG - Cor van Mierlo is woensdag 25 november benoemd tot Walsbergse Mens 2026. De onderscheiding werd bekendgemaakt na afloop van de algemene ledenvergadering van Dorpsraad Walsberg. Van Mierlo is de twaalfde inwoner die de tweejaarlijkse titel ontvangt.",
-   "datum": "2026-12-03T14:06:00+01:00",
-   "eerst_gezien": "2026-12-03T13:16:58.005679+00:00",
-   "bron": "Weekblad voor Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "lokale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "03-12 14:06"
   },
   "https://www.peelbelangonline.nl/nieuws/algemeen/65200/container-met-cornflakes-vliegt-in-brand-bij-bedrijf-in-ommel": {
    "titel": "Container met cornflakes vliegt in brand bij bedrijf in Ommel",
@@ -939,6 +922,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 18:11"
+  },
+  "https://www.ed.nl/someren/ijsbaan-opent-op-wilhelminaplein-in-someren~a67c436f7/": {
+   "titel": "IJsbaan opent op Wilhelminaplein in Someren",
+   "link": "https://www.ed.nl/someren/ijsbaan-opent-op-wilhelminaplein-in-someren~a67c436f7/",
+   "tekst": "Het Wilhelminaplein in Someren verandert deze maand in een winterse ontmoetingsplek met een ijsbaan, horeca en activiteiten. Vrijdag 18 december opent de ijsbaan voor publiek met een programma van 18.00 tot 00.00 uur.",
+   "datum": "2026-12-10T13:01:19+00:00",
+   "eerst_gezien": "2026-12-10T13:19:42.315205+00:00",
+   "bron": "ED Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 14:01"
   },
   "https://www.ed.nl/someren/alle-inwoners-van-someren-ademen-lucht-die-voldoet-aan-nieuwe-europese-norm-voor-stikstofdioxide~afe729ab/": {
    "titel": "Alle inwoners van Someren ademen lucht die voldoet aan nieuwe Europese norm voor stikstofdioxide",
@@ -1890,7 +1890,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 14:00"
@@ -2010,7 +2010,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 14:00"
@@ -2265,7 +2265,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 14:00"
@@ -4057,6 +4057,72 @@
    "prio": false,
    "tijd": "04-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108865390/druk-maakt-zichtbaar-wat-echt-getraind-is-oud-tophockeyer-harrie-kwinten-schrijft-boek.html": {
+   "titel": "`Druk maakt zichtbaar wat écht getraind is`, oud-tophockeyer Harrie Kwinten schrijft boek",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108865390/druk-maakt-zichtbaar-wat-echt-getraind-is-oud-tophockeyer-harrie-kwinten-schrijft-boek.html",
+   "tekst": "",
+   "datum": "2026-12-10T13:13:23+00:00",
+   "eerst_gezien": "2026-12-10T13:19:42.315205+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 14:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108865389/supercomputer-stelt-verwachtingen-bij-zoveel-kans-heeft-psv-om-alsnog-volgende-ronde-van-champions-league-te-halen.html": {
+   "titel": "Supercomputer stelt verwachtingen bij: zoveel kans heeft PSV om alsnog volgende ronde van Champions League te halen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108865389/supercomputer-stelt-verwachtingen-bij-zoveel-kans-heeft-psv-om-alsnog-volgende-ronde-van-champions-league-te-halen.html",
+   "tekst": "",
+   "datum": "2026-12-10T13:13:23+00:00",
+   "eerst_gezien": "2026-12-10T13:19:42.315205+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 14:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108865295/druk-maakt-zichtbaar-wat-echt-getraind-is-oud-tophockeyer-harrie-kwinten-schrijft-boek.html": {
+   "titel": "`Druk maakt zichtbaar wat écht getraind is`, oud-tophockeyer Harrie Kwinten schrijft boek",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108865295/druk-maakt-zichtbaar-wat-echt-getraind-is-oud-tophockeyer-harrie-kwinten-schrijft-boek.html",
+   "tekst": "",
+   "datum": "2026-12-10T13:01:19+00:00",
+   "eerst_gezien": "2026-12-10T13:19:42.315205+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108865294/supercomputer-stelt-verwachtingen-bij-zoveel-kans-heeft-psv-om-alsnog-volgende-ronde-van-champions-league-te-halen.html": {
+   "titel": "Supercomputer stelt verwachtingen bij: zoveel kans heeft PSV om alsnog volgende ronde van Champions League te halen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108865294/supercomputer-stelt-verwachtingen-bij-zoveel-kans-heeft-psv-om-alsnog-volgende-ronde-van-champions-league-te-halen.html",
+   "tekst": "",
+   "datum": "2026-12-10T13:01:18+00:00",
+   "eerst_gezien": "2026-12-10T13:19:42.315205+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108865178/eerste-eindhovense-burgerberaad-is-twee-maanden-onderweg-er-wordt-echt-naar-je-geluisterd.html": {
    "titel": "Eerste Eindhovense burgerberaad is twee maanden onderweg: `Er wordt echt naar je geluisterd`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108865178/eerste-eindhovense-burgerberaad-is-twee-maanden-onderweg-er-wordt-echt-naar-je-geluisterd.html",
@@ -4069,7 +4135,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 13:49"
@@ -4086,7 +4152,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 13:45"
@@ -4254,71 +4320,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 11:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108863406/helmondse-advocaten-kiezen-nu-voor-samenwerking-advocatuur-van-morgen-vraagt-om-ai.html": {
-   "titel": "Helmondse advocaten kiezen nu voor samenwerking: `advocatuur van morgen` vraagt om AI",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108863406/helmondse-advocaten-kiezen-nu-voor-samenwerking-advocatuur-van-morgen-vraagt-om-ai.html",
-   "tekst": "",
-   "datum": "2026-12-10T09:49:13+00:00",
-   "eerst_gezien": "2026-12-10T11:43:04.945823+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108863405/oordeel-zelf-wel-of-geen-penalty-voor-psv-en-atletico-madrid.html": {
-   "titel": "Oordeel zelf: wel of geen penalty voor PSV en Atlético Madrid'",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108863405/oordeel-zelf-wel-of-geen-penalty-voor-psv-en-atletico-madrid.html",
-   "tekst": "",
-   "datum": "2026-12-10T09:49:13+00:00",
-   "eerst_gezien": "2026-12-10T11:43:04.945823+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 10:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108863400/helmondse-advocaten-kiezen-nu-voor-samenwerking-advocatuur-van-morgen-vraagt-om-ai.html": {
-   "titel": "Helmondse advocaten kiezen nu voor samenwerking: `advocatuur van morgen` vraagt om AI",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108863400/helmondse-advocaten-kiezen-nu-voor-samenwerking-advocatuur-van-morgen-vraagt-om-ai.html",
-   "tekst": "",
-   "datum": "2026-12-10T09:49:09+00:00",
-   "eerst_gezien": "2026-12-10T11:43:04.945823+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108863399/oordeel-zelf-wel-of-geen-penalty-voor-psv-en-atletico-madrid.html": {
-   "titel": "Oordeel zelf: wel of geen penalty voor PSV en Atlético Madrid'",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108863399/oordeel-zelf-wel-of-geen-penalty-voor-psv-en-atletico-madrid.html",
-   "tekst": "",
-   "datum": "2026-12-10T09:49:09+00:00",
-   "eerst_gezien": "2026-12-10T11:43:04.945823+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108855732/helmond-krijgt-een-oostelijke-randweg-en-deurne-een-veiligere-n270-zo-ver-zijn-de-plannen.html": {
    "titel": "Helmond krijgt een oostelijke randweg en Deurne een veiligere N270: zo ver zijn de plannen",
@@ -4793,6 +4794,40 @@
    "prio": false,
    "tijd": "07-12 16:53"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#101226141511a2helmondrit147349": {
+   "titel": "A2 Helmond Rit: 147349",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226141511a2helmondrit147349",
+   "tekst": "Ambulance 22-105 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-10T14:15:11+01:00",
+   "eerst_gezien": "2026-12-10T13:19:42.315205+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "10-12 14:15"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#101226141419a2heusdenastenrit147348": {
+   "titel": "A2 Heusden Asten Rit: 147348",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226141419a2heusdenastenrit147348",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-10T14:14:19+01:00",
+   "eerst_gezien": "2026-12-10T13:19:42.315205+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "10-12 14:14"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#101226135428a2helmondrit147343": {
    "titel": "A2 Helmond Rit: 147343",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226135428a2helmondrit147343",
@@ -4805,7 +4840,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "10-12 13:54"
@@ -4822,7 +4857,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "10-12 13:45"
@@ -5354,40 +5389,6 @@
    "prio": false,
    "tijd": "09-12 18:54"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226183416p2bob02stankhindluchtbinnennieuwveldhelmond22323": {
-   "titel": "P 2 BOB-02 Stank/hind. lucht (binnen) Nieuwveld Helmond 223231",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226183416p2bob02stankhindluchtbinnennieuwveldhelmond22323",
-   "tekst": "Centrum monitorcode Brandweer Helmond BrabantZuidOost",
-   "datum": "2026-12-09T18:34:16+01:00",
-   "eerst_gezien": "2026-12-09T17:37:11.572176+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 brandweer",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "09-12 18:34"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226183024a1helmondrit147020": {
-   "titel": "A1 Helmond Rit: 147020",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226183024a1helmondrit147020",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-09T18:30:24+01:00",
-   "eerst_gezien": "2026-12-09T17:37:11.572176+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "09-12 18:30"
-  },
   "https://112brabant.nl/2026/12/10/bestelbus-botst-tegen-boom-bestuurder-naar-ziekenhuis/": {
    "titel": "Bestelbus botst tegen boom, bestuurder naar ziekenhuis",
    "link": "https://112brabant.nl/2026/12/10/bestelbus-botst-tegen-boom-bestuurder-naar-ziekenhuis/",
@@ -5438,6 +5439,105 @@
    "dagen": 21,
    "prio": false,
    "tijd": "10-12 00:12"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108863406/helmondse-advocaten-kiezen-nu-voor-samenwerking-advocatuur-van-morgen-vraagt-om-ai.html": {
+   "titel": "Helmondse advocaten kiezen nu voor samenwerking: `advocatuur van morgen` vraagt om AI",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108863406/helmondse-advocaten-kiezen-nu-voor-samenwerking-advocatuur-van-morgen-vraagt-om-ai.html",
+   "tekst": "",
+   "datum": "2026-12-10T09:49:13+00:00",
+   "eerst_gezien": "2026-12-10T11:43:04.945823+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108863405/oordeel-zelf-wel-of-geen-penalty-voor-psv-en-atletico-madrid.html": {
+   "titel": "Oordeel zelf: wel of geen penalty voor PSV en Atlético Madrid'",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108863405/oordeel-zelf-wel-of-geen-penalty-voor-psv-en-atletico-madrid.html",
+   "tekst": "",
+   "datum": "2026-12-10T09:49:13+00:00",
+   "eerst_gezien": "2026-12-10T11:43:04.945823+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 10:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108863400/helmondse-advocaten-kiezen-nu-voor-samenwerking-advocatuur-van-morgen-vraagt-om-ai.html": {
+   "titel": "Helmondse advocaten kiezen nu voor samenwerking: `advocatuur van morgen` vraagt om AI",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108863400/helmondse-advocaten-kiezen-nu-voor-samenwerking-advocatuur-van-morgen-vraagt-om-ai.html",
+   "tekst": "",
+   "datum": "2026-12-10T09:49:09+00:00",
+   "eerst_gezien": "2026-12-10T11:43:04.945823+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108863399/oordeel-zelf-wel-of-geen-penalty-voor-psv-en-atletico-madrid.html": {
+   "titel": "Oordeel zelf: wel of geen penalty voor PSV en Atlético Madrid'",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108863399/oordeel-zelf-wel-of-geen-penalty-voor-psv-en-atletico-madrid.html",
+   "tekst": "",
+   "datum": "2026-12-10T09:49:09+00:00",
+   "eerst_gezien": "2026-12-10T11:43:04.945823+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226183416p2bob02stankhindluchtbinnennieuwveldhelmond22323": {
+   "titel": "P 2 BOB-02 Stank/hind. lucht (binnen) Nieuwveld Helmond 223231",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226183416p2bob02stankhindluchtbinnennieuwveldhelmond22323",
+   "tekst": "Centrum monitorcode Brandweer Helmond BrabantZuidOost",
+   "datum": "2026-12-09T18:34:16+01:00",
+   "eerst_gezien": "2026-12-09T17:37:11.572176+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 brandweer",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "09-12 18:34"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226183024a1helmondrit147020": {
+   "titel": "A1 Helmond Rit: 147020",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226183024a1helmondrit147020",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-09T18:30:24+01:00",
+   "eerst_gezien": "2026-12-09T17:37:11.572176+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "09-12 18:30"
   },
   "https://www.ed.nl/deurne/helmond-krijgt-een-oostelijke-randweg-en-deurne-een-veiligere-n270-zo-ver-zijn-de-plannen~abbe879e/": {
    "titel": "Helmond krijgt een oostelijke randweg en Deurne een veiligere N270: zo ver zijn de plannen",
@@ -16300,39 +16400,6 @@
    "prio": false,
    "tijd": "03-12 14:25"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108792334/nieuwe-evenementenhal-op-terrein-aquabest-open-eerste-concerten-beurzen-en-shows-al-gepland.html": {
-   "titel": "Nieuwe evenementenhal op terrein Aquabest open; eerste concerten, beurzen en shows al gepland",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108792334/nieuwe-evenementenhal-op-terrein-aquabest-open-eerste-concerten-beurzen-en-shows-al-gepland.html",
-   "tekst": "",
-   "datum": "2026-12-03T13:19:03+00:00",
-   "eerst_gezien": "2026-12-03T13:35:16.862006+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108792332/winkeliers-cassandraplein-vrezen-parkeerchaos-door-nieuwe-appartementen-aan-muzenlaan.html": {
-   "titel": "Winkeliers Cassandraplein vrezen parkeerchaos door nieuwe appartementen aan Muzenlaan",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108792332/winkeliers-cassandraplein-vrezen-parkeerchaos-door-nieuwe-appartementen-aan-muzenlaan.html",
-   "tekst": "",
-   "datum": "2026-12-03T13:19:03+00:00",
-   "eerst_gezien": "2026-12-03T13:35:16.862006+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "03-12 14:19"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108793563/deurnenaren-starten-campagne-voor-het-dorp-en-hopen-op-een-historische-knaller-in-de-top-2000.html": {
    "titel": "Deurnenaren starten campagne voor Het Dorp en hopen op een historische knaller in de Top 2000",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108793563/deurnenaren-starten-campagne-voor-het-dorp-en-hopen-op-een-historische-knaller-in-de-top-2000.html",
@@ -16366,71 +16433,6 @@
    "prio": false,
    "tijd": "03-12 14:36"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108792329/nog-een-keer-warm-welkom-bij-kunstenaars-theo-en-adriana-van-brunschot-al-zijn-ze-er-zelf-niet-meer-bij.html": {
-   "titel": "Nog één keer warm welkom bij kunstenaars Theo en Adriana van Brunschot, al zijn ze er zelf niet meer bij",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108792329/nog-een-keer-warm-welkom-bij-kunstenaars-theo-en-adriana-van-brunschot-al-zijn-ze-er-zelf-niet-meer-bij.html",
-   "tekst": "",
-   "datum": "2026-12-03T13:19:03+00:00",
-   "eerst_gezien": "2026-12-03T13:35:16.862006+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "03-12 14:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108792328/veldhoven-wil-best-betalen-maar-geld-van-eritrees-platform-mag-niet-terechtkomen-bij-totalitair-regime.html": {
-   "titel": "Veldhoven wil best betalen, maar geld van Eritrees Platform mag niet terechtkomen bij totalitair regime",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108792328/veldhoven-wil-best-betalen-maar-geld-van-eritrees-platform-mag-niet-terechtkomen-bij-totalitair-regime.html",
-   "tekst": "",
-   "datum": "2026-12-03T13:19:02+00:00",
-   "eerst_gezien": "2026-12-03T13:35:16.862006+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108792292/winkeliers-cassandraplein-vrezen-parkeerchaos-door-nieuwe-appartementen-aan-muzenlaan.html": {
-   "titel": "Winkeliers Cassandraplein vrezen parkeerchaos door nieuwe appartementen aan Muzenlaan",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108792292/winkeliers-cassandraplein-vrezen-parkeerchaos-door-nieuwe-appartementen-aan-muzenlaan.html",
-   "tekst": "",
-   "datum": "2026-12-03T13:13:26+00:00",
-   "eerst_gezien": "2026-12-03T13:16:58.005679+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108792290/nog-een-keer-warm-welkom-bij-kunstenaars-theo-en-adriana-van-brunschot-al-zijn-ze-er-zelf-niet-meer-bij.html": {
-   "titel": "Nog één keer warm welkom bij kunstenaars Theo en Adriana van Brunschot, al zijn ze er zelf niet meer bij",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108792290/nog-een-keer-warm-welkom-bij-kunstenaars-theo-en-adriana-van-brunschot-al-zijn-ze-er-zelf-niet-meer-bij.html",
-   "tekst": "",
-   "datum": "2026-12-03T13:13:26+00:00",
-   "eerst_gezien": "2026-12-03T13:16:58.005679+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten",
@@ -16452,7 +16454,7 @@
  "bronnen": {
   "Weekblad voor Deurne": {
    "ok": true,
-   "aantal": 27,
+   "aantal": 26,
    "fout": ""
   },
   "Peelbelang": {
@@ -16477,7 +16479,7 @@
   },
   "ED Someren": {
    "ok": true,
-   "aantal": 1,
+   "aantal": 2,
    "fout": ""
   },
   "Omroep Brabant": {
@@ -19803,6 +19805,66 @@
    "gem": [],
    "datum": "2026-12-09"
   },
+  "ECLI:NL:RVS:2026:5857": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5865": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5889": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5861": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5876": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5878": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5880": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5885": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5981": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5953": {
+   "gem": [],
+   "datum": "2026-10-09"
+  },
+  "ECLI:NL:RVS:2026:5971": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:6002": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:5955": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5962": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5963": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
   "ECLI:NL:RVS:2026:5965": {
    "gem": [],
    "datum": "2026-10-14"
@@ -20099,15 +20161,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3046": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3048": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3049": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -20115,21 +20169,9 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3055": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3056": {
    "gem": [],
    "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2024:5481": {
-   "gem": [],
-   "datum": "2024-11-20"
-  },
-  "ECLI:NL:RVS:2026:5982": {
-   "gem": [],
-   "datum": "2026-10-13"
   },
   "ECLI:NL:RVS:2026:5984": {
    "gem": [],
@@ -20143,27 +20185,7 @@
    "gem": [],
    "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:5993": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:6003": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6004": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
   "ECLI:NL:RVS:2026:6006": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6007": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6010": {
    "gem": [],
    "datum": "2026-10-14"
   },
@@ -20171,15 +20193,7 @@
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6019": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
   "ECLI:NL:RVS:2026:6025": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6037": {
    "gem": [],
    "datum": "2026-10-15"
   },
@@ -20187,21 +20201,17 @@
    "gem": [],
    "datum": "2026-10-15"
   },
-  "ECLI:NL:RVS:2026:6044": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2024:4624": {
-   "gem": [],
-   "datum": "2024-11-13"
-  },
-  "ECLI:NL:RVS:2024:5438": {
-   "gem": [],
-   "datum": "2024-12-24"
-  },
   "ECLI:NL:RVS:2024:1174": {
    "gem": [],
    "datum": "2024-03-27"
+  },
+  "ECLI:NL:RVS:2026:6049": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6114": {
+   "gem": [],
+   "datum": "2026-10-15"
   }
  }
 }
