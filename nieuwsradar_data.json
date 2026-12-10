@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "10-12-2026 14:43",
+ "bijgewerkt": "10-12-2026 15:03",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65201/ijsfestijn-trapt-af-met-feestelijk-openingsweekend": {
    "titel": "IJsfestijn trapt af met feestelijk openingsweekend",
@@ -969,7 +969,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 14:27"
@@ -4069,7 +4069,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 14:27"
@@ -4811,6 +4811,40 @@
    "prio": false,
    "tijd": "07-12 16:53"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#101226145257a2helmondrit147365": {
+   "titel": "A2 Helmond Rit: 147365",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226145257a2helmondrit147365",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-10T14:52:57+01:00",
+   "eerst_gezien": "2026-12-10T13:58:48.134637+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "10-12 14:52"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#101226145120a2helmondrit147363": {
+   "titel": "A2 Helmond Rit: 147363",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226145120a2helmondrit147363",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-10T14:51:20+01:00",
+   "eerst_gezien": "2026-12-10T13:58:48.134637+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "10-12 14:51"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#101226143140a2astenrit147357": {
    "titel": "A2 Asten Rit: 147357",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226143140a2astenrit147357",
@@ -4823,7 +4857,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "10-12 14:31"
@@ -5389,40 +5423,6 @@
    "prio": false,
    "tijd": "09-12 19:34"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226191925a2astenrit147048": {
-   "titel": "A2 Asten Rit: 147048",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226191925a2astenrit147048",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-09T19:19:25+01:00",
-   "eerst_gezien": "2026-12-09T18:56:23.655355+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "09-12 19:19"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226185420a2helmondrit147032": {
-   "titel": "A2 Helmond Rit: 147032",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226185420a2helmondrit147032",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-09T18:54:20+01:00",
-   "eerst_gezien": "2026-12-09T17:56:55.805305+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "09-12 18:54"
-  },
   "https://112brabant.nl/2026/12/10/bestelbus-botst-tegen-boom-bestuurder-naar-ziekenhuis/": {
    "titel": "Bestelbus botst tegen boom, bestuurder naar ziekenhuis",
    "link": "https://112brabant.nl/2026/12/10/bestelbus-botst-tegen-boom-bestuurder-naar-ziekenhuis/",
@@ -5473,6 +5473,40 @@
    "dagen": 21,
    "prio": false,
    "tijd": "10-12 00:12"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226191925a2astenrit147048": {
+   "titel": "A2 Asten Rit: 147048",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226191925a2astenrit147048",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-09T19:19:25+01:00",
+   "eerst_gezien": "2026-12-09T18:56:23.655355+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "09-12 19:19"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226185420a2helmondrit147032": {
+   "titel": "A2 Helmond Rit: 147032",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226185420a2helmondrit147032",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-09T18:54:20+01:00",
+   "eerst_gezien": "2026-12-09T17:56:55.805305+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "09-12 18:54"
   },
   "https://www.omroepbrabant.nl/nieuws/6036550/bestuurder-opgevoerde-fatbike-vlucht-voor-handhaving-in-helmond": {
    "titel": "Bestuurder opgevoerde fatbike vlucht voor handhaving in Helmond",
@@ -8547,23 +8581,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 10:25"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#081226144546a1helmondrit146487": {
-   "titel": "A1 Helmond Rit: 146487",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#081226144546a1helmondrit146487",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-08T14:45:46+01:00",
-   "eerst_gezien": "2026-12-08T14:35:37.906067+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "08-12 14:45"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108851577/weekendtips-deze-dingen-doe-je-in-helmond-11-13-december.html": {
    "titel": "Weekendtips: deze dingen doe je in Helmond (11-13 december)",
@@ -16286,39 +16303,6 @@
    "prio": false,
    "tijd": "03-12 15:13"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108792611/gratis-hulp-bij-belasting-en-toeslagen.html": {
-   "titel": "Gratis hulp bij belasting en toeslagen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108792611/gratis-hulp-bij-belasting-en-toeslagen.html",
-   "tekst": "Vanaf woensdag 9 december kunt u gratis hulp krijgen bij het nieuwe steunpunt van de Belastingdienst in Helmond. Het steunpunt zit in het gebouw...",
-   "datum": "2026-12-03T13:58:02+00:00",
-   "eerst_gezien": "2026-12-03T14:11:40.907863+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108792533/nieuwe-evenementenhal-op-terrein-aquabest-open-eerste-concerten-beurzen-en-shows-al-gepland.html": {
-   "titel": "Nieuwe evenementenhal op terrein Aquabest open; eerste concerten, beurzen en shows al gepland",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108792533/nieuwe-evenementenhal-op-terrein-aquabest-open-eerste-concerten-beurzen-en-shows-al-gepland.html",
-   "tekst": "",
-   "datum": "2026-12-03T13:49:08+00:00",
-   "eerst_gezien": "2026-12-03T13:53:42.861110+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "03-12 14:49"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108794392/razendsnel-stil-en-ideaal-voor-forenzen-maar-op-snelfietspaden-is-deze-fiets-niet-welkom.html": {
    "titel": "Razendsnel, stil en ideaal voor forenzen, maar op snelfietspaden is deze fiets niet welkom",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108794392/razendsnel-stil-en-ideaal-voor-forenzen-maar-op-snelfietspaden-is-deze-fiets-niet-welkom.html",
@@ -16336,40 +16320,6 @@
    "prio": false,
    "tijd": "03-12 18:31"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108792531/de-cacaofabriek-in-helmond-eert-michael-caine-met-twee-films.html": {
-   "titel": "De Cacaofabriek in Helmond eert Michael Caine met twee films",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108792531/de-cacaofabriek-in-helmond-eert-michael-caine-met-twee-films.html",
-   "tekst": "",
-   "datum": "2026-12-03T13:49:08+00:00",
-   "eerst_gezien": "2026-12-03T13:53:42.861110+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "03-12 14:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108792529/belastingdienst-opent-steunpunt-bij-senzer-in-helmond.html": {
-   "titel": "Belastingdienst opent steunpunt bij Senzer in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108792529/belastingdienst-opent-steunpunt-bij-senzer-in-helmond.html",
-   "tekst": "",
-   "datum": "2026-12-03T13:49:08+00:00",
-   "eerst_gezien": "2026-12-03T13:53:42.861110+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "03-12 14:49"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108794013/asml-brengt-ontslagen-terug-tot-honderden.html": {
    "titel": "ASML brengt ontslagen terug tot honderden",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108794013/asml-brengt-ontslagen-terug-tot-honderden.html",
@@ -16386,38 +16336,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "03-12 17:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108792528/de-cacaofabriek-in-helmond-eert-michael-caine-met-twee-films.html": {
-   "titel": "De Cacaofabriek in Helmond eert Michael Caine met twee films",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108792528/de-cacaofabriek-in-helmond-eert-michael-caine-met-twee-films.html",
-   "tekst": "",
-   "datum": "2026-12-03T13:49:08+00:00",
-   "eerst_gezien": "2026-12-03T13:53:42.861110+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108792526/belastingdienst-opent-steunpunt-bij-senzer-in-helmond.html": {
-   "titel": "Belastingdienst opent steunpunt bij Senzer in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108792526/belastingdienst-opent-steunpunt-bij-senzer-in-helmond.html",
-   "tekst": "",
-   "datum": "2026-12-03T13:49:08+00:00",
-   "eerst_gezien": "2026-12-03T13:53:42.861110+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108793563/deurnenaren-starten-campagne-voor-het-dorp-en-hopen-op-een-historische-knaller-in-de-top-2000.html": {
    "titel": "Deurnenaren starten campagne voor Het Dorp en hopen op een historische knaller in de Top 2000",
@@ -20171,10 +20089,6 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3046": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3048": {
    "gem": [],
    "datum": "2026-05-27"
@@ -20183,39 +20097,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3050": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3055": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3056": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2024:5481": {
-   "gem": [],
-   "datum": "2024-11-20"
-  },
-  "ECLI:NL:RVS:2026:5982": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:5984": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
   "ECLI:NL:RVS:2026:5990": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:5992": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:5993": {
    "gem": [],
    "datum": "2026-10-13"
   },
@@ -20231,19 +20113,7 @@
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6007": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6010": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
   "ECLI:NL:RVS:2026:6017": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6019": {
    "gem": [],
    "datum": "2026-10-14"
   },
@@ -20255,49 +20125,13 @@
    "gem": [],
    "datum": "2026-10-15"
   },
-  "ECLI:NL:RVS:2026:6037": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6043": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6044": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2024:4624": {
-   "gem": [],
-   "datum": "2024-11-13"
-  },
-  "ECLI:NL:RVS:2024:5438": {
-   "gem": [],
-   "datum": "2024-12-24"
-  },
   "ECLI:NL:RVS:2024:1174": {
    "gem": [],
    "datum": "2024-03-27"
   },
-  "ECLI:NL:RVS:2026:6049": {
+  "ECLI:NL:RVS:2026:6050": {
    "gem": [],
    "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:3192": {
-   "gem": [],
-   "datum": "2026-06-03"
-  },
-  "ECLI:NL:RVS:2026:5919": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:6115": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6062": {
-   "gem": [],
-   "datum": "2026-10-16"
   },
   "ECLI:NL:RVS:2026:6106": {
    "gem": [],
@@ -20307,6 +20141,18 @@
    "gem": [],
    "datum": "2026-10-16"
   },
+  "ECLI:NL:RVS:2026:4444": {
+   "gem": [],
+   "datum": "2026-07-29"
+  },
+  "ECLI:NL:RVS:2025:6327": {
+   "gem": [],
+   "datum": "2025-12-24"
+  },
+  "ECLI:NL:RVS:2026:4486": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
   "ECLI:NL:RVS:2026:3871": {
    "gem": [],
    "datum": "2026-07-02"
@@ -20315,11 +20161,123 @@
    "gem": [],
    "datum": "2026-10-19"
   },
-  "ECLI:NL:RVS:2026:6212": {
+  "ECLI:NL:RVS:2026:6030": {
    "gem": [],
    "datum": "2026-10-21"
   },
+  "ECLI:NL:RVS:2026:6032": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6199": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6200": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6203": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6204": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6207": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6210": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6211": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6218": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6221": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6222": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6229": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5834": {
+   "gem": [],
+   "datum": "2026-10-01"
+  },
+  "ECLI:NL:RVS:2026:5844": {
+   "gem": [],
+   "datum": "2026-10-01"
+  },
+  "ECLI:NL:RVS:2026:5826": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
+  "ECLI:NL:RVS:2026:5827": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
+  "ECLI:NL:RVS:2026:5839": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
+  "ECLI:NL:RVS:2026:5869": {
+   "gem": [],
+   "datum": "2026-10-06"
+  },
+  "ECLI:NL:RVS:2026:5732": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5733": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
   "ECLI:NL:RVS:2026:5755": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5770": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5775": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5778": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5784": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5785": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5786": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5787": {
    "gem": [],
    "datum": "2026-09-30"
   },
@@ -20327,21 +20285,9 @@
    "gem": [],
    "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:5816": {
+  "ECLI:NL:RVS:2026:5792": {
    "gem": [],
    "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5481": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5313": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5496": {
-   "gem": [],
-   "datum": "2026-09-16"
   }
  }
 }
