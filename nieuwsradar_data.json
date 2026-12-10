@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "10-12-2026 23:48",
+ "bijgewerkt": "11-12-2026 00:08",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65209/tc-helenaveen-viert-40-jarig-jubileum": {
    "titel": "TC Helenaveen viert 40-jarig jubileum",
@@ -1096,7 +1096,7 @@
   "https://www.omroepbrabant.nl/nieuws/6036936/waar-kun-je-schaatsen-in-helmond-dit-zijn-alle-ijsbanen-op-een-rij": {
    "titel": "Waar kun je schaatsen in Helmond? Dit zijn alle ijsbanen op een rij",
    "link": "https://www.omroepbrabant.nl/nieuws/6036936/waar-kun-je-schaatsen-in-helmond-dit-zijn-alle-ijsbanen-op-een-rij",
-   "tekst": "",
+   "tekst": "woensdag Zodra het gaat vriezen, willen veel Brabanders maar één ding: het ijs op. Er zijn geen schaatsbanen in Helmond, maar dat betekent niet dat schaatsen niet mogelijk is! Maar waar moet je dan naartoe? Van kunstijs tot natuurijs: dit …",
    "datum": "2026-12-09T19:55:16.517393+00:00",
    "eerst_gezien": "2026-12-09T19:55:16.517393+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -1949,7 +1949,7 @@
   "https://www.omroepbrabant.nl/nieuws/6038021/gillis-vecht-door-en-wil-documenten-via-rechter-boven-tafel-krijgen": {
    "titel": "Gillis vecht door en wil documenten via rechter boven tafel krijgen",
    "link": "https://www.omroepbrabant.nl/nieuws/6038021/gillis-vecht-door-en-wil-documenten-via-rechter-boven-tafel-krijgen",
-   "tekst": "",
+   "tekst": "woensdag Peter Gillis (64) blijft volhouden dat zijn vakantieparken ten onrechte zijn gesloten. Om dit te bewijzen stapt hij donderdag naar de rechter in een poging alle overheidsdocumenten die over hem gaan in de openbaarheid te krijgen. …",
    "datum": "2026-12-09T11:02:39.581246+00:00",
    "eerst_gezien": "2026-12-09T11:02:39.581246+00:00",
    "bron": "Omroep Brabant lokaal Asten",
@@ -2103,7 +2103,7 @@
   "https://www.omroepbrabant.nl/nieuws/6038094/kerststal-opgebouwd-op-het-einderplein": {
    "titel": "Kerststal opgebouwd op het Einderplein",
    "link": "https://www.omroepbrabant.nl/nieuws/6038094/kerststal-opgebouwd-op-het-einderplein",
-   "tekst": "",
+   "tekst": "woensdag Vrijwilligers hebben dinsdag de kerststal op het Einderplein opgebouwd. Het is een jaarlijkse traditie die door een werkgroep wordt verzorgd.",
    "datum": "2026-12-09T16:39:08.171744+00:00",
    "eerst_gezien": "2026-12-09T16:39:08.171744+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -2120,7 +2120,7 @@
   "https://www.omroepbrabant.nl/nieuws/6037970/someren-stelt-nieuwe-regels-voor-maatschappelijke-ondersteuning-vast": {
    "titel": "Someren stelt nieuwe regels voor maatschappelijke ondersteuning vast",
    "link": "https://www.omroepbrabant.nl/nieuws/6037970/someren-stelt-nieuwe-regels-voor-maatschappelijke-ondersteuning-vast",
-   "tekst": "",
+   "tekst": "woensdag De gemeente Someren heeft de Nadere regels maatschappelijke ondersteuning 2026 vastgesteld. Deze vervangen de regels uit 2020 en zijn op 1 november 2026 met terugwerkende kracht ingegaan.",
    "datum": "2026-12-09T08:47:02.521293+00:00",
    "eerst_gezien": "2026-12-09T08:47:02.521293+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -4069,7 +4069,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 23:36"
@@ -4086,7 +4086,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 23:28"
@@ -4798,6 +4798,23 @@
    "prio": false,
    "tijd": "07-12 16:53"
   },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#101226222812a2helmondrit147522": {
    "titel": "A2 Helmond Rit: 147522",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226222812a2helmondrit147522",
@@ -5341,23 +5358,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "10-12 09:03"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "18-11 01:00"
   },
   "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten": {
    "titel": "Zitting: Dwangsom vanwege zwembad zonder vergunning in Asten",
@@ -16562,9 +16562,9 @@
    "fout": ""
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
-   "ok": true,
-   "aantal": 32,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
   "112Brabant": {
    "ok": true,
@@ -16578,7 +16578,7 @@
   },
   "Raad van State persagenda": {
    "ok": true,
-   "aantal": 1,
+   "aantal": 0,
    "fout": ""
   }
  },
@@ -20167,11 +20167,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3050": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3055": {
+  "ECLI:NL:RVS:2026:3048": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -20183,37 +20179,33 @@
    "gem": [],
    "datum": "2024-11-20"
   },
-  "ECLI:NL:RVS:2026:5982": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:5984": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:5992": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:5993": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
   "ECLI:NL:RVS:2026:6003": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6006": {
+  "ECLI:NL:RVS:2026:6004": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6036": {
+  "ECLI:NL:RVS:2026:6007": {
    "gem": [],
-   "datum": "2026-10-15"
+   "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6037": {
+  "ECLI:NL:RVS:2024:5438": {
    "gem": [],
-   "datum": "2026-10-15"
+   "datum": "2024-12-24"
+  },
+  "ECLI:NL:RVS:2026:6130": {
+   "gem": [],
+   "datum": "2026-10-19"
+  },
+  "ECLI:NL:RVS:2026:5799": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5325": {
+   "gem": [],
+   "datum": "2026-09-09"
   }
  }
 }
