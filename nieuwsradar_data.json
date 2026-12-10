@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "10-12-2026 08:57",
+ "bijgewerkt": "10-12-2026 09:15",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65197/werk-van-stefan-bleekrode-te-zien-in-museum-de-wieger": {
    "titel": "Werk van Stefan Bleekrode te zien in museum De Wieger",
@@ -4101,6 +4101,40 @@
    "prio": false,
    "tijd": "07-12 16:53"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#101226091300p1bob01reanimatieinzetaedprimulastraathelmond223": {
+   "titel": "P 1 BOB-01 Reanimatie (Inzet AED) Primulastraat Helmond 223231",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226091300p1bob01reanimatieinzetaedprimulastraathelmond223",
+   "tekst": "Centrum monitorcode Brandweer Helmond BrabantZuidOost",
+   "datum": "2026-12-10T09:13:00+01:00",
+   "eerst_gezien": "2026-12-10T08:12:45.321168+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 brandweer",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "10-12 09:13"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#101226090341a2helmondrit147201": {
+   "titel": "A2 Helmond Rit: 147201",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226090341a2helmondrit147201",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-10T09:03:41+01:00",
+   "eerst_gezien": "2026-12-10T08:12:45.321168+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "10-12 09:03"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#101226085428a1helmondrit147196": {
    "titel": "A1 Helmond Rit: 147196",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226085428a1helmondrit147196",
@@ -4113,7 +4147,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "10-12 08:54"
@@ -4130,7 +4164,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "10-12 08:44"
@@ -4696,23 +4730,6 @@
    "prio": false,
    "tijd": "09-12 12:48"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226120426a1helmondrit146830": {
-   "titel": "A1 Helmond Rit: 146830",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226120426a1helmondrit146830",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-09T12:04:26+01:00",
-   "eerst_gezien": "2026-12-09T11:21:09.098925+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "09-12 12:04"
-  },
   "https://112brabant.nl/2026/12/10/bestelbus-botst-tegen-boom-bestuurder-naar-ziekenhuis/": {
    "titel": "Bestelbus botst tegen boom, bestuurder naar ziekenhuis",
    "link": "https://112brabant.nl/2026/12/10/bestelbus-botst-tegen-boom-bestuurder-naar-ziekenhuis/",
@@ -4763,6 +4780,23 @@
    "dagen": 21,
    "prio": false,
    "tijd": "10-12 00:12"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226120426a1helmondrit146830": {
+   "titel": "A1 Helmond Rit: 146830",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226120426a1helmondrit146830",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-09T12:04:26+01:00",
+   "eerst_gezien": "2026-12-09T11:21:09.098925+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "09-12 12:04"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#091226114941p1bob01assambutilassistentiehollandhofhelmond223": {
    "titel": "P 1 BOB-01 Ass. Ambu (tilassistentie) Hollandhof Helmond 223231",
@@ -7509,23 +7543,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 07:30"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#081226091220a2helmondrit146338": {
-   "titel": "A2 Helmond Rit: 146338",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#081226091220a2helmondrit146338",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-08T09:12:20+01:00",
-   "eerst_gezien": "2026-12-08T08:40:15.865810+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "08-12 09:12"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108848697/baas-over-de-snoepzakken-jamin-helmond-zoekt-een-nieuwe-eigenaar.html": {
    "titel": "Baas over de snoepzakken: Jamin Helmond zoekt een nieuwe eigenaar",
@@ -15453,7 +15470,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 36,
+   "aantal": 37,
    "fout": ""
   },
   "112Brabant": {
@@ -19045,6 +19062,10 @@
    "gem": [],
    "datum": "2026-10-16"
   },
+  "ECLI:NL:RVS:2026:6118": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
   "ECLI:NL:RVS:2026:6119": {
    "gem": [],
    "datum": "2026-10-19"
@@ -19052,6 +19073,10 @@
   "ECLI:NL:RVS:2026:5900": {
    "gem": [],
    "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:4444": {
+   "gem": [],
+   "datum": "2026-07-29"
   },
   "ECLI:NL:RVS:2026:5905": {
    "gem": [],
@@ -19065,6 +19090,10 @@
    "gem": [],
    "datum": "2026-08-05"
   },
+  "ECLI:NL:RVS:2026:4486": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
   "ECLI:NL:RVS:2026:3871": {
    "gem": [],
    "datum": "2026-07-02"
@@ -19073,27 +19102,11 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:6031": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6032": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6199": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6202": {
+  "ECLI:NL:RVS:2026:6200": {
    "gem": [],
    "datum": "2026-10-21"
   },
   "ECLI:NL:RVS:2026:6204": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6208": {
    "gem": [],
    "datum": "2026-10-21"
   }
