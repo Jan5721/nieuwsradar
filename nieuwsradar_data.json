@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "11-12-2026 18:48",
+ "bijgewerkt": "11-12-2026 19:07",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65216/burgemeester-grijpt-in-na-aanhoudende-overlast-in-koolhof": {
    "titel": "Burgemeester grijpt in na aanhoudende overlast in Koolhof in Deurne",
@@ -4090,7 +4090,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 18:31"
@@ -4449,6 +4449,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 16:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108879587/gemeente-asten-houdt-nieuwjaarsreceptie-in-gemeenschapshuis-hart-van-heuze-in-heusden.html": {
+   "titel": "Gemeente Asten houdt nieuwjaarsreceptie in gemeenschapshuis Hart van Heuze in Heusden",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108879587/gemeente-asten-houdt-nieuwjaarsreceptie-in-gemeenschapshuis-hart-van-heuze-in-heusden.html",
+   "tekst": "Onder het genot van een borrel en een hapje proosten op het nieuwe jaar: de nieuwjaarsreceptie biedt daar alle gelegenheid toe. Bij de gemeente...",
+   "datum": "2026-12-11T17:53:03+00:00",
+   "eerst_gezien": "2026-12-11T18:04:12.721349+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 18:53"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108877574/vuurwerkoverlast-in-asten-fors-gedaald-dit-jaar-7-meldingen-in-2025-nog-16.html": {
    "titel": "Vuurwerkoverlast in Asten fors gedaald: dit jaar 7 meldingen, in 2025 nog 16",
@@ -4811,7 +4828,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "11-12 18:42"
@@ -5292,23 +5309,6 @@
    "prio": true,
    "tijd": "11-12 03:35"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226013448a2helmondrit147558": {
-   "titel": "A2 Helmond Rit: 147558",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226013448a2helmondrit147558",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-11T01:34:48+01:00",
-   "eerst_gezien": "2026-12-11T01:01:39.979814+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "11-12 01:34"
-  },
   "https://112brabant.nl/2026/12/11/video/peperdure-ferrari-raakt-van-de-weg-en-belandt-in-greppel/": {
    "titel": "Peperdure Ferrari raakt van de weg en belandt in greppel",
    "link": "https://112brabant.nl/2026/12/11/video/peperdure-ferrari-raakt-van-de-weg-en-belandt-in-greppel/",
@@ -5342,6 +5342,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226013448a2helmondrit147558": {
+   "titel": "A2 Helmond Rit: 147558",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226013448a2helmondrit147558",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-11T01:34:48+01:00",
+   "eerst_gezien": "2026-12-11T01:01:39.979814+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "11-12 01:34"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108879421/man-uit-weert-reed-motorrijder-omver-maar-nu-hebben-ze-een-warme-en-goede-band.html": {
    "titel": "Man uit Weert reed motorrijder omver, maar nu hebben ze een `warme en goede band`",
@@ -8973,23 +8990,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "09-12 19:19"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226185420a2helmondrit147032": {
-   "titel": "A2 Helmond Rit: 147032",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226185420a2helmondrit147032",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-09T18:54:20+01:00",
-   "eerst_gezien": "2026-12-09T17:56:55.805305+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "09-12 18:54"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108863406/helmondse-advocaten-kiezen-nu-voor-samenwerking-advocatuur-van-morgen-vraagt-om-ai.html": {
    "titel": "Helmondse advocaten kiezen nu voor samenwerking: `advocatuur van morgen` vraagt om AI",
@@ -17070,23 +17070,6 @@
    "prio": false,
    "tijd": "04-12 19:19"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108806329/vijf-bussen-als-teken-van-leven-maar-frans-hoofdpijndossier-en-leeg-orderboek-blijven-ebusco-kwellen.html": {
-   "titel": "Vijf bussen als teken van leven, maar Frans hoofdpijndossier en leeg orderboek blijven Ebusco kwellen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108806329/vijf-bussen-als-teken-van-leven-maar-frans-hoofdpijndossier-en-leeg-orderboek-blijven-ebusco-kwellen.html",
-   "tekst": "",
-   "datum": "2026-12-04T17:49:08+00:00",
-   "eerst_gezien": "2026-12-04T17:53:25.380758+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 18:49"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten",
@@ -17213,7 +17196,7 @@
   },
   "Drimble Asten": {
    "ok": true,
-   "aantal": 9,
+   "aantal": 10,
    "fout": ""
   },
   "Drimble Someren": {
@@ -17223,7 +17206,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 30,
+   "aantal": 29,
    "fout": ""
   },
   "112Brabant": {
@@ -20835,6 +20818,10 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3023": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3025": {
    "gem": [],
    "datum": "2026-05-27"
@@ -20844,22 +20831,6 @@
    "datum": "2026-05-27"
   },
   "ECLI:NL:RVS:2026:3033": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3034": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3035": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3048": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3049": {
    "gem": [],
    "datum": "2026-05-27"
   }
