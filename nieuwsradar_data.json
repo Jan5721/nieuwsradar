@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "11-12-2026 11:24",
+ "bijgewerkt": "11-12-2026 11:44",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65209/tc-helenaveen-viert-40-jarig-jubileum": {
    "titel": "TC Helenaveen viert 40-jarig jubileum",
@@ -696,7 +696,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 11:06"
@@ -713,7 +713,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 11:05"
@@ -871,23 +871,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 12:46"
-  },
-  "https://www.ed.nl/helmond/18-jarige-man-aangehouden-na-achtervolging-door-centrum-van-helmond~aa8d5935/": {
-   "titel": "18-jarige man aangehouden na achtervolging door centrum van Helmond",
-   "link": "https://www.ed.nl/helmond/18-jarige-man-aangehouden-na-achtervolging-door-centrum-van-helmond~aa8d5935/",
-   "tekst": "Een 18-jarige man is donderdagochtend aangehouden na een achtervolging door het centrum van Helmond. Op de Deurneseweg wist de politie hem te pakken.",
-   "datum": "2026-12-10T10:48:00+00:00",
-   "eerst_gezien": "2026-12-10T11:03:55.649265+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 11:48"
   },
   "https://www.ed.nl/deurne/gemeente-deurne-begint-parkeerproef-met-deelfietsen-op-kranenmortel~ac46db4c/": {
    "titel": "Gemeente Deurne begint parkeerproef met deelfietsen op Kranenmortel",
@@ -1245,40 +1228,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 16:51"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6037454/waterstoring-rond-laagveld-in-helmond": {
-   "titel": "Waterstoring rond Laagveld in Helmond",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037454/waterstoring-rond-laagveld-in-helmond",
-   "tekst": "4 december 2026 De waterstoring in en rond de Laagveld in Helmond is opgelost. Door een lekkage hadden bewoners sinds vrijdagochtend mogelijk last van geen water, lage waterdruk of bruin water.",
-   "datum": "2026-12-04T10:35:59.953735+00:00",
-   "eerst_gezien": "2026-12-04T10:35:59.953735+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 11:35"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6037452/stroomstoring-in-helmond": {
-   "titel": "Stroomstoring in Helmond",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037452/stroomstoring-in-helmond",
-   "tekst": "4 december 2026 De stroomstoring in Helmond is voorbij. Minder dan 100 adressen zaten sinds vrijdagochtend zonder stroom door graafschade. De storing begon om zestien minuten over elf en was opgelost om vijf voor half één.",
-   "datum": "2026-12-04T10:35:59.953735+00:00",
-   "eerst_gezien": "2026-12-04T10:35:59.953735+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 11:35"
   },
   "https://www.omroepbrabant.nl/nieuws/6037337/amerikaans-sneakerbedrijf-wil-dat-juwelier-stockx-naam-van-de-gevel-haalt": {
    "titel": "Amerikaans sneakerbedrijf wil dat juwelier Stockx naam van de gevel haalt",
@@ -2218,23 +2167,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 22:47"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6037361/locomotion-in-someren-heeft-nieuwe-prins-levy-dn-urste": {
-   "titel": "Locomotion in Someren heeft nieuwe prins: Levy d'n Urste",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037361/locomotion-in-someren-heeft-nieuwe-prins-levy-dn-urste",
-   "tekst": "3 december 2026 Carnavalsvereniging Locomotion uit Someren heeft Levy Looijmans als nieuwe prins en Luuk Leenders uit Someren-Eind als adjudant benoemd.",
-   "datum": "2026-12-04T10:35:59.953735+00:00",
-   "eerst_gezien": "2026-12-04T10:35:59.953735+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 11:35"
   },
   "https://www.omroepbrabant.nl/nieuws/6037286/someren-denkt-mee-over-nieuwe-wijk-edelenburg": {
    "titel": "Someren denkt mee over nieuwe wijk Edelenburg",
@@ -4073,6 +4005,23 @@
    "prio": false,
    "tijd": "11-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108875367/lang-gekoesterde-wens-van-lieshoutenaren-gaat-in-vervulling-gevaarlijke-rotonde-gaat-op-de-schop.html": {
+   "titel": "Lang gekoesterde wens van Lieshoutenaren gaat in vervulling: gevaarlijke rotonde gaat op de schop",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108875367/lang-gekoesterde-wens-van-lieshoutenaren-gaat-in-vervulling-gevaarlijke-rotonde-gaat-op-de-schop.html",
+   "tekst": "",
+   "datum": "2026-12-11T10:25:15+00:00",
+   "eerst_gezien": "2026-12-11T10:40:26.458242+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 11:25"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108875317/iconische-hercules-nu-wel-geland-op-soesterberg-toestel-steeg-op-in-eindhoven.html": {
    "titel": "Iconische Hercules nu wel geland op Soesterberg, toestel steeg op in Eindhoven",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108875317/iconische-hercules-nu-wel-geland-op-soesterberg-toestel-steeg-op-in-eindhoven.html",
@@ -4085,7 +4034,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 11:19"
@@ -4102,7 +4051,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4118,7 +4067,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4134,7 +4083,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4150,7 +4099,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4166,7 +4115,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4184,8 +4133,7 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 11:01"
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108875078/gestopt-koor-geeft-smokings-weg-set-winterbanden-op-te-halen-in-asten.html": {
    "titel": "Gestopt koor geeft smokings weg, set winterbanden op te halen in Asten",
@@ -4319,22 +4267,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 08:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108873807/jan-paagman-sterrenwacht-in-asten-houdt-lezing-over-ster-van-bethlehem.html": {
-   "titel": "Jan Paagman Sterrenwacht in Asten houdt lezing over Ster van Bethlehem",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108873807/jan-paagman-sterrenwacht-in-asten-houdt-lezing-over-ster-van-bethlehem.html",
-   "tekst": "",
-   "datum": "2026-12-11T07:19:02+00:00",
-   "eerst_gezien": "2026-12-11T07:28:41.119182+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108874497/uitslaande-brand-op-zolder-van-woning.html": {
    "titel": "Uitslaande brand op zolder van woning",
@@ -4519,7 +4451,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4539,6 +4471,22 @@
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 09:53"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108873807/jan-paagman-sterrenwacht-in-asten-houdt-lezing-over-ster-van-bethlehem.html": {
+   "titel": "Jan Paagman Sterrenwacht in Asten houdt lezing over Ster van Bethlehem",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108873807/jan-paagman-sterrenwacht-in-asten-houdt-lezing-over-ster-van-bethlehem.html",
+   "tekst": "",
+   "datum": "2026-12-11T07:19:02+00:00",
+   "eerst_gezien": "2026-12-11T07:28:41.119182+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108867218/vocal-surprise-zingt-verkoopt-en-zamelt-geld-in-op-kerstmarkten-voor-bijzondere-benefietactie.html": {
    "titel": "Vocal Surprise zingt, verkoopt en zamelt geld in op kerstmarkten voor bijzondere benefietactie",
@@ -4818,7 +4766,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "11-12 11:14"
@@ -5247,6 +5195,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.ed.nl/helmond/18-jarige-man-aangehouden-na-achtervolging-door-centrum-van-helmond~aa8d5935/": {
+   "titel": "18-jarige man aangehouden na achtervolging door centrum van Helmond",
+   "link": "https://www.ed.nl/helmond/18-jarige-man-aangehouden-na-achtervolging-door-centrum-van-helmond~aa8d5935/",
+   "tekst": "Een 18-jarige man is donderdagochtend aangehouden na een achtervolging door het centrum van Helmond. Op de Deurneseweg wist de politie hem te pakken.",
+   "datum": "2026-12-10T10:48:00+00:00",
+   "eerst_gezien": "2026-12-10T11:03:55.649265+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 11:48"
   },
   "https://www.ed.nl/helmond/helmondse-advocaten-kiezen-nu-voor-samenwerking-advocatuur-van-morgen-vraagt-om-ai~a2898639/": {
    "titel": "Helmondse advocaten kiezen nu voor samenwerking: ‘Advocatuur van morgen’ vraagt om AI",
@@ -8496,40 +8461,6 @@
    "dagen": 2,
    "prio": true,
    "tijd": "09-12 11:49"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226113923a2helmondrit146811": {
-   "titel": "A2 Helmond Rit: 146811",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226113923a2helmondrit146811",
-   "tekst": "Ambulance 22-103 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-09T11:39:23+01:00",
-   "eerst_gezien": "2026-12-09T10:41:45.400730+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "09-12 11:39"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226113853a1helmondrit146809": {
-   "titel": "A1 Helmond Rit: 146809",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226113853a1helmondrit146809",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-09T11:38:53+01:00",
-   "eerst_gezien": "2026-12-09T10:41:45.400730+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "09-12 11:38"
   },
   "https://www.ed.nl/helmond/afgelopen-week-19-meldingen-van-de-gemeente-over-onder-meer-bouw-in-helmond~a4a16894/": {
    "titel": "Afgelopen week 19 meldingen van de gemeente over onder meer bouw in Helmond",
@@ -16469,23 +16400,6 @@
    "prio": false,
    "tijd": "04-12 15:01"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108802389/borstkanker-behandelen-zonder-operatie-bij-het-maxima-mc-in-veldhoven-gaan-ze-het-proberen.html": {
-   "titel": "Borstkanker behandelen zonder operatie' Bij het Máxima MC in Veldhoven gaan ze het proberen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108802389/borstkanker-behandelen-zonder-operatie-bij-het-maxima-mc-in-veldhoven-gaan-ze-het-proberen.html",
-   "tekst": "",
-   "datum": "2026-12-04T10:25:17+00:00",
-   "eerst_gezien": "2026-12-04T10:35:59.953735+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 11:25"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108803740/gemertse-voetballers-zijn-het-helemaal-zat-en-willen-snel-duidelijkheid.html": {
    "titel": "Gemertse voetballers zijn het helemaal zat en willen snel duidelijkheid",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108803740/gemertse-voetballers-zijn-het-helemaal-zat-en-willen-snel-duidelijkheid.html",
@@ -16520,23 +16434,6 @@
    "prio": false,
    "tijd": "04-12 12:02"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108802445/leerlingen-basisschool-sturen-brief-naar-gemeenteraad-als-je-iets-wilt-veranderen-moet-je-op-de-juiste-plek-zijn.html": {
-   "titel": "Leerlingen basisschool sturen brief naar gemeenteraad: `Als je iets wilt veranderen, moet je op de juiste plek zijn`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108802445/leerlingen-basisschool-sturen-brief-naar-gemeenteraad-als-je-iets-wilt-veranderen-moet-je-op-de-juiste-plek-zijn.html",
-   "tekst": "",
-   "datum": "2026-12-04T10:31:03+00:00",
-   "eerst_gezien": "2026-12-04T10:35:59.953735+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 11:31"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten",
@@ -16568,7 +16465,7 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 11,
    "fout": ""
   },
   "ED Deurne": {
@@ -16593,7 +16490,7 @@
   },
   "Omroep Brabant lokaal Helmond": {
    "ok": true,
-   "aantal": 29,
+   "aantal": 27,
    "fout": ""
   },
   "Omroep Brabant lokaal Deurne": {
@@ -16608,7 +16505,7 @@
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 22,
+   "aantal": 21,
    "fout": ""
   },
   "Gemeente Helmond": {
@@ -16663,7 +16560,7 @@
   },
   "Drimble Asten": {
    "ok": true,
-   "aantal": 8,
+   "aantal": 9,
    "fout": ""
   },
   "Drimble Someren": {
@@ -20361,7 +20258,15 @@
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6044": {
+  "ECLI:NL:RVS:2026:6025": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6036": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6043": {
    "gem": [],
    "datum": "2026-10-15"
   },
@@ -20377,75 +20282,31 @@
    "gem": [],
    "datum": "2026-10-15"
   },
-  "ECLI:NL:RVS:2026:3192": {
+  "ECLI:NL:RVS:2026:5919": {
    "gem": [],
-   "datum": "2026-06-03"
+   "datum": "2026-10-07"
   },
-  "ECLI:NL:RVS:2026:6115": {
+  "ECLI:NL:RVS:2026:6050": {
    "gem": [],
    "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6106": {
-   "gem": [],
-   "datum": "2026-10-16"
-  },
-  "ECLI:NL:RVS:2026:6107": {
-   "gem": [],
-   "datum": "2026-10-16"
   },
   "ECLI:NL:RVS:2026:6109": {
    "gem": [],
    "datum": "2026-10-16"
   },
-  "ECLI:NL:RVS:2026:6110": {
-   "gem": [],
-   "datum": "2026-10-16"
-  },
-  "ECLI:NL:RVS:2026:6118": {
-   "gem": [],
-   "datum": "2026-10-16"
-  },
-  "ECLI:NL:RVS:2026:5900": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
   "ECLI:NL:RVS:2026:4444": {
    "gem": [],
    "datum": "2026-07-29"
   },
-  "ECLI:NL:RVS:2026:4589": {
+  "ECLI:NL:RVS:2025:6327": {
    "gem": [],
-   "datum": "2026-08-05"
+   "datum": "2025-12-24"
   },
-  "ECLI:NL:RVS:2026:4486": {
+  "ECLI:NL:RVS:2026:3871": {
    "gem": [],
-   "datum": "2026-08-05"
+   "datum": "2026-07-02"
   },
-  "ECLI:NL:RVS:2026:6157": {
-   "gem": [],
-   "datum": "2026-10-19"
-  },
-  "ECLI:NL:RVS:2026:6030": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6031": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6202": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6203": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6206": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6208": {
+  "ECLI:NL:RVS:2026:6207": {
    "gem": [],
    "datum": "2026-10-21"
   },
@@ -20453,53 +20314,21 @@
    "gem": [],
    "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:6212": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6215": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6226": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6229": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:5753": {
+  "ECLI:NL:RVS:2026:5844": {
    "gem": [],
    "datum": "2026-10-01"
   },
-  "ECLI:NL:RVS:2026:5834": {
-   "gem": [],
-   "datum": "2026-10-01"
-  },
-  "ECLI:NL:RVS:2026:5827": {
+  "ECLI:NL:RVS:2026:5826": {
    "gem": [],
    "datum": "2026-10-02"
   },
-  "ECLI:NL:RVS:2026:5860": {
-   "gem": [],
-   "datum": "2026-10-06"
-  },
-  "ECLI:NL:RVS:2026:5869": {
-   "gem": [],
-   "datum": "2026-10-06"
-  },
-  "ECLI:NL:RVS:2026:5770": {
+  "ECLI:NL:RVS:2026:5793": {
    "gem": [],
    "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:5775": {
+  "ECLI:NL:RVS:2026:6167": {
    "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5784": {
-   "gem": [],
-   "datum": "2026-09-30"
+   "datum": "2026-10-21"
   }
  }
 }
