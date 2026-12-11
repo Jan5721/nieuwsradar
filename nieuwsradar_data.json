@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "11-12-2026 02:05",
+ "bijgewerkt": "11-12-2026 02:23",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65209/tc-helenaveen-viert-40-jarig-jubileum": {
    "titel": "TC Helenaveen viert 40-jarig jubileum",
@@ -4656,7 +4656,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "11-12 01:34"
@@ -19999,31 +19999,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3023": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3025": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3027": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3032": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3033": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3034": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3035": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -20035,19 +20011,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3046": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3048": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3049": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3050": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -20067,15 +20031,11 @@
    "gem": [],
    "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:5984": {
+  "ECLI:NL:RVS:2026:5993": {
    "gem": [],
    "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:5992": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:6003": {
+  "ECLI:NL:RVS:2026:6006": {
    "gem": [],
    "datum": "2026-10-14"
   },
@@ -20083,13 +20043,41 @@
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6025": {
+  "ECLI:NL:RVS:2026:6037": {
    "gem": [],
    "datum": "2026-10-15"
   },
-  "ECLI:NL:RVS:2026:6043": {
+  "ECLI:NL:RVS:2026:6044": {
    "gem": [],
    "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:3192": {
+   "gem": [],
+   "datum": "2026-06-03"
+  },
+  "ECLI:NL:RVS:2026:5919": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:6114": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6062": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:6110": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:4589": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:6157": {
+   "gem": [],
+   "datum": "2026-10-19"
   }
  }
 }
