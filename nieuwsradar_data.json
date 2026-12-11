@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "11-12-2026 21:59",
+ "bijgewerkt": "11-12-2026 22:38",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65216/burgemeester-grijpt-in-na-aanhoudende-overlast-in-koolhof": {
    "titel": "Burgemeester grijpt in na aanhoudende overlast in Koolhof in Deurne",
@@ -992,7 +992,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 21:56"
@@ -1268,23 +1268,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "05-12 16:04"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6037516/helmond-sport-wint-met-3-1-van-jong-utrecht": {
-   "titel": "Helmond Sport wint met 3-1 van Jong Utrecht",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037516/helmond-sport-wint-met-3-1-van-jong-utrecht",
-   "tekst": "4 december 2026 Helmond Sport heeft in de Keuken Kampioen Divisie een 3-1 overwinning geboekt op Jong Utrecht. In het MySteel Stadion in Helmond kwam de thuisploeg op voorsprong en liep na rust verder uit. Jong Utrecht wist nog te scoren, …",
-   "datum": "2026-12-04T21:03:16.716787+00:00",
-   "eerst_gezien": "2026-12-04T21:03:16.716787+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 22:03"
   },
   "https://www.omroepbrabant.nl/nieuws/6037480/helmondse-horecabaas-onder-vuur-om-niet-betalen-salarissen-en-rekeningen": {
    "titel": "Helmondse horecabaas onder vuur om niet betalen salarissen en rekeningen",
@@ -4812,6 +4795,23 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226221114a2helmondrit148009": {
+   "titel": "A2 Helmond Rit: 148009",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226221114a2helmondrit148009",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-11T22:11:14+01:00",
+   "eerst_gezien": "2026-12-11T21:35:04.011237+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "11-12 22:11"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#111226204927a2helmondrit147983": {
    "titel": "A2 Helmond Rit: 147983",
@@ -17259,7 +17259,7 @@
   },
   "Omroep Brabant lokaal Helmond": {
    "ok": true,
-   "aantal": 29,
+   "aantal": 28,
    "fout": ""
   },
   "Omroep Brabant lokaal Deurne": {
@@ -17339,7 +17339,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 31,
+   "aantal": 32,
    "fout": ""
   },
   "112Brabant": {
@@ -20959,7 +20959,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3034": {
+  "ECLI:NL:RVS:2026:3035": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -20967,7 +20967,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3040": {
+  "ECLI:NL:RVS:2026:3048": {
    "gem": [],
    "datum": "2026-05-27"
   }
