@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "11-12-2026 03:21",
+ "bijgewerkt": "11-12-2026 03:41",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65209/tc-helenaveen-viert-40-jarig-jubileum": {
    "titel": "TC Helenaveen viert 40-jarig jubileum",
@@ -4644,6 +4644,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226033508a1helmondrit147576": {
+   "titel": "A1 Helmond Rit: 147576",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226033508a1helmondrit147576",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-11T03:35:08+01:00",
+   "eerst_gezien": "2026-12-11T02:37:11.538075+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "11-12 03:35"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#111226013448a2helmondrit147558": {
    "titel": "A2 Helmond Rit: 147558",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226013448a2helmondrit147558",
@@ -7843,23 +7860,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226031914a1helmondrit146693": {
-   "titel": "A1 Helmond Rit: 146693",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226031914a1helmondrit146693",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-09T03:19:14+01:00",
-   "eerst_gezien": "2026-12-09T02:26:44.589572+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "09-12 03:19"
   },
   "https://www.ed.nl/deurne/aantal-arme-inwoners-deurne-daalt-sinds-2023-amper-nog~a2fbc517/": {
    "titel": "Aantal arme inwoners Deurne daalt sinds 2023 amper nog",
@@ -16443,7 +16443,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 33,
+   "aantal": 34,
    "fout": ""
   },
   "112Brabant": {
@@ -20031,6 +20031,14 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3040": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3046": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3048": {
    "gem": [],
    "datum": "2026-05-27"
@@ -20039,15 +20047,27 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3050": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3055": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3056": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2024:5481": {
+  "ECLI:NL:RVS:2026:5982": {
    "gem": [],
-   "datum": "2024-11-20"
+   "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:5984": {
+  "ECLI:NL:RVS:2026:5990": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5992": {
    "gem": [],
    "datum": "2026-10-13"
   },
@@ -20055,27 +20075,35 @@
    "gem": [],
    "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:6003": {
+  "ECLI:NL:RVS:2026:6004": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6010": {
+  "ECLI:NL:RVS:2026:6007": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6017": {
+  "ECLI:NL:RVS:2026:6019": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6043": {
+  "ECLI:NL:RVS:2026:6036": {
    "gem": [],
    "datum": "2026-10-15"
   },
-  "ECLI:NL:RVS:2026:3192": {
+  "ECLI:NL:RVS:2026:6037": {
    "gem": [],
-   "datum": "2026-06-03"
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2024:4624": {
+   "gem": [],
+   "datum": "2024-11-13"
   },
   "ECLI:NL:RVS:2026:6062": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:6106": {
    "gem": [],
    "datum": "2026-10-16"
   },
@@ -20083,13 +20111,53 @@
    "gem": [],
    "datum": "2026-10-16"
   },
-  "ECLI:NL:RVS:2026:5900": {
+  "ECLI:NL:RVS:2026:6031": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6199": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6221": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5834": {
+   "gem": [],
+   "datum": "2026-10-01"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5809": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5490": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5361": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5375": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:4837": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5867": {
    "gem": [],
    "datum": "2026-10-07"
   },
-  "ECLI:NL:RVS:2026:4486": {
+  "ECLI:NL:RVS:2026:6163": {
    "gem": [],
-   "datum": "2026-08-05"
+   "datum": "2026-10-21"
   }
  }
 }
