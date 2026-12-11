@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "11-12-2026 19:07",
+ "bijgewerkt": "11-12-2026 19:26",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65216/burgemeester-grijpt-in-na-aanhoudende-overlast-in-koolhof": {
    "titel": "Burgemeester grijpt in na aanhoudende overlast in Koolhof in Deurne",
@@ -708,7 +708,7 @@
   "https://www.ed.nl/deurne/samenscholingsverbod-voor-jongeren-in-wijk-deurne-na-hardnekkige-overlast~aeb985cf/": {
    "titel": "Samenscholingsverbod voor jongeren in wijk Deurne na hardnekkige overlast",
    "link": "https://www.ed.nl/deurne/samenscholingsverbod-voor-jongeren-in-wijk-deurne-na-hardnekkige-overlast~aeb985cf/",
-   "tekst": "Voor jongeren tot 26 jaar geldt voorlopig ’s avonds een samenscholingsverbod in de Deurnse wijk Koolhof. Inwoners ervaren daar bijna dagelijks overlast. Verschillende maatregelen van onder meer politie en jongerenwerkers hebben niet geholpen.",
+   "tekst": "Voor jongeren geldt voorlopig ’s avonds een samenscholingsverbod in de Deurnse wijk Koolhof. Inwoners ervaren daar bijna dagelijks overlast. Verschillende maatregelen van onder meer politie en jongerenwerkers hebben niet geholpen. Voor burgemeester Greet Buter is de maat nu vol.",
    "datum": "2026-12-11T14:31:00+00:00",
    "eerst_gezien": "2026-12-11T16:11:15.597467+00:00",
    "bron": "ED Helmond",
@@ -1643,23 +1643,6 @@
    "prio": false,
    "tijd": "07-12 18:35"
   },
-  "https://www.omroepbrabant.nl/nieuws/6037481/boer-uit-deurne-zat-in-appgroep-met-instructies-voor-spoorsabotage": {
-   "titel": "Boer uit Deurne zat in appgroep met instructies voor spoorsabotage",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037481/boer-uit-deurne-zat-in-appgroep-met-instructies-voor-spoorsabotage",
-   "tekst": "4 december 2026 Een melkveehouder uit Deurne zat in een WhatsAppgroep waarin instructies werden gedeeld over hoe het treinspoor ontregeld moest worden op Prinsjesdag. Dat blijkt uit berichten die zijn ingezien door Nieuwsuur.",
-   "datum": "2026-12-04T18:12:11.109968+00:00",
-   "eerst_gezien": "2026-12-04T18:12:11.109968+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 19:12"
-  },
   "https://www.omroepbrabant.nl/nieuws/6037400/waterstoring-rond-de-biesdeel-in-vlierden": {
    "titel": "Waterstoring rond de Biesdeel in Vlierden",
    "link": "https://www.omroepbrabant.nl/nieuws/6037400/waterstoring-rond-de-biesdeel-in-vlierden",
@@ -2108,11 +2091,12 @@
   "https://www.omroepbrabant.nl/nieuws/6037854/grote-partij-namaakwasmiddel-ontdekt-in-someren": {
    "titel": "Grote partij namaakwasmiddel ontdekt in Someren",
    "link": "https://www.omroepbrabant.nl/nieuws/6037854/grote-partij-namaakwasmiddel-ontdekt-in-someren",
-   "tekst": "dinsdag Bij een controle van garageboxen in Someren is een grote partij namaakwasmiddel gevonden. De controle werd vorige week donderdag uitgevoerd door het Peelland Interventieteam. In totaal zijn 230 garageboxen onderzocht.",
+   "tekst": "dinsdag Bij een controle van garageboxen in Someren is een grote partij namaakwasmiddel gevonden. De controle werd vorige week donderdag uitgevoerd door het Peelland Interventieteam. In totaal zijn 230 garageboxen onderzocht. In Helmond is …",
    "datum": "2026-12-08T14:35:37.906067+00:00",
    "eerst_gezien": "2026-12-08T14:35:37.906067+00:00",
    "bron": "Omroep Brabant lokaal Someren",
    "gemeenten": [
+    "Helmond",
     "Someren"
    ],
    "soort": "regionale omroep",
@@ -4462,7 +4446,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 18:53"
@@ -4815,6 +4799,23 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226192030a2helmondrit147947": {
+   "titel": "A2 Helmond Rit: 147947",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226192030a2helmondrit147947",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-11T19:20:30+01:00",
+   "eerst_gezien": "2026-12-11T18:23:31.740256+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "11-12 19:20"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#111226184233a2astenrit147929": {
    "titel": "A2 Asten Rit: 147929",
@@ -5292,23 +5293,6 @@
    "prio": false,
    "tijd": "11-12 05:35"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226033508a1helmondrit147576": {
-   "titel": "A1 Helmond Rit: 147576",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226033508a1helmondrit147576",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-11T03:35:08+01:00",
-   "eerst_gezien": "2026-12-11T02:37:11.538075+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "11-12 03:35"
-  },
   "https://112brabant.nl/2026/12/11/video/peperdure-ferrari-raakt-van-de-weg-en-belandt-in-greppel/": {
    "titel": "Peperdure Ferrari raakt van de weg en belandt in greppel",
    "link": "https://112brabant.nl/2026/12/11/video/peperdure-ferrari-raakt-van-de-weg-en-belandt-in-greppel/",
@@ -5342,6 +5326,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226033508a1helmondrit147576": {
+   "titel": "A1 Helmond Rit: 147576",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226033508a1helmondrit147576",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-11T03:35:08+01:00",
+   "eerst_gezien": "2026-12-11T02:37:11.538075+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "11-12 03:35"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#111226013448a2helmondrit147558": {
    "titel": "A2 Helmond Rit: 147558",
@@ -5442,23 +5443,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "10-12 23:52"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6036542/haal-de-schaatsen-maar-uit-het-vet-hier-gaan-ze-al-het-ijs-op": {
-   "titel": "Haal de schaatsen maar uit het vet, hier gaan ze al het ijs op",
-   "link": "https://www.omroepbrabant.nl/nieuws/6036542/haal-de-schaatsen-maar-uit-het-vet-hier-gaan-ze-al-het-ijs-op",
-   "tekst": "BRABANT",
-   "datum": "2026-12-04T18:12:11.109968+00:00",
-   "eerst_gezien": "2026-12-04T18:12:11.109968+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 19:12"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108878829/waarom-een-noodpakket-alleen-niet-genoeg-is-als-de-stroom-langdurig-uitvalt-in-eindhoven.html": {
    "titel": "Waarom een noodpakket alleen niet genoeg is als de stroom langdurig uitvalt in Eindhoven",
@@ -8973,23 +8957,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "09-12 19:34"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226191925a2astenrit147048": {
-   "titel": "A2 Asten Rit: 147048",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226191925a2astenrit147048",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-09T19:19:25+01:00",
-   "eerst_gezien": "2026-12-09T18:56:23.655355+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "09-12 19:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108863406/helmondse-advocaten-kiezen-nu-voor-samenwerking-advocatuur-van-morgen-vraagt-om-ai.html": {
    "titel": "Helmondse advocaten kiezen nu voor samenwerking: `advocatuur van morgen` vraagt om AI",
@@ -13893,7 +13860,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "04-12 23:17"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108823286/ankerspel-keert-terug-in-someren-met-nieuwe-onderdelen.html": {
    "titel": "Ankerspel keert terug in Someren met nieuwe onderdelen",
@@ -17053,23 +17021,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108806505/franse-problemen-geen-nieuwe-ceo-en-geen-orders-de-zorgen-rond-ebusco-worden-niet-kleiner.html": {
-   "titel": "Franse problemen, geen nieuwe ceo en geen orders: de zorgen rond Ebusco worden niet kleiner",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108806505/franse-problemen-geen-nieuwe-ceo-en-geen-orders-de-zorgen-rond-ebusco-worden-niet-kleiner.html",
-   "tekst": "",
-   "datum": "2026-12-04T18:19:03+00:00",
-   "eerst_gezien": "2026-12-04T18:31:06.334628+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 19:19"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten",
@@ -17131,7 +17082,7 @@
   },
   "Omroep Brabant lokaal Deurne": {
    "ok": true,
-   "aantal": 22,
+   "aantal": 21,
    "fout": ""
   },
   "Omroep Brabant lokaal Asten": {
@@ -20794,18 +20745,6 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3011": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3013": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3015": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3018": {
    "gem": [],
    "datum": "2026-05-27"
@@ -20814,15 +20753,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3022": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3023": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3025": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -20830,9 +20761,29 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3033": {
+  "ECLI:NL:RVS:2026:3035": {
    "gem": [],
    "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:5990": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5993": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:6019": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6044": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:4589": {
+   "gem": [],
+   "datum": "2026-08-05"
   }
  }
 }
