@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "11-12-2026 13:40",
+ "bijgewerkt": "11-12-2026 14:00",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65214/brainportgemeenten-zetten-in-op-duizend-elektrische-deelfietsen": {
    "titel": "Brainportgemeenten zetten in op duizend elektrische deelfietsen",
@@ -887,7 +887,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 13:27"
@@ -1813,10 +1813,27 @@
    "prio": false,
    "tijd": "04-12 18:35"
   },
+  "https://www.omroepbrabant.nl/nieuws/6038381/gemeente-asten-wil-strook-grond-aan-bewoner-burgemeester-wijnenstraat-geven": {
+   "titel": "Gemeente Asten wil strook grond aan bewoner Burgemeester Wijnenstraat geven",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038381/gemeente-asten-wil-strook-grond-aan-bewoner-burgemeester-wijnenstraat-geven",
+   "tekst": "",
+   "datum": "2026-12-11T09:04:14.339004+00:00",
+   "eerst_gezien": "2026-12-11T09:04:14.339004+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 10:04"
+  },
   "https://www.omroepbrabant.nl/nieuws/6038277/nieuwjaarsreceptie-van-gemeente-asten-in-heusden": {
    "titel": "Nieuwjaarsreceptie van gemeente Asten in Heusden",
    "link": "https://www.omroepbrabant.nl/nieuws/6038277/nieuwjaarsreceptie-van-gemeente-asten-in-heusden",
-   "tekst": "",
+   "tekst": "De gemeente Asten houdt op woensdag 6 januari 2027 een nieuwjaarsreceptie in gemeenschapshuis Hart van Heuze in Heusden.",
    "datum": "2026-12-10T13:00:38.230284+00:00",
    "eerst_gezien": "2026-12-10T13:00:38.230284+00:00",
    "bron": "Omroep Brabant lokaal Asten",
@@ -1850,7 +1867,7 @@
   "https://www.omroepbrabant.nl/nieuws/6038077/afvalinzameling-in-december-aangepast-in-asten": {
    "titel": "Afvalinzameling in december aangepast in Asten",
    "link": "https://www.omroepbrabant.nl/nieuws/6038077/afvalinzameling-in-december-aangepast-in-asten",
-   "tekst": "De afvalinzameling in Asten is in december gewijzigd. De juiste data staan in de MijnBlink-app.",
+   "tekst": "woensdag De afvalinzameling in Asten is in december gewijzigd. De juiste data staan in de MijnBlink-app.",
    "datum": "2026-12-09T14:39:42.570747+00:00",
    "eerst_gezien": "2026-12-09T14:39:42.570747+00:00",
    "bron": "Omroep Brabant lokaal Asten",
@@ -1863,40 +1880,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 15:39"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6038021/gillis-vecht-door-en-wil-documenten-via-rechter-boven-tafel-krijgen": {
-   "titel": "Gillis vecht door en wil documenten via rechter boven tafel krijgen",
-   "link": "https://www.omroepbrabant.nl/nieuws/6038021/gillis-vecht-door-en-wil-documenten-via-rechter-boven-tafel-krijgen",
-   "tekst": "woensdag Peter Gillis (64) blijft volhouden dat zijn vakantieparken ten onrechte zijn gesloten. Om dit te bewijzen stapt hij donderdag naar de rechter in een poging alle overheidsdocumenten die over hem gaan in de openbaarheid te krijgen. …",
-   "datum": "2026-12-09T11:02:39.581246+00:00",
-   "eerst_gezien": "2026-12-09T11:02:39.581246+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 12:02"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6038381/gemeente-asten-wil-strook-grond-aan-bewoner-burgemeester-wijnenstraat-geven": {
-   "titel": "Gemeente Asten wil strook grond aan bewoner Burgemeester Wijnenstraat geven asten",
-   "link": "https://www.omroepbrabant.nl/nieuws/6038381/gemeente-asten-wil-strook-grond-aan-bewoner-burgemeester-wijnenstraat-geven",
-   "tekst": "",
-   "datum": "2026-12-11T09:04:14.339004+00:00",
-   "eerst_gezien": "2026-12-11T09:04:14.339004+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 10:04"
   },
   "https://www.omroepbrabant.nl/nieuws/6038380/asten-wil-grondstroken-bij-elfenbank-67-en-69-in-gebruik-geven": {
    "titel": "Asten wil grondstroken bij Elfenbank 67 en 69 in gebruik geven asten",
@@ -1931,6 +1914,40 @@
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 10:29"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6037989/asten-wijst-tien-parkeerplaatsen-aan-voor-elektrische-autos": {
+   "titel": "Asten wijst tien parkeerplaatsen aan voor elektrische auto's asten",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037989/asten-wijst-tien-parkeerplaatsen-aan-voor-elektrische-autos",
+   "tekst": "",
+   "datum": "2026-12-09T09:05:21.692056+00:00",
+   "eerst_gezien": "2026-12-09T09:05:21.692056+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 10:05"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6038021/gillis-vecht-door-en-wil-documenten-via-rechter-boven-tafel-krijgen": {
+   "titel": "Gillis vecht door en wil documenten via rechter boven tafel krijgen",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038021/gillis-vecht-door-en-wil-documenten-via-rechter-boven-tafel-krijgen",
+   "tekst": "woensdag Peter Gillis (64) blijft volhouden dat zijn vakantieparken ten onrechte zijn gesloten. Om dit te bewijzen stapt hij donderdag naar de rechter in een poging alle overheidsdocumenten die over hem gaan in de openbaarheid te krijgen. …",
+   "datum": "2026-12-09T11:02:39.581246+00:00",
+   "eerst_gezien": "2026-12-09T11:02:39.581246+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 12:02"
   },
   "https://www.omroepbrabant.nl/nieuws/6037304/open-dag-asielopvang-kanaalweg-in-asten": {
    "titel": "Open dag asielopvang Kanaalweg in Asten",
@@ -4037,7 +4054,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 13:31"
@@ -4494,6 +4511,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108876795/ton-uit-asten-schrijft-boek-over-trekpaarden-dat-tweehonderd-verhalen-en-honderden-fotos-bevat.html": {
+   "titel": "Ton uit Asten schrijft boek over trekpaarden dat tweehonderd verhalen en honderden foto’s bevat",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108876795/ton-uit-asten-schrijft-boek-over-trekpaarden-dat-tweehonderd-verhalen-en-honderden-fotos-bevat.html",
+   "tekst": "Ton van der Weerden (Asten), Jos Peerlings (Hilvarenbeek) en Will van Hoof (Luyksgestel) schreven een vuistdik boek over trekpaarden....",
+   "datum": "2026-12-11T12:53:03+00:00",
+   "eerst_gezien": "2026-12-11T12:55:53.895496+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 13:53"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108875132/gestopt-koor-geeft-smokings-weg-set-winterbanden-op-te-halen-in-asten.html": {
    "titel": "Gestopt koor geeft smokings weg, set winterbanden op te halen in Asten",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108875132/gestopt-koor-geeft-smokings-weg-set-winterbanden-op-te-halen-in-asten.html",
@@ -4616,22 +4650,6 @@
    "tekst": "",
    "datum": "2026-12-08T08:11:28+00:00",
    "eerst_gezien": "2026-12-08T08:40:15.865810+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108835829/eerst-vergeten-nu-collectors-item-van-600-euro-eerste-en-tevens-laatste-plaat-van-the-after-five-opnieuw-uitgebracht.html": {
-   "titel": "Eerst vergeten, nu collector`s item van 600 euro: eerste én tevens laatste plaat van The After Five opnieuw uitgebracht",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108835829/eerst-vergeten-nu-collectors-item-van-600-euro-eerste-en-tevens-laatste-plaat-van-the-after-five-opnieuw-uitgebracht.html",
-   "tekst": "",
-   "datum": "2026-12-07T22:12:13+00:00",
-   "eerst_gezien": "2026-12-07T22:25:06.906903+00:00",
    "bron": "Drimble Asten",
    "gemeenten": [
     "Asten"
@@ -4824,6 +4842,40 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226135027ongevalwegvervoerletselstationsstraatdeurne": {
+   "titel": "Ongeval wegvervoer letsel Stationsstraat Deurne",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226135027ongevalwegvervoerletselstationsstraatdeurne",
+   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
+   "datum": "2026-12-11T13:50:27+01:00",
+   "eerst_gezien": "2026-12-11T12:55:53.895496+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 politie",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "11-12 13:50"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226135020a2deurnerit147797": {
+   "titel": "A2 Deurne Rit: 147797",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226135020a2deurnerit147797",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-11T13:50:20+01:00",
+   "eerst_gezien": "2026-12-11T12:55:53.895496+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "11-12 13:50"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#111226115620a2helmondrit147740": {
    "titel": "A2 Helmond Rit: 147740",
@@ -5245,7 +5297,7 @@
    ],
    "soort": "112-nieuws",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 13:32"
@@ -5267,6 +5319,22 @@
    "prio": false,
    "tijd": "18-11 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108835829/eerst-vergeten-nu-collectors-item-van-600-euro-eerste-en-tevens-laatste-plaat-van-the-after-five-opnieuw-uitgebracht.html": {
+   "titel": "Eerst vergeten, nu collector`s item van 600 euro: eerste én tevens laatste plaat van The After Five opnieuw uitgebracht",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108835829/eerst-vergeten-nu-collectors-item-van-600-euro-eerste-en-tevens-laatste-plaat-van-the-after-five-opnieuw-uitgebracht.html",
+   "tekst": "",
+   "datum": "2026-12-07T22:12:13+00:00",
+   "eerst_gezien": "2026-12-07T22:25:06.906903+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
   "https://www.ed.nl/someren/ijsbaan-opent-op-wilhelminaplein-in-someren~a67c436f7/": {
    "titel": "IJsbaan opent op Wilhelminaplein in Someren",
    "link": "https://www.ed.nl/someren/ijsbaan-opent-op-wilhelminaplein-in-someren~a67c436f7/",
@@ -5283,23 +5351,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 14:01"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6037989/asten-wijst-tien-parkeerplaatsen-aan-voor-elektrische-autos": {
-   "titel": "Asten wijst tien parkeerplaatsen aan voor elektrische auto's asten",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037989/asten-wijst-tien-parkeerplaatsen-aan-voor-elektrische-autos",
-   "tekst": "",
-   "datum": "2026-12-09T09:05:21.692056+00:00",
-   "eerst_gezien": "2026-12-09T09:05:21.692056+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 10:05"
   },
   "https://www.omroepbrabant.nl/nieuws/6036523/waterstoring-rond-het-wilhelminaplein-in-someren": {
    "titel": "Waterstoring rond het Wilhelminaplein in Someren",
@@ -16851,7 +16902,7 @@
   },
   "Omroep Brabant lokaal Asten": {
    "ok": true,
-   "aantal": 8,
+   "aantal": 9,
    "fout": ""
   },
   "Omroep Brabant lokaal Someren": {
@@ -16921,7 +16972,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 24,
+   "aantal": 26,
    "fout": ""
   },
   "112Brabant": {
@@ -20149,6 +20200,38 @@
    "gem": [],
    "datum": "2026-12-09"
   },
+  "ECLI:NL:RVS:2026:5784": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5894": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5494": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5481": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5804": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5787": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5793": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5788": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
   "ECLI:NL:RVS:2020:3159": {
    "gem": [],
    "datum": "2020-01-07"
@@ -20461,6 +20544,14 @@
    "gem": [],
    "datum": "2026-05-22"
   },
+  "ECLI:NL:RVS:2026:2947": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3008": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3009": {
    "gem": [],
    "datum": "2026-05-27"
@@ -20469,11 +20560,27 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3011": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3013": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3018": {
+  "ECLI:NL:RVS:2026:3015": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3020": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3023": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3032": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -20485,23 +20592,19 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3046": {
+  "ECLI:NL:RVS:2026:3055": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3050": {
+  "ECLI:NL:RVS:2026:5982": {
    "gem": [],
-   "datum": "2026-05-27"
+   "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:6003": {
+  "ECLI:NL:RVS:2026:5993": {
    "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:6007": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6010": {
+  "ECLI:NL:RVS:2026:6006": {
    "gem": [],
    "datum": "2026-10-14"
   },
@@ -20509,17 +20612,137 @@
    "gem": [],
    "datum": "2026-10-15"
   },
+  "ECLI:NL:RVS:2026:6037": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
   "ECLI:NL:RVS:2024:5438": {
    "gem": [],
    "datum": "2024-12-24"
   },
-  "ECLI:NL:RVS:2026:6107": {
+  "ECLI:NL:RVS:2026:3192": {
+   "gem": [],
+   "datum": "2026-06-03"
+  },
+  "ECLI:NL:RVS:2026:5919": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:6106": {
    "gem": [],
    "datum": "2026-10-16"
   },
-  "ECLI:NL:RVS:2026:5373": {
+  "ECLI:NL:RVS:2026:6118": {
    "gem": [],
-   "datum": "2026-09-11"
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:6119": {
+   "gem": [],
+   "datum": "2026-10-19"
+  },
+  "ECLI:NL:RVS:2026:5905": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2025:6327": {
+   "gem": [],
+   "datum": "2025-12-24"
+  },
+  "ECLI:NL:RVS:2026:4589": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:6130": {
+   "gem": [],
+   "datum": "2026-10-19"
+  },
+  "ECLI:NL:RVS:2026:6029": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6202": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6203": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6206": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6207": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6208": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6209": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6211": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6212": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6215": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6218": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6220": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6221": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6222": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6226": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6229": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5753": {
+   "gem": [],
+   "datum": "2026-10-01"
+  },
+  "ECLI:NL:RVS:2026:5834": {
+   "gem": [],
+   "datum": "2026-10-01"
+  },
+  "ECLI:NL:RVS:2026:5844": {
+   "gem": [],
+   "datum": "2026-10-01"
+  },
+  "ECLI:NL:RVS:2026:5822": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
+  "ECLI:NL:RVS:2026:5826": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
+  "ECLI:NL:RVS:2026:5827": {
+   "gem": [],
+   "datum": "2026-10-02"
   }
  }
 }
