@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "11-12-2026 06:36",
+ "bijgewerkt": "11-12-2026 06:55",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65209/tc-helenaveen-viert-40-jarig-jubileum": {
    "titel": "TC Helenaveen viert 40-jarig jubileum",
@@ -3916,7 +3916,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 06:19"
@@ -4628,57 +4628,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "18-11 01:00"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108873300/gemert-bakel-heeft-een-concrete-plek-voor-de-opvang-van-vluchtelingen-op-het-oog.html": {
-   "titel": "Gemert-Bakel heeft een concrete plek voor de opvang van vluchtelingen op het oog",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108873300/gemert-bakel-heeft-een-concrete-plek-voor-de-opvang-van-vluchtelingen-op-het-oog.html",
-   "tekst": "",
-   "datum": "2026-12-11T05:13:02+00:00",
-   "eerst_gezien": "2026-12-11T05:14:51.165297+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 06:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108867322/zeldzame-tumor-bij-daley-12-zet-leven-van-restaurantfamilie-op-zijn-kop-dit-schooljaar-moeten-we-waarschijnlijk-afschrijven.html": {
-   "titel": "Zeldzame tumor bij Daley (12) zet leven van restaurantfamilie op zijn kop: `Dit schooljaar moeten we waarschijnlijk afschrijven`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108867322/zeldzame-tumor-bij-daley-12-zet-leven-van-restaurantfamilie-op-zijn-kop-dit-schooljaar-moeten-we-waarschijnlijk-afschrijven.html",
-   "tekst": "",
-   "datum": "2026-12-10T17:01:19+00:00",
-   "eerst_gezien": "2026-12-10T17:17:50.264389+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 18:01"
-  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#111226053538a2helmondrit147598": {
    "titel": "A2 Helmond Rit: 147598",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226053538a2helmondrit147598",
@@ -5273,6 +5222,57 @@
    "dagen": 2,
    "prio": true,
    "tijd": "10-12 10:49"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108873300/gemert-bakel-heeft-een-concrete-plek-voor-de-opvang-van-vluchtelingen-op-het-oog.html": {
+   "titel": "Gemert-Bakel heeft een concrete plek voor de opvang van vluchtelingen op het oog",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108873300/gemert-bakel-heeft-een-concrete-plek-voor-de-opvang-van-vluchtelingen-op-het-oog.html",
+   "tekst": "",
+   "datum": "2026-12-11T05:13:02+00:00",
+   "eerst_gezien": "2026-12-11T05:14:51.165297+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 06:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108867322/zeldzame-tumor-bij-daley-12-zet-leven-van-restaurantfamilie-op-zijn-kop-dit-schooljaar-moeten-we-waarschijnlijk-afschrijven.html": {
+   "titel": "Zeldzame tumor bij Daley (12) zet leven van restaurantfamilie op zijn kop: `Dit schooljaar moeten we waarschijnlijk afschrijven`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108867322/zeldzame-tumor-bij-daley-12-zet-leven-van-restaurantfamilie-op-zijn-kop-dit-schooljaar-moeten-we-waarschijnlijk-afschrijven.html",
+   "tekst": "",
+   "datum": "2026-12-10T17:01:19+00:00",
+   "eerst_gezien": "2026-12-10T17:17:50.264389+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 18:01"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108867321/vogels-tellen-in-bakel.html": {
    "titel": "Vogels tellen in Bakel",
@@ -16494,7 +16494,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 35,
    "fout": ""
   },
   "112Brabant": {
@@ -20070,7 +20070,23 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3027": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3032": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3033": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3034": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3035": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -20082,6 +20098,10 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3046": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3048": {
    "gem": [],
    "datum": "2026-05-27"
@@ -20090,19 +20110,23 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:5982": {
+  "ECLI:NL:RVS:2026:3050": {
    "gem": [],
-   "datum": "2026-10-13"
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3055": {
+   "gem": [],
+   "datum": "2026-05-27"
   },
   "ECLI:NL:RVS:2026:5984": {
    "gem": [],
    "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:5992": {
+  "ECLI:NL:RVS:2026:5990": {
    "gem": [],
    "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:5993": {
+  "ECLI:NL:RVS:2026:5992": {
    "gem": [],
    "datum": "2026-10-13"
   },
@@ -20113,34 +20137,6 @@
   "ECLI:NL:RVS:2026:6007": {
    "gem": [],
    "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6010": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6017": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6043": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2024:4624": {
-   "gem": [],
-   "datum": "2024-11-13"
-  },
-  "ECLI:NL:RVS:2024:5438": {
-   "gem": [],
-   "datum": "2024-12-24"
-  },
-  "ECLI:NL:RVS:2026:6049": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6106": {
-   "gem": [],
-   "datum": "2026-10-16"
   }
  }
 }
