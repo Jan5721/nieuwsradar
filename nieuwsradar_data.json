@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "11-12-2026 12:04",
+ "bijgewerkt": "11-12-2026 12:22",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65209/tc-helenaveen-viert-40-jarig-jubileum": {
    "titel": "TC Helenaveen viert 40-jarig jubileum",
@@ -684,12 +684,29 @@
    "prio": false,
    "tijd": "04-12 13:18"
   },
-  "https://www.ed.nl/helmond/helmondse-heldinnen-krijgen-erepenning-nadat-ze-leven-van-beginnend-zwemmer-redden~a5cd3f2d/": {
-   "titel": "Helmondse heldinnen krijgen erepenning nadat ze leven van beginnend zwemmer redden",
-   "link": "https://www.ed.nl/helmond/helmondse-heldinnen-krijgen-erepenning-nadat-ze-leven-van-beginnend-zwemmer-redden~a5cd3f2d/",
-   "tekst": "Emily Farry en Sylvie Vereijken zijn twee Helmondse heldinnen die in juli een bijna verdrinkende zwemmer redden uit Berkendonk. Vanwege hun inzet hebben ze nu een erepenning van de Koninklijke Maatschappij tot Redding van Drenkelingen gekregen.",
+  "https://www.ed.nl/helmond/gedichtencafe-voor-liefhebbers-van-poezie-in-geldrop~a49907a5/": {
+   "titel": "Gedichtencafé voor liefhebbers van poëzie in Geldrop",
+   "link": "https://www.ed.nl/helmond/gedichtencafe-voor-liefhebbers-van-poezie-in-geldrop~a49907a5/",
+   "tekst": "Bibliotheek Helmond houdt een Gedichtencafé voor mensen die met taal, gedichten en poëzie aan de slag willen gaan. Maandag 14 december is de bijeenkomst van 19.00 tot 20.30 uur in de bibliotheek aan de Watermolenwal 11 in Helmond.",
+   "datum": "2026-12-11T11:05:48+00:00",
+   "eerst_gezien": "2026-12-11T11:19:35.719074+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 12:05"
+  },
+  "https://www.ed.nl/helmond/helmondse-heldinnen-krijgen-erepenning-nadat-ze-het-leven-van-beginnend-zwemmer-redden~a5cd3f2d/": {
+   "titel": "Helmondse heldinnen krijgen erepenning nadat ze het leven van beginnend zwemmer redden",
+   "link": "https://www.ed.nl/helmond/helmondse-heldinnen-krijgen-erepenning-nadat-ze-het-leven-van-beginnend-zwemmer-redden~a5cd3f2d/",
+   "tekst": "Emily Farry en Sylvie Vereiken zijn twee Helmondse heldinnen die in juli een bijna verdrinkende zwemmer uit Berkendonk redden. Vanwege hun inzet hebben ze nu een bronzen erepenning van de Koninklijke Maatschappij tot Redding van Drenkelingen (KMRD) gekregen.",
    "datum": "2026-12-11T10:42:00+00:00",
-   "eerst_gezien": "2026-12-11T11:00:25.423370+00:00",
+   "eerst_gezien": "2026-12-11T11:19:35.719074+00:00",
    "bron": "ED Helmond",
    "gemeenten": [
     "Helmond"
@@ -730,7 +747,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 11:05"
@@ -854,23 +871,6 @@
    "prio": false,
    "tijd": "10-12 15:36"
   },
-  "https://www.ed.nl/helmond/kimberly-uit-helmond-merkt-dagelijks-dat-de-werkdruk-in-de-ggz-sterk-is-toegenomen-en-voert-actie~a1c15313/": {
-   "titel": "Kimberly uit Helmond merkt dagelijks dat de werkdruk in de GGZ sterk is toegenomen en voert actie",
-   "link": "https://www.ed.nl/helmond/kimberly-uit-helmond-merkt-dagelijks-dat-de-werkdruk-in-de-ggz-sterk-is-toegenomen-en-voert-actie~a1c15313/",
-   "tekst": "„Normaal zijn wij in de GGZ heel goed in prikkelreductie”, roept verpleegkundige Kimberly van Herk uit Helmond door de microfoon. „Maar vandaag laten we van ons horen!”",
-   "datum": "2026-12-10T12:17:00+00:00",
-   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 13:17"
-  },
   "https://www.ed.nl/someren/ijsbaan-opent-op-wilhelminaplein-in-someren~a67c436f7/": {
    "titel": "IJsbaan opent op Wilhelminaplein in Someren",
    "link": "https://www.ed.nl/someren/ijsbaan-opent-op-wilhelminaplein-in-someren~a67c436f7/",
@@ -900,7 +900,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 11:49"
@@ -1223,7 +1223,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 12:00"
@@ -1240,7 +1240,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 12:00"
@@ -1809,10 +1809,27 @@
    "prio": false,
    "tijd": "04-12 18:35"
   },
+  "https://www.omroepbrabant.nl/nieuws/6038381/gemeente-asten-wil-strook-grond-aan-bewoner-burgemeester-wijnenstraat-geven": {
+   "titel": "Gemeente Asten wil strook grond aan bewoner Burgemeester Wijnenstraat geven",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038381/gemeente-asten-wil-strook-grond-aan-bewoner-burgemeester-wijnenstraat-geven",
+   "tekst": "",
+   "datum": "2026-12-11T09:04:14.339004+00:00",
+   "eerst_gezien": "2026-12-11T09:04:14.339004+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 10:04"
+  },
   "https://www.omroepbrabant.nl/nieuws/6038277/nieuwjaarsreceptie-van-gemeente-asten-in-heusden": {
    "titel": "Nieuwjaarsreceptie van gemeente Asten in Heusden",
    "link": "https://www.omroepbrabant.nl/nieuws/6038277/nieuwjaarsreceptie-van-gemeente-asten-in-heusden",
-   "tekst": "",
+   "tekst": "De gemeente Asten houdt op woensdag 6 januari 2027 een nieuwjaarsreceptie in gemeenschapshuis Hart van Heuze in Heusden.",
    "datum": "2026-12-10T13:00:38.230284+00:00",
    "eerst_gezien": "2026-12-10T13:00:38.230284+00:00",
    "bron": "Omroep Brabant lokaal Asten",
@@ -1846,7 +1863,7 @@
   "https://www.omroepbrabant.nl/nieuws/6038077/afvalinzameling-in-december-aangepast-in-asten": {
    "titel": "Afvalinzameling in december aangepast in Asten",
    "link": "https://www.omroepbrabant.nl/nieuws/6038077/afvalinzameling-in-december-aangepast-in-asten",
-   "tekst": "De afvalinzameling in Asten is in december gewijzigd. De juiste data staan in de MijnBlink-app.",
+   "tekst": "woensdag De afvalinzameling in Asten is in december gewijzigd. De juiste data staan in de MijnBlink-app.",
    "datum": "2026-12-09T14:39:42.570747+00:00",
    "eerst_gezien": "2026-12-09T14:39:42.570747+00:00",
    "bron": "Omroep Brabant lokaal Asten",
@@ -1859,40 +1876,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 15:39"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6038021/gillis-vecht-door-en-wil-documenten-via-rechter-boven-tafel-krijgen": {
-   "titel": "Gillis vecht door en wil documenten via rechter boven tafel krijgen",
-   "link": "https://www.omroepbrabant.nl/nieuws/6038021/gillis-vecht-door-en-wil-documenten-via-rechter-boven-tafel-krijgen",
-   "tekst": "woensdag Peter Gillis (64) blijft volhouden dat zijn vakantieparken ten onrechte zijn gesloten. Om dit te bewijzen stapt hij donderdag naar de rechter in een poging alle overheidsdocumenten die over hem gaan in de openbaarheid te krijgen. …",
-   "datum": "2026-12-09T11:02:39.581246+00:00",
-   "eerst_gezien": "2026-12-09T11:02:39.581246+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 12:02"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6038381/gemeente-asten-wil-strook-grond-aan-bewoner-burgemeester-wijnenstraat-geven": {
-   "titel": "Gemeente Asten wil strook grond aan bewoner Burgemeester Wijnenstraat geven asten",
-   "link": "https://www.omroepbrabant.nl/nieuws/6038381/gemeente-asten-wil-strook-grond-aan-bewoner-burgemeester-wijnenstraat-geven",
-   "tekst": "",
-   "datum": "2026-12-11T09:04:14.339004+00:00",
-   "eerst_gezien": "2026-12-11T09:04:14.339004+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 10:04"
   },
   "https://www.omroepbrabant.nl/nieuws/6038380/asten-wil-grondstroken-bij-elfenbank-67-en-69-in-gebruik-geven": {
    "titel": "Asten wil grondstroken bij Elfenbank 67 en 69 in gebruik geven asten",
@@ -1927,6 +1910,40 @@
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 10:29"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6037989/asten-wijst-tien-parkeerplaatsen-aan-voor-elektrische-autos": {
+   "titel": "Asten wijst tien parkeerplaatsen aan voor elektrische auto's asten",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037989/asten-wijst-tien-parkeerplaatsen-aan-voor-elektrische-autos",
+   "tekst": "",
+   "datum": "2026-12-09T09:05:21.692056+00:00",
+   "eerst_gezien": "2026-12-09T09:05:21.692056+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 10:05"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6038021/gillis-vecht-door-en-wil-documenten-via-rechter-boven-tafel-krijgen": {
+   "titel": "Gillis vecht door en wil documenten via rechter boven tafel krijgen",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038021/gillis-vecht-door-en-wil-documenten-via-rechter-boven-tafel-krijgen",
+   "tekst": "woensdag Peter Gillis (64) blijft volhouden dat zijn vakantieparken ten onrechte zijn gesloten. Om dit te bewijzen stapt hij donderdag naar de rechter in een poging alle overheidsdocumenten die over hem gaan in de openbaarheid te krijgen. …",
+   "datum": "2026-12-09T11:02:39.581246+00:00",
+   "eerst_gezien": "2026-12-09T11:02:39.581246+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 12:02"
   },
   "https://www.omroepbrabant.nl/nieuws/6037304/open-dag-asielopvang-kanaalweg-in-asten": {
    "titel": "Open dag asielopvang Kanaalweg in Asten",
@@ -2162,7 +2179,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 12:00"
@@ -2319,6 +2336,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 14:05"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/op-pad-tijdens-de-feestdagen-met-taxbus": {
+   "titel": "Op pad tijdens de feestdagen met Taxbus?",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/op-pad-tijdens-de-feestdagen-met-taxbus",
+   "tekst": "Gaat u tijdens kerst of oud en nieuw gezellig op bezoek bij familie of vrienden? Houd er rekening mee dat u uw rit op tijd moet reserveren en dat de Taxbus tijdens de jaarwisseling op andere tijden rijdt.",
+   "datum": "2026-12-09T12:53:01+00:00",
+   "eerst_gezien": "2026-12-09T12:00:03.582121+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 13:53"
   },
   "https://www.deurne.nl/nieuws/parkeerpilot-met-deelfietsen": {
    "titel": "Parkeerpilot met deelfietsen op Kranenmortel",
@@ -4004,6 +4038,106 @@
    "prio": false,
    "tijd": "11-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108875866/nieuwe-topman-voor-moederbedrijf-daf-preston-feight-gaat-met-pensioen.html": {
+   "titel": "Nieuwe topman voor moederbedrijf DAF; Preston Feight gaat met pensioen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108875866/nieuwe-topman-voor-moederbedrijf-daf-preston-feight-gaat-met-pensioen.html",
+   "tekst": "",
+   "datum": "2026-12-11T11:13:24+00:00",
+   "eerst_gezien": "2026-12-11T11:19:35.719074+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 12:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108875865/gedichtencafe-voor-liefhebbers-van-poezie-in-geldrop.html": {
+   "titel": "Gedichtencafé voor liefhebbers van poëzie in Geldrop",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108875865/gedichtencafe-voor-liefhebbers-van-poezie-in-geldrop.html",
+   "tekst": "",
+   "datum": "2026-12-11T11:13:24+00:00",
+   "eerst_gezien": "2026-12-11T11:19:35.719074+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108875863/na-dreiging-met-nieuwe-acties-maakt-philips-afspraken-met-bonden-over-loon-en-ai.html": {
+   "titel": "Na dreiging met nieuwe acties maakt Philips afspraken met bonden over loon en AI",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108875863/na-dreiging-met-nieuwe-acties-maakt-philips-afspraken-met-bonden-over-loon-en-ai.html",
+   "tekst": "",
+   "datum": "2026-12-11T11:13:24+00:00",
+   "eerst_gezien": "2026-12-11T11:19:35.719074+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 12:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108875842/opmerkelijk-vitesse-zet-clubicoon-uit-wedstrijdselectie-na-discussie-met-rehm.html": {
+   "titel": "Opmerkelijk: Vitesse zet clubicoon uit wedstrijdselectie na discussie met Rehm",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108875842/opmerkelijk-vitesse-zet-clubicoon-uit-wedstrijdselectie-na-discussie-met-rehm.html",
+   "tekst": "Alexander B&üttner zit wegens een opvallende reden niet bij de wedstrijdselectie van Vitesse vrijdagavond. De aanvoerder van de Arnhemmers...",
+   "datum": "2026-12-11T11:10:12+00:00",
+   "eerst_gezien": "2026-12-11T11:19:35.719074+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 12:10"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108875706/boorverbod-bezorgt-brabant-bibbers-in-strijd-tegen-aardgas.html": {
+   "titel": "Boorverbod bezorgt Brabant bibbers in strijd tegen aardgas",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108875706/boorverbod-bezorgt-brabant-bibbers-in-strijd-tegen-aardgas.html",
+   "tekst": "",
+   "datum": "2026-12-11T11:01:05+00:00",
+   "eerst_gezien": "2026-12-11T11:19:35.719074+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 12:01"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108875705/nieuwe-topman-voor-moederbedrijf-daf-preston-feight-gaat-met-pensioen.html": {
+   "titel": "Nieuwe topman voor moederbedrijf DAF; Preston Feight gaat met pensioen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108875705/nieuwe-topman-voor-moederbedrijf-daf-preston-feight-gaat-met-pensioen.html",
+   "tekst": "",
+   "datum": "2026-12-11T11:01:05+00:00",
+   "eerst_gezien": "2026-12-11T11:19:35.719074+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108875676/snelle-brandweeractie-voorkomt-grotere-ramp-in-helmond-maar-voor-twee-katten-komt-hulp-te-laat.html": {
    "titel": "Snelle brandweeractie voorkomt grotere ramp in Helmond, maar voor twee katten komt hulp te laat",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108875676/snelle-brandweeractie-voorkomt-grotere-ramp-in-helmond-maar-voor-twee-katten-komt-hulp-te-laat.html",
@@ -4016,7 +4150,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4032,10 +4166,9 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 11:55"
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108875584/gemert-bakel-heeft-na-mislukte-plannen-een-opvanglocatie-in-beeld-voor-asielzoekers.html": {
    "titel": "Gemert-Bakel heeft na mislukte plannen een opvanglocatie in beeld voor asielzoekers",
@@ -4049,7 +4182,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 11:49"
@@ -4066,7 +4199,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 11:49"
@@ -4083,7 +4216,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4099,7 +4232,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 11:49"
@@ -4116,7 +4249,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4132,7 +4265,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4148,7 +4281,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4195,70 +4328,6 @@
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108875245/twee-katten-komen-om-bij-felle-brand-in-helmond-verbrande-knuffel-ligt-nog-op-straat.html": {
-   "titel": "Twee katten komen om bij felle brand in Helmond: verbrande knuffel ligt nog op straat",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108875245/twee-katten-komen-om-bij-felle-brand-in-helmond-verbrande-knuffel-ligt-nog-op-straat.html",
-   "tekst": "",
-   "datum": "2026-12-11T10:13:25+00:00",
-   "eerst_gezien": "2026-12-11T10:21:52.761553+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108875244/iconische-hercules-nu-wel-geland-op-soesterberg-toestel-steeg-op-in-eindhoven.html": {
-   "titel": "Iconische Hercules nu wel geland op Soesterberg, toestel steeg op in Eindhoven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108875244/iconische-hercules-nu-wel-geland-op-soesterberg-toestel-steeg-op-in-eindhoven.html",
-   "tekst": "",
-   "datum": "2026-12-11T10:13:25+00:00",
-   "eerst_gezien": "2026-12-11T10:21:52.761553+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108875241/cursus-respectvol-omgaan-met-elkaar-nutteloos-in-raad-someren-wat-een-kleuterklas-niet-normaal.html": {
-   "titel": "Cursus `respectvol omgaan met elkaar` nutteloos in raad Someren: `Wat een kleuterklas, niet normaal`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108875241/cursus-respectvol-omgaan-met-elkaar-nutteloos-in-raad-someren-wat-een-kleuterklas-niet-normaal.html",
-   "tekst": "",
-   "datum": "2026-12-11T10:13:25+00:00",
-   "eerst_gezien": "2026-12-11T10:21:52.761553+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108875223/twee-katten-komen-om-bij-felle-brand-in-helmond-verbrande-knuffel-ligt-nog-op-straat.html": {
-   "titel": "Twee katten komen om bij felle brand in Helmond: verbrande knuffel ligt nog op straat",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108875223/twee-katten-komen-om-bij-felle-brand-in-helmond-verbrande-knuffel-ligt-nog-op-straat.html",
-   "tekst": "",
-   "datum": "2026-12-11T10:11:18+00:00",
-   "eerst_gezien": "2026-12-11T10:21:52.761553+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
    ],
    "soort": "verzamelsite",
    "betaald": false,
@@ -4764,7 +4833,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "11-12 11:56"
@@ -5177,6 +5246,23 @@
    "prio": false,
    "tijd": "10-12 17:10"
   },
+  "https://112brabant.nl/2026/12/11/peperdure-ferrari-raakt-van-de-weg-en-belandt-in-greppel/": {
+   "titel": "Peperdure Ferrari raakt van de weg en belandt in greppel",
+   "link": "https://112brabant.nl/2026/12/11/peperdure-ferrari-raakt-van-de-weg-en-belandt-in-greppel/",
+   "tekst": "HELMOND - Op de Europaweg (N270) in Helmond is een Ferrari van de weg geraakt en in een naastgelegen sloot terechtgekomen. Hoe het ongeval heeft kunnen gebeuren, is nog niet bekend.",
+   "datum": "2026-12-11T11:02:04+00:00",
+   "eerst_gezien": "2026-12-11T11:19:35.719074+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 12:02"
+  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
    "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
@@ -5193,6 +5279,104 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.ed.nl/helmond/helmondse-heldinnen-krijgen-erepenning-nadat-ze-leven-van-beginnend-zwemmer-redden~a5cd3f2d/": {
+   "titel": "Helmondse heldinnen krijgen erepenning nadat ze leven van beginnend zwemmer redden",
+   "link": "https://www.ed.nl/helmond/helmondse-heldinnen-krijgen-erepenning-nadat-ze-leven-van-beginnend-zwemmer-redden~a5cd3f2d/",
+   "tekst": "Emily Farry en Sylvie Vereijken zijn twee Helmondse heldinnen die in juli een bijna verdrinkende zwemmer redden uit Berkendonk. Vanwege hun inzet hebben ze nu een erepenning van de Koninklijke Maatschappij tot Redding van Drenkelingen gekregen.",
+   "datum": "2026-12-11T10:42:00+00:00",
+   "eerst_gezien": "2026-12-11T11:00:25.423370+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 11:42"
+  },
+  "https://www.ed.nl/helmond/kimberly-uit-helmond-merkt-dagelijks-dat-de-werkdruk-in-de-ggz-sterk-is-toegenomen-en-voert-actie~a1c15313/": {
+   "titel": "Kimberly uit Helmond merkt dagelijks dat de werkdruk in de GGZ sterk is toegenomen en voert actie",
+   "link": "https://www.ed.nl/helmond/kimberly-uit-helmond-merkt-dagelijks-dat-de-werkdruk-in-de-ggz-sterk-is-toegenomen-en-voert-actie~a1c15313/",
+   "tekst": "„Normaal zijn wij in de GGZ heel goed in prikkelreductie”, roept verpleegkundige Kimberly van Herk uit Helmond door de microfoon. „Maar vandaag laten we van ons horen!”",
+   "datum": "2026-12-10T12:17:00+00:00",
+   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 13:17"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108875245/twee-katten-komen-om-bij-felle-brand-in-helmond-verbrande-knuffel-ligt-nog-op-straat.html": {
+   "titel": "Twee katten komen om bij felle brand in Helmond: verbrande knuffel ligt nog op straat",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108875245/twee-katten-komen-om-bij-felle-brand-in-helmond-verbrande-knuffel-ligt-nog-op-straat.html",
+   "tekst": "",
+   "datum": "2026-12-11T10:13:25+00:00",
+   "eerst_gezien": "2026-12-11T10:21:52.761553+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108875244/iconische-hercules-nu-wel-geland-op-soesterberg-toestel-steeg-op-in-eindhoven.html": {
+   "titel": "Iconische Hercules nu wel geland op Soesterberg, toestel steeg op in Eindhoven",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108875244/iconische-hercules-nu-wel-geland-op-soesterberg-toestel-steeg-op-in-eindhoven.html",
+   "tekst": "",
+   "datum": "2026-12-11T10:13:25+00:00",
+   "eerst_gezien": "2026-12-11T10:21:52.761553+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108875241/cursus-respectvol-omgaan-met-elkaar-nutteloos-in-raad-someren-wat-een-kleuterklas-niet-normaal.html": {
+   "titel": "Cursus `respectvol omgaan met elkaar` nutteloos in raad Someren: `Wat een kleuterklas, niet normaal`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108875241/cursus-respectvol-omgaan-met-elkaar-nutteloos-in-raad-someren-wat-een-kleuterklas-niet-normaal.html",
+   "tekst": "",
+   "datum": "2026-12-11T10:13:25+00:00",
+   "eerst_gezien": "2026-12-11T10:21:52.761553+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108875223/twee-katten-komen-om-bij-felle-brand-in-helmond-verbrande-knuffel-ligt-nog-op-straat.html": {
+   "titel": "Twee katten komen om bij felle brand in Helmond: verbrande knuffel ligt nog op straat",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108875223/twee-katten-komen-om-bij-felle-brand-in-helmond-verbrande-knuffel-ligt-nog-op-straat.html",
+   "tekst": "",
+   "datum": "2026-12-11T10:11:18+00:00",
+   "eerst_gezien": "2026-12-11T10:21:52.761553+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.ed.nl/helmond/twee-katten-komen-om-bij-felle-brand-in-helmond-verbrande-knuffel-ligt-nog-op-straat~a023d16c/": {
    "titel": "Twee katten komen om bij felle brand in Helmond: verbrande knuffel ligt nog op straat",
@@ -5279,23 +5463,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "06-12 12:20"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6037989/asten-wijst-tien-parkeerplaatsen-aan-voor-elektrische-autos": {
-   "titel": "Asten wijst tien parkeerplaatsen aan voor elektrische auto's asten",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037989/asten-wijst-tien-parkeerplaatsen-aan-voor-elektrische-autos",
-   "tekst": "",
-   "datum": "2026-12-09T09:05:21.692056+00:00",
-   "eerst_gezien": "2026-12-09T09:05:21.692056+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 10:05"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108875079/lang-gekoesterde-wens-van-lieshoutenaren-gaat-in-vervulling-gevaarlijke-rotonde-gaat-op-de-schop.html": {
    "titel": "Lang gekoesterde wens van Lieshoutenaren gaat in vervulling: gevaarlijke rotonde gaat op de schop",
@@ -5496,23 +5663,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 10:32"
-  },
-  "https://www.helmond.nl/1/nieuws/2026/december/op-pad-tijdens-de-feestdagen-met-taxbus": {
-   "titel": "Op pad tijdens de feestdagen met Taxbus?",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/op-pad-tijdens-de-feestdagen-met-taxbus",
-   "tekst": "Gaat u tijdens kerst of oud en nieuw gezellig op bezoek bij familie of vrienden? Houd er rekening mee dat u uw rit op tijd moet reserveren en dat de Taxbus tijdens de jaarwisseling op andere tijden rijdt.",
-   "datum": "2026-12-09T12:53:01+00:00",
-   "eerst_gezien": "2026-12-09T12:00:03.582121+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 13:53"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108873669/razendsnelle-owen-renfrum-20-groeit-uit-tot-steunpilaar-van-fc-eindhoven-ik-wil-vandaag-beter-zijn-dan-gisteren.html": {
    "titel": "Razendsnelle Owen Renfrum (20) groeit uit tot steunpilaar van FC Eindhoven: `Ik wil vandaag beter zijn dan gisteren`",
@@ -8677,23 +8827,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "09-12 12:48"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#091226120426a1helmondrit146830": {
-   "titel": "A1 Helmond Rit: 146830",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#091226120426a1helmondrit146830",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-09T12:04:26+01:00",
-   "eerst_gezien": "2026-12-09T11:21:09.098925+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "09-12 12:04"
   },
   "https://www.ed.nl/helmond/afgelopen-week-19-meldingen-van-de-gemeente-over-onder-meer-bouw-in-helmond~a4a16894/": {
    "titel": "Afgelopen week 19 meldingen van de gemeente over onder meer bouw in Helmond",
@@ -15500,23 +15633,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.ed.nl/helmond/stroomstoring-op-mierloseweg-in-helmond-opgelost~afc33db5/": {
-   "titel": "Stroomstoring op Mierloseweg in Helmond opgelost",
-   "link": "https://www.ed.nl/helmond/stroomstoring-op-mierloseweg-in-helmond-opgelost~afc33db5/",
-   "tekst": "In Helmond zijn vrijdag enkele tientallen huishoudens getroffen door een stroomstoring. Als gevolg hiervan zat de Mierloseweg ruim een uur zonder stroom.",
-   "datum": "2026-12-04T11:02:47+00:00",
-   "eerst_gezien": "2026-12-04T11:50:38.392981+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 12:02"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108812560/dubbel-zoveel-kattenliefde-davy-en-advy-zoeken-samen-een-baasje.html": {
    "titel": "Dubbel zoveel kattenliefde: Davy en Advy zoeken samen een baasje",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108812560/dubbel-zoveel-kattenliefde-davy-en-advy-zoeken-samen-een-baasje.html",
@@ -16497,7 +16613,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "04-12 12:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108803138/live-volgende-kelderkraker-voor-helmond-sport-kan-de-ploeg-afstand-nemen-van-onderste-plaatsen.html": {
    "titel": "LIVE | Volgende kelderkraker voor Helmond Sport: kan de ploeg afstand nemen van onderste plaatsen'",
@@ -16515,56 +16632,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "04-12 12:36"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108802895/stroomstoring-op-mierloseweg-in-helmond-aan-de-gang.html": {
-   "titel": "Stroomstoring op Mierloseweg in Helmond aan de gang",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108802895/stroomstoring-op-mierloseweg-in-helmond-aan-de-gang.html",
-   "tekst": "",
-   "datum": "2026-12-04T11:19:03+00:00",
-   "eerst_gezien": "2026-12-04T11:31:18.414946+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108802698/maxima-mc-in-veldhoven-gaat-oudere-borstkankerpatienten-behandelen-zonder-operatie-en-narcose.html": {
-   "titel": "Máxima MC in Veldhoven gaat oudere borstkankerpatiënten behandelen zonder operatie en narcose",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108802698/maxima-mc-in-veldhoven-gaat-oudere-borstkankerpatienten-behandelen-zonder-operatie-en-narcose.html",
-   "tekst": "",
-   "datum": "2026-12-04T11:01:05+00:00",
-   "eerst_gezien": "2026-12-04T11:13:13.359953+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 12:01"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108802696/lichtstad-kleurt-donker-in-weemoedig-kerst-in-eindhoven-van-elco-weitering.html": {
-   "titel": "Lichtstad kleurt donker in weemoedig `Kerst in Eindhoven` van Elco Weitering",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108802696/lichtstad-kleurt-donker-in-weemoedig-kerst-in-eindhoven-van-elco-weitering.html",
-   "tekst": "",
-   "datum": "2026-12-04T11:01:05+00:00",
-   "eerst_gezien": "2026-12-04T11:13:13.359953+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 12:01"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108804277/politie-krijgt-gelijk-auto-met-drugs-van-eindhovenaar-mocht-aan-de-kant-worden-gezet.html": {
    "titel": "Politie krijgt gelijk: auto met drugs van Eindhovenaar mocht aan de kant worden gezet",
@@ -16600,23 +16667,6 @@
    "prio": false,
    "tijd": "04-12 14:01"
   },
-  "https://www.ed.nl/helmond/stroomstoring-op-mierloseweg-in-helmond-aan-de-gang~afc33db5/": {
-   "titel": "Stroomstoring op Mierloseweg in Helmond aan de gang",
-   "link": "https://www.ed.nl/helmond/stroomstoring-op-mierloseweg-in-helmond-aan-de-gang~afc33db5/",
-   "tekst": "In Helmond zijn op dit moment enkele tientallen huishoudens getroffen door een stroomstoring. Een monteur is onderweg.",
-   "datum": "2026-12-04T11:02:47+00:00",
-   "eerst_gezien": "2026-12-04T11:13:13.359953+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "04-12 12:02"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten",
@@ -16648,12 +16698,12 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 9,
+   "aantal": 10,
    "fout": ""
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 2,
+   "aantal": 1,
    "fout": ""
   },
   "ED Asten": {
@@ -16683,7 +16733,7 @@
   },
   "Omroep Brabant lokaal Asten": {
    "ok": true,
-   "aantal": 8,
+   "aantal": 9,
    "fout": ""
   },
   "Omroep Brabant lokaal Someren": {
@@ -16692,9 +16742,9 @@
    "fout": ""
   },
   "Gemeente Helmond": {
-   "ok": false,
-   "aantal": 0,
-   "fout": "ParseError: no element found: line 2, column 0"
+   "ok": true,
+   "aantal": 1,
+   "fout": ""
   },
   "Gemeente Deurne": {
    "ok": true,
@@ -16733,7 +16783,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 16,
+   "aantal": 18,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -16758,7 +16808,7 @@
   },
   "112Brabant": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 1,
    "fout": ""
   },
   "Raad van State": {
@@ -19981,6 +20031,10 @@
    "gem": [],
    "datum": "2026-12-09"
   },
+  "ECLI:NL:RVS:2020:3159": {
+   "gem": [],
+   "datum": "2020-01-07"
+  },
   "ECLI:NL:RVS:2026:2145": {
    "gem": [],
    "datum": "2026-04-22"
@@ -20313,11 +20367,11 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3018": {
+  "ECLI:NL:RVS:2026:3015": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3022": {
+  "ECLI:NL:RVS:2026:3018": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -20325,11 +20379,19 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3027": {
+  "ECLI:NL:RVS:2026:3025": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3033": {
+  "ECLI:NL:RVS:2026:3032": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3034": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3035": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -20341,7 +20403,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3050": {
+  "ECLI:NL:RVS:2026:3049": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -20349,97 +20411,21 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:5984": {
+  "ECLI:NL:RVS:2026:5992": {
    "gem": [],
    "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:6003": {
+  "ECLI:NL:RVS:2026:5993": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:6006": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6007": {
+  "ECLI:NL:RVS:2026:6010": {
    "gem": [],
    "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6037": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6106": {
-   "gem": [],
-   "datum": "2026-10-16"
-  },
-  "ECLI:NL:RVS:2026:6119": {
-   "gem": [],
-   "datum": "2026-10-19"
-  },
-  "ECLI:NL:RVS:2026:4486": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:6130": {
-   "gem": [],
-   "datum": "2026-10-19"
-  },
-  "ECLI:NL:RVS:2026:6031": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6209": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:5732": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5783": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5942": {
-   "gem": [],
-   "datum": "2026-10-02"
-  },
-  "ECLI:NL:RVS:2026:5108": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5315": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5495": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5332": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5334": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5341": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5294": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:5507": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5408": {
-   "gem": [],
-   "datum": "2026-09-14"
-  },
-  "ECLI:NL:RVS:2026:4709": {
-   "gem": [],
-   "datum": "2026-08-10"
   }
  }
 }
