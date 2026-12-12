@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "12-12-2026 01:47",
+ "bijgewerkt": "12-12-2026 02:07",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65216/burgemeester-grijpt-in-na-aanhoudende-overlast-in-koolhof": {
    "titel": "Burgemeester grijpt in na aanhoudende overlast in Koolhof in Deurne",
@@ -5369,23 +5369,6 @@
    "prio": false,
    "tijd": "11-12 11:00"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226105901a1helmondrit147707": {
-   "titel": "A1 Helmond Rit: 147707",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226105901a1helmondrit147707",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-11T10:59:01+01:00",
-   "eerst_gezien": "2026-12-11T10:02:23.934053+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "11-12 10:59"
-  },
   "https://112brabant.nl/2026/12/11/video/peperdure-ferrari-raakt-van-de-weg-en-belandt-in-greppel/": {
    "titel": "Peperdure Ferrari raakt van de weg en belandt in greppel",
    "link": "https://112brabant.nl/2026/12/11/video/peperdure-ferrari-raakt-van-de-weg-en-belandt-in-greppel/",
@@ -5419,6 +5402,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226105901a1helmondrit147707": {
+   "titel": "A1 Helmond Rit: 147707",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226105901a1helmondrit147707",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-11T10:59:01+01:00",
+   "eerst_gezien": "2026-12-11T10:02:23.934053+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "11-12 10:59"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#111226105801ongevalwegvervoerletseln270europaweghelmond": {
    "titel": "Ongeval wegvervoer letsel N270 - Europaweg Helmond",
@@ -15734,23 +15734,6 @@
    "prio": false,
    "tijd": "05-12 12:53"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108811343/opnieuw-vakantiehuisje-vol-gestolen-boodschappen-ontdekt-twee-mannen-opgepakt.html": {
-   "titel": "Opnieuw vakantiehuisje vol gestolen boodschappen ontdekt, twee mannen opgepakt",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108811343/opnieuw-vakantiehuisje-vol-gestolen-boodschappen-ontdekt-twee-mannen-opgepakt.html",
-   "tekst": "De politie heeft donderdag in een vakantiehuisje in het Brabantse Someren een grote hoeveelheid gestolen boodschappen aangetroffen....",
-   "datum": "2026-12-05T00:47:05+00:00",
-   "eerst_gezien": "2026-12-05T00:56:27.364128+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "05-12 01:47"
-  },
   "https://www.ed.nl/someren/nieuw-bedrijventerrein-brainport-oost-begint-steeds-meer-vergezicht-te-worden~a28480b0/": {
    "titel": "Nieuw bedrijventerrein Brainport-Oost begint steeds meer vergezicht te worden",
    "link": "https://www.ed.nl/someren/nieuw-bedrijventerrein-brainport-oost-begint-steeds-meer-vergezicht-te-worden~a28480b0/",
@@ -17397,7 +17380,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 32,
+   "aantal": 31,
    "fout": ""
   },
   "112Brabant": {
@@ -20797,19 +20780,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3033": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3034": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3035": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3046": {
    "gem": [],
    "datum": "2026-05-27"
   }
