@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "12-12-2026 01:29",
+ "bijgewerkt": "12-12-2026 01:47",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65216/burgemeester-grijpt-in-na-aanhoudende-overlast-in-koolhof": {
    "titel": "Burgemeester grijpt in na aanhoudende overlast in Koolhof in Deurne",
@@ -5386,23 +5386,6 @@
    "prio": true,
    "tijd": "11-12 10:59"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226105801ongevalwegvervoerletseln270europaweghelmond": {
-   "titel": "Ongeval wegvervoer letsel N270 - Europaweg Helmond",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226105801ongevalwegvervoerletseln270europaweghelmond",
-   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
-   "datum": "2026-12-11T10:58:01+01:00",
-   "eerst_gezien": "2026-12-11T10:02:23.934053+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 politie",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "11-12 10:58"
-  },
   "https://112brabant.nl/2026/12/11/video/peperdure-ferrari-raakt-van-de-weg-en-belandt-in-greppel/": {
    "titel": "Peperdure Ferrari raakt van de weg en belandt in greppel",
    "link": "https://112brabant.nl/2026/12/11/video/peperdure-ferrari-raakt-van-de-weg-en-belandt-in-greppel/",
@@ -5436,6 +5419,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226105801ongevalwegvervoerletseln270europaweghelmond": {
+   "titel": "Ongeval wegvervoer letsel N270 - Europaweg Helmond",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226105801ongevalwegvervoerletseln270europaweghelmond",
+   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
+   "datum": "2026-12-11T10:58:01+01:00",
+   "eerst_gezien": "2026-12-11T10:02:23.934053+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 politie",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "11-12 10:58"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108840343/deurnes-gemengd-koor-sluit-jubileumjaar-af-met-kerstconcert.html": {
    "titel": "Deurnes Gemengd Koor sluit jubileumjaar af met kerstconcert",
@@ -17397,7 +17397,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 33,
+   "aantal": 32,
    "fout": ""
   },
   "112Brabant": {
@@ -20725,6 +20725,10 @@
    "gem": [],
    "datum": "2026-05-22"
   },
+  "ECLI:NL:RVS:2026:2879": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
   "ECLI:NL:RVS:2026:2931": {
    "gem": [],
    "datum": "2026-05-22"
@@ -20733,7 +20737,23 @@
    "gem": [],
    "datum": "2026-05-22"
   },
+  "ECLI:NL:RVS:2026:2934": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2947": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3008": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3009": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3010": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -20749,11 +20769,23 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3018": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3020": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3022": {
    "gem": [],
    "datum": "2026-05-27"
   },
   "ECLI:NL:RVS:2026:3023": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3025": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -20765,37 +20797,21 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3040": {
+  "ECLI:NL:RVS:2026:3033": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3048": {
+  "ECLI:NL:RVS:2026:3034": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3056": {
+  "ECLI:NL:RVS:2026:3035": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:5993": {
+  "ECLI:NL:RVS:2026:3046": {
    "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:6007": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6010": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6037": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2024:4624": {
-   "gem": [],
-   "datum": "2024-11-13"
+   "datum": "2026-05-27"
   }
  }
 }
