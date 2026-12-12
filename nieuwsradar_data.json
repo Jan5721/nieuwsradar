@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "12-12-2026 18:02",
+ "bijgewerkt": "12-12-2026 18:22",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65223/het-rijdt-": {
    "titel": "Het rijdt!",
@@ -896,23 +896,6 @@
    "prio": false,
    "tijd": "11-12 15:31"
   },
-  "https://www.ed.nl/helmond/35-kilo-vuurwerk-gevonden-in-helmondse-garageboxen-maar-ook-valse-merkparfums-en-flessen-wasmiddel~a291b591/": {
-   "titel": "35 kilo vuurwerk gevonden in Helmondse garageboxen, maar ook valse merkparfums en flessen wasmiddel",
-   "link": "https://www.ed.nl/helmond/35-kilo-vuurwerk-gevonden-in-helmondse-garageboxen-maar-ook-valse-merkparfums-en-flessen-wasmiddel~a291b591/",
-   "tekst": "In Helmond is in drie garageboxen in totaal 35 kilo aan illegaal vuurwerk aangetroffen. Het is inbeslaggenomen en door een specialistische vervoerder afgevoerd.",
-   "datum": "2026-12-11T14:30:26+00:00",
-   "eerst_gezien": "2026-12-11T14:35:20.000893+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 15:30"
-  },
   "https://www.ed.nl/helmond/weer-zit-chinees-restaurant-new-garden-in-de-rechtbank-en-weer-gaat-het-over-etensgeuren-in-helmond~a1901637/": {
    "titel": "Weer zit Chinees restaurant New Garden in de rechtbank en weer gaat het over etensgeuren in Helmond",
    "link": "https://www.ed.nl/helmond/weer-zit-chinees-restaurant-new-garden-in-de-rechtbank-en-weer-gaat-het-over-etensgeuren-in-helmond~a1901637/",
@@ -947,6 +930,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 15:53"
+  },
+  "https://www.ed.nl/helmond/35-kilo-vuurwerk-gevonden-in-helmondse-garageboxen-maar-ook-valse-merkparfums-en-flessen-wasmiddel~a291b591/": {
+   "titel": "35 kilo vuurwerk gevonden in Helmondse garageboxen, maar ook valse merkparfums en flessen wasmiddel",
+   "link": "https://www.ed.nl/helmond/35-kilo-vuurwerk-gevonden-in-helmondse-garageboxen-maar-ook-valse-merkparfums-en-flessen-wasmiddel~a291b591/",
+   "tekst": "In Helmond is in drie garageboxen in totaal 35 kilo aan illegaal vuurwerk aangetroffen. Het is inbeslaggenomen en door een specialistische vervoerder afgevoerd.",
+   "datum": "2026-12-11T14:30:26+00:00",
+   "eerst_gezien": "2026-12-11T14:35:20.000893+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 15:30"
   },
   "https://www.ed.nl/deurne/ondernemerscafe-deurne-bespreekt-energietransitie-en-duurzaam-ondernemen~aa6e4f83/": {
    "titel": "Ondernemerscafé Deurne bespreekt energietransitie en duurzaam ondernemen",
@@ -4163,7 +4163,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "12-12 17:49"
@@ -4180,7 +4180,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4913,6 +4913,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 15:53"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226181605a1astenrit148385": {
+   "titel": "A1 Asten Rit: 148385",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226181605a1astenrit148385",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T18:16:05+01:00",
+   "eerst_gezien": "2026-12-12T17:18:11.641732+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "12-12 18:16"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#121226173827a2helmondrit148367": {
    "titel": "A2 Helmond Rit: 148367",
@@ -8579,40 +8596,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "10-12 18:45"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#101226181111a2helmondrit147446": {
-   "titel": "A2 Helmond Rit: 147446",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226181111a2helmondrit147446",
-   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-10T18:11:11+01:00",
-   "eerst_gezien": "2026-12-10T17:17:50.264389+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "10-12 18:11"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#101226180607a2helmondrit147445": {
-   "titel": "A2 Helmond Rit: 147445",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226180607a2helmondrit147445",
-   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-10T18:06:07+01:00",
-   "eerst_gezien": "2026-12-10T17:17:50.264389+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "10-12 18:06"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108835829/eerst-vergeten-nu-collectors-item-van-600-euro-eerste-en-tevens-laatste-plaat-van-the-after-five-opnieuw-uitgebracht.html": {
    "titel": "Eerst vergeten, nu collector`s item van 600 euro: eerste én tevens laatste plaat van The After Five opnieuw uitgebracht",
@@ -17661,12 +17644,12 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 11,
    "fout": ""
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 5,
+   "aantal": 6,
    "fout": ""
   },
   "ED Asten": {
@@ -17766,7 +17749,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 33,
+   "aantal": 34,
    "fout": ""
   },
   "112Brabant": {
@@ -21122,11 +21105,27 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3010": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3011": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3013": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3015": {
    "gem": [],
    "datum": "2026-05-27"
   },
   "ECLI:NL:RVS:2026:3018": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3020": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21142,25 +21141,9 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3033": {
+  "ECLI:NL:RVS:2026:3027": {
    "gem": [],
    "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3039": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3048": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3056": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:5982": {
-   "gem": [],
-   "datum": "2026-10-13"
   }
  }
 }
