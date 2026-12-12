@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "12-12-2026 17:43",
+ "bijgewerkt": "12-12-2026 18:02",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65223/het-rijdt-": {
    "titel": "Het rijdt!",
@@ -753,7 +753,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "12-12 15:15"
@@ -4151,12 +4151,29 @@
    "prio": false,
    "tijd": "11-12 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108888620/kerk-in-stiphout-verandert-in-escaperoom-kinderen-rennen-achter-lux-en-lumen-aan.html": {
-   "titel": "Kerk in Stiphout verandert in escaperoom: kinderen rennen achter Lux en Lumen aan",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108888620/kerk-in-stiphout-verandert-in-escaperoom-kinderen-rennen-achter-lux-en-lumen-aan.html",
+  "https://drimble.nl/regio/noord-brabant/helmond/108888712/niets-verdachts-aangetroffen-bij-inval-op-eindhovens-woonwagenkamp-na-tip-in-drugsonderzoek.html": {
+   "titel": "Niets verdachts aangetroffen bij inval op Eindhovens woonwagenkamp na tip in drugsonderzoek",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108888712/niets-verdachts-aangetroffen-bij-inval-op-eindhovens-woonwagenkamp-na-tip-in-drugsonderzoek.html",
    "tekst": "",
-   "datum": "2026-12-12T16:31:03+00:00",
-   "eerst_gezien": "2026-12-12T16:40:08.477685+00:00",
+   "datum": "2026-12-12T16:49:07+00:00",
+   "eerst_gezien": "2026-12-12T16:58:52.012422+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "12-12 17:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108888708/kerk-in-stiphout-verandert-in-escaperoom-kinderen-rennen-achter-lux-en-lumen-aan.html": {
+   "titel": "Kerk in Stiphout verandert in escaperoom: kinderen rennen achter Lux en Lumen aan",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108888708/kerk-in-stiphout-verandert-in-escaperoom-kinderen-rennen-achter-lux-en-lumen-aan.html",
+   "tekst": "",
+   "datum": "2026-12-12T16:49:07+00:00",
+   "eerst_gezien": "2026-12-12T16:58:52.012422+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -4380,40 +4397,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "12-12 12:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108887088/eindhovens-college-steunt-dijsselbloem-na-ophef-over-asml-uitspraken-in-buitenhof.html": {
-   "titel": "Eindhovens college steunt Dijsselbloem na ophef over ASML-uitspraken in Buitenhof",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108887088/eindhovens-college-steunt-dijsselbloem-na-ophef-over-asml-uitspraken-in-buitenhof.html",
-   "tekst": "",
-   "datum": "2026-12-12T11:19:03+00:00",
-   "eerst_gezien": "2026-12-12T11:25:37.699231+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "12-12 12:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108887087/nieuw-centrum-geldrop-aantrekkelijker-met-beethovengeld-extra-subsidie-van-35-miljoen-euro.html": {
-   "titel": "Nieuw centrum Geldrop aantrekkelijker met `Beethovengeld`; extra subsidie van 3,5 miljoen euro",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108887087/nieuw-centrum-geldrop-aantrekkelijker-met-beethovengeld-extra-subsidie-van-35-miljoen-euro.html",
-   "tekst": "",
-   "datum": "2026-12-12T11:19:03+00:00",
-   "eerst_gezien": "2026-12-12T11:25:37.699231+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "12-12 12:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108884637/samenscholingsverbod-voor-jongeren-in-wijk-deurne-na-hardnekkige-overlast.html": {
    "titel": "Samenscholingsverbod voor jongeren in wijk Deurne na hardnekkige overlast",
@@ -4943,7 +4926,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "12-12 17:38"
@@ -5508,6 +5491,56 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108888620/kerk-in-stiphout-verandert-in-escaperoom-kinderen-rennen-achter-lux-en-lumen-aan.html": {
+   "titel": "Kerk in Stiphout verandert in escaperoom: kinderen rennen achter Lux en Lumen aan",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108888620/kerk-in-stiphout-verandert-in-escaperoom-kinderen-rennen-achter-lux-en-lumen-aan.html",
+   "tekst": "",
+   "datum": "2026-12-12T16:31:03+00:00",
+   "eerst_gezien": "2026-12-12T16:40:08.477685+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108887088/eindhovens-college-steunt-dijsselbloem-na-ophef-over-asml-uitspraken-in-buitenhof.html": {
+   "titel": "Eindhovens college steunt Dijsselbloem na ophef over ASML-uitspraken in Buitenhof",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108887088/eindhovens-college-steunt-dijsselbloem-na-ophef-over-asml-uitspraken-in-buitenhof.html",
+   "tekst": "",
+   "datum": "2026-12-12T11:19:03+00:00",
+   "eerst_gezien": "2026-12-12T11:25:37.699231+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "12-12 12:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108887087/nieuw-centrum-geldrop-aantrekkelijker-met-beethovengeld-extra-subsidie-van-35-miljoen-euro.html": {
+   "titel": "Nieuw centrum Geldrop aantrekkelijker met `Beethovengeld`; extra subsidie van 3,5 miljoen euro",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108887087/nieuw-centrum-geldrop-aantrekkelijker-met-beethovengeld-extra-subsidie-van-35-miljoen-euro.html",
+   "tekst": "",
+   "datum": "2026-12-12T11:19:03+00:00",
+   "eerst_gezien": "2026-12-12T11:25:37.699231+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "12-12 12:19"
   },
   "https://www.ed.nl/helmond/licht-rook-en-heilige-in-wit-gewaad-kerk-in-stiphout-verandert-in-spannende-escaperoom~aa3598fd/": {
    "titel": "Licht, rook en heilige in wit gewaad: kerk in Stiphout verandert in spannende escaperoom",
@@ -8580,23 +8613,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "10-12 18:06"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#101226175212a1helmondrit147441": {
-   "titel": "A1 Helmond Rit: 147441",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226175212a1helmondrit147441",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-10T17:52:12+01:00",
-   "eerst_gezien": "2026-12-10T16:51:45.258088+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "10-12 17:52"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108835829/eerst-vergeten-nu-collectors-item-van-600-euro-eerste-en-tevens-laatste-plaat-van-the-after-five-opnieuw-uitgebracht.html": {
    "titel": "Eerst vergeten, nu collector`s item van 600 euro: eerste én tevens laatste plaat van The After Five opnieuw uitgebracht",
@@ -17730,7 +17746,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 16,
+   "aantal": 15,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -21106,19 +21122,15 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3010": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3011": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3013": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3015": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3018": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3022": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21134,7 +21146,11 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3050": {
+  "ECLI:NL:RVS:2026:3039": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3048": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21142,17 +21158,9 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:5990": {
+  "ECLI:NL:RVS:2026:5982": {
    "gem": [],
    "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:5993": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:6007": {
-   "gem": [],
-   "datum": "2026-10-14"
   }
  }
 }
