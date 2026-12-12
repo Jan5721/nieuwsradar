@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "12-12-2026 17:04",
+ "bijgewerkt": "12-12-2026 17:43",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65223/het-rijdt-": {
    "titel": "Het rijdt!",
@@ -741,19 +741,19 @@
    "prio": false,
    "tijd": "12-12 15:44"
   },
-  "https://www.ed.nl/helmond/licht-rook-en-heilige-in-wit-gewaad-kerk-in-stiphout-verandert-in-spannende-escaperoom~aa3598fd/": {
-   "titel": "Licht, rook en heilige in wit gewaad: kerk in Stiphout verandert in spannende escaperoom",
-   "link": "https://www.ed.nl/helmond/licht-rook-en-heilige-in-wit-gewaad-kerk-in-stiphout-verandert-in-spannende-escaperoom~aa3598fd/",
-   "tekst": "De Sint-Trudokerk in Stiphout is omgetoverd tot een heuse escaperoom. Jongeren doen enthousiast mee, maar dat gaat niet zonder slag of stoot.",
-   "datum": "2026-12-12T14:15:23+00:00",
-   "eerst_gezien": "2026-12-12T14:20:18.555730+00:00",
+  "https://www.ed.nl/helmond/kerk-in-stiphout-verandert-in-escaperoom-kinderen-rennen-achter-lux-en-lumen-aan~aa3598fd/": {
+   "titel": "Kerk in Stiphout verandert in escaperoom: kinderen rennen achter Lux en Lumen aan",
+   "link": "https://www.ed.nl/helmond/kerk-in-stiphout-verandert-in-escaperoom-kinderen-rennen-achter-lux-en-lumen-aan~aa3598fd/",
+   "tekst": "De Sint-Trudokerk in Stiphout is omgetoverd tot een escaperoom. Jongeren doen enthousiast mee. Het verhaal van Sint Lucia wordt verteld door een figuur in een lang wit gewaad met een staf met daarop een kruis.",
+   "datum": "2026-12-12T14:15:00+00:00",
+   "eerst_gezien": "2026-12-12T16:40:08.477685+00:00",
    "bron": "ED Helmond",
    "gemeenten": [
     "Helmond"
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false,
    "tijd": "12-12 15:15"
@@ -4151,6 +4151,22 @@
    "prio": false,
    "tijd": "11-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108888620/kerk-in-stiphout-verandert-in-escaperoom-kinderen-rennen-achter-lux-en-lumen-aan.html": {
+   "titel": "Kerk in Stiphout verandert in escaperoom: kinderen rennen achter Lux en Lumen aan",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108888620/kerk-in-stiphout-verandert-in-escaperoom-kinderen-rennen-achter-lux-en-lumen-aan.html",
+   "tekst": "",
+   "datum": "2026-12-12T16:31:03+00:00",
+   "eerst_gezien": "2026-12-12T16:40:08.477685+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108888214/in-dit-helmondse-appartement-past-een-joekel-van-een-kerstboom.html": {
    "titel": "In dit Helmondse appartement past een joekel van een kerstboom",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108888214/in-dit-helmondse-appartement-past-een-joekel-van-een-kerstboom.html",
@@ -4398,22 +4414,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "12-12 12:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108887059/eindhovens-college-steunt-dijsselbloem-na-ophef-over-asml-uitspraken-in-buitenhof.html": {
-   "titel": "Eindhovens college steunt Dijsselbloem na ophef over ASML-uitspraken in Buitenhof",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108887059/eindhovens-college-steunt-dijsselbloem-na-ophef-over-asml-uitspraken-in-buitenhof.html",
-   "tekst": "",
-   "datum": "2026-12-12T11:13:25+00:00",
-   "eerst_gezien": "2026-12-12T11:25:37.699231+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108884637/samenscholingsverbod-voor-jongeren-in-wijk-deurne-na-hardnekkige-overlast.html": {
    "titel": "Samenscholingsverbod voor jongeren in wijk Deurne na hardnekkige overlast",
@@ -4931,6 +4931,23 @@
    "prio": false,
    "tijd": "08-12 15:53"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226173827a2helmondrit148367": {
+   "titel": "A2 Helmond Rit: 148367",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226173827a2helmondrit148367",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T17:38:27+01:00",
+   "eerst_gezien": "2026-12-12T16:40:08.477685+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 17:38"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#121226164323a1helmondrit148347": {
    "titel": "A1 Helmond Rit: 148347",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226164323a1helmondrit148347",
@@ -4943,7 +4960,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "12-12 16:43"
@@ -5491,6 +5508,39 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.ed.nl/helmond/licht-rook-en-heilige-in-wit-gewaad-kerk-in-stiphout-verandert-in-spannende-escaperoom~aa3598fd/": {
+   "titel": "Licht, rook en heilige in wit gewaad: kerk in Stiphout verandert in spannende escaperoom",
+   "link": "https://www.ed.nl/helmond/licht-rook-en-heilige-in-wit-gewaad-kerk-in-stiphout-verandert-in-spannende-escaperoom~aa3598fd/",
+   "tekst": "De Sint-Trudokerk in Stiphout is omgetoverd tot een heuse escaperoom. Jongeren doen enthousiast mee, maar dat gaat niet zonder slag of stoot.",
+   "datum": "2026-12-12T14:15:23+00:00",
+   "eerst_gezien": "2026-12-12T14:20:18.555730+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "12-12 15:15"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108887059/eindhovens-college-steunt-dijsselbloem-na-ophef-over-asml-uitspraken-in-buitenhof.html": {
+   "titel": "Eindhovens college steunt Dijsselbloem na ophef over ASML-uitspraken in Buitenhof",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108887059/eindhovens-college-steunt-dijsselbloem-na-ophef-over-asml-uitspraken-in-buitenhof.html",
+   "tekst": "",
+   "datum": "2026-12-12T11:13:25+00:00",
+   "eerst_gezien": "2026-12-12T11:25:37.699231+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#111226204927a2helmondrit147983": {
    "titel": "A2 Helmond Rit: 147983",
@@ -8597,23 +8647,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 12:10"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#101226171041a2somerenrit147422": {
-   "titel": "A2 Someren Rit: 147422",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226171041a2somerenrit147422",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-10T17:10:41+01:00",
-   "eerst_gezien": "2026-12-10T16:14:44.689551+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "10-12 17:10"
   },
   "https://112brabant.nl/2026/12/11/peperdure-ferrari-raakt-van-de-weg-en-belandt-in-greppel/": {
    "titel": "Peperdure Ferrari raakt van de weg en belandt in greppel",
@@ -17717,7 +17750,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 32,
+   "aantal": 33,
    "fout": ""
   },
   "112Brabant": {
@@ -21089,18 +21122,6 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3018": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3020": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3022": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3023": {
    "gem": [],
    "datum": "2026-05-27"
@@ -21109,17 +21130,29 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3027": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3033": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3046": {
+  "ECLI:NL:RVS:2026:3050": {
    "gem": [],
    "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3056": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:5990": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5993": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:6007": {
+   "gem": [],
+   "datum": "2026-10-14"
   }
  }
 }
