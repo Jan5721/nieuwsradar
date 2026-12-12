@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "12-12-2026 19:42",
+ "bijgewerkt": "12-12-2026 20:01",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65223/het-rijdt-": {
    "titel": "Het rijdt!",
@@ -718,7 +718,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "12-12 19:30"
@@ -1491,10 +1491,27 @@
    "prio": false,
    "tijd": "08-12 17:44"
   },
+  "https://www.omroepbrabant.nl/nieuws/6038592/overlast-van-jongeren-in-deurne-bijna-allemaal-minderjarig-en-erg-jong": {
+   "titel": "Overlast van jongeren in Deurne: bijna allemaal minderjarig en 'erg jong'",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038592/overlast-van-jongeren-in-deurne-bijna-allemaal-minderjarig-en-erg-jong",
+   "tekst": "",
+   "datum": "2026-12-12T18:57:34.563450+00:00",
+   "eerst_gezien": "2026-12-12T18:57:34.563450+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "12-12 19:57"
+  },
   "https://www.omroepbrabant.nl/nieuws/6038247/deelfietsen-moeten-parkeren-op-kranenmortel-beter-regelen": {
    "titel": "Deelfietsen moeten parkeren op Kranenmortel beter regelen",
    "link": "https://www.omroepbrabant.nl/nieuws/6038247/deelfietsen-moeten-parkeren-op-kranenmortel-beter-regelen",
-   "tekst": "",
+   "tekst": "Op bedrijventerrein Kranenmortel in Deurne start in januari 2027 een proef met deelfietsen. Medewerkers kunnen hun auto parkeren aan de Energiestraat en daarna met een deelfiets of te voet naar hun werk.",
    "datum": "2026-12-10T14:19:35.695433+00:00",
    "eerst_gezien": "2026-12-10T14:19:35.695433+00:00",
    "bron": "Omroep Brabant lokaal Deurne",
@@ -1529,7 +1546,7 @@
   "https://www.omroepbrabant.nl/nieuws/6036891/waar-kun-je-schaatsen-in-deurne-dit-zijn-alle-ijsbanen-op-een-rij": {
    "titel": "Waar kun je schaatsen in Deurne? Dit zijn alle ijsbanen op een rij",
    "link": "https://www.omroepbrabant.nl/nieuws/6036891/waar-kun-je-schaatsen-in-deurne-dit-zijn-alle-ijsbanen-op-een-rij",
-   "tekst": "Zodra het gaat vriezen, willen veel Brabanders maar één ding: het ijs op. Maar waar kan je schaatsen in de gemeente Deurne? Van kunstijs tot natuurijs: dit zijn alle schaatsmogelijkheden in Deurne, Liessel, Vlierden, Neerkant en Helenaveen …",
+   "tekst": "woensdag Zodra het gaat vriezen, willen veel Brabanders maar één ding: het ijs op. Maar waar kan je schaatsen in de gemeente Deurne? Van kunstijs tot natuurijs: dit zijn alle schaatsmogelijkheden in Deurne, Liessel, Vlierden, Neerkant en …",
    "datum": "2026-12-09T20:55:07.537366+00:00",
    "eerst_gezien": "2026-12-09T20:55:07.537366+00:00",
    "bron": "Omroep Brabant lokaal Deurne",
@@ -1542,23 +1559,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 21:55"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6037908/aangepaste-openingstijden-in-deurne-tijdens-feestdagen": {
-   "titel": "Aangepaste openingstijden in Deurne tijdens feestdagen",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037908/aangepaste-openingstijden-in-deurne-tijdens-feestdagen",
-   "tekst": "dinsdag In Deurne zijn het Huis voor de samenleving, de gemeente, de milieustraat en Zorg in Deurne gesloten op vrijdag 25 december, zaterdag 26 december en vrijdag 1 januari. Daarnaast zijn de openingstijden op andere dagen aangepast.",
-   "datum": "2026-12-09T09:44:12.443667+00:00",
-   "eerst_gezien": "2026-12-09T09:44:12.443667+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 10:44"
   },
   "https://www.omroepbrabant.nl/nieuws/6037808/maatwerkvoorschriften-geluid-vastgesteld-voor-pastoriestraat-20b-in-vlierden": {
    "titel": "Maatwerkvoorschriften geluid vastgesteld voor Pastoriestraat 20b in Vlierden deurne",
@@ -1610,6 +1610,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 10:29"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6037908/aangepaste-openingstijden-in-deurne-tijdens-feestdagen": {
+   "titel": "Aangepaste openingstijden in Deurne tijdens feestdagen",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037908/aangepaste-openingstijden-in-deurne-tijdens-feestdagen",
+   "tekst": "dinsdag In Deurne zijn het Huis voor de samenleving, de gemeente, de milieustraat en Zorg in Deurne gesloten op vrijdag 25 december, zaterdag 26 december en vrijdag 1 januari. Daarnaast zijn de openingstijden op andere dagen aangepast.",
+   "datum": "2026-12-09T09:44:12.443667+00:00",
+   "eerst_gezien": "2026-12-09T09:44:12.443667+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 10:44"
   },
   "https://www.omroepbrabant.nl/nieuws/6037907/wegen-afgesloten-door-werkzaamheden-in-deurne": {
    "titel": "Wegen afgesloten door werkzaamheden in Deurne",
@@ -4115,12 +4132,12 @@
    "prio": false,
    "tijd": "11-12 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108889316/van-brabant-naar-de-grootste-podia-ter-wereld-hoe-mauro-24-en-jessy-21-zichzelf-niet-verliezen.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/108889372/van-brabant-naar-de-grootste-podia-ter-wereld-hoe-mauro-24-en-jessy-21-zichzelf-niet-verliezen.html": {
    "titel": "Van Brabant naar de grootste podia ter wereld: hoe Mauro (24) en Jessy (21) zichzelf niet verliezen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108889316/van-brabant-naar-de-grootste-podia-ter-wereld-hoe-mauro-24-en-jessy-21-zichzelf-niet-verliezen.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108889372/van-brabant-naar-de-grootste-podia-ter-wereld-hoe-mauro-24-en-jessy-21-zichzelf-niet-verliezen.html",
    "tekst": "",
-   "datum": "2026-12-12T18:35:01+00:00",
-   "eerst_gezien": "2026-12-12T18:37:07.371699+00:00",
+   "datum": "2026-12-12T18:49:07+00:00",
+   "eerst_gezien": "2026-12-12T18:57:34.563450+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -4143,7 +4160,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "12-12 19:31"
@@ -4160,7 +4177,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4176,7 +4193,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4315,39 +4332,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108888214/in-dit-helmondse-appartement-past-een-joekel-van-een-kerstboom.html": {
-   "titel": "In dit Helmondse appartement past een joekel van een kerstboom",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108888214/in-dit-helmondse-appartement-past-een-joekel-van-een-kerstboom.html",
-   "tekst": "",
-   "datum": "2026-12-12T15:19:03+00:00",
-   "eerst_gezien": "2026-12-12T15:21:25.672400+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108888063/enorm-veel-politie-aanwezig-bij-inval-op-woonwagenkamp-in-eindhoven.html": {
-   "titel": "Enorm veel politie aanwezig bij inval op woonwagenkamp in Eindhoven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108888063/enorm-veel-politie-aanwezig-bij-inval-op-woonwagenkamp-in-eindhoven.html",
-   "tekst": "",
-   "datum": "2026-12-12T14:49:07+00:00",
-   "eerst_gezien": "2026-12-12T15:00:45.808120+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "12-12 15:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108884637/samenscholingsverbod-voor-jongeren-in-wijk-deurne-na-hardnekkige-overlast.html": {
    "titel": "Samenscholingsverbod voor jongeren in wijk Deurne na hardnekkige overlast",
@@ -4845,6 +4829,57 @@
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 16:53"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226194947a2helmondrit148432": {
+   "titel": "A2 Helmond Rit: 148432",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226194947a2helmondrit148432",
+   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T19:49:47+01:00",
+   "eerst_gezien": "2026-12-12T18:57:34.563450+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 19:49"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226194619a2helmondrit148429": {
+   "titel": "A2 Helmond Rit: 148429",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226194619a2helmondrit148429",
+   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T19:46:19+01:00",
+   "eerst_gezien": "2026-12-12T18:57:34.563450+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 19:46"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226194515a2deurnerit148427": {
+   "titel": "A2 Deurne Rit: 148427",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226194515a2deurnerit148427",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-12T19:45:15+01:00",
+   "eerst_gezien": "2026-12-12T18:57:34.563450+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 19:45"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#121226185844a1helmondrit148410": {
    "titel": "A1 Helmond Rit: 148410",
@@ -5424,23 +5459,6 @@
    "prio": false,
    "tijd": "12-12 00:37"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226230910a2somerenrit148029": {
-   "titel": "A2 Someren Rit: 148029",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226230910a2somerenrit148029",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-11T23:09:10+01:00",
-   "eerst_gezien": "2026-12-11T22:13:29.773370+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "11-12 23:09"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
    "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
@@ -5457,6 +5475,72 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108889316/van-brabant-naar-de-grootste-podia-ter-wereld-hoe-mauro-24-en-jessy-21-zichzelf-niet-verliezen.html": {
+   "titel": "Van Brabant naar de grootste podia ter wereld: hoe Mauro (24) en Jessy (21) zichzelf niet verliezen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108889316/van-brabant-naar-de-grootste-podia-ter-wereld-hoe-mauro-24-en-jessy-21-zichzelf-niet-verliezen.html",
+   "tekst": "",
+   "datum": "2026-12-12T18:35:01+00:00",
+   "eerst_gezien": "2026-12-12T18:37:07.371699+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108888214/in-dit-helmondse-appartement-past-een-joekel-van-een-kerstboom.html": {
+   "titel": "In dit Helmondse appartement past een joekel van een kerstboom",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108888214/in-dit-helmondse-appartement-past-een-joekel-van-een-kerstboom.html",
+   "tekst": "",
+   "datum": "2026-12-12T15:19:03+00:00",
+   "eerst_gezien": "2026-12-12T15:21:25.672400+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108888063/enorm-veel-politie-aanwezig-bij-inval-op-woonwagenkamp-in-eindhoven.html": {
+   "titel": "Enorm veel politie aanwezig bij inval op woonwagenkamp in Eindhoven",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108888063/enorm-veel-politie-aanwezig-bij-inval-op-woonwagenkamp-in-eindhoven.html",
+   "tekst": "",
+   "datum": "2026-12-12T14:49:07+00:00",
+   "eerst_gezien": "2026-12-12T15:00:45.808120+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "12-12 15:49"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226230910a2somerenrit148029": {
+   "titel": "A2 Someren Rit: 148029",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226230910a2somerenrit148029",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-11T23:09:10+01:00",
+   "eerst_gezien": "2026-12-11T22:13:29.773370+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "11-12 23:09"
   },
   "https://www.ed.nl/helmond/nlvoorelkaar-zoekt-kerstactiviteiten-in-helmond~a92e200c/": {
    "titel": "Vrijwilligerswerk in Helmond doen rond de feestdagen: hier kun je terecht",
@@ -9829,23 +9913,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 12:53"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108815701/meeste-drugslabs-van-nederland-opgerold-in-noord-brabant-waarvan-acht-in-peelregio.html": {
-   "titel": "Meeste drugslabs van Nederland opgerold in Noord-Brabant, waarvan acht in Peelregio",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108815701/meeste-drugslabs-van-nederland-opgerold-in-noord-brabant-waarvan-acht-in-peelregio.html",
-   "tekst": "Van de druglabs die sinds 2020 in ons land zijn opgerold, gaat het om 150 locaties in Noord-Brabant. Dat is meer dan in welke andere...",
-   "datum": "2026-12-05T18:53:07+00:00",
-   "eerst_gezien": "2026-12-05T18:56:38.520790+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "05-12 19:53"
   },
   "https://www.ed.nl/helmond/mierlo-hout-krijgt-historische-wandelroute-van-acht-kilometer~af67ac8a/": {
    "titel": "Mierlo-Hout krijgt historische wandelroute van acht kilometer",
@@ -17823,7 +17890,7 @@
   },
   "Omroep Brabant lokaal Deurne": {
    "ok": true,
-   "aantal": 22,
+   "aantal": 23,
    "fout": ""
   },
   "Omroep Brabant lokaal Asten": {
@@ -17878,7 +17945,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 12,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -17898,7 +17965,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 35,
+   "aantal": 37,
    "fout": ""
   },
   "112Brabant": {
@@ -21242,7 +21309,7 @@
    "gem": [],
    "datum": "2026-05-22"
   },
-  "ECLI:NL:RVS:2026:2947": {
+  "ECLI:NL:RVS:2026:3010": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21254,15 +21321,11 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3020": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3023": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3032": {
+  "ECLI:NL:RVS:2026:3027": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21270,11 +21333,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3039": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3040": {
+  "ECLI:NL:RVS:2026:3034": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21282,39 +21341,23 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:5984": {
+  "ECLI:NL:RVS:2024:5481": {
+   "gem": [],
+   "datum": "2024-11-20"
+  },
+  "ECLI:NL:RVS:2026:5990": {
    "gem": [],
    "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:6004": {
+  "ECLI:NL:RVS:2026:5993": {
    "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:6006": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6010": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6019": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6037": {
+  "ECLI:NL:RVS:2026:6025": {
    "gem": [],
    "datum": "2026-10-15"
   },
-  "ECLI:NL:RVS:2026:6044": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:3192": {
-   "gem": [],
-   "datum": "2026-06-03"
-  },
-  "ECLI:NL:RVS:2026:6050": {
+  "ECLI:NL:RVS:2026:6115": {
    "gem": [],
    "datum": "2026-10-15"
   },
@@ -21322,55 +21365,35 @@
    "gem": [],
    "datum": "2026-10-16"
   },
-  "ECLI:NL:RVS:2026:5900": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:4444": {
-   "gem": [],
-   "datum": "2026-07-29"
-  },
-  "ECLI:NL:RVS:2025:6327": {
-   "gem": [],
-   "datum": "2025-12-24"
-  },
-  "ECLI:NL:RVS:2026:6200": {
+  "ECLI:NL:RVS:2026:6031": {
    "gem": [],
    "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:6215": {
+  "ECLI:NL:RVS:2026:6226": {
    "gem": [],
    "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:6222": {
+  "ECLI:NL:RVS:2026:5758": {
    "gem": [],
-   "datum": "2026-10-21"
+   "datum": "2026-10-01"
   },
-  "ECLI:NL:RVS:2026:5875": {
+  "ECLI:NL:RVS:2026:5824": {
    "gem": [],
-   "datum": "2026-10-06"
+   "datum": "2026-10-02"
   },
-  "ECLI:NL:RVS:2026:5807": {
+  "ECLI:NL:RVS:2026:5791": {
    "gem": [],
    "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:3978": {
+  "ECLI:NL:RVS:2026:5796": {
    "gem": [],
-   "datum": "2026-07-08"
+   "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:5343": {
+  "ECLI:NL:RVS:2026:5341": {
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:4504": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:4709": {
-   "gem": [],
-   "datum": "2026-08-10"
-  },
-  "ECLI:NL:RVS:2026:4727": {
+  "ECLI:NL:RVS:2026:4537": {
    "gem": [],
    "datum": "2026-08-12"
   }
