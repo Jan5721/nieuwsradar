@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "12-12-2026 13:28",
+ "bijgewerkt": "12-12-2026 13:47",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65221/chanterelle-geeft-kerstconcert-in-de-kastanje": {
    "titel": "Chanterelle geeft kerstconcert in De Kastanje",
@@ -4078,7 +4078,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4892,7 +4892,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "12-12 13:10"
@@ -15631,7 +15631,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "06-12 00:42"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108814296/mannenkoor-de-nachtegaal-gaat-samenwerking-met-somerens-dameskoor-opnieuw-aan-burgemeester-geeft-toespraak.html": {
    "titel": "Mannenkoor De Nachtegaal gaat samenwerking met Somerens Dameskoor opnieuw aan, burgemeester geeft toespraak",
@@ -16132,23 +16133,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.ed.nl/someren/bouwgrond-in-someren-wordt-vanaf-2027-flink-duurder-vooral-voor-tussen-en-hoekwoningen~a03394c5/": {
-   "titel": "Bouwgrond in Someren wordt vanaf 2027 flink duurder, vooral voor tussen- en hoekwoningen",
-   "link": "https://www.ed.nl/someren/bouwgrond-in-someren-wordt-vanaf-2027-flink-duurder-vooral-voor-tussen-en-hoekwoningen~a03394c5/",
-   "tekst": "De prijzen voor bouwgrond in Someren gaan vanaf 2027 flink omhoog, vooral voor tussen- en hoekwoningen. Voor de gemeentekas levert dat ruim zes ton extra op.",
-   "datum": "2026-12-05T12:43:50+00:00",
-   "eerst_gezien": "2026-12-05T12:51:59.711102+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "05-12 13:43"
   },
   "https://www.omroepbrabant.nl/nieuws/6036716/vergunning-verleend-voor-mantelzorgwoning-in-helenaveen": {
    "titel": "Vergunning verleend voor mantelzorgwoning in Helenaveen",
@@ -20833,23 +20817,35 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3009": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3010": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3013": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3015": {
+  "ECLI:NL:RVS:2026:3022": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3020": {
+  "ECLI:NL:RVS:2026:3023": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3025": {
+  "ECLI:NL:RVS:2026:3027": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3032": {
+  "ECLI:NL:RVS:2026:3033": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3034": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -20857,29 +20853,9 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3049": {
+  "ECLI:NL:RVS:2026:3048": {
    "gem": [],
    "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3050": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3056": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:5990": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:6017": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6043": {
-   "gem": [],
-   "datum": "2026-10-15"
   }
  }
 }
