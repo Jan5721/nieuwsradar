@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "12-12-2026 22:15",
+ "bijgewerkt": "12-12-2026 22:34",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65223/het-rijdt-": {
    "titel": "Het rijdt!",
@@ -4814,23 +4814,6 @@
    "prio": false,
    "tijd": "08-12 16:53"
   },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "18-11 01:00"
-  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#121226204122a2helmondrit148458": {
    "titel": "A2 Helmond Rit: 148458",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226204122a2helmondrit148458",
@@ -5459,6 +5442,23 @@
    "dagen": 2,
    "prio": false,
    "tijd": "12-12 02:06"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#121226003759a2lieroprit148065": {
    "titel": "A2 Lierop Rit: 148065",
@@ -8282,23 +8282,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#101226222812a2helmondrit147522": {
-   "titel": "A2 Helmond Rit: 147522",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226222812a2helmondrit147522",
-   "tekst": "MKA Brabant-Zuidoost (OvD-G 802)",
-   "datum": "2026-12-10T22:28:12+01:00",
-   "eerst_gezien": "2026-12-10T21:47:22.246728+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "10-12 22:28"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108877116/veldhoven-voert-komende-weken-extra-controles-uit-richting-jaarwisseling.html": {
    "titel": "Veldhoven voert komende weken extra controles uit richting jaarwisseling",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108877116/veldhoven-voert-komende-weken-extra-controles-uit-richting-jaarwisseling.html",
@@ -8481,23 +8464,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 12:49"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#101226222117a2helmondrit147518": {
-   "titel": "A2 Helmond Rit: 147518",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#101226222117a2helmondrit147518",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-10T22:21:17+01:00",
-   "eerst_gezien": "2026-12-10T21:26:48.512850+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "10-12 22:21"
   },
   "https://www.ed.nl/someren/zeldzame-tumor-bij-daley-12-zet-leven-van-restaurantfamilie-uit-someren-op-zijn-kop-nog-52-chemos-te-gaan~ae8ec76b/": {
    "titel": "Zeldzame tumor bij Daley (12) zet leven van restaurant­fa­mi­lie uit Someren op zijn kop: nog 52 chemo’s te gaan",
@@ -17915,7 +17881,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 37,
    "fout": ""
   },
   "112Brabant": {
@@ -21291,18 +21257,6 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3020": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3022": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3023": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3025": {
    "gem": [],
    "datum": "2026-05-27"
@@ -21311,35 +21265,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3032": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3033": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3034": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3035": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3039": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3040": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3046": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3048": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21347,27 +21273,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3050": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3055": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3056": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2024:5481": {
-   "gem": [],
-   "datum": "2024-11-20"
-  },
   "ECLI:NL:RVS:2026:5982": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:5984": {
    "gem": [],
    "datum": "2026-10-13"
   },
@@ -21375,19 +21281,7 @@
    "gem": [],
    "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:5992": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:5993": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
   "ECLI:NL:RVS:2026:6003": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6004": {
    "gem": [],
    "datum": "2026-10-14"
   },
@@ -21395,89 +21289,13 @@
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6007": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6010": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
   "ECLI:NL:RVS:2026:6017": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6019": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6025": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6036": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6037": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6043": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6044": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2024:4624": {
-   "gem": [],
-   "datum": "2024-11-13"
-  },
-  "ECLI:NL:RVS:2024:5438": {
-   "gem": [],
-   "datum": "2024-12-24"
-  },
-  "ECLI:NL:RVS:2024:1174": {
-   "gem": [],
-   "datum": "2024-03-27"
-  },
-  "ECLI:NL:RVS:2026:6049": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:3192": {
-   "gem": [],
-   "datum": "2026-06-03"
-  },
-  "ECLI:NL:RVS:2026:5919": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:6050": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6114": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
   "ECLI:NL:RVS:2026:6115": {
    "gem": [],
    "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6062": {
-   "gem": [],
-   "datum": "2026-10-16"
-  },
-  "ECLI:NL:RVS:2026:6106": {
-   "gem": [],
-   "datum": "2026-10-16"
-  },
-  "ECLI:NL:RVS:2026:6107": {
-   "gem": [],
-   "datum": "2026-10-16"
   },
   "ECLI:NL:RVS:2026:6109": {
    "gem": [],
@@ -21487,33 +21305,37 @@
    "gem": [],
    "datum": "2026-10-16"
   },
-  "ECLI:NL:RVS:2026:6118": {
+  "ECLI:NL:RVS:2026:6029": {
    "gem": [],
-   "datum": "2026-10-16"
+   "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:6119": {
+  "ECLI:NL:RVS:2026:6200": {
    "gem": [],
-   "datum": "2026-10-19"
+   "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:5900": {
+  "ECLI:NL:RVS:2026:6221": {
    "gem": [],
-   "datum": "2026-10-07"
+   "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:6343": {
-   "gem": [
-    "Deurne"
-   ],
-   "titel": "Bij besluit van 21 december 2023 heeft het college van burgemeester en wethouders van Deurne aan New-ton B.V. een omgevingsvergunning verleend voor het bouwen van 10 appartementen in een monumentaal …",
-   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:6343",
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:4444": {
+  "ECLI:NL:RVS:2026:5834": {
    "gem": [],
-   "datum": "2026-07-29"
+   "datum": "2026-10-01"
   },
-  "ECLI:NL:RVS:2026:6346": {
+  "ECLI:NL:RVS:2026:5813": {
    "gem": [],
-   "datum": "2026-10-28"
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5312": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:4790": {
+   "gem": [],
+   "datum": "2026-08-18"
+  },
+  "ECLI:NL:RVS:2026:4805": {
+   "gem": [],
+   "datum": "2026-08-19"
   }
  }
 }
