@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "12-12-2026 15:04",
+ "bijgewerkt": "12-12-2026 15:25",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65222/buitenkerststal-de-rips-voor-dertigste-keer-opgebouwd": {
    "titel": "Buitenkerststal De Rips voor dertigste keer opgebouwd",
@@ -13,7 +13,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "12-12 14:53"
@@ -689,6 +689,23 @@
    "prio": false,
    "tijd": "06-12 10:32"
   },
+  "https://www.ed.nl/helmond/licht-rook-en-heilige-in-wit-gewaad-kerk-in-stiphout-verandert-in-spannende-escaperoom~aa3598fd/": {
+   "titel": "Licht, rook en heilige in wit gewaad: kerk in Stiphout verandert in spannende escaperoom",
+   "link": "https://www.ed.nl/helmond/licht-rook-en-heilige-in-wit-gewaad-kerk-in-stiphout-verandert-in-spannende-escaperoom~aa3598fd/",
+   "tekst": "De Sint-Trudokerk in Stiphout is omgetoverd tot een heuse escaperoom. Jongeren doen enthousiast mee, maar dat gaat niet zonder slag of stoot.",
+   "datum": "2026-12-12T14:15:23+00:00",
+   "eerst_gezien": "2026-12-12T14:20:18.555730+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "12-12 15:15"
+  },
   "https://www.ed.nl/deurne/helenaveen-viert-met-trots-40-jaar-tennis-en-gezelligheid-samen~aa987489/": {
    "titel": "Helenaveen viert met trots 40 jaar tennis en gezelligheid samen",
    "link": "https://www.ed.nl/deurne/helenaveen-viert-met-trots-40-jaar-tennis-en-gezelligheid-samen~aa987489/",
@@ -701,7 +718,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "12-12 14:57"
@@ -861,24 +878,6 @@
    "prio": false,
    "tijd": "11-12 15:02"
   },
-  "https://www.ed.nl/helmond/winterwandeling-met-ivn-in-de-bikkels-bij-vlierden~aeaf660e/": {
-   "titel": "Winterwandeling met IVN in De Bikkels bij Vlierden",
-   "link": "https://www.ed.nl/helmond/winterwandeling-met-ivn-in-de-bikkels-bij-vlierden~aeaf660e/",
-   "tekst": "IVN Helmond houdt een winterwandeling door natuurgebied De Bikkels bij Vlierden. Zondag 3 januari begint de wandeling om 14.00 uur bij de parkeerplaats van Landalpark De Peel aan Biesdeel 4.",
-   "datum": "2026-12-11T13:37:29+00:00",
-   "eerst_gezien": "2026-12-11T13:55:44.705826+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Deurne",
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 14:37"
-  },
   "https://www.ed.nl/helmond/weer-zit-chinees-restaurant-new-garden-in-de-rechtbank-en-weer-gaat-het-over-etensgeuren-in-helmond~a1901637/": {
    "titel": "Weer zit Chinees restaurant New Garden in de rechtbank en weer gaat het over etensgeuren in Helmond",
    "link": "https://www.ed.nl/helmond/weer-zit-chinees-restaurant-new-garden-in-de-rechtbank-en-weer-gaat-het-over-etensgeuren-in-helmond~a1901637/",
@@ -931,6 +930,24 @@
    "prio": false,
    "tijd": "11-12 15:30"
   },
+  "https://www.ed.nl/helmond/winterwandeling-met-ivn-in-de-bikkels-bij-vlierden~aeaf660e/": {
+   "titel": "Winterwandeling met IVN in De Bikkels bij Vlierden",
+   "link": "https://www.ed.nl/helmond/winterwandeling-met-ivn-in-de-bikkels-bij-vlierden~aeaf660e/",
+   "tekst": "IVN Helmond houdt een winterwandeling door natuurgebied De Bikkels bij Vlierden. Zondag 3 januari begint de wandeling om 14.00 uur bij de parkeerplaats van Landalpark De Peel aan Biesdeel 4.",
+   "datum": "2026-12-11T13:37:29+00:00",
+   "eerst_gezien": "2026-12-11T13:55:44.705826+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Deurne",
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 14:37"
+  },
   "https://www.ed.nl/someren/herstelwerkzaamheden-asfalt-in-lavallestraat-en-vlasstraat-in-someren~ac72c131/": {
    "titel": "Herstelwerkzaamheden asfalt in Lavallestraat en Vlasstraat in Someren",
    "link": "https://www.ed.nl/someren/herstelwerkzaamheden-asfalt-in-lavallestraat-en-vlasstraat-in-someren~ac72c131/",
@@ -960,7 +977,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "12-12 13:39"
@@ -4099,6 +4116,55 @@
    "prio": false,
    "tijd": "11-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108887938/politie-doet-inval-bij-woonwagenkamp-aan-heezerweg-in-eindhoven.html": {
+   "titel": "Politie doet inval bij woonwagenkamp aan Heezerweg in Eindhoven",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108887938/politie-doet-inval-bij-woonwagenkamp-aan-heezerweg-in-eindhoven.html",
+   "tekst": "",
+   "datum": "2026-12-12T14:19:03+00:00",
+   "eerst_gezien": "2026-12-12T14:20:18.555730+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "12-12 15:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108887936/licht-rook-en-heilige-in-wit-gewaad-kerk-in-stiphout-verandert-in-spannende-escaperoom.html": {
+   "titel": "Licht, rook en heilige in wit gewaad: kerk in Stiphout verandert in spannende escaperoom",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108887936/licht-rook-en-heilige-in-wit-gewaad-kerk-in-stiphout-verandert-in-spannende-escaperoom.html",
+   "tekst": "",
+   "datum": "2026-12-12T14:19:03+00:00",
+   "eerst_gezien": "2026-12-12T14:20:18.555730+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108887895/helenaveen-viert-met-trots-40-jaar-tennis-en-gezelligheid-samen.html": {
+   "titel": "Helenaveen viert met trots 40 jaar tennis en gezelligheid samen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108887895/helenaveen-viert-met-trots-40-jaar-tennis-en-gezelligheid-samen.html",
+   "tekst": "",
+   "datum": "2026-12-12T14:13:25+00:00",
+   "eerst_gezien": "2026-12-12T14:20:18.555730+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108887422/buren-met-elkaar-overhoop-om-zwembad-in-tuin-dit-komt-nooit-meer-goed.html": {
    "titel": "Buren met elkaar overhoop om zwembad in tuin: `Dit komt nooit meer goed`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108887422/buren-met-elkaar-overhoop-om-zwembad-in-tuin-dit-komt-nooit-meer-goed.html",
@@ -4315,72 +4381,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "12-12 11:32"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108886790/al-een-paar-jaar-hetzelfde-dit-is-volgens-de-experts-het-populairste-kerstgeschenk-van-nederland.html": {
-   "titel": "`Al een paar jaar hetzelfde`: dit is volgens de experts het populairste kerstgeschenk van Nederland",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108886790/al-een-paar-jaar-hetzelfde-dit-is-volgens-de-experts-het-populairste-kerstgeschenk-van-nederland.html",
-   "tekst": "",
-   "datum": "2026-12-12T10:31:03+00:00",
-   "eerst_gezien": "2026-12-12T10:46:11.497166+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108886784/vitesse-fans-steunen-alexander-buttner-trainer-sust-rel-niemand-hoeft-boos-te-zijn.html": {
-   "titel": "Vitesse-fans steunen Alexander B&üttner, trainer sust rel: ’Niemand hoeft boos te zijn’",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108886784/vitesse-fans-steunen-alexander-buttner-trainer-sust-rel-niemand-hoeft-boos-te-zijn.html",
-   "tekst": "",
-   "datum": "2026-12-12T10:29:03+00:00",
-   "eerst_gezien": "2026-12-12T10:46:11.497166+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108886733/van-qr-code-tot-blender-dit-zijn-de-trends-voor-het-kerstpakket-maar-die-ene-topper-blijft-nog-even.html": {
-   "titel": "Van QR-code tot blender: dit zijn de trends voor het kerstpakket, maar die ene topper blijft nog even",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108886733/van-qr-code-tot-blender-dit-zijn-de-trends-voor-het-kerstpakket-maar-die-ene-topper-blijft-nog-even.html",
-   "tekst": "",
-   "datum": "2026-12-12T10:19:03+00:00",
-   "eerst_gezien": "2026-12-12T10:27:31.790466+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "12-12 11:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108886730/laarbeek-wil-meer-starters-op-weg-helpen-bij-aankoop-eerste-huis.html": {
-   "titel": "Laarbeek wil meer starters op weg helpen bij aankoop eerste huis",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108886730/laarbeek-wil-meer-starters-op-weg-helpen-bij-aankoop-eerste-huis.html",
-   "tekst": "",
-   "datum": "2026-12-12T10:19:03+00:00",
-   "eerst_gezien": "2026-12-12T10:27:31.790466+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "12-12 11:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108884637/samenscholingsverbod-voor-jongeren-in-wijk-deurne-na-hardnekkige-overlast.html": {
    "titel": "Samenscholingsverbod voor jongeren in wijk Deurne na hardnekkige overlast",
@@ -4675,7 +4675,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "12-12 14:53"
@@ -4914,6 +4914,74 @@
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 11:42"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226151934a2helmondrit148316": {
+   "titel": "A2 Helmond Rit: 148316",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226151934a2helmondrit148316",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T15:19:34+01:00",
+   "eerst_gezien": "2026-12-12T14:20:18.555730+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 15:19"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226151625a2helmondrit148313": {
+   "titel": "A2 Helmond Rit: 148313",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226151625a2helmondrit148313",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-12T15:16:25+01:00",
+   "eerst_gezien": "2026-12-12T14:20:18.555730+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 15:16"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226150908a1deurnerit148310": {
+   "titel": "A1 Deurne Rit: 148310",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226150908a1deurnerit148310",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T15:09:08+01:00",
+   "eerst_gezien": "2026-12-12T14:20:18.555730+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "12-12 15:09"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226150453a1astenrit148308": {
+   "titel": "A1 Asten Rit: 148308",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226150453a1astenrit148308",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T15:04:53+01:00",
+   "eerst_gezien": "2026-12-12T14:20:18.555730+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "12-12 15:04"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#121226131054a2helmondrit148267": {
    "titel": "A2 Helmond Rit: 148267",
@@ -5373,23 +5441,6 @@
    "prio": true,
    "tijd": "11-12 19:50"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226192030a2helmondrit147947": {
-   "titel": "A2 Helmond Rit: 147947",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226192030a2helmondrit147947",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-11T19:20:30+01:00",
-   "eerst_gezien": "2026-12-11T18:23:31.740256+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "11-12 19:20"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
    "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
@@ -5406,6 +5457,89 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108886790/al-een-paar-jaar-hetzelfde-dit-is-volgens-de-experts-het-populairste-kerstgeschenk-van-nederland.html": {
+   "titel": "`Al een paar jaar hetzelfde`: dit is volgens de experts het populairste kerstgeschenk van Nederland",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108886790/al-een-paar-jaar-hetzelfde-dit-is-volgens-de-experts-het-populairste-kerstgeschenk-van-nederland.html",
+   "tekst": "",
+   "datum": "2026-12-12T10:31:03+00:00",
+   "eerst_gezien": "2026-12-12T10:46:11.497166+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108886784/vitesse-fans-steunen-alexander-buttner-trainer-sust-rel-niemand-hoeft-boos-te-zijn.html": {
+   "titel": "Vitesse-fans steunen Alexander B&üttner, trainer sust rel: ’Niemand hoeft boos te zijn’",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108886784/vitesse-fans-steunen-alexander-buttner-trainer-sust-rel-niemand-hoeft-boos-te-zijn.html",
+   "tekst": "",
+   "datum": "2026-12-12T10:29:03+00:00",
+   "eerst_gezien": "2026-12-12T10:46:11.497166+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108886733/van-qr-code-tot-blender-dit-zijn-de-trends-voor-het-kerstpakket-maar-die-ene-topper-blijft-nog-even.html": {
+   "titel": "Van QR-code tot blender: dit zijn de trends voor het kerstpakket, maar die ene topper blijft nog even",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108886733/van-qr-code-tot-blender-dit-zijn-de-trends-voor-het-kerstpakket-maar-die-ene-topper-blijft-nog-even.html",
+   "tekst": "",
+   "datum": "2026-12-12T10:19:03+00:00",
+   "eerst_gezien": "2026-12-12T10:27:31.790466+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "12-12 11:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108886730/laarbeek-wil-meer-starters-op-weg-helpen-bij-aankoop-eerste-huis.html": {
+   "titel": "Laarbeek wil meer starters op weg helpen bij aankoop eerste huis",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108886730/laarbeek-wil-meer-starters-op-weg-helpen-bij-aankoop-eerste-huis.html",
+   "tekst": "",
+   "datum": "2026-12-12T10:19:03+00:00",
+   "eerst_gezien": "2026-12-12T10:27:31.790466+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "12-12 11:19"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226192030a2helmondrit147947": {
+   "titel": "A2 Helmond Rit: 147947",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226192030a2helmondrit147947",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-11T19:20:30+01:00",
+   "eerst_gezien": "2026-12-11T18:23:31.740256+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "11-12 19:20"
   },
   "https://www.ed.nl/helmond/helmondse-heldinnen-krijgen-erepenning-nadat-ze-het-leven-van-beginnend-zwemmer-redden~a5cd3f2d/": {
    "titel": "Helmondse heldinnen krijgen erepenning nadat ze het leven van beginnend zwemmer redden",
@@ -17282,7 +17416,7 @@
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 3,
+   "aantal": 4,
    "fout": ""
   },
   "ED Asten": {
@@ -17362,7 +17496,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 17,
+   "aantal": 16,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -17382,7 +17516,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 31,
    "fout": ""
   },
   "112Brabant": {
@@ -20718,7 +20852,27 @@
    "gem": [],
    "datum": "2026-05-22"
   },
+  "ECLI:NL:RVS:2026:2933": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2934": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2947": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3008": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3009": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3011": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -20726,11 +20880,15 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3015": {
+  "ECLI:NL:RVS:2026:3018": {
    "gem": [],
    "datum": "2026-05-27"
   },
   "ECLI:NL:RVS:2026:3022": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3023": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -20742,15 +20900,31 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3035": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3040": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3048": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3049": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2024:5481": {
+  "ECLI:NL:RVS:2026:5990": {
    "gem": [],
-   "datum": "2024-11-20"
+   "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:6003": {
+  "ECLI:NL:RVS:2026:5993": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:6004": {
    "gem": [],
    "datum": "2026-10-14"
   },
@@ -20758,45 +20932,29 @@
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6010": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:3192": {
-   "gem": [],
-   "datum": "2026-06-03"
-  },
-  "ECLI:NL:RVS:2026:6115": {
+  "ECLI:NL:RVS:2026:6050": {
    "gem": [],
    "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6106": {
-   "gem": [],
-   "datum": "2026-10-16"
   },
   "ECLI:NL:RVS:2025:6327": {
    "gem": [],
    "datum": "2025-12-24"
   },
-  "ECLI:NL:RVS:2026:6210": {
+  "ECLI:NL:RVS:2026:4589": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:4486": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:5489": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:6030": {
    "gem": [],
    "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6215": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:5796": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:4982": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:4983": {
-   "gem": [],
-   "datum": "2026-08-26"
   }
  }
 }
