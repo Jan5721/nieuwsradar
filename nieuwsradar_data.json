@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "13-12-2026 23:30",
+ "bijgewerkt": "13-12-2026 23:48",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65225/schaakvereniging-deurne-houdt-kersttoernooi-voor-senioren": {
    "titel": "Schaakvereniging Deurne houdt kersttoernooi voor senioren",
@@ -4025,7 +4025,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 23:20"
@@ -4042,7 +4042,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4058,7 +4058,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 23:08"
@@ -4711,6 +4711,40 @@
    "prio": false,
    "tijd": "10-12 07:53"
   },
+  "https://112brabant.nl/2026/12/13/video/automobilist-gewond-na-crash-in-sloot/": {
+   "titel": "Automobilist gewond na crash in sloot",
+   "link": "https://112brabant.nl/2026/12/13/video/automobilist-gewond-na-crash-in-sloot/",
+   "tekst": "SOMEREN – In de nacht van zaterdag op zondag is een automobilist gewond geraakt bij een eenzijdig ongeval op de Stalmansweg in het buitengebied van Someren. De man belandde met zijn auto in een sloot.",
+   "datum": "2026-12-13T08:45:11+00:00",
+   "eerst_gezien": "2026-12-13T08:55:48.987830+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "13-12 09:45"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#131226225459a1somerenrit148928": {
    "titel": "A1 Someren Rit: 148928",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226225459a1somerenrit148928",
@@ -5271,40 +5305,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "13-12 03:07"
-  },
-  "https://112brabant.nl/2026/12/13/video/automobilist-gewond-na-crash-in-sloot/": {
-   "titel": "Automobilist gewond na crash in sloot",
-   "link": "https://112brabant.nl/2026/12/13/video/automobilist-gewond-na-crash-in-sloot/",
-   "tekst": "SOMEREN – In de nacht van zaterdag op zondag is een automobilist gewond geraakt bij een eenzijdig ongeval op de Stalmansweg in het buitengebied van Someren. De man belandde met zijn auto in een sloot.",
-   "datum": "2026-12-13T08:45:11+00:00",
-   "eerst_gezien": "2026-12-13T08:55:48.987830+00:00",
-   "bron": "112Brabant",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112-nieuws",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "13-12 09:45"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "18-11 01:00"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024350a1somerenrit148545": {
    "titel": "A1 Someren Rit: 148545",
@@ -17963,7 +17963,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 33,
+   "aantal": 0,
    "fout": ""
   },
   "112Brabant": {
@@ -21279,6 +21279,10 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3020": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3022": {
    "gem": [],
    "datum": "2026-05-27"
@@ -21295,7 +21299,23 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3032": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3033": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3034": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3035": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3039": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21307,9 +21327,181 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3048": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3049": {
    "gem": [],
    "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3050": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3055": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3056": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2024:5481": {
+   "gem": [],
+   "datum": "2024-11-20"
+  },
+  "ECLI:NL:RVS:2026:5982": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5984": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5990": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5992": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5993": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:6003": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6004": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6006": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6007": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6010": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6017": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6019": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6025": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6036": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6037": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6043": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6044": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2024:4624": {
+   "gem": [],
+   "datum": "2024-11-13"
+  },
+  "ECLI:NL:RVS:2024:5438": {
+   "gem": [],
+   "datum": "2024-12-24"
+  },
+  "ECLI:NL:RVS:2024:1174": {
+   "gem": [],
+   "datum": "2024-03-27"
+  },
+  "ECLI:NL:RVS:2026:6049": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:3192": {
+   "gem": [],
+   "datum": "2026-06-03"
+  },
+  "ECLI:NL:RVS:2026:5919": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:6050": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6114": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6115": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6062": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:6106": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:6107": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:6109": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:6110": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:6118": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:6119": {
+   "gem": [],
+   "datum": "2026-10-19"
+  },
+  "ECLI:NL:RVS:2026:5900": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:6343": {
+   "gem": [
+    "Deurne"
+   ],
+   "titel": "Bij besluit van 21 december 2023 heeft het college van burgemeester en wethouders van Deurne aan New-ton B.V. een omgevingsvergunning verleend voor het bouwen van 10 appartementen in een monumentaal …",
+   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:6343",
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:4444": {
+   "gem": [],
+   "datum": "2026-07-29"
+  },
+  "ECLI:NL:RVS:2026:6346": {
+   "gem": [],
+   "datum": "2026-10-28"
   }
  }
 }
