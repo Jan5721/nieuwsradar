@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "13-12-2026 20:02",
+ "bijgewerkt": "13-12-2026 20:25",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65225/schaakvereniging-deurne-houdt-kersttoernooi-voor-senioren": {
    "titel": "Schaakvereniging Deurne houdt kersttoernooi voor senioren",
@@ -861,23 +861,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 08:00"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6038606/man-raakt-van-de-weg-en-belandt-met-zijn-auto-in-een-sloot-in-someren": {
-   "titel": "Man raakt van de weg en belandt met zijn auto in een sloot in Someren",
-   "link": "https://www.omroepbrabant.nl/nieuws/6038606/man-raakt-van-de-weg-en-belandt-met-zijn-auto-in-een-sloot-in-someren",
-   "tekst": "Een automobilist is zaterdagnacht in het buitengebied van Someren met zijn auto van de weg geraakt en in een vrijwel droge sloot beland. De brandweer moest eraan te pas komen om de man uit zijn auto te halen. Het ongeluk gebeurde iets na half drie aan de Stalmansweg. Toen de …",
-   "datum": "2026-12-13T04:56:24+00:00",
-   "eerst_gezien": "2026-12-13T05:59:21.111955+00:00",
-   "bron": "Omroep Brabant",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "13-12 05:56"
   },
   "https://www.omroepbrabant.nl/nieuws/6038525/helmond-sport-verliest-met-4-0-van-vitesse": {
    "titel": "Helmond Sport verliest met 4-0 van Vitesse",
@@ -1919,6 +1902,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 14:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6038606/man-raakt-van-de-weg-en-belandt-met-zijn-auto-in-een-sloot-in-someren": {
+   "titel": "Man raakt van de weg en belandt met zijn auto in een sloot in Someren",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038606/man-raakt-van-de-weg-en-belandt-met-zijn-auto-in-een-sloot-in-someren",
+   "tekst": "VIDEO",
+   "datum": "2026-12-13T05:59:21.111955+00:00",
+   "eerst_gezien": "2026-12-13T05:59:21.111955+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "13-12 06:59"
   },
   "https://www.omroepbrabant.nl/nieuws/6038566/motorrijder-en-auto-botsen-bij-inhaalactie-motorrijder-zwaargewond": {
    "titel": "Motorrijder en auto botsen bij inhaalactie, motorrijder zwaargewond",
@@ -4042,7 +4042,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 19:49"
@@ -4245,7 +4245,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 19:45"
@@ -4690,7 +4690,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "13-12 19:54"
@@ -4707,7 +4707,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "13-12 19:49"
@@ -7820,40 +7820,6 @@
    "nieuw": false,
    "dagen": 2,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226201143a2helmondrit147967": {
-   "titel": "A2 Helmond Rit: 147967",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226201143a2helmondrit147967",
-   "tekst": "Ambulance 22-114 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-11T20:11:43+01:00",
-   "eerst_gezien": "2026-12-11T19:22:25.457705+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "11-12 20:11"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226200722a1helmondrit147964": {
-   "titel": "A1 Helmond Rit: 147964",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226200722a1helmondrit147964",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-11T20:07:22+01:00",
-   "eerst_gezien": "2026-12-11T19:22:25.457705+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "11-12 20:07"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108886799/vitesse-fans-steunen-alexander-buttner-trainer-sust-rel-niemand-hoeft-boos-te-zijn.html": {
    "titel": "Vitesse-fans steunen Alexander B&üttner, trainer sust rel: ’Niemand hoeft boos te zijn’",
@@ -18126,40 +18092,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108823789/ruim-200-appartementen-op-plek-waar-brand-flatgebouw-vernielde.html": {
-   "titel": "Ruim 200 appartementen op plek waar brand flatgebouw vernielde",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108823789/ruim-200-appartementen-op-plek-waar-brand-flatgebouw-vernielde.html",
-   "tekst": "",
-   "datum": "2026-12-06T19:13:26+00:00",
-   "eerst_gezien": "2026-12-06T19:30:11.669759+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "06-12 20:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108823695/ruim-200-appartementen-op-plek-waar-brand-flatgebouw-vernielde.html": {
-   "titel": "Ruim 200 appartementen op plek waar brand flatgebouw vernielde",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108823695/ruim-200-appartementen-op-plek-waar-brand-flatgebouw-vernielde.html",
-   "tekst": "",
-   "datum": "2026-12-06T19:01:05+00:00",
-   "eerst_gezien": "2026-12-06T19:10:04.016683+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "06-12 20:01"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten",
@@ -18211,7 +18143,7 @@
   },
   "Omroep Brabant": {
    "ok": true,
-   "aantal": 3,
+   "aantal": 2,
    "fout": ""
   },
   "Omroep Brabant lokaal Helmond": {
@@ -18231,7 +18163,7 @@
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 22,
+   "aantal": 23,
    "fout": ""
   },
   "Gemeente Helmond": {
@@ -21600,7 +21532,19 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3013": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3015": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3018": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3020": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21608,25 +21552,101 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3023": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3025": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3027": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3032": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3033": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3034": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3048": {
+  "ECLI:NL:RVS:2026:3035": {
    "gem": [],
    "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3039": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3040": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3046": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3049": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3055": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3056": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2024:5481": {
+   "gem": [],
+   "datum": "2024-11-20"
   },
   "ECLI:NL:RVS:2026:5982": {
    "gem": [],
    "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:6010": {
+  "ECLI:NL:RVS:2026:5984": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5992": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:6003": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2024:5438": {
+  "ECLI:NL:RVS:2026:6006": {
    "gem": [],
-   "datum": "2024-12-24"
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6017": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6044": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6049": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:3192": {
+   "gem": [],
+   "datum": "2026-06-03"
+  },
+  "ECLI:NL:RVS:2026:6115": {
+   "gem": [],
+   "datum": "2026-10-15"
   },
   "ECLI:NL:RVS:2026:6343": {
    "gem": [
@@ -21636,7 +21656,15 @@
    "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:6343",
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6199": {
+  "ECLI:NL:RVS:2026:4589": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:6031": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6204": {
    "gem": [],
    "datum": "2026-10-21"
   },
@@ -21644,21 +21672,9 @@
    "gem": [],
    "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:5826": {
+  "ECLI:NL:RVS:2026:3967": {
    "gem": [],
-   "datum": "2026-10-02"
-  },
-  "ECLI:NL:RVS:2026:5275": {
-   "gem": [],
-   "datum": "2026-09-10"
-  },
-  "ECLI:NL:RVS:2026:4727": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4790": {
-   "gem": [],
-   "datum": "2026-08-18"
+   "datum": "2026-07-08"
   }
  }
 }
