@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "13-12-2026 05:46",
+ "bijgewerkt": "13-12-2026 06:05",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65223/het-rijdt-": {
    "titel": "Het rijdt!",
@@ -929,23 +929,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 15:31"
-  },
-  "https://www.ed.nl/helmond/35-kilo-vuurwerk-gevonden-in-helmondse-garageboxen-maar-ook-valse-merkparfums-en-flessen-wasmiddel~a291b591/": {
-   "titel": "35 kilo vuurwerk gevonden in Helmondse garageboxen, maar ook valse merkparfums en flessen wasmiddel",
-   "link": "https://www.ed.nl/helmond/35-kilo-vuurwerk-gevonden-in-helmondse-garageboxen-maar-ook-valse-merkparfums-en-flessen-wasmiddel~a291b591/",
-   "tekst": "In Helmond is in drie garageboxen in totaal 35 kilo aan illegaal vuurwerk aangetroffen. Het is inbeslaggenomen en door een specialistische vervoerder afgevoerd.",
-   "datum": "2026-12-11T14:30:26+00:00",
-   "eerst_gezien": "2026-12-11T14:35:20.000893+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 15:30"
   },
   "https://www.omroepbrabant.nl/nieuws/6038592/overlast-van-jongeren-in-deurne-bijna-allemaal-minderjarig-en-erg-jong": {
    "titel": "Overlast van jongeren in Deurne: bijna allemaal minderjarig en 'erg jong'",
@@ -5537,6 +5520,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.ed.nl/helmond/35-kilo-vuurwerk-gevonden-in-helmondse-garageboxen-maar-ook-valse-merkparfums-en-flessen-wasmiddel~a291b591/": {
+   "titel": "35 kilo vuurwerk gevonden in Helmondse garageboxen, maar ook valse merkparfums en flessen wasmiddel",
+   "link": "https://www.ed.nl/helmond/35-kilo-vuurwerk-gevonden-in-helmondse-garageboxen-maar-ook-valse-merkparfums-en-flessen-wasmiddel~a291b591/",
+   "tekst": "In Helmond is in drie garageboxen in totaal 35 kilo aan illegaal vuurwerk aangetroffen. Het is inbeslaggenomen en door een specialistische vervoerder afgevoerd.",
+   "datum": "2026-12-11T14:30:26+00:00",
+   "eerst_gezien": "2026-12-11T14:35:20.000893+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 15:30"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#121226090929p1bob02assambuafhijsendongedeurne223251223231": {
    "titel": "P 1 BOB-02 Ass. Ambu (afhijsen) Donge Deurne 223251 223231",
@@ -18091,7 +18091,7 @@
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 4,
+   "aantal": 3,
    "fout": ""
   },
   "ED Asten": {
@@ -21471,7 +21471,19 @@
    "gem": [],
    "datum": "2026-05-22"
   },
+  "ECLI:NL:RVS:2026:2934": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2947": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3008": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3009": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21487,7 +21499,19 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3015": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3018": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3020": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3022": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21495,7 +21519,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3025": {
+  "ECLI:NL:RVS:2026:3027": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21503,15 +21527,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3033": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3039": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3046": {
+  "ECLI:NL:RVS:2026:3035": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21519,7 +21535,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3050": {
+  "ECLI:NL:RVS:2026:3049": {
    "gem": [],
    "datum": "2026-05-27"
   }
