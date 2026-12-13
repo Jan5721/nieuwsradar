@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "13-12-2026 06:24",
+ "bijgewerkt": "13-12-2026 06:43",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65223/het-rijdt-": {
    "titel": "Het rijdt!",
@@ -942,7 +942,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 05:56"
@@ -4144,7 +4144,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 06:19"
@@ -4688,7 +4688,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -10071,23 +10071,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 23:28"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6036638/brandmelding-bij-van-rooi-meat-in-helmond": {
-   "titel": "Brandmelding bij Van Rooi Meat in Helmond",
-   "link": "https://www.omroepbrabant.nl/nieuws/6036638/brandmelding-bij-van-rooi-meat-in-helmond",
-   "tekst": "29 november 2026 De brandweer is rond vier uur zaterdagnacht uitgerukt na een brandmelding bij Van Rooi Meat aan de Roggedijk in Helmond. De brandweer was enige tijd bezig op de tweede etage van een complex van het bedrijf.",
-   "datum": "2026-12-06T05:24:16.079824+00:00",
-   "eerst_gezien": "2026-12-06T05:24:16.079824+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "06-12 06:24"
   },
   "https://www.omroepbrabant.nl/nieuws/6036855/asbestverwijdering-bij-dakrenovatie-buizerdweg-in-heusden": {
    "titel": "Asbestverwijdering bij dakrenovatie Buizerdweg in Heusden asten",
@@ -21573,15 +21556,11 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3027": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3032": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3033": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3039": {
    "gem": [],
    "datum": "2026-05-27"
   }
