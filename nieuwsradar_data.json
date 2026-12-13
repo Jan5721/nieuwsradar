@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "13-12-2026 03:27",
+ "bijgewerkt": "13-12-2026 03:46",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65223/het-rijdt-": {
    "titel": "Het rijdt!",
@@ -4875,6 +4875,23 @@
    "prio": false,
    "tijd": "09-12 10:53"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226033023a1astenrit148553": {
+   "titel": "A1 Asten Rit: 148553",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226033023a1astenrit148553",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-13T03:30:23+01:00",
+   "eerst_gezien": "2026-12-13T02:43:08.169494+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "13-12 03:30"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#131226030728a2helmondrit148551": {
    "titel": "A2 Helmond Rit: 148551",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226030728a2helmondrit148551",
@@ -4887,7 +4904,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "13-12 03:07"
@@ -8393,23 +8410,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 15:49"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226033508a1helmondrit147576": {
-   "titel": "A1 Helmond Rit: 147576",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226033508a1helmondrit147576",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-11T03:35:08+01:00",
-   "eerst_gezien": "2026-12-11T02:37:11.538075+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "11-12 03:35"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108879421/man-uit-weert-reed-motorrijder-omver-maar-nu-hebben-ze-een-warme-en-goede-band.html": {
    "titel": "Man uit Weert reed motorrijder omver, maar nu hebben ze een `warme en goede band`",
@@ -18157,7 +18157,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 36,
+   "aantal": 37,
    "fout": ""
   },
   "112Brabant": {
@@ -21417,10 +21417,6 @@
    "gem": [],
    "datum": "2026-05-22"
   },
-  "ECLI:NL:RVS:2026:2866": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
   "ECLI:NL:RVS:2026:2878": {
    "gem": [],
    "datum": "2026-05-22"
@@ -21430,10 +21426,6 @@
    "datum": "2026-05-22"
   },
   "ECLI:NL:RVS:2026:2931": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2933": {
    "gem": [],
    "datum": "2026-05-22"
   },
@@ -21449,19 +21441,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3009": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3010": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3011": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3013": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21473,31 +21453,11 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3020": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3022": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3023": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3025": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3032": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3033": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3034": {
+  "ECLI:NL:RVS:2026:3027": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21508,6 +21468,42 @@
   "ECLI:NL:RVS:2026:3039": {
    "gem": [],
    "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3046": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3048": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3049": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:5984": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5992": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:6017": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6025": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6036": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6043": {
+   "gem": [],
+   "datum": "2026-10-15"
   }
  }
 }
