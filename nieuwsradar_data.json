@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "13-12-2026 22:31",
+ "bijgewerkt": "13-12-2026 22:50",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65225/schaakvereniging-deurne-houdt-kersttoernooi-voor-senioren": {
    "titel": "Schaakvereniging Deurne houdt kersttoernooi voor senioren",
@@ -5239,40 +5239,6 @@
    "prio": true,
    "tijd": "13-12 02:42"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024136ongevalwegvervoerletselpeelrijtwegstalmanswegsom": {
-   "titel": "Ongeval wegvervoer letsel Peelrijtweg Stalmansweg Someren",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024136ongevalwegvervoerletselpeelrijtwegstalmanswegsom",
-   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
-   "datum": "2026-12-13T02:41:36+01:00",
-   "eerst_gezien": "2026-12-13T01:44:33.137634+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 politie",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "13-12 02:41"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024133a2somerenrit148543": {
-   "titel": "A2 Someren Rit: 148543",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024133a2somerenrit148543",
-   "tekst": "Ambulance 22-121 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-13T02:41:33+01:00",
-   "eerst_gezien": "2026-12-13T01:44:33.137634+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "13-12 02:41"
-  },
   "https://112brabant.nl/2026/12/13/video/automobilist-gewond-na-crash-in-sloot/": {
    "titel": "Automobilist gewond na crash in sloot",
    "link": "https://112brabant.nl/2026/12/13/video/automobilist-gewond-na-crash-in-sloot/",
@@ -5306,6 +5272,40 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024136ongevalwegvervoerletselpeelrijtwegstalmanswegsom": {
+   "titel": "Ongeval wegvervoer letsel Peelrijtweg Stalmansweg Someren",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024136ongevalwegvervoerletselpeelrijtwegstalmanswegsom",
+   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
+   "datum": "2026-12-13T02:41:36+01:00",
+   "eerst_gezien": "2026-12-13T01:44:33.137634+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 politie",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "13-12 02:41"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024133a2somerenrit148543": {
+   "titel": "A2 Someren Rit: 148543",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024133a2somerenrit148543",
+   "tekst": "Ambulance 22-121 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-13T02:41:33+01:00",
+   "eerst_gezien": "2026-12-13T01:44:33.137634+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "13-12 02:41"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#131226005542a1lieroprit148528": {
    "titel": "A1 Lierop Rit: 148528",
@@ -17964,7 +17964,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 36,
+   "aantal": 34,
    "fout": ""
   },
   "112Brabant": {
@@ -21260,7 +21260,27 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3010": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3011": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3013": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3015": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3018": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3020": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21268,33 +21288,21 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3023": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3025": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3027": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3034": {
+  "ECLI:NL:RVS:2026:3032": {
    "gem": [],
    "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3040": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3046": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3050": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3055": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2024:5481": {
-   "gem": [],
-   "datum": "2024-11-20"
   }
  }
 }
