@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "13-12-2026 06:43",
+ "bijgewerkt": "13-12-2026 07:02",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65223/het-rijdt-": {
    "titel": "Het rijdt!",
@@ -930,19 +930,19 @@
    "prio": false,
    "tijd": "11-12 15:31"
   },
-  "https://www.omroepbrabant.nl/nieuws/6038606/man-gewond-nadat-hij-in-someren-met-zijn-auto-in-een-sloot-belandt": {
-   "titel": "Man gewond nadat hij in Someren met zijn auto in een sloot belandt",
-   "link": "https://www.omroepbrabant.nl/nieuws/6038606/man-gewond-nadat-hij-in-someren-met-zijn-auto-in-een-sloot-belandt",
+  "https://www.omroepbrabant.nl/nieuws/6038606/man-raakt-van-de-weg-en-belandt-met-zijn-auto-in-een-sloot-in-someren": {
+   "titel": "Man raakt van de weg en belandt met zijn auto in een sloot in Someren",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038606/man-raakt-van-de-weg-en-belandt-met-zijn-auto-in-een-sloot-in-someren",
    "tekst": "Een automobilist is zaterdagnacht in het buitengebied van Someren met zijn auto van de weg geraakt en in een vrijwel droge sloot beland. De brandweer moest eraan te pas komen om de man uit zijn auto te halen. Het ongeluk gebeurde iets na half drie aan de Stalmansweg. Toen de …",
    "datum": "2026-12-13T04:56:24+00:00",
-   "eerst_gezien": "2026-12-13T05:20:47.750219+00:00",
+   "eerst_gezien": "2026-12-13T05:59:21.111955+00:00",
    "bron": "Omroep Brabant",
    "gemeenten": [
     "Someren"
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 05:56"
@@ -5520,23 +5520,6 @@
    "prio": false,
    "tijd": "12-12 10:45"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226101855a2astenrit148205": {
-   "titel": "A2 Asten Rit: 148205",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226101855a2astenrit148205",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T10:18:55+01:00",
-   "eerst_gezien": "2026-12-12T09:32:30.511822+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 10:18"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
    "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
@@ -5553,6 +5536,40 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6038606/man-gewond-nadat-hij-in-someren-met-zijn-auto-in-een-sloot-belandt": {
+   "titel": "Man gewond nadat hij in Someren met zijn auto in een sloot belandt",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038606/man-gewond-nadat-hij-in-someren-met-zijn-auto-in-een-sloot-belandt",
+   "tekst": "Een automobilist is zaterdagnacht in het buitengebied van Someren met zijn auto van de weg geraakt en in een vrijwel droge sloot beland. De brandweer moest eraan te pas komen om de man uit zijn auto te halen. Het ongeluk gebeurde iets na half drie aan de Stalmansweg. Toen de …",
+   "datum": "2026-12-13T04:56:24+00:00",
+   "eerst_gezien": "2026-12-13T05:20:47.750219+00:00",
+   "bron": "Omroep Brabant",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "13-12 05:56"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226101855a2astenrit148205": {
+   "titel": "A2 Asten Rit: 148205",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226101855a2astenrit148205",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T10:18:55+01:00",
+   "eerst_gezien": "2026-12-12T09:32:30.511822+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 10:18"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108851835/nieuwbouwproject-groeneweg-someren-heide-komt-steeds-dichterbij-inschrijven-mogelijk-vanaf-voorjaar-2027.html": {
    "titel": "Nieuwbouwproject Groeneweg Someren-Heide komt steeds dichterbij: inschrijven mogelijk vanaf voorjaar 2027",
@@ -18224,7 +18241,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 38,
+   "aantal": 37,
    "fout": ""
   },
   "112Brabant": {
@@ -21516,10 +21533,6 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3009": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3010": {
    "gem": [],
    "datum": "2026-05-27"
@@ -21528,15 +21541,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3013": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3015": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3018": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21544,25 +21549,53 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3022": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3023": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3025": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3033": {
+  "ECLI:NL:RVS:2026:3040": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3039": {
+  "ECLI:NL:RVS:2026:3046": {
    "gem": [],
    "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3050": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3055": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:6025": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2024:1174": {
+   "gem": [],
+   "datum": "2024-03-27"
+  },
+  "ECLI:NL:RVS:2026:6062": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:5905": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:6220": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5785": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:4067": {
+   "gem": [],
+   "datum": "2026-07-15"
   }
  }
 }
