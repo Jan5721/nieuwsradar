@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "13-12-2026 00:50",
+ "bijgewerkt": "13-12-2026 01:09",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65223/het-rijdt-": {
    "titel": "Het rijdt!",
@@ -1256,7 +1256,7 @@
   "https://www.omroepbrabant.nl/nieuws/6037589/sinterklaas-weg-kerstboom-erin-zoektocht-naar-perfecte-boom-is-begonnen": {
    "titel": "Sinterklaas weg, kerstboom erin: zoektocht naar perfecte boom is begonnen",
    "link": "https://www.omroepbrabant.nl/nieuws/6037589/sinterklaas-weg-kerstboom-erin-zoektocht-naar-perfecte-boom-is-begonnen",
-   "tekst": "6 december 2026 Sinterklaas heeft net zijn hielen gelicht, waardoor er voor liefhebbers alle ruimte is om zich over te geven aan de volgende traditie: het in huis halen van de kerstboom. In het Helmondse kerstbomenbos werd zondag al volop …",
+   "tekst": "zondag Sinterklaas heeft net zijn hielen gelicht, waardoor er voor liefhebbers alle ruimte is om zich over te geven aan de volgende traditie: het in huis halen van de kerstboom. In het Helmondse kerstbomenbos werd zondag al volop gespeurd …",
    "datum": "2026-12-06T15:25:37.854847+00:00",
    "eerst_gezien": "2026-12-06T15:25:37.854847+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -2213,7 +2213,7 @@
   "https://www.omroepbrabant.nl/nieuws/6037593/fietser-gewond-bij-aanrijding-in-someren": {
    "titel": "Fietser gewond bij aanrijding in Someren",
    "link": "https://www.omroepbrabant.nl/nieuws/6037593/fietser-gewond-bij-aanrijding-in-someren",
-   "tekst": "6 december 2026 Een vrouw is zondagmiddag gewond geraakt bij een aanrijding met een auto in Someren.",
+   "tekst": "zondag Een vrouw is zondagmiddag gewond geraakt bij een aanrijding met een auto in Someren.",
    "datum": "2026-12-06T15:25:37.854847+00:00",
    "eerst_gezien": "2026-12-06T15:25:37.854847+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -4671,7 +4671,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4874,6 +4874,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 10:53"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226005542a1lieroprit148528": {
+   "titel": "A1 Lierop Rit: 148528",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226005542a1lieroprit148528",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-13T00:55:42+01:00",
+   "eerst_gezien": "2026-12-13T00:06:07.933128+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "13-12 00:55"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#121226204122a2helmondrit148458": {
    "titel": "A2 Helmond Rit: 148458",
@@ -18072,7 +18089,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 35,
+   "aantal": 36,
    "fout": ""
   },
   "112Brabant": {
@@ -18296,10 +18313,6 @@
    "gem": [],
    "datum": "2026-11-11"
   },
-  "ECLI:NL:RVS:2026:6384": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
   "ECLI:NL:RVS:2026:6507": {
    "gem": [],
    "datum": "2026-11-04"
@@ -18512,10 +18525,6 @@
    "gem": [],
    "datum": "2026-11-02"
   },
-  "ECLI:NL:RVS:2026:6271": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
   "ECLI:NL:RVS:2026:6976": {
    "gem": [],
    "datum": "2026-11-25"
@@ -18700,14 +18709,6 @@
    "gem": [],
    "datum": "2026-11-03"
   },
-  "ECLI:NL:RVS:2026:6293": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6299": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
   "ECLI:NL:RVS:2026:6383": {
    "gem": [],
    "datum": "2026-11-02"
@@ -18715,10 +18716,6 @@
   "ECLI:NL:RVS:2026:6364": {
    "gem": [],
    "datum": "2026-10-30"
-  },
-  "ECLI:NL:RVS:2026:6288": {
-   "gem": [],
-   "datum": "2026-10-29"
   },
   "ECLI:NL:RVS:2026:6407": {
    "gem": [],
@@ -18743,10 +18740,6 @@
   "ECLI:NL:RVS:2026:6499": {
    "gem": [],
    "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6242": {
-   "gem": [],
-   "datum": "2026-10-29"
   },
   "ECLI:NL:RVS:2026:6506": {
    "gem": [],
@@ -19004,21 +18997,9 @@
    "gem": [],
    "datum": "2026-10-30"
   },
-  "ECLI:NL:RVS:2026:6292": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
   "ECLI:NL:RVS:2026:6393": {
    "gem": [],
    "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6287": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6267": {
-   "gem": [],
-   "datum": "2026-10-29"
   },
   "ECLI:NL:RVS:2026:6487": {
    "gem": [],
@@ -19704,10 +19685,6 @@
    "gem": [],
    "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:6270": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
   "ECLI:NL:RVS:2026:6400": {
    "gem": [],
    "datum": "2026-11-02"
@@ -19755,10 +19732,6 @@
   "ECLI:NL:RVS:2026:6405": {
    "gem": [],
    "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6289": {
-   "gem": [],
-   "datum": "2026-10-29"
   },
   "ECLI:NL:RVS:2026:6667": {
    "gem": [],
@@ -19816,10 +19789,6 @@
    "gem": [],
    "datum": "2026-11-11"
   },
-  "ECLI:NL:RVS:2026:6310": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
   "ECLI:NL:RVS:2026:6521": {
    "gem": [],
    "datum": "2026-11-05"
@@ -19843,10 +19812,6 @@
   "ECLI:NL:RVS:2026:6441": {
    "gem": [],
    "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6297": {
-   "gem": [],
-   "datum": "2026-10-29"
   },
   "ECLI:NL:RVS:2026:6494": {
    "gem": [],
@@ -19980,10 +19945,6 @@
    "gem": [],
    "datum": "2026-11-03"
   },
-  "ECLI:NL:RVS:2026:6376": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
   "ECLI:NL:RVS:2026:6397": {
    "gem": [],
    "datum": "2026-11-02"
@@ -19999,10 +19960,6 @@
   "ECLI:NL:RVS:2026:6532": {
    "gem": [],
    "datum": "2026-11-09"
-  },
-  "ECLI:NL:RVS:2026:6298": {
-   "gem": [],
-   "datum": "2026-10-29"
   },
   "ECLI:NL:RVS:2026:6489": {
    "gem": [],
@@ -21072,10 +21029,6 @@
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:5784": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
   "ECLI:NL:RVS:2026:5894": {
    "gem": [],
    "datum": "2026-10-07"
@@ -21436,6 +21389,10 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3013": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3015": {
    "gem": [],
    "datum": "2026-05-27"
@@ -21448,6 +21405,18 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3022": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3023": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3025": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3027": {
    "gem": [],
    "datum": "2026-05-27"
@@ -21457,26 +21426,6 @@
    "datum": "2026-05-27"
   },
   "ECLI:NL:RVS:2026:3033": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3034": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3035": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3039": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3040": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3049": {
    "gem": [],
    "datum": "2026-05-27"
   }
