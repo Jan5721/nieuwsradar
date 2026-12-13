@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "13-12-2026 07:02",
+ "bijgewerkt": "13-12-2026 07:23",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65223/het-rijdt-": {
    "titel": "Het rijdt!",
@@ -942,7 +942,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 05:56"
@@ -4132,6 +4132,635 @@
    "prio": false,
    "tijd": "11-12 01:00"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226050215a1deurnerit148576": {
+   "titel": "A1 Deurne Rit: 148576",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226050215a1deurnerit148576",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-13T05:02:15+01:00",
+   "eerst_gezien": "2026-12-13T04:00:43.035638+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "13-12 05:02"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226050141a2helmondrit148575": {
+   "titel": "A2 Helmond Rit: 148575",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226050141a2helmondrit148575",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-13T05:01:41+01:00",
+   "eerst_gezien": "2026-12-13T04:00:43.035638+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "13-12 05:01"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226034955a1helmondrit148558": {
+   "titel": "A1 Helmond Rit: 148558",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226034955a1helmondrit148558",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-13T03:49:55+01:00",
+   "eerst_gezien": "2026-12-13T03:01:44.303771+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "13-12 03:49"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226033023a1astenrit148553": {
+   "titel": "A1 Asten Rit: 148553",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226033023a1astenrit148553",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-13T03:30:23+01:00",
+   "eerst_gezien": "2026-12-13T02:43:08.169494+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "13-12 03:30"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226030728a2helmondrit148551": {
+   "titel": "A2 Helmond Rit: 148551",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226030728a2helmondrit148551",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-13T03:07:28+01:00",
+   "eerst_gezien": "2026-12-13T02:23:50.961770+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "13-12 03:07"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024350a1somerenrit148545": {
+   "titel": "A1 Someren Rit: 148545",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024350a1somerenrit148545",
+   "tekst": "MKA Brabant-Zuidoost (OvD-G 802)",
+   "datum": "2026-12-13T02:43:50+01:00",
+   "eerst_gezien": "2026-12-13T01:44:33.137634+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "13-12 02:43"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024236a1somerenrit148544": {
+   "titel": "A1 Someren Rit: 148544",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024236a1somerenrit148544",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-13T02:42:36+01:00",
+   "eerst_gezien": "2026-12-13T01:44:33.137634+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "13-12 02:42"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024136ongevalwegvervoerletselpeelrijtwegstalmanswegsom": {
+   "titel": "Ongeval wegvervoer letsel Peelrijtweg Stalmansweg Someren",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024136ongevalwegvervoerletselpeelrijtwegstalmanswegsom",
+   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
+   "datum": "2026-12-13T02:41:36+01:00",
+   "eerst_gezien": "2026-12-13T01:44:33.137634+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 politie",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "13-12 02:41"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024133a2somerenrit148543": {
+   "titel": "A2 Someren Rit: 148543",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024133a2somerenrit148543",
+   "tekst": "Ambulance 22-121 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-13T02:41:33+01:00",
+   "eerst_gezien": "2026-12-13T01:44:33.137634+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "13-12 02:41"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226005542a1lieroprit148528": {
+   "titel": "A1 Lierop Rit: 148528",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226005542a1lieroprit148528",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-13T00:55:42+01:00",
+   "eerst_gezien": "2026-12-13T00:06:07.933128+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "13-12 00:55"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226204122a2helmondrit148458": {
+   "titel": "A2 Helmond Rit: 148458",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226204122a2helmondrit148458",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T20:41:22+01:00",
+   "eerst_gezien": "2026-12-12T19:57:11.196149+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 20:41"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226194947a2helmondrit148432": {
+   "titel": "A2 Helmond Rit: 148432",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226194947a2helmondrit148432",
+   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T19:49:47+01:00",
+   "eerst_gezien": "2026-12-12T18:57:34.563450+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 19:49"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226194619a2helmondrit148429": {
+   "titel": "A2 Helmond Rit: 148429",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226194619a2helmondrit148429",
+   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T19:46:19+01:00",
+   "eerst_gezien": "2026-12-12T18:57:34.563450+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 19:46"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226194515a2deurnerit148427": {
+   "titel": "A2 Deurne Rit: 148427",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226194515a2deurnerit148427",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-12T19:45:15+01:00",
+   "eerst_gezien": "2026-12-12T18:57:34.563450+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 19:45"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226185844a1helmondrit148410": {
+   "titel": "A1 Helmond Rit: 148410",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226185844a1helmondrit148410",
+   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T18:58:44+01:00",
+   "eerst_gezien": "2026-12-12T18:16:55.166634+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "12-12 18:58"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226185447a2helmondrit148406": {
+   "titel": "A2 Helmond Rit: 148406",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226185447a2helmondrit148406",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-12T18:54:47+01:00",
+   "eerst_gezien": "2026-12-12T17:56:11.589357+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 18:54"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226181605a1astenrit148385": {
+   "titel": "A1 Asten Rit: 148385",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226181605a1astenrit148385",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T18:16:05+01:00",
+   "eerst_gezien": "2026-12-12T17:18:11.641732+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "12-12 18:16"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226173827a2helmondrit148367": {
+   "titel": "A2 Helmond Rit: 148367",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226173827a2helmondrit148367",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T17:38:27+01:00",
+   "eerst_gezien": "2026-12-12T16:40:08.477685+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 17:38"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226164323a1helmondrit148347": {
+   "titel": "A1 Helmond Rit: 148347",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226164323a1helmondrit148347",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T16:43:23+01:00",
+   "eerst_gezien": "2026-12-12T16:01:17.865846+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "12-12 16:43"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226164105a2deurnerit148346": {
+   "titel": "A2 Deurne Rit: 148346",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226164105a2deurnerit148346",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T16:41:05+01:00",
+   "eerst_gezien": "2026-12-12T15:41:51.826663+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 16:41"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226162347a2astenrit148344": {
+   "titel": "A2 Asten Rit: 148344",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226162347a2astenrit148344",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T16:23:47+01:00",
+   "eerst_gezien": "2026-12-12T15:41:51.826663+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 16:23"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226154624a2helmondrit148328": {
+   "titel": "A2 Helmond Rit: 148328",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226154624a2helmondrit148328",
+   "tekst": "Ambulance 22-104 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T15:46:24+01:00",
+   "eerst_gezien": "2026-12-12T15:00:45.808120+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 15:46"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226154526a1helmondrit148326": {
+   "titel": "A1 Helmond Rit: 148326",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226154526a1helmondrit148326",
+   "tekst": "Ambulance 22-120 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T15:45:26+01:00",
+   "eerst_gezien": "2026-12-12T15:00:45.808120+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "12-12 15:45"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226153052a2helmondrit148321": {
+   "titel": "A2 Helmond Rit: 148321",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226153052a2helmondrit148321",
+   "tekst": "Ambulance 22-120 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T15:30:52+01:00",
+   "eerst_gezien": "2026-12-12T14:40:33.639531+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 15:30"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226152910a2helmondrit148320": {
+   "titel": "A2 Helmond Rit: 148320",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226152910a2helmondrit148320",
+   "tekst": "Ambulance 22-114 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T15:29:10+01:00",
+   "eerst_gezien": "2026-12-12T14:40:33.639531+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 15:29"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226151934a2helmondrit148316": {
+   "titel": "A2 Helmond Rit: 148316",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226151934a2helmondrit148316",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T15:19:34+01:00",
+   "eerst_gezien": "2026-12-12T14:20:18.555730+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 15:19"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226151625a2helmondrit148313": {
+   "titel": "A2 Helmond Rit: 148313",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226151625a2helmondrit148313",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-12T15:16:25+01:00",
+   "eerst_gezien": "2026-12-12T14:20:18.555730+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 15:16"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226150908a1deurnerit148310": {
+   "titel": "A1 Deurne Rit: 148310",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226150908a1deurnerit148310",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T15:09:08+01:00",
+   "eerst_gezien": "2026-12-12T14:20:18.555730+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "12-12 15:09"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226150453a1astenrit148308": {
+   "titel": "A1 Asten Rit: 148308",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226150453a1astenrit148308",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T15:04:53+01:00",
+   "eerst_gezien": "2026-12-12T14:20:18.555730+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "12-12 15:04"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226131054a2helmondrit148267": {
+   "titel": "A2 Helmond Rit: 148267",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226131054a2helmondrit148267",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T13:10:54+01:00",
+   "eerst_gezien": "2026-12-12T12:25:24.488259+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 13:10"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226125750a2helmondrit148262": {
+   "titel": "A2 Helmond Rit: 148262",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226125750a2helmondrit148262",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T12:57:50+01:00",
+   "eerst_gezien": "2026-12-12T12:06:42.273739+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 12:57"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226124944a1somerenrit148256": {
+   "titel": "A1 Someren Rit: 148256",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226124944a1somerenrit148256",
+   "tekst": "Ambulance 22-121 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T12:49:44+01:00",
+   "eerst_gezien": "2026-12-12T12:06:42.273739+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "12-12 12:49"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226124927ongevalwegvervoerletselhugterweg5712rbsomeren": {
+   "titel": "Ongeval wegvervoer letsel Hugterweg 5712RB Someren",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226124927ongevalwegvervoerletselhugterweg5712rbsomeren",
+   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
+   "datum": "2026-12-12T12:49:27+01:00",
+   "eerst_gezien": "2026-12-12T12:06:42.273739+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 politie",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 12:49"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226121333a2astenrit148242": {
+   "titel": "A2 Asten Rit: 148242",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226121333a2astenrit148242",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T12:13:33+01:00",
+   "eerst_gezien": "2026-12-12T11:25:37.699231+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 12:13"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226120905a2helmondrit148240": {
+   "titel": "A2 Helmond Rit: 148240",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226120905a2helmondrit148240",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T12:09:05+01:00",
+   "eerst_gezien": "2026-12-12T11:25:37.699231+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "12-12 12:09"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226115902a1helmondrit148238": {
+   "titel": "A1 Helmond Rit: 148238",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226115902a1helmondrit148238",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-12T11:59:02+01:00",
+   "eerst_gezien": "2026-12-12T11:25:37.699231+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "12-12 11:59"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108892892/woningen-bouwen-zonder-stroomaansluiting-voor-zon-8000-euro-extra-kan-het-gewoon.html": {
    "titel": "Woningen bouwen zonder stroomaansluiting' Voor zo`n 8000 euro extra kan het gewoon",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108892892/woningen-bouwen-zonder-stroomaansluiting-voor-zon-8000-euro-extra-kan-het-gewoon.html",
@@ -4891,618 +5520,6 @@
    "prio": false,
    "tijd": "09-12 10:53"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226050215a1deurnerit148576": {
-   "titel": "A1 Deurne Rit: 148576",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226050215a1deurnerit148576",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-13T05:02:15+01:00",
-   "eerst_gezien": "2026-12-13T04:00:43.035638+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "13-12 05:02"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226050141a2helmondrit148575": {
-   "titel": "A2 Helmond Rit: 148575",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226050141a2helmondrit148575",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-13T05:01:41+01:00",
-   "eerst_gezien": "2026-12-13T04:00:43.035638+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "13-12 05:01"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226034955a1helmondrit148558": {
-   "titel": "A1 Helmond Rit: 148558",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226034955a1helmondrit148558",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-13T03:49:55+01:00",
-   "eerst_gezien": "2026-12-13T03:01:44.303771+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "13-12 03:49"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226033023a1astenrit148553": {
-   "titel": "A1 Asten Rit: 148553",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226033023a1astenrit148553",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-13T03:30:23+01:00",
-   "eerst_gezien": "2026-12-13T02:43:08.169494+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "13-12 03:30"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226030728a2helmondrit148551": {
-   "titel": "A2 Helmond Rit: 148551",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226030728a2helmondrit148551",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-13T03:07:28+01:00",
-   "eerst_gezien": "2026-12-13T02:23:50.961770+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "13-12 03:07"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024350a1somerenrit148545": {
-   "titel": "A1 Someren Rit: 148545",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024350a1somerenrit148545",
-   "tekst": "MKA Brabant-Zuidoost (OvD-G 802)",
-   "datum": "2026-12-13T02:43:50+01:00",
-   "eerst_gezien": "2026-12-13T01:44:33.137634+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "13-12 02:43"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024236a1somerenrit148544": {
-   "titel": "A1 Someren Rit: 148544",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024236a1somerenrit148544",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-13T02:42:36+01:00",
-   "eerst_gezien": "2026-12-13T01:44:33.137634+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "13-12 02:42"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024136ongevalwegvervoerletselpeelrijtwegstalmanswegsom": {
-   "titel": "Ongeval wegvervoer letsel Peelrijtweg Stalmansweg Someren",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024136ongevalwegvervoerletselpeelrijtwegstalmanswegsom",
-   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
-   "datum": "2026-12-13T02:41:36+01:00",
-   "eerst_gezien": "2026-12-13T01:44:33.137634+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 politie",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "13-12 02:41"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024133a2somerenrit148543": {
-   "titel": "A2 Someren Rit: 148543",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226024133a2somerenrit148543",
-   "tekst": "Ambulance 22-121 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-13T02:41:33+01:00",
-   "eerst_gezien": "2026-12-13T01:44:33.137634+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "13-12 02:41"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226005542a1lieroprit148528": {
-   "titel": "A1 Lierop Rit: 148528",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226005542a1lieroprit148528",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-13T00:55:42+01:00",
-   "eerst_gezien": "2026-12-13T00:06:07.933128+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "13-12 00:55"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226204122a2helmondrit148458": {
-   "titel": "A2 Helmond Rit: 148458",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226204122a2helmondrit148458",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T20:41:22+01:00",
-   "eerst_gezien": "2026-12-12T19:57:11.196149+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 20:41"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226194947a2helmondrit148432": {
-   "titel": "A2 Helmond Rit: 148432",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226194947a2helmondrit148432",
-   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T19:49:47+01:00",
-   "eerst_gezien": "2026-12-12T18:57:34.563450+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 19:49"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226194619a2helmondrit148429": {
-   "titel": "A2 Helmond Rit: 148429",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226194619a2helmondrit148429",
-   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T19:46:19+01:00",
-   "eerst_gezien": "2026-12-12T18:57:34.563450+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 19:46"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226194515a2deurnerit148427": {
-   "titel": "A2 Deurne Rit: 148427",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226194515a2deurnerit148427",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-12T19:45:15+01:00",
-   "eerst_gezien": "2026-12-12T18:57:34.563450+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 19:45"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226185844a1helmondrit148410": {
-   "titel": "A1 Helmond Rit: 148410",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226185844a1helmondrit148410",
-   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T18:58:44+01:00",
-   "eerst_gezien": "2026-12-12T18:16:55.166634+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "12-12 18:58"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226185447a2helmondrit148406": {
-   "titel": "A2 Helmond Rit: 148406",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226185447a2helmondrit148406",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-12T18:54:47+01:00",
-   "eerst_gezien": "2026-12-12T17:56:11.589357+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 18:54"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226181605a1astenrit148385": {
-   "titel": "A1 Asten Rit: 148385",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226181605a1astenrit148385",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T18:16:05+01:00",
-   "eerst_gezien": "2026-12-12T17:18:11.641732+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "12-12 18:16"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226173827a2helmondrit148367": {
-   "titel": "A2 Helmond Rit: 148367",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226173827a2helmondrit148367",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T17:38:27+01:00",
-   "eerst_gezien": "2026-12-12T16:40:08.477685+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 17:38"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226164323a1helmondrit148347": {
-   "titel": "A1 Helmond Rit: 148347",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226164323a1helmondrit148347",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T16:43:23+01:00",
-   "eerst_gezien": "2026-12-12T16:01:17.865846+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "12-12 16:43"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226164105a2deurnerit148346": {
-   "titel": "A2 Deurne Rit: 148346",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226164105a2deurnerit148346",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T16:41:05+01:00",
-   "eerst_gezien": "2026-12-12T15:41:51.826663+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 16:41"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226162347a2astenrit148344": {
-   "titel": "A2 Asten Rit: 148344",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226162347a2astenrit148344",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T16:23:47+01:00",
-   "eerst_gezien": "2026-12-12T15:41:51.826663+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 16:23"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226154624a2helmondrit148328": {
-   "titel": "A2 Helmond Rit: 148328",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226154624a2helmondrit148328",
-   "tekst": "Ambulance 22-104 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T15:46:24+01:00",
-   "eerst_gezien": "2026-12-12T15:00:45.808120+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 15:46"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226154526a1helmondrit148326": {
-   "titel": "A1 Helmond Rit: 148326",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226154526a1helmondrit148326",
-   "tekst": "Ambulance 22-120 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T15:45:26+01:00",
-   "eerst_gezien": "2026-12-12T15:00:45.808120+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "12-12 15:45"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226153052a2helmondrit148321": {
-   "titel": "A2 Helmond Rit: 148321",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226153052a2helmondrit148321",
-   "tekst": "Ambulance 22-120 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T15:30:52+01:00",
-   "eerst_gezien": "2026-12-12T14:40:33.639531+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 15:30"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226152910a2helmondrit148320": {
-   "titel": "A2 Helmond Rit: 148320",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226152910a2helmondrit148320",
-   "tekst": "Ambulance 22-114 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T15:29:10+01:00",
-   "eerst_gezien": "2026-12-12T14:40:33.639531+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 15:29"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226151934a2helmondrit148316": {
-   "titel": "A2 Helmond Rit: 148316",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226151934a2helmondrit148316",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T15:19:34+01:00",
-   "eerst_gezien": "2026-12-12T14:20:18.555730+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 15:19"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226151625a2helmondrit148313": {
-   "titel": "A2 Helmond Rit: 148313",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226151625a2helmondrit148313",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-12T15:16:25+01:00",
-   "eerst_gezien": "2026-12-12T14:20:18.555730+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 15:16"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226150908a1deurnerit148310": {
-   "titel": "A1 Deurne Rit: 148310",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226150908a1deurnerit148310",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T15:09:08+01:00",
-   "eerst_gezien": "2026-12-12T14:20:18.555730+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "12-12 15:09"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226150453a1astenrit148308": {
-   "titel": "A1 Asten Rit: 148308",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226150453a1astenrit148308",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T15:04:53+01:00",
-   "eerst_gezien": "2026-12-12T14:20:18.555730+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "12-12 15:04"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226131054a2helmondrit148267": {
-   "titel": "A2 Helmond Rit: 148267",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226131054a2helmondrit148267",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T13:10:54+01:00",
-   "eerst_gezien": "2026-12-12T12:25:24.488259+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 13:10"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226125750a2helmondrit148262": {
-   "titel": "A2 Helmond Rit: 148262",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226125750a2helmondrit148262",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T12:57:50+01:00",
-   "eerst_gezien": "2026-12-12T12:06:42.273739+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 12:57"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226124944a1somerenrit148256": {
-   "titel": "A1 Someren Rit: 148256",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226124944a1somerenrit148256",
-   "tekst": "Ambulance 22-121 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T12:49:44+01:00",
-   "eerst_gezien": "2026-12-12T12:06:42.273739+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "12-12 12:49"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226124927ongevalwegvervoerletselhugterweg5712rbsomeren": {
-   "titel": "Ongeval wegvervoer letsel Hugterweg 5712RB Someren",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226124927ongevalwegvervoerletselhugterweg5712rbsomeren",
-   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
-   "datum": "2026-12-12T12:49:27+01:00",
-   "eerst_gezien": "2026-12-12T12:06:42.273739+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 politie",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 12:49"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226121333a2astenrit148242": {
-   "titel": "A2 Asten Rit: 148242",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226121333a2astenrit148242",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T12:13:33+01:00",
-   "eerst_gezien": "2026-12-12T11:25:37.699231+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 12:13"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226120905a2helmondrit148240": {
-   "titel": "A2 Helmond Rit: 148240",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226120905a2helmondrit148240",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T12:09:05+01:00",
-   "eerst_gezien": "2026-12-12T11:25:37.699231+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 12:09"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226115902a1helmondrit148238": {
-   "titel": "A1 Helmond Rit: 148238",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226115902a1helmondrit148238",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T11:59:02+01:00",
-   "eerst_gezien": "2026-12-12T11:25:37.699231+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "12-12 11:59"
-  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#121226104546a2ommelrit148215": {
    "titel": "A2 Ommel Rit: 148215",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226104546a2ommelrit148215",
@@ -5519,23 +5536,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "12-12 10:45"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "18-11 01:00"
   },
   "https://www.omroepbrabant.nl/nieuws/6038606/man-gewond-nadat-hij-in-someren-met-zijn-auto-in-een-sloot-belandt": {
    "titel": "Man gewond nadat hij in Someren met zijn auto in een sloot belandt",
@@ -18220,28 +18220,28 @@
    "fout": ""
   },
   "Drimble Helmond": {
-   "ok": true,
-   "aantal": 14,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "HTTPError: HTTP Error 403: Forbidden"
   },
   "Drimble Deurne": {
-   "ok": true,
-   "aantal": 11,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "HTTPError: HTTP Error 403: Forbidden"
   },
   "Drimble Asten": {
-   "ok": true,
-   "aantal": 8,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "HTTPError: HTTP Error 403: Forbidden"
   },
   "Drimble Someren": {
-   "ok": true,
-   "aantal": 13,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "HTTPError: HTTP Error 403: Forbidden"
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 37,
+   "aantal": 36,
    "fout": ""
   },
   "112Brabant": {
@@ -21521,19 +21521,11 @@
    "gem": [],
    "datum": "2026-05-22"
   },
-  "ECLI:NL:RVS:2026:2934": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2947": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3008": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3010": {
+  "ECLI:NL:RVS:2026:3009": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21541,15 +21533,23 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3015": {
+  "ECLI:NL:RVS:2026:3022": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3020": {
+  "ECLI:NL:RVS:2026:3023": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3025": {
+  "ECLI:NL:RVS:2026:3027": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3033": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3034": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21561,41 +21561,149 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3050": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3055": {
    "gem": [],
    "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3056": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2024:5481": {
+   "gem": [],
+   "datum": "2024-11-20"
+  },
+  "ECLI:NL:RVS:2026:5982": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5984": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5993": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:6006": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6007": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6010": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6017": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6019": {
+   "gem": [],
+   "datum": "2026-10-14"
   },
   "ECLI:NL:RVS:2026:6025": {
    "gem": [],
    "datum": "2026-10-15"
   },
+  "ECLI:NL:RVS:2026:6036": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6037": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6044": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2024:4624": {
+   "gem": [],
+   "datum": "2024-11-13"
+  },
+  "ECLI:NL:RVS:2024:5438": {
+   "gem": [],
+   "datum": "2024-12-24"
+  },
   "ECLI:NL:RVS:2024:1174": {
    "gem": [],
    "datum": "2024-03-27"
+  },
+  "ECLI:NL:RVS:2026:6114": {
+   "gem": [],
+   "datum": "2026-10-15"
   },
   "ECLI:NL:RVS:2026:6062": {
    "gem": [],
    "datum": "2026-10-16"
   },
+  "ECLI:NL:RVS:2026:6106": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:6110": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:5900": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
   "ECLI:NL:RVS:2026:5905": {
    "gem": [],
    "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:4486": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:6130": {
+   "gem": [],
+   "datum": "2026-10-19"
+  },
+  "ECLI:NL:RVS:2026:6157": {
+   "gem": [],
+   "datum": "2026-10-19"
+  },
+  "ECLI:NL:RVS:2026:6199": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6202": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6204": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6212": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6215": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6218": {
+   "gem": [],
+   "datum": "2026-10-21"
   },
   "ECLI:NL:RVS:2026:6220": {
    "gem": [],
    "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:5785": {
+  "ECLI:NL:RVS:2026:6229": {
    "gem": [],
-   "datum": "2026-09-30"
+   "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:4067": {
+  "ECLI:NL:RVS:2026:5758": {
    "gem": [],
-   "datum": "2026-07-15"
+   "datum": "2026-10-01"
   }
  }
 }
