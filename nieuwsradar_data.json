@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "13-12-2026 17:41",
+ "bijgewerkt": "13-12-2026 18:01",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65225/schaakvereniging-deurne-houdt-kersttoernooi-voor-senioren": {
    "titel": "Schaakvereniging Deurne houdt kersttoernooi voor senioren",
@@ -874,7 +874,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 17:03"
@@ -2345,6 +2345,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "06-12 19:30"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/op-pad-tijdens-de-feestdagen-met-taxbus": {
+   "titel": "Op pad tijdens de feestdagen met Taxbus?",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/op-pad-tijdens-de-feestdagen-met-taxbus",
+   "tekst": "Gaat u tijdens kerst of oud en nieuw gezellig op bezoek bij familie of vrienden? Houd er rekening mee dat u uw rit op tijd moet reserveren en dat de Taxbus tijdens de jaarwisseling op andere tijden rijdt.",
+   "datum": "2026-12-09T12:53:01+00:00",
+   "eerst_gezien": "2026-12-09T12:00:03.582121+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 13:53"
   },
   "https://www.deurne.nl/nieuws/aanvullende-maatregelen-voor-veiligheid-in-koolhof": {
    "titel": "Aanvullende maatregelen voor veiligheid in Koolhof",
@@ -4706,7 +4723,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "13-12 17:27"
@@ -4723,7 +4740,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "13-12 17:16"
@@ -4740,7 +4757,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "13-12 17:11"
@@ -4757,7 +4774,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "13-12 16:59"
@@ -5271,23 +5288,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 17:44"
-  },
-  "https://www.helmond.nl/1/nieuws/2026/december/op-pad-tijdens-de-feestdagen-met-taxbus": {
-   "titel": "Op pad tijdens de feestdagen met Taxbus?",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/op-pad-tijdens-de-feestdagen-met-taxbus",
-   "tekst": "Gaat u tijdens kerst of oud en nieuw gezellig op bezoek bij familie of vrienden? Houd er rekening mee dat u uw rit op tijd moet reserveren en dat de Taxbus tijdens de jaarwisseling op andere tijden rijdt.",
-   "datum": "2026-12-09T12:53:01+00:00",
-   "eerst_gezien": "2026-12-09T12:00:03.582121+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 13:53"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#121226204122a2helmondrit148458": {
    "titel": "A2 Helmond Rit: 148458",
@@ -18237,9 +18237,9 @@
    "fout": ""
   },
   "Gemeente Helmond": {
-   "ok": false,
-   "aantal": 0,
-   "fout": "HTTPError: HTTP Error 500: Internal server error"
+   "ok": true,
+   "aantal": 1,
+   "fout": ""
   },
   "Gemeente Deurne": {
    "ok": true,
@@ -21574,11 +21574,27 @@
    "gem": [],
    "datum": "2026-05-22"
   },
+  "ECLI:NL:RVS:2026:2933": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
   "ECLI:NL:RVS:2026:2934": {
    "gem": [],
    "datum": "2026-05-22"
   },
+  "ECLI:NL:RVS:2026:2947": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3008": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3009": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3010": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21586,53 +21602,57 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3015": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3018": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3020": {
+  "ECLI:NL:RVS:2026:3022": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3023": {
+  "ECLI:NL:RVS:2026:3025": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3027": {
+  "ECLI:NL:RVS:2026:3034": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3032": {
+  "ECLI:NL:RVS:2026:3035": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3050": {
+  "ECLI:NL:RVS:2026:3049": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2024:5481": {
+  "ECLI:NL:RVS:2026:3055": {
    "gem": [],
-   "datum": "2024-11-20"
+   "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:5982": {
+  "ECLI:NL:RVS:2026:3056": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:5990": {
    "gem": [],
    "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:5984": {
+  "ECLI:NL:RVS:2026:6114": {
    "gem": [],
-   "datum": "2026-10-13"
+   "datum": "2026-10-15"
   },
-  "ECLI:NL:RVS:2026:6003": {
+  "ECLI:NL:RVS:2026:5900": {
    "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-10-07"
   },
-  "ECLI:NL:RVS:2026:6007": {
+  "ECLI:NL:RVS:2026:5869": {
    "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-10-06"
+  },
+  "ECLI:NL:RVS:2026:6192": {
+   "gem": [],
+   "datum": "2026-10-22"
   }
  }
 }
