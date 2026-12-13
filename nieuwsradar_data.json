@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "13-12-2026 08:41",
+ "bijgewerkt": "13-12-2026 09:00",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65223/het-rijdt-": {
    "titel": "Het rijdt!",
@@ -4144,7 +4144,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 08:19"
@@ -4722,7 +4722,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 08:29"
@@ -4924,6 +4924,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 15:53"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226084844a2deurnerit148611": {
+   "titel": "A2 Deurne Rit: 148611",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226084844a2deurnerit148611",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-13T08:48:44+01:00",
+   "eerst_gezien": "2026-12-13T07:56:37.708345+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "13-12 08:48"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#131226073703a2deurnerit148597": {
    "titel": "A2 Deurne Rit: 148597",
@@ -8357,23 +8374,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 10:01"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#111226085630a2deurnerit147633": {
-   "titel": "A2 Deurne Rit: 147633",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#111226085630a2deurnerit147633",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-11T08:56:30+01:00",
-   "eerst_gezien": "2026-12-11T08:06:14.959389+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "11-12 08:56"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108880458/zuster-witteveen-krijgt-eindelijk-een-echte-straat-in-helmond-maar-dochter-mariette-is-niet-bij-het-eerste-feestje.html": {
    "titel": "Zuster Witteveen krijgt eindelijk een echte straat in Helmond, maar dochter Mariëtte is niet bij het eerste feestje",
@@ -18108,22 +18108,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108819747/winkel-failliet-maar-de-whisky-komt-toch-mark-van-den-bogaard-zet-helmond-op-de-drankkaart.html": {
-   "titel": "Winkel failliet, maar de whisky komt toch: Mark van den Bogaard zet Helmond op de drankkaart",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108819747/winkel-failliet-maar-de-whisky-komt-toch-mark-van-den-bogaard-zet-helmond-op-de-drankkaart.html",
-   "tekst": "",
-   "datum": "2026-12-06T07:51:03+00:00",
-   "eerst_gezien": "2026-12-06T07:52:54.820926+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten",
@@ -18260,7 +18244,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 34,
+   "aantal": 35,
    "fout": ""
   },
   "112Brabant": {
@@ -21572,11 +21556,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3020": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3022": {
+  "ECLI:NL:RVS:2026:3025": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21584,25 +21564,25 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3032": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3033": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3034": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3035": {
+  "ECLI:NL:RVS:2026:3040": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3039": {
+  "ECLI:NL:RVS:2026:3056": {
    "gem": [],
    "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:5992": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5993": {
+   "gem": [],
+   "datum": "2026-10-13"
   }
  }
 }
