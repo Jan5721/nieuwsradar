@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "14-12-2026 10:31",
+ "bijgewerkt": "14-12-2026 10:50",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65225/schaakvereniging-deurne-houdt-kersttoernooi-voor-senioren": {
    "titel": "Schaakvereniging Deurne houdt kersttoernooi voor senioren",
@@ -1919,10 +1919,27 @@
    "prio": false,
    "tijd": "14-12 09:48"
   },
+  "https://www.omroepbrabant.nl/nieuws/6038638/buslijn-320-mogelijk-vanaf-2029-minder-vaak-in-someren-en-lierop": {
+   "titel": "Buslijn 320 mogelijk vanaf 2029 minder vaak in Someren en Lierop",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038638/buslijn-320-mogelijk-vanaf-2029-minder-vaak-in-someren-en-lierop",
+   "tekst": "De provincie Noord-Brabant overweegt buslijn 320 vanaf 2029 minder vaak te laten rijden. In Someren en Lierop zou de bus richting station Eindhoven nog maar half zo vaak rijden. ’s Avonds en in het weekend rijdt er mogelijk helemaal geen …",
+   "datum": "2026-12-14T09:46:49.279889+00:00",
+   "eerst_gezien": "2026-12-14T09:46:49.279889+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 10:46"
+  },
   "https://www.omroepbrabant.nl/nieuws/6038606/man-raakt-van-de-weg-en-belandt-met-zijn-auto-in-een-sloot-in-someren": {
    "titel": "Man raakt van de weg en belandt met zijn auto in een sloot in Someren",
    "link": "https://www.omroepbrabant.nl/nieuws/6038606/man-raakt-van-de-weg-en-belandt-met-zijn-auto-in-een-sloot-in-someren",
-   "tekst": "Een automobilist is zaterdagnacht in het buitengebied van Someren met zijn auto van de weg geraakt en in een vrijwel droge sloot beland. De brandweer moest eraan te pas komen om de man uit zijn auto te halen. Het ongeluk gebeurde iets na …",
+   "tekst": "VIDEO",
    "datum": "2026-12-13T05:59:21.111955+00:00",
    "eerst_gezien": "2026-12-13T05:59:21.111955+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -2170,7 +2187,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 10:27"
@@ -3961,6 +3978,22 @@
    "prio": false,
    "tijd": "11-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108902459/vrouw-in-helmond-vertrouwt-pakketje-met-opschrift-dangerous-niet-politie-doet-pikante-ontdekking.html": {
+   "titel": "Vrouw in Helmond vertrouwt pakketje met opschrift `dangerous` niet, politie doet pikante ontdekking",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108902459/vrouw-in-helmond-vertrouwt-pakketje-met-opschrift-dangerous-niet-politie-doet-pikante-ontdekking.html",
+   "tekst": "",
+   "datum": "2026-12-14T09:29:06+00:00",
+   "eerst_gezien": "2026-12-14T09:46:49.279889+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108901946/internationaal-politieduo-kelly-en-john-rijdt-door-de-grensstreek-op-jacht-naar-vuurwerk-we-hebben-een-europa-maar-verschillende.html": {
    "titel": "Internationaal politieduo Kelly en John rijdt door de grensstreek op jacht naar vuurwerk: `We hebben één Europa, maar verschillende...",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108901946/internationaal-politieduo-kelly-en-john-rijdt-door-de-grensstreek-op-jacht-naar-vuurwerk-we-hebben-een-europa-maar-verschillende.html",
@@ -4219,23 +4252,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108901049/arrestatieteam-valt-midden-in-de-nacht-shishalounge-binnen-in-eindhoven-meerdere-bezoekers-afgevoerd.html": {
-   "titel": "Arrestatieteam valt midden in de nacht shishalounge binnen in Eindhoven, meerdere bezoekers afgevoerd",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108901049/arrestatieteam-valt-midden-in-de-nacht-shishalounge-binnen-in-eindhoven-meerdere-bezoekers-afgevoerd.html",
-   "tekst": "",
-   "datum": "2026-12-14T05:49:08+00:00",
-   "eerst_gezien": "2026-12-14T05:53:54.285889+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 06:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108901803/twee-kerstconcerten-met-klassieke-muziek-in-willibrorduskerk-deurne.html": {
    "titel": "Twee kerstconcerten met klassieke muziek in Willibrorduskerk Deurne",
@@ -4682,6 +4698,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 07:53"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#141226103809a2helmondrit149109": {
+   "titel": "A2 Helmond Rit: 149109",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#141226103809a2helmondrit149109",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-14T10:38:09+01:00",
+   "eerst_gezien": "2026-12-14T09:46:49.279889+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "14-12 10:38"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#141226093811a1helmondrit149080": {
    "titel": "A1 Helmond Rit: 149080",
@@ -5175,6 +5208,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108901049/arrestatieteam-valt-midden-in-de-nacht-shishalounge-binnen-in-eindhoven-meerdere-bezoekers-afgevoerd.html": {
+   "titel": "Arrestatieteam valt midden in de nacht shishalounge binnen in Eindhoven, meerdere bezoekers afgevoerd",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108901049/arrestatieteam-valt-midden-in-de-nacht-shishalounge-binnen-in-eindhoven-meerdere-bezoekers-afgevoerd.html",
+   "tekst": "",
+   "datum": "2026-12-14T05:49:08+00:00",
+   "eerst_gezien": "2026-12-14T05:53:54.285889+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 06:49"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#131226122503a2somerenrit148701": {
    "titel": "A2 Someren Rit: 148701",
@@ -7380,23 +7430,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226104546a2ommelrit148215": {
-   "titel": "A2 Ommel Rit: 148215",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226104546a2ommelrit148215",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T10:45:46+01:00",
-   "eerst_gezien": "2026-12-12T09:51:04.556818+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 10:45"
   },
   "https://www.omroepbrabant.nl/nieuws/6038606/man-gewond-nadat-hij-in-someren-met-zijn-auto-in-een-sloot-belandt": {
    "titel": "Man gewond nadat hij in Someren met zijn auto in een sloot belandt",
@@ -17806,7 +17839,7 @@
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 26,
+   "aantal": 27,
    "fout": ""
   },
   "Gemeente Helmond": {
@@ -17871,7 +17904,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 27,
+   "aantal": 28,
    "fout": ""
   },
   "112Brabant": {
@@ -21115,6 +21148,10 @@
    "gem": [],
    "datum": "2026-05-22"
   },
+  "ECLI:NL:RVS:2026:2934": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
   "ECLI:NL:RVS:2026:2947": {
    "gem": [],
    "datum": "2026-05-27"
@@ -21123,7 +21160,19 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3009": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3010": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3011": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3013": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21131,7 +21180,15 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3022": {
+  "ECLI:NL:RVS:2026:3023": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3027": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3032": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21139,29 +21196,17 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3034": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3035": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3046": {
+  "ECLI:NL:RVS:2026:3039": {
    "gem": [],
    "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:6006": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6043": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:3871": {
-   "gem": [],
-   "datum": "2026-07-02"
-  },
-  "ECLI:NL:RVS:2026:5884": {
-   "gem": [],
-   "datum": "2026-10-06"
   }
  }
 }
