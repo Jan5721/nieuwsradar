@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "14-12-2026 13:44",
+ "bijgewerkt": "14-12-2026 14:03",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65233/in-beeld-ijspret-barst-los-in-deurne": {
    "titel": "In beeld: IJspret barst los in Deurne",
@@ -13,7 +13,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 13:34"
@@ -412,23 +412,6 @@
    "prio": false,
    "tijd": "07-12 15:48"
   },
-  "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65105/cinema-het-witte-doek-vertoont-the-only-living-pickpocket-in-": {
-   "titel": "Cinema Het Witte Doek vertoont The only living Pickpocket in New York",
-   "link": "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65105/cinema-het-witte-doek-vertoont-the-only-living-pickpocket-in-",
-   "tekst": "DEURNE - De film The Only Living Pickpocket in New York is woensdag 9 december om 19.30 uur te zien in het Cultuurcentrum in Deurne. Een extra vertoning is op vrijdag 11 december om 10.30 uur. Kaartjes zijn verkrijgbaar via ccdeurne.nl.",
-   "datum": "2026-12-07T13:52:00+01:00",
-   "eerst_gezien": "2026-12-07T13:08:40.946112+00:00",
-   "bron": "Weekblad voor Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "lokale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 13:52"
-  },
   "https://www.peelbelangonline.nl/nieuws/algemeen/65231/nieuwjaarsfooi-voor-bezorger-peelbelang": {
    "titel": "Nieuwjaarsfooi voor bezorger Peelbelang",
    "link": "https://www.peelbelangonline.nl/nieuws/algemeen/65231/nieuwjaarsfooi-voor-bezorger-peelbelang",
@@ -671,6 +654,23 @@
    "prio": false,
    "tijd": "07-12 14:17"
   },
+  "https://www.ed.nl/helmond/un-voyage-dans-le-temps-brengt-franse-chansons-naar-helmond~a704eb9a/": {
+   "titel": "'Un voyage dans le temps' brengt Franse chansons naar Helmond",
+   "link": "https://www.ed.nl/helmond/un-voyage-dans-le-temps-brengt-franse-chansons-naar-helmond~a704eb9a/",
+   "tekst": "Maarten Koolen en Hendrik Beks geven in Helmond een presentatie over het Franse chanson. De voorstelling ‘Un voyage dans le temps’ is zaterdag 16 januari om 15.00 uur in het St. Annatheater.",
+   "datum": "2026-12-14T12:46:48+00:00",
+   "eerst_gezien": "2026-12-14T12:59:52.357079+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 13:46"
+  },
   "https://www.ed.nl/deurne/bezoekers-maken-kans-op-prijzen-met-engeltjesspeurtocht-in-deurne~a876e2b8/": {
    "titel": "Bezoekers maken kans op prijzen met Engeltjesspeurtocht in Deurne",
    "link": "https://www.ed.nl/deurne/bezoekers-maken-kans-op-prijzen-met-engeltjesspeurtocht-in-deurne~a876e2b8/",
@@ -683,7 +683,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 13:23"
@@ -2407,7 +2407,7 @@
    ],
    "soort": "gemeente",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 01:00"
@@ -4028,6 +4028,22 @@
    "prio": false,
    "tijd": "11-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108904006/un-voyage-dans-le-temps-brengt-franse-chansons-naar-helmond.html": {
+   "titel": "´Un voyage dans le temps´ brengt Franse chansons naar Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108904006/un-voyage-dans-le-temps-brengt-franse-chansons-naar-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-14T12:49:08+00:00",
+   "eerst_gezien": "2026-12-14T12:59:52.357079+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108903897/bezoekers-maken-kans-op-prijzen-met-engeltjesspeurtocht-in-deurne.html": {
    "titel": "Bezoekers maken kans op prijzen met Engeltjesspeurtocht in Deurne",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108903897/bezoekers-maken-kans-op-prijzen-met-engeltjesspeurtocht-in-deurne.html",
@@ -4040,7 +4056,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4259,38 +4275,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108901697/vrouw-in-helmond-vertrouwt-pakketje-met-opschrift-dangerous-niet-politie-doet-pikante-ontdekking.html": {
-   "titel": "Vrouw in Helmond vertrouwt pakketje met opschrift `dangerous` niet, politie doet pikante ontdekking",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108901697/vrouw-in-helmond-vertrouwt-pakketje-met-opschrift-dangerous-niet-politie-doet-pikante-ontdekking.html",
-   "tekst": "",
-   "datum": "2026-12-14T07:52:18+00:00",
-   "eerst_gezien": "2026-12-14T08:10:11.204736+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108901689/twee-kerstconcerten-met-klassieke-muziek-in-willibrorduskerk-deurne.html": {
-   "titel": "Twee kerstconcerten met klassieke muziek in Willibrorduskerk Deurne",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108901689/twee-kerstconcerten-met-klassieke-muziek-in-willibrorduskerk-deurne.html",
-   "tekst": "",
-   "datum": "2026-12-14T07:49:08+00:00",
-   "eerst_gezien": "2026-12-14T07:50:35.396883+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108901803/twee-kerstconcerten-met-klassieke-muziek-in-willibrorduskerk-deurne.html": {
    "titel": "Twee kerstconcerten met klassieke muziek in Willibrorduskerk Deurne",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108901803/twee-kerstconcerten-met-klassieke-muziek-in-willibrorduskerk-deurne.html",
@@ -4409,6 +4393,23 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108904026/man-uit-asten-krijgt-twee-jaar-gevangenisstraf-voor-vervoeren-van-cocaine-vanuit-belgie-naar-nederland.html": {
+   "titel": "Man uit Asten krijgt twee jaar gevangenisstraf voor vervoeren van coca&ïne vanuit België naar Nederland",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108904026/man-uit-asten-krijgt-twee-jaar-gevangenisstraf-voor-vervoeren-van-cocaine-vanuit-belgie-naar-nederland.html",
+   "tekst": "Een Albanese man uit Asten is veroordeeld tot 24 maanden gevangenisstraf voor het vervoeren van bijna 3,5 kilo coca&ïne vanuit België...",
+   "datum": "2026-12-14T12:53:03+00:00",
+   "eerst_gezien": "2026-12-14T12:59:52.357079+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 13:53"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108902039/nederlands-kampioen-goochelen-speelt-de-magische-kast-in-asten.html": {
    "titel": "Nederlands kampioen goochelen speelt De magische kast in Asten",
@@ -4733,7 +4734,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "14-12 13:36"
@@ -5264,6 +5265,38 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108901697/vrouw-in-helmond-vertrouwt-pakketje-met-opschrift-dangerous-niet-politie-doet-pikante-ontdekking.html": {
+   "titel": "Vrouw in Helmond vertrouwt pakketje met opschrift `dangerous` niet, politie doet pikante ontdekking",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108901697/vrouw-in-helmond-vertrouwt-pakketje-met-opschrift-dangerous-niet-politie-doet-pikante-ontdekking.html",
+   "tekst": "",
+   "datum": "2026-12-14T07:52:18+00:00",
+   "eerst_gezien": "2026-12-14T08:10:11.204736+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108901689/twee-kerstconcerten-met-klassieke-muziek-in-willibrorduskerk-deurne.html": {
+   "titel": "Twee kerstconcerten met klassieke muziek in Willibrorduskerk Deurne",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108901689/twee-kerstconcerten-met-klassieke-muziek-in-willibrorduskerk-deurne.html",
+   "tekst": "",
+   "datum": "2026-12-14T07:49:08+00:00",
+   "eerst_gezien": "2026-12-14T07:50:35.396883+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108901617/internationaal-politieduo-kelly-en-john-rijdt-door-de-grensstreek-op-jacht-naar-vuurwerk-we-hebben-een-europa-maar-verschillende.html": {
    "titel": "Internationaal politieduo Kelly en John rijdt door de grensstreek op jacht naar vuurwerk: `We hebben één Europa, maar verschillende...",
@@ -17515,23 +17548,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108831160/eindhoven-halveert-de-ritprijs-en-ziet-deelvervoer-exploderen-maar-een-probleem-blijft-hardnekkig.html": {
-   "titel": "Eindhoven halveert de ritprijs en ziet deelvervoer exploderen, maar één probleem blijft hardnekkig",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108831160/eindhoven-halveert-de-ritprijs-en-ziet-deelvervoer-exploderen-maar-een-probleem-blijft-hardnekkig.html",
-   "tekst": "",
-   "datum": "2026-12-07T12:49:07+00:00",
-   "eerst_gezien": "2026-12-07T13:08:40.946112+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 13:49"
-  },
   "https://www.ed.nl/helmond/henk-81-en-hennie-80-hadden-het-goed-gezien-weten-zij-zestig-jaar-later~ad52eb091/": {
    "titel": "Henk (81) en Hennie (80) hadden het goed gezien, weten zij zestig jaar later",
    "link": "https://www.ed.nl/helmond/henk-81-en-hennie-80-hadden-het-goed-gezien-weten-zij-zestig-jaar-later~ad52eb091/",
@@ -17603,7 +17619,7 @@
  "bronnen": {
   "Weekblad voor Deurne": {
    "ok": true,
-   "aantal": 25,
+   "aantal": 24,
    "fout": ""
   },
   "Peelbelang": {
@@ -17613,7 +17629,7 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 8,
+   "aantal": 9,
    "fout": ""
   },
   "ED Deurne": {
@@ -17698,7 +17714,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 16,
+   "aantal": 15,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -17708,7 +17724,7 @@
   },
   "Drimble Asten": {
    "ok": true,
-   "aantal": 6,
+   "aantal": 7,
    "fout": ""
   },
   "Drimble Someren": {
@@ -20978,6 +20994,10 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3011": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3013": {
    "gem": [],
    "datum": "2026-05-27"
@@ -20986,31 +21006,23 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3018": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3020": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3025": {
+  "ECLI:NL:RVS:2026:3022": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3032": {
+  "ECLI:NL:RVS:2026:3027": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3033": {
+  "ECLI:NL:RVS:2026:3040": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3039": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3055": {
+  "ECLI:NL:RVS:2026:3048": {
    "gem": [],
    "datum": "2026-05-27"
   }
