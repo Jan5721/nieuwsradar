@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "14-12-2026 10:11",
+ "bijgewerkt": "14-12-2026 10:31",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65225/schaakvereniging-deurne-houdt-kersttoernooi-voor-senioren": {
    "titel": "Schaakvereniging Deurne houdt kersttoernooi voor senioren",
@@ -1418,7 +1418,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 10:07"
@@ -1897,7 +1897,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 10:07"
@@ -1965,7 +1965,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 10:07"
@@ -1982,7 +1982,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 10:07"
@@ -2157,6 +2157,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 14:08"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6037641/saneringsplan-verkeerslawaai-someren-en-lierop-ter-inzage": {
+   "titel": "Saneringsplan verkeerslawaai Someren en Lierop ter inzage",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037641/saneringsplan-verkeerslawaai-someren-en-lierop-ter-inzage",
+   "tekst": "7 december 2026 De gemeente Someren heeft het ontwerp-saneringsprogramma voor verkeerslawaai in delen van Someren en Lierop gepubliceerd. Het plan ligt vanaf",
+   "datum": "2026-12-14T09:27:14.266667+00:00",
+   "eerst_gezien": "2026-12-14T09:27:14.266667+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 10:27"
   },
   "https://www.omroepbrabant.nl/nieuws/6037593/fietser-gewond-bij-aanrijding-in-someren": {
    "titel": "Fietser gewond bij aanrijding in Someren",
@@ -5125,23 +5142,6 @@
    "prio": true,
    "tijd": "13-12 13:58"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226122503a2somerenrit148701": {
-   "titel": "A2 Someren Rit: 148701",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226122503a2somerenrit148701",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-13T12:25:03+01:00",
-   "eerst_gezien": "2026-12-13T11:29:59.910540+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "13-12 12:25"
-  },
   "https://112brabant.nl/2026/12/13/video/automobilist-gewond-na-crash-in-sloot/": {
    "titel": "Automobilist gewond na crash in sloot",
    "link": "https://112brabant.nl/2026/12/13/video/automobilist-gewond-na-crash-in-sloot/",
@@ -5175,6 +5175,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226122503a2somerenrit148701": {
+   "titel": "A2 Someren Rit: 148701",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226122503a2somerenrit148701",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-13T12:25:03+01:00",
+   "eerst_gezien": "2026-12-13T11:29:59.910540+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "13-12 12:25"
   },
   "https://www.omroepbrabant.nl/nieuws/6037244/vergunning-verleend-voor-renovatie-aan-mijnenweg-in-neerkant": {
    "titel": "Vergunning verleend voor renovatie aan Mijnenweg in Neerkant deurne",
@@ -5260,23 +5277,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "13-12 11:34"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6036717/deurne-wijst-50-parkeerplaatsen-aan-voor-elektrische-autos": {
-   "titel": "Deurne wijst 50 parkeerplaatsen aan voor elektrische auto's",
-   "link": "https://www.omroepbrabant.nl/nieuws/6036717/deurne-wijst-50-parkeerplaatsen-aan-voor-elektrische-autos",
-   "tekst": "30 november 2026 De gemeente Deurne heeft besloten om 50 parkeerplaatsen te reserveren voor het opladen van elektrische auto's. Het besluit is op donderdag 26 november 2026 genomen.",
-   "datum": "2026-12-07T09:21:08.601679+00:00",
-   "eerst_gezien": "2026-12-07T09:21:08.601679+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 10:21"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108898678/controles-garageboxen-helmond-35-kilo-illegaal-vuurwerk-harddrugs-vapes-namaakproducten-en-illegale-bewoning-aangetroffen.html": {
    "titel": "Controles garageboxen Helmond: 35 kilo illegaal vuurwerk, harddrugs, vapes, namaakproducten en illegale bewoning aangetroffen",
@@ -7414,23 +7414,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 05:56"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226101855a2astenrit148205": {
-   "titel": "A2 Asten Rit: 148205",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226101855a2astenrit148205",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T10:18:55+01:00",
-   "eerst_gezien": "2026-12-12T09:32:30.511822+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 10:18"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108851835/nieuwbouwproject-groeneweg-someren-heide-komt-steeds-dichterbij-inschrijven-mogelijk-vanaf-voorjaar-2027.html": {
    "titel": "Nieuwbouwproject Groeneweg Someren-Heide komt steeds dichterbij: inschrijven mogelijk vanaf voorjaar 2027",
@@ -17752,155 +17735,6 @@
    "prio": false,
    "tijd": "07-12 10:53"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108829183/scooterrijder-61-rijdt-onder-invloed-van-verdovende-middelen-door-helmond.html": {
-   "titel": "Scooterrijder (61) rijdt onder invloed van verdovende middelen door Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108829183/scooterrijder-61-rijdt-onder-invloed-van-verdovende-middelen-door-helmond.html",
-   "tekst": "",
-   "datum": "2026-12-07T09:19:03+00:00",
-   "eerst_gezien": "2026-12-07T09:21:08.601679+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 10:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108829182/weeffabriek-wil-meer-couleur-locale-elke-geldroppenaar-moet-ons-minimaal-een-keer-per-jaar-bezoeken.html": {
-   "titel": "Weeffabriek wil meer couleur locale; `Elke Geldroppenaar moet ons minimaal één keer per jaar bezoeken`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108829182/weeffabriek-wil-meer-couleur-locale-elke-geldroppenaar-moet-ons-minimaal-een-keer-per-jaar-bezoeken.html",
-   "tekst": "",
-   "datum": "2026-12-07T09:19:03+00:00",
-   "eerst_gezien": "2026-12-07T09:21:08.601679+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 10:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108829180/21e-kerstshow-mierlose-rolschaatsvereniging.html": {
-   "titel": "21e kerstshow Mierlose rolschaatsvereniging",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108829180/21e-kerstshow-mierlose-rolschaatsvereniging.html",
-   "tekst": "",
-   "datum": "2026-12-07T09:19:03+00:00",
-   "eerst_gezien": "2026-12-07T09:21:08.601679+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 10:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108829179/brabantse-carnavalsverkiezing-2027-stuur-nu-je-nummer-in.html": {
-   "titel": "Brabantse carnavalsverkiezing 2027: stuur nu je nummer in!",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108829179/brabantse-carnavalsverkiezing-2027-stuur-nu-je-nummer-in.html",
-   "tekst": "",
-   "datum": "2026-12-07T09:19:03+00:00",
-   "eerst_gezien": "2026-12-07T09:21:08.601679+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 10:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108829122/weeffabriek-wil-meer-couleur-locale-elke-geldroppenaar-moet-ons-minimaal-een-keer-per-jaar-bezoeken.html": {
-   "titel": "Weeffabriek wil meer couleur locale; `Elke Geldroppenaar moet ons minimaal één keer per jaar bezoeken`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108829122/weeffabriek-wil-meer-couleur-locale-elke-geldroppenaar-moet-ons-minimaal-een-keer-per-jaar-bezoeken.html",
-   "tekst": "",
-   "datum": "2026-12-07T09:13:26+00:00",
-   "eerst_gezien": "2026-12-07T09:21:08.601679+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://www.omroepbrabant.nl/nieuws/6036716/vergunning-verleend-voor-mantelzorgwoning-in-helenaveen": {
-   "titel": "Vergunning verleend voor mantelzorgwoning in Helenaveen",
-   "link": "https://www.omroepbrabant.nl/nieuws/6036716/vergunning-verleend-voor-mantelzorgwoning-in-helenaveen",
-   "tekst": "30 november 2026 De gemeente Deurne heeft op donderdag 26 november 2026 een gewijzigde vergunning verleend voor het plaatsen van een mantelzorgwoning aan de Soemeersingel 99a in Helenaveen.",
-   "datum": "2026-12-07T09:21:08.601679+00:00",
-   "eerst_gezien": "2026-12-07T09:21:08.601679+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 10:21"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108829120/21e-kerstshow-mierlose-rolschaatsvereniging.html": {
-   "titel": "21e kerstshow Mierlose rolschaatsvereniging",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108829120/21e-kerstshow-mierlose-rolschaatsvereniging.html",
-   "tekst": "",
-   "datum": "2026-12-07T09:13:26+00:00",
-   "eerst_gezien": "2026-12-07T09:21:08.601679+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108829119/brabantse-carnavalsverkiezing-2027-stuur-nu-je-nummer-in.html": {
-   "titel": "Brabantse carnavalsverkiezing 2027: stuur nu je nummer in!",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108829119/brabantse-carnavalsverkiezing-2027-stuur-nu-je-nummer-in.html",
-   "tekst": "",
-   "datum": "2026-12-07T09:13:25+00:00",
-   "eerst_gezien": "2026-12-07T09:21:08.601679+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108829110/scooterrijder-61-rijdt-onder-invloed-van-verdovende-middelen-door-helmond.html": {
-   "titel": "Scooterrijder (61) rijdt onder invloed van verdovende middelen door Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108829110/scooterrijder-61-rijdt-onder-invloed-van-verdovende-middelen-door-helmond.html",
-   "tekst": "",
-   "datum": "2026-12-07T09:11:18+00:00",
-   "eerst_gezien": "2026-12-07T09:21:08.601679+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten",
@@ -17972,7 +17806,7 @@
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 25,
+   "aantal": 26,
    "fout": ""
   },
   "Gemeente Helmond": {
@@ -18037,7 +17871,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 27,
    "fout": ""
   },
   "112Brabant": {
@@ -21281,10 +21115,6 @@
    "gem": [],
    "datum": "2026-05-22"
   },
-  "ECLI:NL:RVS:2026:2934": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
   "ECLI:NL:RVS:2026:2947": {
    "gem": [],
    "datum": "2026-05-27"
@@ -21293,27 +21123,19 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3009": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3010": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3013": {
+  "ECLI:NL:RVS:2026:3015": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3020": {
+  "ECLI:NL:RVS:2026:3022": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3023": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3027": {
+  "ECLI:NL:RVS:2026:3033": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21321,7 +21143,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3055": {
+  "ECLI:NL:RVS:2026:3046": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21329,21 +21151,17 @@
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6037": {
+  "ECLI:NL:RVS:2026:6043": {
    "gem": [],
    "datum": "2026-10-15"
   },
-  "ECLI:NL:RVS:2025:6327": {
+  "ECLI:NL:RVS:2026:3871": {
    "gem": [],
-   "datum": "2025-12-24"
+   "datum": "2026-07-02"
   },
-  "ECLI:NL:RVS:2026:6229": {
+  "ECLI:NL:RVS:2026:5884": {
    "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:5794": {
-   "gem": [],
-   "datum": "2026-09-30"
+   "datum": "2026-10-06"
   }
  }
 }
