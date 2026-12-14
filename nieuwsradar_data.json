@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "14-12-2026 14:19",
+ "bijgewerkt": "14-12-2026 14:38",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65233/in-beeld-ijspret-barst-los-in-deurne": {
    "titel": "In beeld: IJspret barst los in Deurne",
@@ -650,7 +650,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 14:00"
@@ -2191,6 +2191,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 15:35"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6037683/bebouwde-komgrens-someren-eind-schuift-op": {
+   "titel": "Bebouwde komgrens Someren-Eind schuift op",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037683/bebouwde-komgrens-someren-eind-schuift-op",
+   "tekst": "7 december 2026 De bebouwde komgrens van Someren-Eind wordt aangepast. Woningbouwlocatie Goede Vaart en het bedrijventerrein Het Vaartje vallen hierdoor binnen de kom. Dit heeft gevolgen voor de verkeersregels en inwoners.",
+   "datum": "2026-12-14T13:34:54.423171+00:00",
+   "eerst_gezien": "2026-12-14T13:34:54.423171+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 14:34"
   },
   "https://www.omroepbrabant.nl/nieuws/6037641/saneringsplan-verkeerslawaai-someren-en-lierop-ter-inzage": {
    "titel": "Saneringsplan verkeerslawaai Someren en Lierop ter inzage",
@@ -4024,7 +4041,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 14:13"
@@ -4042,7 +4059,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4659,6 +4676,23 @@
    "prio": false,
    "tijd": "10-12 16:53"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#141226142639a2helmondrit149224": {
+   "titel": "A2 Helmond Rit: 149224",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#141226142639a2helmondrit149224",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-14T14:26:39+01:00",
+   "eerst_gezien": "2026-12-14T13:34:54.423171+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "14-12 14:26"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#141226140359a2helmondrit149211": {
    "titel": "A2 Helmond Rit: 149211",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#141226140359a2helmondrit149211",
@@ -4671,7 +4705,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "14-12 14:03"
@@ -5135,23 +5169,6 @@
    "prio": false,
    "tijd": "13-12 17:11"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226165940a2somerenrit148803": {
-   "titel": "A2 Someren Rit: 148803",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226165940a2somerenrit148803",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-13T16:59:40+01:00",
-   "eerst_gezien": "2026-12-13T16:37:30.356772+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "13-12 16:59"
-  },
   "https://112brabant.nl/2026/12/13/video/automobilist-gewond-na-crash-in-sloot/": {
    "titel": "Automobilist gewond na crash in sloot",
    "link": "https://112brabant.nl/2026/12/13/video/automobilist-gewond-na-crash-in-sloot/",
@@ -5168,6 +5185,40 @@
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 09:45"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226165940a2somerenrit148803": {
+   "titel": "A2 Someren Rit: 148803",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226165940a2somerenrit148803",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-13T16:59:40+01:00",
+   "eerst_gezien": "2026-12-13T16:37:30.356772+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "13-12 16:59"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108901878/nederlands-kampioen-goochelen-speelt-de-magische-kast-in-asten.html": {
    "titel": "Nederlands kampioen goochelen speelt De magische kast in Asten",
@@ -5283,23 +5334,6 @@
    "dagen": 2,
    "prio": true,
    "tijd": "13-12 16:17"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "18-11 01:00"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108901697/vrouw-in-helmond-vertrouwt-pakketje-met-opschrift-dangerous-niet-politie-doet-pikante-ontdekking.html": {
    "titel": "Vrouw in Helmond vertrouwt pakketje met opschrift `dangerous` niet, politie doet pikante ontdekking",
@@ -16340,23 +16374,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.ed.nl/someren/gemeente-someren-wijst-inwoners-op-buitenbeter-app-voor-meldingen~a2de4495/": {
-   "titel": "Gemeente Someren wijst inwoners op BuitenBeter-app voor meldingen",
-   "link": "https://www.ed.nl/someren/gemeente-someren-wijst-inwoners-op-buitenbeter-app-voor-meldingen~a2de4495/",
-   "tekst": "De gemeente Someren wijst inwoners op de BuitenBeter-app voor meldingen over problemen op straat. Met de app kunnen onder meer kapotte lantaarnpalen, omgevallen bomen en achtergelaten vuilniszakken rechtstreeks bij de gemeente worden gemeld.",
-   "datum": "2026-12-07T13:28:00+00:00",
-   "eerst_gezien": "2026-12-07T12:31:00.336140+00:00",
-   "bron": "ED Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 14:28"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108841999/ondernemers-tijdelijk-in-vroegere-gemeentehuis-mierlo.html": {
    "titel": "Ondernemers tijdelijk in vroegere gemeentehuis Mierlo",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108841999/ondernemers-tijdelijk-in-vroegere-gemeentehuis-mierlo.html",
@@ -17419,23 +17436,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108831437/cultuurcafe-ontvangt-achter-de-schermen-werkers-van-anastasia.html": {
-   "titel": "Cultuurcafé ontvangt achter-de-schermen-werkers van Anastasia",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108831437/cultuurcafe-ontvangt-achter-de-schermen-werkers-van-anastasia.html",
-   "tekst": "",
-   "datum": "2026-12-07T13:25:13+00:00",
-   "eerst_gezien": "2026-12-07T13:27:27.943805+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 14:25"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108832722/steeds-meer-deurnenaren-willen-een-gedenkbos-maar-waar-moet-dat-komen.html": {
    "titel": "Steeds meer Deurnenaren willen een gedenkbos, maar waar moet dat komen'",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108832722/steeds-meer-deurnenaren-willen-een-gedenkbos-maar-waar-moet-dat-komen.html",
@@ -17558,7 +17558,7 @@
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 27,
+   "aantal": 28,
    "fout": ""
   },
   "Gemeente Helmond": {
@@ -17632,9 +17632,9 @@
    "fout": ""
   },
   "Raad van State": {
-   "ok": false,
-   "aantal": 0,
-   "fout": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+   "ok": true,
+   "aantal": 1,
+   "fout": ""
   },
   "Raad van State persagenda": {
    "ok": true,
@@ -20518,6 +20518,406 @@
   "ECLI:NL:RVS:2026:7264": {
    "gem": [],
    "datum": "2026-12-09"
+  },
+  "ECLI:NL:RVS:2024:5478": {
+   "gem": [],
+   "datum": "2024-12-18"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:6328": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:5784": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5894": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5494": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5481": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5804": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5787": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5793": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5788": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2020:3159": {
+   "gem": [],
+   "datum": "2020-01-07"
+  },
+  "ECLI:NL:RVS:2026:2145": {
+   "gem": [],
+   "datum": "2026-04-22"
+  },
+  "ECLI:NL:RVS:2026:6094": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5360": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5216": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5776": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:6134": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6227": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5857": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5865": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5889": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5861": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5876": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5878": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5880": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5885": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5981": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5953": {
+   "gem": [],
+   "datum": "2026-10-09"
+  },
+  "ECLI:NL:RVS:2026:5971": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:6002": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:5955": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5962": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5963": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5965": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6065": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6068": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6069": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6070": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6071": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6072": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6074": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6075": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6076": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6079": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6082": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6083": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6084": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6095": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6096": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6098": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:3962": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3963": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3964": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3965": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3970": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:745": {
+   "gem": [],
+   "datum": "2026-02-11"
+  },
+  "ECLI:NL:RVS:2026:1814": {
+   "gem": [],
+   "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:629": {
+   "gem": [],
+   "datum": "2026-02-04"
+  },
+  "ECLI:NL:RVS:2026:2964": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:2971": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:3004": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:2721": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2722": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2723": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2788": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2789": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2793": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2806": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2810": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2811": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2812": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2820": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2822": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2823": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2872": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2874": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2875": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2876": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2843": {
+   "gem": [],
+   "datum": "2026-05-21"
+  },
+  "ECLI:NL:RVS:2026:2944": {
+   "gem": [],
+   "datum": "2026-05-21"
+  },
+  "ECLI:NL:RVS:2026:2858": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2866": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2878": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2879": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2931": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2933": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2934": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2947": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3008": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3009": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3010": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3011": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3013": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3015": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3018": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3020": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3022": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3025": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3027": {
+   "gem": [],
+   "datum": "2026-05-27"
   }
  }
 }
