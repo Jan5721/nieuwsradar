@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "14-12-2026 16:15",
+ "bijgewerkt": "14-12-2026 16:35",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65235/nieuwjaarsfooi-voor-de-bezorger-van-het-weekblad-voor-deurne": {
    "titel": "Nieuwjaarsfooi voor de bezorger van het Weekblad voor Deurne",
@@ -424,7 +424,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 15:55"
@@ -648,7 +648,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 15:51"
@@ -872,7 +872,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 15:30"
@@ -4062,6 +4062,73 @@
    "prio": false,
    "tijd": "11-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108905279/rutger-van-barneveld-staat-erin-frans-bauer-al-15-jaar-niet-en-nog-meer-brabantse-top-2000-feitjes.html": {
+   "titel": "Rutger van Barneveld staat erin, Frans Bauer al 15 jaar niet (en nog meer Brabantse Top 2000-feitjes)",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108905279/rutger-van-barneveld-staat-erin-frans-bauer-al-15-jaar-niet-en-nog-meer-brabantse-top-2000-feitjes.html",
+   "tekst": "",
+   "datum": "2026-12-14T15:25:14+00:00",
+   "eerst_gezien": "2026-12-14T15:31:01.572304+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 16:25"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108905225/is-het-jou-al-opgevallen-daarom-liggen-deze-matten-op-het-spoor.html": {
+   "titel": "Is het jou al opgevallen' Daarom liggen deze matten op het spoor",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108905225/is-het-jou-al-opgevallen-daarom-liggen-deze-matten-op-het-spoor.html",
+   "tekst": "",
+   "datum": "2026-12-14T15:19:04+00:00",
+   "eerst_gezien": "2026-12-14T15:31:01.572304+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 16:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108905190/geen-influencer-wel-8300-volgers-louis-klomp-maakt-van-eindhoven-een-verslavend-geschiedenisboek.html": {
+   "titel": "Geen influencer, wel 8300 volgers: Louis Klomp maakt van Eindhoven een verslavend geschiedenisboek",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108905190/geen-influencer-wel-8300-volgers-louis-klomp-maakt-van-eindhoven-een-verslavend-geschiedenisboek.html",
+   "tekst": "",
+   "datum": "2026-12-14T15:13:25+00:00",
+   "eerst_gezien": "2026-12-14T15:31:01.572304+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 16:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108905188/is-het-jou-al-opgevallen-daarom-liggen-deze-matten-op-het-spoor.html": {
+   "titel": "Is het jou al opgevallen' Daarom liggen deze matten op het spoor",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108905188/is-het-jou-al-opgevallen-daarom-liggen-deze-matten-op-het-spoor.html",
+   "tekst": "",
+   "datum": "2026-12-14T15:13:25+00:00",
+   "eerst_gezien": "2026-12-14T15:31:01.572304+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108905054/geen-treinen-tussen-eindhoven-en-boxtel-door-spoorwerkzaamheden.html": {
    "titel": "Geen treinen tussen Eindhoven en Boxtel door spoorwerkzaamheden",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108905054/geen-treinen-tussen-eindhoven-en-boxtel-door-spoorwerkzaamheden.html",
@@ -4074,7 +4141,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 16:01"
@@ -4091,10 +4158,9 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 16:01"
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108904975/heet-van-de-herdgang-poll-welke-club-is-de-belangrijkste-concurrent-van-psv-in-de-strijd-om-de-landstitel.html": {
    "titel": "Heet van de Herdgang | Poll: Welke club is de belangrijkste concurrent van PSV in de strijd om de landstitel'",
@@ -4260,57 +4326,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108903573/na-de-dood-van-zijn-geliefde-alja-stierf-cafe-altstadt-oprichter-bart-81-aan-een-gebroken-hart.html": {
-   "titel": "Na de dood van zijn geliefde Alja stierf Café Altstadt-oprichter Bart (81) aan een gebroken hart",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108903573/na-de-dood-van-zijn-geliefde-alja-stierf-cafe-altstadt-oprichter-bart-81-aan-een-gebroken-hart.html",
-   "tekst": "",
-   "datum": "2026-12-14T11:49:07+00:00",
-   "eerst_gezien": "2026-12-14T11:59:37.402656+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 12:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108903503/live-snelle-herkansing-voor-helmond-sport-om-iets-aan-negatieve-uitreeks-te-doen.html": {
-   "titel": "LIVE | Snelle herkansing voor Helmond Sport om iets aan negatieve uitreeks te doen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108903503/live-snelle-herkansing-voor-helmond-sport-om-iets-aan-negatieve-uitreeks-te-doen.html",
-   "tekst": "",
-   "datum": "2026-12-14T11:36:06+00:00",
-   "eerst_gezien": "2026-12-14T11:40:45.764880+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 12:36"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108903382/oprichter-van-cafe-altstadt-bart-van-heck-81-hield-van-muziek-en-het-goede-leven-hij-kon-niet-zonder-alja.html": {
-   "titel": "Oprichter van Café Altstadt Bart van Heck (81) hield van muziek en het goede leven: `Hij kon niet zonder Alja`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108903382/oprichter-van-cafe-altstadt-bart-van-heck-81-hield-van-muziek-en-het-goede-leven-hij-kon-niet-zonder-alja.html",
-   "tekst": "",
-   "datum": "2026-12-14T11:19:03+00:00",
-   "eerst_gezien": "2026-12-14T11:22:01.261765+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 12:19"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108901803/twee-kerstconcerten-met-klassieke-muziek-in-willibrorduskerk-deurne.html": {
    "titel": "Twee kerstconcerten met klassieke muziek in Willibrorduskerk Deurne",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108901803/twee-kerstconcerten-met-klassieke-muziek-in-willibrorduskerk-deurne.html",
@@ -4442,7 +4457,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4742,6 +4757,23 @@
    "prio": false,
    "tijd": "10-12 16:53"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#141226162628a1helmondrit149281": {
+   "titel": "A1 Helmond Rit: 149281",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#141226162628a1helmondrit149281",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-14T16:26:28+01:00",
+   "eerst_gezien": "2026-12-14T15:31:01.572304+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "14-12 16:26"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#141226160059a2helmondrit149272": {
    "titel": "A2 Helmond Rit: 149272",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#141226160059a2helmondrit149272",
@@ -4754,7 +4786,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "14-12 16:00"
@@ -4771,7 +4803,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "14-12 15:42"
@@ -4788,7 +4820,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "14-12 15:39"
@@ -4805,7 +4837,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "14-12 15:38"
@@ -4822,7 +4854,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "14-12 15:31"
@@ -5217,6 +5249,57 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108903573/na-de-dood-van-zijn-geliefde-alja-stierf-cafe-altstadt-oprichter-bart-81-aan-een-gebroken-hart.html": {
+   "titel": "Na de dood van zijn geliefde Alja stierf Café Altstadt-oprichter Bart (81) aan een gebroken hart",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108903573/na-de-dood-van-zijn-geliefde-alja-stierf-cafe-altstadt-oprichter-bart-81-aan-een-gebroken-hart.html",
+   "tekst": "",
+   "datum": "2026-12-14T11:49:07+00:00",
+   "eerst_gezien": "2026-12-14T11:59:37.402656+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 12:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108903503/live-snelle-herkansing-voor-helmond-sport-om-iets-aan-negatieve-uitreeks-te-doen.html": {
+   "titel": "LIVE | Snelle herkansing voor Helmond Sport om iets aan negatieve uitreeks te doen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108903503/live-snelle-herkansing-voor-helmond-sport-om-iets-aan-negatieve-uitreeks-te-doen.html",
+   "tekst": "",
+   "datum": "2026-12-14T11:36:06+00:00",
+   "eerst_gezien": "2026-12-14T11:40:45.764880+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 12:36"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108903382/oprichter-van-cafe-altstadt-bart-van-heck-81-hield-van-muziek-en-het-goede-leven-hij-kon-niet-zonder-alja.html": {
+   "titel": "Oprichter van Café Altstadt Bart van Heck (81) hield van muziek en het goede leven: `Hij kon niet zonder Alja`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108903382/oprichter-van-cafe-altstadt-bart-van-heck-81-hield-van-muziek-en-het-goede-leven-hij-kon-niet-zonder-alja.html",
+   "tekst": "",
+   "datum": "2026-12-14T11:19:03+00:00",
+   "eerst_gezien": "2026-12-14T11:22:01.261765+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 12:19"
   },
   "https://www.omroepbrabant.nl/nieuws/6036366/nieuw-snelfietspad-geopend-maar-gebruikers-houden-van-dit-pad": {
    "titel": "Nieuw snelfietspad geopend, maar gebruikers houden van dit pad",
@@ -7535,23 +7618,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 07:37"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226162347a2astenrit148344": {
-   "titel": "A2 Asten Rit: 148344",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226162347a2astenrit148344",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T16:23:47+01:00",
-   "eerst_gezien": "2026-12-12T15:41:51.826663+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 16:23"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108894389/het-was-een-bizar-jaar-voor-maickel-maar-zijn-recordpoging-is-nog-niet-officieel-is-bevestigd-dat-is-echt-een-waas-voor.html": {
    "titel": "Het was een bizar jaar voor Maickel, maar zijn recordpoging is nog niet officieel is bevestigd: `Dat is echt een waas voor...",
@@ -17503,23 +17569,6 @@
    "prio": false,
    "tijd": "07-12 16:31"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108832434/brabant-laatste-provincie-waar-het-verboden-is-om-water-uit-de-sloot-te-halen-op-veertien-plekken-mag-het-niet.html": {
-   "titel": "Brabant laatste provincie waar het verboden is om water uit de sloot te halen: op veertien plekken mag het niet",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108832434/brabant-laatste-provincie-waar-het-verboden-is-om-water-uit-de-sloot-te-halen-op-veertien-plekken-mag-het-niet.html",
-   "tekst": "",
-   "datum": "2026-12-07T15:13:25+00:00",
-   "eerst_gezien": "2026-12-07T15:39:13.491804+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 16:13"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108832722/steeds-meer-deurnenaren-willen-een-gedenkbos-maar-waar-moet-dat-komen.html": {
    "titel": "Steeds meer Deurnenaren willen een gedenkbos, maar waar moet dat komen'",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108832722/steeds-meer-deurnenaren-willen-een-gedenkbos-maar-waar-moet-dat-komen.html",
@@ -17654,7 +17703,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 15,
+   "aantal": 16,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -17674,7 +17723,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 27,
+   "aantal": 28,
    "fout": ""
   },
   "112Brabant": {
@@ -20950,25 +20999,65 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3018": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3020": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3022": {
+  "ECLI:NL:RVS:2026:3032": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3023": {
+  "ECLI:NL:RVS:2026:3033": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3027": {
+  "ECLI:NL:RVS:2026:3034": {
    "gem": [],
    "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3039": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3040": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3048": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2024:5481": {
+   "gem": [],
+   "datum": "2024-11-20"
+  },
+  "ECLI:NL:RVS:2026:6003": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6006": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2024:1174": {
+   "gem": [],
+   "datum": "2024-03-27"
+  },
+  "ECLI:NL:RVS:2026:3192": {
+   "gem": [],
+   "datum": "2026-06-03"
+  },
+  "ECLI:NL:RVS:2026:4444": {
+   "gem": [],
+   "datum": "2026-07-29"
+  },
+  "ECLI:NL:RVS:2026:5378": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:6186": {
+   "gem": [],
+   "datum": "2026-10-22"
   }
  }
 }
