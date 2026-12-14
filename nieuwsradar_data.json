@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "14-12-2026 18:13",
+ "bijgewerkt": "14-12-2026 18:31",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65235/nieuwjaarsfooi-voor-de-bezorger-van-het-weekblad-voor-deurne": {
    "titel": "Nieuwjaarsfooi voor de bezorger van het Weekblad voor Deurne",
@@ -826,23 +826,6 @@
    "prio": false,
    "tijd": "14-12 17:30"
   },
-  "https://www.ed.nl/deurne/bewoners-snappen-de-overlast-maar-zijn-toch-verrast-door-samenscholingsverbod-deurne~ab7215e6/": {
-   "titel": "Bewoners snappen de overlast, maar zijn toch verrast door samenscholingsverbod Deurne",
-   "link": "https://www.ed.nl/deurne/bewoners-snappen-de-overlast-maar-zijn-toch-verrast-door-samenscholingsverbod-deurne~ab7215e6/",
-   "tekst": "Het is stil in de Deurnese wijk Koolhof. „Normaal verzamelen de jongens zich hier wel rond een uur of vijf, half zes”, weet eigenaar Roy Daoud van De Koolhof Market.",
-   "datum": "2026-12-13T09:45:54+00:00",
-   "eerst_gezien": "2026-12-13T10:14:15.454295+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "13-12 10:45"
-  },
   "https://www.ed.nl/asten/verhuiscijfers-cbs-zes-op-de-tien-verhuizers-in-asten-is-import~ad537a1a/": {
    "titel": "Verhuiscijfers CBS: zes op de tien verhuizers in Asten is 'import'",
    "link": "https://www.ed.nl/asten/verhuiscijfers-cbs-zes-op-de-tien-verhuizers-in-asten-is-import~ad537a1a/",
@@ -859,6 +842,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 17:30"
+  },
+  "https://www.ed.nl/deurne/bewoners-snappen-de-overlast-maar-zijn-toch-verrast-door-samenscholingsverbod-deurne~ab7215e6/": {
+   "titel": "Bewoners snappen de overlast, maar zijn toch verrast door samenscholingsverbod Deurne",
+   "link": "https://www.ed.nl/deurne/bewoners-snappen-de-overlast-maar-zijn-toch-verrast-door-samenscholingsverbod-deurne~ab7215e6/",
+   "tekst": "Het is stil in de Deurnese wijk Koolhof. „Normaal verzamelen de jongens zich hier wel rond een uur of vijf, half zes”, weet eigenaar Roy Daoud van De Koolhof Market.",
+   "datum": "2026-12-13T09:45:54+00:00",
+   "eerst_gezien": "2026-12-13T10:14:15.454295+00:00",
+   "bron": "ED Asten",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "13-12 10:45"
   },
   "https://www.ed.nl/someren/verhuiscijfers-cbs-helft-van-de-verhuizers-in-someren-is-import~a8de12e1/": {
    "titel": "Verhuiscijfers CBS: helft van de verhuizers in Someren is 'import'",
@@ -4090,7 +4090,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 17:49"
@@ -4107,7 +4107,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4777,6 +4777,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#141226181107a2astenrit149333": {
+   "titel": "A2 Asten Rit: 149333",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#141226181107a2astenrit149333",
+   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-14T18:11:07+01:00",
+   "eerst_gezien": "2026-12-14T17:28:21.406511+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "14-12 18:11"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#141226175806a2helmondrit149327": {
    "titel": "A2 Helmond Rit: 149327",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#141226175806a2helmondrit149327",
@@ -4789,7 +4806,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "14-12 17:58"
@@ -5401,24 +5418,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.omroepbrabant.nl/nieuws/6036816/vrachtwagens-en-autos-botsen-op-elkaar-weg-tussen-helmond-en-deurne-dicht": {
-   "titel": "Vrachtwagens en auto's botsen op elkaar, weg tussen Helmond en Deurne dicht",
-   "link": "https://www.omroepbrabant.nl/nieuws/6036816/vrachtwagens-en-autos-botsen-op-elkaar-weg-tussen-helmond-en-deurne-dicht",
-   "tekst": "VIDEO 30 november 2026 Vier voertuigen zijn maandag in de avondspits op elkaar gebotst op de Helmondsingel in Deurne. De weg tussen Deurne en Helmond is afgesloten omdat twee vrachtwagens getakeld moeten worden.",
-   "datum": "2026-12-07T17:15:03.401326+00:00",
-   "eerst_gezien": "2026-12-07T17:15:03.401326+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Helmond",
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 18:15"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108904539/zeven-aanhoudingen-bij-inval-in-shishalounge-in-eindhoven-politie-onderzoekt-witwassen-en-illegaal-gokken.html": {
    "titel": "Zeven aanhoudingen bij inval in shishalounge in Eindhoven, politie onderzoekt witwassen en illegaal gokken",
@@ -7699,23 +7698,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226181605a1astenrit148385": {
-   "titel": "A1 Asten Rit: 148385",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226181605a1astenrit148385",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T18:16:05+01:00",
-   "eerst_gezien": "2026-12-12T17:18:11.641732+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "12-12 18:16"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108894819/asten-wil-een-rechtstreekse-bus-naar-ns-station-deurne-zodat-omrijden-via-helmond-niet-meer-nodig-is.html": {
    "titel": "Asten wil een rechtstreekse bus naar NS-station Deurne, zodat omrijden via Helmond niet meer nodig is",
@@ -17697,23 +17679,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108833638/formule-1-kenners-raken-niet-uitgepraat-over-weergaloze-max-verstappen-hij-is-nu-al-de-titelfavoriet-voor-2027.html": {
-   "titel": "Formule 1-kenners raken niet uitgepraat over `weergaloze` Max Verstappen: `Hij is nu al de titelfavoriet voor 2027`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108833638/formule-1-kenners-raken-niet-uitgepraat-over-weergaloze-max-verstappen-hij-is-nu-al-de-titelfavoriet-voor-2027.html",
-   "tekst": "",
-   "datum": "2026-12-07T17:13:26+00:00",
-   "eerst_gezien": "2026-12-07T17:15:03.401326+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 18:13"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten",
@@ -17750,12 +17715,12 @@
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 2,
+   "aantal": 1,
    "fout": ""
   },
   "ED Asten": {
    "ok": true,
-   "aantal": 1,
+   "aantal": 2,
    "fout": ""
   },
   "ED Someren": {
@@ -17850,7 +17815,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 30,
+   "aantal": 31,
    "fout": ""
   },
   "112Brabant": {
@@ -21078,6 +21043,10 @@
    "gem": [],
    "datum": "2026-05-22"
   },
+  "ECLI:NL:RVS:2026:2878": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
   "ECLI:NL:RVS:2026:2879": {
    "gem": [],
    "datum": "2026-05-22"
@@ -21086,11 +21055,23 @@
    "gem": [],
    "datum": "2026-05-22"
   },
+  "ECLI:NL:RVS:2026:2933": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
   "ECLI:NL:RVS:2026:2934": {
    "gem": [],
    "datum": "2026-05-22"
   },
-  "ECLI:NL:RVS:2026:3010": {
+  "ECLI:NL:RVS:2026:2947": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3008": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3009": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21098,7 +21079,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3020": {
+  "ECLI:NL:RVS:2026:3018": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21106,61 +21087,33 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3032": {
+  "ECLI:NL:RVS:2026:3025": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3033": {
+  "ECLI:NL:RVS:2026:3034": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3035": {
+  "ECLI:NL:RVS:2026:3039": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:5990": {
+  "ECLI:NL:RVS:2026:3046": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3050": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2024:5481": {
+   "gem": [],
+   "datum": "2024-11-20"
+  },
+  "ECLI:NL:RVS:2026:5984": {
    "gem": [],
    "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:5992": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:6050": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6115": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:4444": {
-   "gem": [],
-   "datum": "2026-07-29"
-  },
-  "ECLI:NL:RVS:2026:4486": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:6030": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:5732": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5493": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:4736": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2026:4191": {
-   "gem": [],
-   "datum": "2026-07-16"
   }
  }
 }
