@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "14-12-2026 06:57",
+ "bijgewerkt": "14-12-2026 07:15",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65225/schaakvereniging-deurne-houdt-kersttoernooi-voor-senioren": {
    "titel": "Schaakvereniging Deurne houdt kersttoernooi voor senioren",
@@ -3838,7 +3838,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 06:49"
@@ -4536,7 +4536,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "14-12 06:20"
@@ -5068,23 +5068,6 @@
    "prio": false,
    "tijd": "13-12 08:48"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226073703a2deurnerit148597": {
-   "titel": "A2 Deurne Rit: 148597",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226073703a2deurnerit148597",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-13T07:37:03+01:00",
-   "eerst_gezien": "2026-12-13T06:38:40.237832+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "13-12 07:37"
-  },
   "https://112brabant.nl/2026/12/13/video/automobilist-gewond-na-crash-in-sloot/": {
    "titel": "Automobilist gewond na crash in sloot",
    "link": "https://112brabant.nl/2026/12/13/video/automobilist-gewond-na-crash-in-sloot/",
@@ -5118,6 +5101,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226073703a2deurnerit148597": {
+   "titel": "A2 Deurne Rit: 148597",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226073703a2deurnerit148597",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-13T07:37:03+01:00",
+   "eerst_gezien": "2026-12-13T06:38:40.237832+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "13-12 07:37"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108900959/arrestatieteam-valt-midden-in-de-nacht-shishalounge-binnen-in-eindhoven-meerdere-bezoekers-afgevoerd.html": {
    "titel": "Arrestatieteam valt midden in de nacht shishalounge binnen in Eindhoven, meerdere bezoekers afgevoerd",
@@ -6888,23 +6888,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "12-12 07:52"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#121226070922a2helmondrit148156": {
-   "titel": "A2 Helmond Rit: 148156",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#121226070922a2helmondrit148156",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-12T07:09:22+01:00",
-   "eerst_gezien": "2026-12-12T06:16:28.583895+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "12-12 07:09"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108847295/grote-partij-namaakwasmiddel-ontdekt-in-someren.html": {
    "titel": "Grote partij namaakwasmiddel ontdekt in Someren",
@@ -17524,22 +17507,6 @@
    "prio": false,
    "tijd": "07-12 07:13"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108827820/arrestatieteam-valt-vroeg-in-de-ochtend-woning-in-eindhoven-binnen-verdachte-aangehouden-op-zolder.html": {
-   "titel": "Arrestatieteam valt vroeg in de ochtend woning in Eindhoven binnen, verdachte aangehouden op zolder",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108827820/arrestatieteam-valt-vroeg-in-de-ochtend-woning-in-eindhoven-binnen-verdachte-aangehouden-op-zolder.html",
-   "tekst": "",
-   "datum": "2026-12-07T06:01:06+00:00",
-   "eerst_gezien": "2026-12-07T06:13:02.704359+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108828446/waarom-brainport-oost-steeds-verder-weg-lijkt-te-raken-zes-gemeenten-zetten-de-handrem-erop.html": {
    "titel": "Waarom Brainport-Oost steeds verder weg lijkt te raken: zes gemeenten zetten de handrem erop",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108828446/waarom-brainport-oost-steeds-verder-weg-lijkt-te-raken-zes-gemeenten-zetten-de-handrem-erop.html",
@@ -17728,7 +17695,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 33,
+   "aantal": 32,
    "fout": ""
   },
   "112Brabant": {
@@ -21012,6 +20979,14 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3023": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3025": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3027": {
    "gem": [],
    "datum": "2026-05-27"
@@ -21020,7 +20995,23 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3033": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3034": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3035": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3039": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3040": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21031,6 +21022,178 @@
   "ECLI:NL:RVS:2026:3048": {
    "gem": [],
    "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3049": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3050": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3055": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3056": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2024:5481": {
+   "gem": [],
+   "datum": "2024-11-20"
+  },
+  "ECLI:NL:RVS:2026:5982": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5984": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5990": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5992": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5993": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:6003": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6004": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6006": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6007": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6010": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6017": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6019": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6025": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6036": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6037": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6043": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6044": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2024:4624": {
+   "gem": [],
+   "datum": "2024-11-13"
+  },
+  "ECLI:NL:RVS:2024:5438": {
+   "gem": [],
+   "datum": "2024-12-24"
+  },
+  "ECLI:NL:RVS:2024:1174": {
+   "gem": [],
+   "datum": "2024-03-27"
+  },
+  "ECLI:NL:RVS:2026:6049": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:3192": {
+   "gem": [],
+   "datum": "2026-06-03"
+  },
+  "ECLI:NL:RVS:2026:5919": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:6050": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6114": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6115": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6062": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:6106": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:6107": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:6109": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:6110": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:6118": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:6119": {
+   "gem": [],
+   "datum": "2026-10-19"
+  },
+  "ECLI:NL:RVS:2026:5900": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:6343": {
+   "gem": [
+    "Deurne"
+   ],
+   "titel": "Bij besluit van 21 december 2023 heeft het college van burgemeester en wethouders van Deurne aan New-ton B.V. een omgevingsvergunning verleend voor het bouwen van 10 appartementen in een monumentaal …",
+   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2026:6343",
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:4444": {
+   "gem": [],
+   "datum": "2026-07-29"
+  },
+  "ECLI:NL:RVS:2026:6346": {
+   "gem": [],
+   "datum": "2026-10-28"
   }
  }
 }
