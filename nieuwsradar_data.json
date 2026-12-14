@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "14-12-2026 11:10",
+ "bijgewerkt": "14-12-2026 11:29",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65225/schaakvereniging-deurne-houdt-kersttoernooi-voor-senioren": {
    "titel": "Schaakvereniging Deurne houdt kersttoernooi voor senioren",
@@ -839,7 +839,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 11:04"
@@ -1931,7 +1931,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 11:06"
@@ -17702,23 +17702,6 @@
    "prio": false,
    "tijd": "07-12 12:19"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108829809/op-zoek-naar-het-leukste-kersthuis-van-veldhoven-waar-moeten-we-zijn.html": {
-   "titel": "Op zoek naar het leukste kersthuis van Veldhoven: waar moeten we zijn'",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108829809/op-zoek-naar-het-leukste-kersthuis-van-veldhoven-waar-moeten-we-zijn.html",
-   "tekst": "",
-   "datum": "2026-12-07T10:25:15+00:00",
-   "eerst_gezien": "2026-12-07T10:37:42.470229+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 11:25"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108831000/eindhoven-halveert-de-ritprijs-en-ziet-deelvervoer-exploderen-maar-een-probleem-blijft-hardnekkig.html": {
    "titel": "Eindhoven halveert de ritprijs en ziet deelvervoer exploderen, maar één probleem blijft hardnekkig",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108831000/eindhoven-halveert-de-ritprijs-en-ziet-deelvervoer-exploderen-maar-een-probleem-blijft-hardnekkig.html",
@@ -17735,55 +17718,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "07-12 13:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108829744/ze-staan-soms-midden-op-het-fietspad-gestald-maar-deelfietsen-en-scooters-zijn-wel-steeds-populairder.html": {
-   "titel": "Ze staan soms midden op het fietspad gestald, maar deelfietsen en -scooters zijn wel steeds populairder",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108829744/ze-staan-soms-midden-op-het-fietspad-gestald-maar-deelfietsen-en-scooters-zijn-wel-steeds-populairder.html",
-   "tekst": "",
-   "datum": "2026-12-07T10:19:03+00:00",
-   "eerst_gezien": "2026-12-07T10:37:42.470229+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "07-12 11:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108829737/op-zoek-naar-het-leukste-kersthuis-van-veldhoven-waar-moeten-we-zijn.html": {
-   "titel": "Op zoek naar het leukste kersthuis van Veldhoven: waar moeten we zijn'",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108829737/op-zoek-naar-het-leukste-kersthuis-van-veldhoven-waar-moeten-we-zijn.html",
-   "tekst": "",
-   "datum": "2026-12-07T10:19:03+00:00",
-   "eerst_gezien": "2026-12-07T10:37:42.470229+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108829632/ze-staan-soms-midden-op-het-fietspad-gestald-maar-deelfietsen-en-scooters-zijn-wel-steeds-populairder.html": {
-   "titel": "Ze staan soms midden op het fietspad gestald, maar deelfietsen en -scooters zijn wel steeds populairder",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108829632/ze-staan-soms-midden-op-het-fietspad-gestald-maar-deelfietsen-en-scooters-zijn-wel-steeds-populairder.html",
-   "tekst": "",
-   "datum": "2026-12-07T10:13:26+00:00",
-   "eerst_gezien": "2026-12-07T10:19:13.322610+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
@@ -21193,11 +21127,19 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3022": {
+  "ECLI:NL:RVS:2026:3015": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3018": {
    "gem": [],
    "datum": "2026-05-27"
   },
   "ECLI:NL:RVS:2026:3023": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3032": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21206,10 +21148,6 @@
    "datum": "2026-05-27"
   },
   "ECLI:NL:RVS:2026:3034": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3035": {
    "gem": [],
    "datum": "2026-05-27"
   }
