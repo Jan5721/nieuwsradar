@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "14-12-2026 17:54",
+ "bijgewerkt": "14-12-2026 18:13",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65235/nieuwjaarsfooi-voor-de-bezorger-van-het-weekblad-voor-deurne": {
    "titel": "Nieuwjaarsfooi voor de bezorger van het Weekblad voor Deurne",
@@ -614,7 +614,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 17:30"
@@ -821,7 +821,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 17:30"
@@ -854,8 +854,8 @@
     "Asten"
    ],
    "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": true,
+   "betaald": false,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 17:30"
@@ -872,7 +872,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 17:30"
@@ -4078,6 +4078,39 @@
    "prio": false,
    "tijd": "11-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108905970/rutger-van-barneveld-erin-guus-meeuwis-behoort-tot-exclusief-clubje-en-nog-meer-bijzonderheden-uit-de-top-2000.html": {
+   "titel": "Rutger van Barneveld erin, Guus Meeuwis behoort tot exclusief clubje en nog meer bijzonderheden uit de Top 2000",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108905970/rutger-van-barneveld-erin-guus-meeuwis-behoort-tot-exclusief-clubje-en-nog-meer-bijzonderheden-uit-de-top-2000.html",
+   "tekst": "",
+   "datum": "2026-12-14T16:49:09+00:00",
+   "eerst_gezien": "2026-12-14T17:09:51.019992+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 17:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108905968/verhuiscijfers-cbs-helft-van-de-verhuizers-in-helmond-is-import.html": {
+   "titel": "Verhuiscijfers CBS: helft van de verhuizers in Helmond is ´import´",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108905968/verhuiscijfers-cbs-helft-van-de-verhuizers-in-helmond-is-import.html",
+   "tekst": "",
+   "datum": "2026-12-14T16:49:08+00:00",
+   "eerst_gezien": "2026-12-14T17:09:51.019992+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108905822/rutger-van-barneveld-erin-guus-meeuwis-behoort-tot-exclusief-clubje-en-nog-meer-bijzonderheden-uit-de-top-2000.html": {
    "titel": "Rutger van Barneveld erin, Guus Meeuwis behoort tot exclusief clubje en nog meer bijzonderheden uit de Top 2000",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108905822/rutger-van-barneveld-erin-guus-meeuwis-behoort-tot-exclusief-clubje-en-nog-meer-bijzonderheden-uit-de-top-2000.html",
@@ -4090,10 +4123,9 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 17:31"
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108905816/inzamelactie-dierenvoer-voor-oekraine.html": {
    "titel": "Inzamelactie dierenvoer voor Oekraïne",
@@ -4107,7 +4139,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 17:30"
@@ -4312,55 +4344,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 15:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108904857/twee-weken-voor-haar-verhuizing-ziet-ans-89-haar-appartement-in-vlammen-opgaan-dan-denk-je-dat-was-het-dan.html": {
-   "titel": "Twee weken voor haar verhuizing ziet Ans (89) haar appartement in vlammen opgaan: `Dan denk je: dat was het dan`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108904857/twee-weken-voor-haar-verhuizing-ziet-ans-89-haar-appartement-in-vlammen-opgaan-dan-denk-je-dat-was-het-dan.html",
-   "tekst": "",
-   "datum": "2026-12-14T14:31:05+00:00",
-   "eerst_gezien": "2026-12-14T14:51:52.512907+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 15:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108904854/heet-van-de-herdgang-poll-welke-club-is-de-belangrijkste-concurrent-van-psv-in-de-strijd-om-de-landstitel.html": {
-   "titel": "Heet van de Herdgang | Poll: Welke club is de belangrijkste concurrent van PSV in de strijd om de landstitel'",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108904854/heet-van-de-herdgang-poll-welke-club-is-de-belangrijkste-concurrent-van-psv-in-de-strijd-om-de-landstitel.html",
-   "tekst": "",
-   "datum": "2026-12-14T14:31:04+00:00",
-   "eerst_gezien": "2026-12-14T14:51:52.512907+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108904751/parochie-h-lambertus-houdt-kerstvieringen-in-helmond.html": {
-   "titel": "Parochie H. Lambertus houdt kerstvieringen in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108904751/parochie-h-lambertus-houdt-kerstvieringen-in-helmond.html",
-   "tekst": "",
-   "datum": "2026-12-14T14:19:04+00:00",
-   "eerst_gezien": "2026-12-14T14:30:57.038104+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108903897/bezoekers-maken-kans-op-prijzen-met-engeltjesspeurtocht-in-deurne.html": {
    "titel": "Bezoekers maken kans op prijzen met Engeltjesspeurtocht in Deurne",
@@ -4793,6 +4776,23 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#141226175806a2helmondrit149327": {
+   "titel": "A2 Helmond Rit: 149327",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#141226175806a2helmondrit149327",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-14T17:58:06+01:00",
+   "eerst_gezien": "2026-12-14T17:09:51.019992+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "14-12 17:58"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#141226171315a2astenrit149299": {
    "titel": "A2 Asten Rit: 149299",
@@ -5303,6 +5303,55 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108904857/twee-weken-voor-haar-verhuizing-ziet-ans-89-haar-appartement-in-vlammen-opgaan-dan-denk-je-dat-was-het-dan.html": {
+   "titel": "Twee weken voor haar verhuizing ziet Ans (89) haar appartement in vlammen opgaan: `Dan denk je: dat was het dan`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108904857/twee-weken-voor-haar-verhuizing-ziet-ans-89-haar-appartement-in-vlammen-opgaan-dan-denk-je-dat-was-het-dan.html",
+   "tekst": "",
+   "datum": "2026-12-14T14:31:05+00:00",
+   "eerst_gezien": "2026-12-14T14:51:52.512907+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 15:31"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108904854/heet-van-de-herdgang-poll-welke-club-is-de-belangrijkste-concurrent-van-psv-in-de-strijd-om-de-landstitel.html": {
+   "titel": "Heet van de Herdgang | Poll: Welke club is de belangrijkste concurrent van PSV in de strijd om de landstitel'",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108904854/heet-van-de-herdgang-poll-welke-club-is-de-belangrijkste-concurrent-van-psv-in-de-strijd-om-de-landstitel.html",
+   "tekst": "",
+   "datum": "2026-12-14T14:31:04+00:00",
+   "eerst_gezien": "2026-12-14T14:51:52.512907+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108904751/parochie-h-lambertus-houdt-kerstvieringen-in-helmond.html": {
+   "titel": "Parochie H. Lambertus houdt kerstvieringen in Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108904751/parochie-h-lambertus-houdt-kerstvieringen-in-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-14T14:19:04+00:00",
+   "eerst_gezien": "2026-12-14T14:30:57.038104+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.ed.nl/helmond/hardleerse-scooterrijder-22-krijgt-zwaardere-straf-voor-veroorzaken-ongeluk-en-bezit-cocaine~a2b4aa237/": {
    "titel": "Hardleerse scooterrijder (22) krijgt zwaardere straf voor veroorzaken ongeluk en bezit cocaïne",
@@ -17781,7 +17830,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 17,
+   "aantal": 16,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -17801,7 +17850,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 29,
+   "aantal": 30,
    "fout": ""
   },
   "112Brabant": {
@@ -21029,10 +21078,6 @@
    "gem": [],
    "datum": "2026-05-22"
   },
-  "ECLI:NL:RVS:2026:2878": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
   "ECLI:NL:RVS:2026:2879": {
    "gem": [],
    "datum": "2026-05-22"
@@ -21041,31 +21086,11 @@
    "gem": [],
    "datum": "2026-05-22"
   },
-  "ECLI:NL:RVS:2026:2933": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
   "ECLI:NL:RVS:2026:2934": {
    "gem": [],
    "datum": "2026-05-22"
   },
-  "ECLI:NL:RVS:2026:2947": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3008": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3009": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3010": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3011": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21073,19 +21098,19 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3020": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3022": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3023": {
+  "ECLI:NL:RVS:2026:3032": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3025": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3027": {
+  "ECLI:NL:RVS:2026:3033": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21093,77 +21118,49 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3046": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3049": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3055": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3056": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:5982": {
+  "ECLI:NL:RVS:2026:5990": {
    "gem": [],
    "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:6006": {
+  "ECLI:NL:RVS:2026:5992": {
    "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:6017": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6025": {
+  "ECLI:NL:RVS:2026:6050": {
    "gem": [],
    "datum": "2026-10-15"
   },
-  "ECLI:NL:RVS:2026:6043": {
+  "ECLI:NL:RVS:2026:6115": {
    "gem": [],
    "datum": "2026-10-15"
   },
-  "ECLI:NL:RVS:2026:6114": {
+  "ECLI:NL:RVS:2026:4444": {
    "gem": [],
-   "datum": "2026-10-15"
+   "datum": "2026-07-29"
   },
-  "ECLI:NL:RVS:2026:6110": {
-   "gem": [],
-   "datum": "2026-10-16"
-  },
-  "ECLI:NL:RVS:2026:4589": {
+  "ECLI:NL:RVS:2026:4486": {
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6218": {
+  "ECLI:NL:RVS:2026:6030": {
    "gem": [],
    "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:5869": {
-   "gem": [],
-   "datum": "2026-10-06"
-  },
-  "ECLI:NL:RVS:2026:5939": {
-   "gem": [],
-   "datum": "2026-10-02"
-  },
-  "ECLI:NL:RVS:2026:6339": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:5811": {
+  "ECLI:NL:RVS:2026:5732": {
    "gem": [],
    "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:3195": {
+  "ECLI:NL:RVS:2026:5493": {
    "gem": [],
-   "datum": "2026-06-03"
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:4736": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2026:4191": {
+   "gem": [],
+   "datum": "2026-07-16"
   }
  }
 }
