@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "14-12-2026 21:05",
+ "bijgewerkt": "14-12-2026 21:24",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65235/nieuwjaarsfooi-voor-de-bezorger-van-het-weekblad-voor-deurne": {
    "titel": "Nieuwjaarsfooi voor de bezorger van het Weekblad voor Deurne",
@@ -581,7 +581,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 20:30"
@@ -4026,6 +4026,22 @@
    "prio": false,
    "tijd": "11-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108907403/helmondse-evi-17-maakt-podcast-over-ss-meisjesschool-voor-haar-profielwerkstuk-indoctrinatie-is-van-alle-tijden.html": {
+   "titel": "Helmondse Evi (17) maakt podcast over SS-meisjesschool voor haar profielwerkstuk: `Indoctrinatie is van alle tijden`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108907403/helmondse-evi-17-maakt-podcast-over-ss-meisjesschool-voor-haar-profielwerkstuk-indoctrinatie-is-van-alle-tijden.html",
+   "tekst": "",
+   "datum": "2026-12-14T20:13:25+00:00",
+   "eerst_gezien": "2026-12-14T20:20:58.760546+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108907261/voor-haar-profielwerkstuk-maakt-evi-17-een-podcast-over-nazimeisjes-indoctrinatie-is-van-alle-tijden.html": {
    "titel": "Voor haar profielwerkstuk maakt Evi (17) een podcast over nazimeisjes: `Indoctrinatie is van alle tijden`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108907261/voor-haar-profielwerkstuk-maakt-evi-17-een-podcast-over-nazimeisjes-indoctrinatie-is-van-alle-tijden.html",
@@ -4038,7 +4054,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4054,7 +4070,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 20:49"
@@ -4241,73 +4257,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 19:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108906415/ans-89-ruikt-een-vreemde-geur-bij-haar-droger-even-later-is-ze-alles-kwijt.html": {
-   "titel": "Ans (89) ruikt een vreemde geur bij haar droger, even later is ze alles kwijt",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108906415/ans-89-ruikt-een-vreemde-geur-bij-haar-droger-even-later-is-ze-alles-kwijt.html",
-   "tekst": "",
-   "datum": "2026-12-14T17:49:08+00:00",
-   "eerst_gezien": "2026-12-14T18:05:43.414196+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 18:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108906414/guus-meeuwis-en-rutger-van-barneveld-scoren-maar-een-andere-erg-bekende-brabantse-zanger-ontbreekt-al-15-jaar-in-de-top-2000.html": {
-   "titel": "Guus Meeuwis en Rutger van Barneveld scoren, maar een andere erg bekende Brabantse zanger ontbreekt al 15 jaar in de Top 2000",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108906414/guus-meeuwis-en-rutger-van-barneveld-scoren-maar-een-andere-erg-bekende-brabantse-zanger-ontbreekt-al-15-jaar-in-de-top-2000.html",
-   "tekst": "",
-   "datum": "2026-12-14T17:49:08+00:00",
-   "eerst_gezien": "2026-12-14T18:05:43.414196+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 18:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108905970/rutger-van-barneveld-erin-guus-meeuwis-behoort-tot-exclusief-clubje-en-nog-meer-bijzonderheden-uit-de-top-2000.html": {
-   "titel": "Rutger van Barneveld erin, Guus Meeuwis behoort tot exclusief clubje en nog meer bijzonderheden uit de Top 2000",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108905970/rutger-van-barneveld-erin-guus-meeuwis-behoort-tot-exclusief-clubje-en-nog-meer-bijzonderheden-uit-de-top-2000.html",
-   "tekst": "",
-   "datum": "2026-12-14T16:49:09+00:00",
-   "eerst_gezien": "2026-12-14T17:09:51.019992+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 17:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108905968/verhuiscijfers-cbs-helft-van-de-verhuizers-in-helmond-is-import.html": {
-   "titel": "Verhuiscijfers CBS: helft van de verhuizers in Helmond is ´import´",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108905968/verhuiscijfers-cbs-helft-van-de-verhuizers-in-helmond-is-import.html",
-   "tekst": "",
-   "datum": "2026-12-14T16:49:08+00:00",
-   "eerst_gezien": "2026-12-14T17:09:51.019992+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108903897/bezoekers-maken-kans-op-prijzen-met-engeltjesspeurtocht-in-deurne.html": {
    "titel": "Bezoekers maken kans op prijzen met Engeltjesspeurtocht in Deurne",
@@ -5299,6 +5248,73 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108906415/ans-89-ruikt-een-vreemde-geur-bij-haar-droger-even-later-is-ze-alles-kwijt.html": {
+   "titel": "Ans (89) ruikt een vreemde geur bij haar droger, even later is ze alles kwijt",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108906415/ans-89-ruikt-een-vreemde-geur-bij-haar-droger-even-later-is-ze-alles-kwijt.html",
+   "tekst": "",
+   "datum": "2026-12-14T17:49:08+00:00",
+   "eerst_gezien": "2026-12-14T18:05:43.414196+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 18:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108906414/guus-meeuwis-en-rutger-van-barneveld-scoren-maar-een-andere-erg-bekende-brabantse-zanger-ontbreekt-al-15-jaar-in-de-top-2000.html": {
+   "titel": "Guus Meeuwis en Rutger van Barneveld scoren, maar een andere erg bekende Brabantse zanger ontbreekt al 15 jaar in de Top 2000",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108906414/guus-meeuwis-en-rutger-van-barneveld-scoren-maar-een-andere-erg-bekende-brabantse-zanger-ontbreekt-al-15-jaar-in-de-top-2000.html",
+   "tekst": "",
+   "datum": "2026-12-14T17:49:08+00:00",
+   "eerst_gezien": "2026-12-14T18:05:43.414196+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 18:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108905970/rutger-van-barneveld-erin-guus-meeuwis-behoort-tot-exclusief-clubje-en-nog-meer-bijzonderheden-uit-de-top-2000.html": {
+   "titel": "Rutger van Barneveld erin, Guus Meeuwis behoort tot exclusief clubje en nog meer bijzonderheden uit de Top 2000",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108905970/rutger-van-barneveld-erin-guus-meeuwis-behoort-tot-exclusief-clubje-en-nog-meer-bijzonderheden-uit-de-top-2000.html",
+   "tekst": "",
+   "datum": "2026-12-14T16:49:09+00:00",
+   "eerst_gezien": "2026-12-14T17:09:51.019992+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 17:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108905968/verhuiscijfers-cbs-helft-van-de-verhuizers-in-helmond-is-import.html": {
+   "titel": "Verhuiscijfers CBS: helft van de verhuizers in Helmond is ´import´",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108905968/verhuiscijfers-cbs-helft-van-de-verhuizers-in-helmond-is-import.html",
+   "tekst": "",
+   "datum": "2026-12-14T16:49:08+00:00",
+   "eerst_gezien": "2026-12-14T17:09:51.019992+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.ed.nl/helmond/voor-haar-profielwerkstuk-maakt-evi-17-een-podcast-over-nazimeisjes-indoctrinatie-is-van-alle-tijden~a025c1e2/": {
    "titel": "Voor haar profielwerkstuk maakt Evi (17) een podcast over nazimeisjes: ‘Indoctrinatie is van alle tijden’",
@@ -17796,7 +17812,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 17,
+   "aantal": 14,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -21080,11 +21096,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3011": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3022": {
+  "ECLI:NL:RVS:2026:3015": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21096,23 +21108,23 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3027": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3032": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3033": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3034": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3039": {
+  "ECLI:NL:RVS:2026:3035": {
    "gem": [],
    "datum": "2026-05-27"
   },
   "ECLI:NL:RVS:2026:3040": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3049": {
    "gem": [],
    "datum": "2026-05-27"
   }
