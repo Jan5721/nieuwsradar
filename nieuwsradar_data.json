@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "14-12-2026 01:11",
+ "bijgewerkt": "14-12-2026 01:31",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65225/schaakvereniging-deurne-houdt-kersttoernooi-voor-senioren": {
    "titel": "Schaakvereniging Deurne houdt kersttoernooi voor senioren",
@@ -4536,7 +4536,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "14-12 01:04"
@@ -20720,6 +20720,10 @@
    "gem": [],
    "datum": "2026-10-08"
   },
+  "ECLI:NL:RVS:2026:5880": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
   "ECLI:NL:RVS:2026:5885": {
    "gem": [],
    "datum": "2026-10-08"
@@ -20745,6 +20749,10 @@
    "datum": "2026-10-14"
   },
   "ECLI:NL:RVS:2026:5962": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5963": {
    "gem": [],
    "datum": "2026-10-14"
   },
@@ -20785,6 +20793,10 @@
    "datum": "2026-10-14"
   },
   "ECLI:NL:RVS:2026:6076": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6079": {
    "gem": [],
    "datum": "2026-10-14"
   },
@@ -20843,6 +20855,14 @@
   "ECLI:NL:RVS:2026:629": {
    "gem": [],
    "datum": "2026-02-04"
+  },
+  "ECLI:NL:RVS:2026:2964": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:2971": {
+   "gem": [],
+   "datum": "2026-05-13"
   },
   "ECLI:NL:RVS:2026:3004": {
    "gem": [],
@@ -20976,27 +20996,19 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3015": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3018": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3022": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3023": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3025": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3034": {
+  "ECLI:NL:RVS:2026:3027": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3039": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3040": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21004,25 +21016,45 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3049": {
+  "ECLI:NL:RVS:2024:5481": {
    "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3056": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:5982": {
-   "gem": [],
-   "datum": "2026-10-13"
+   "datum": "2024-11-20"
   },
   "ECLI:NL:RVS:2026:5984": {
    "gem": [],
    "datum": "2026-10-13"
   },
-  "ECLI:NL:RVS:2026:5990": {
+  "ECLI:NL:RVS:2026:5992": {
    "gem": [],
    "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:6044": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6107": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:6218": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6222": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5791": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5313": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5500": {
+   "gem": [],
+   "datum": "2026-09-16"
   }
  }
 }
