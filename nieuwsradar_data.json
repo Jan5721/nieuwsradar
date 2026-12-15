@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "15-12-2026 02:02",
+ "bijgewerkt": "15-12-2026 02:21",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65235/nieuwjaarsfooi-voor-de-bezorger-van-het-weekblad-voor-deurne": {
    "titel": "Nieuwjaarsfooi voor de bezorger van het Weekblad voor Deurne",
@@ -4635,6 +4635,40 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#151226021501a1helmondrit149482": {
+   "titel": "A1 Helmond Rit: 149482",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226021501a1helmondrit149482",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-15T02:15:01+01:00",
+   "eerst_gezien": "2026-12-15T01:17:56.481295+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "15-12 02:15"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#151226020852a1helmondrit149480": {
+   "titel": "A1 Helmond Rit: 149480",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226020852a1helmondrit149480",
+   "tekst": "Ambulance 22-114 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-15T02:08:52+01:00",
+   "eerst_gezien": "2026-12-15T01:17:56.481295+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "15-12 02:08"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#151226002825a1helmondrit149457": {
    "titel": "A1 Helmond Rit: 149457",
@@ -17992,7 +18026,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 31,
+   "aantal": 33,
    "fout": ""
   },
   "112Brabant": {
@@ -21244,6 +21278,10 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3008": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3009": {
    "gem": [],
    "datum": "2026-05-27"
@@ -21272,7 +21310,15 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3022": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3023": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3025": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21280,33 +21326,9 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3035": {
+  "ECLI:NL:RVS:2026:3032": {
    "gem": [],
    "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3040": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3048": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3049": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3055": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3056": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:5982": {
-   "gem": [],
-   "datum": "2026-10-13"
   }
  }
 }
