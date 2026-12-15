@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "15-12-2026 09:45",
+ "bijgewerkt": "15-12-2026 10:04",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65247/kerstwandeling-bij-de-ossenbeemd": {
    "titel": "Kerstwandeling bij de Ossenbeemd",
@@ -598,7 +598,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 09:24"
@@ -632,7 +632,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 07:04"
@@ -1163,6 +1163,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 11:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6037785/nieuwe-subsidieregels-voor-erfgoedprojecten-in-helmond-vastgesteld": {
+   "titel": "Nieuwe subsidieregels voor erfgoedprojecten in Helmond vastgesteld",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037785/nieuwe-subsidieregels-voor-erfgoedprojecten-in-helmond-vastgesteld",
+   "tekst": "8 december 2026 Het college van burgemeester en wethouders van Helmond heeft de Nadere regels subsidie erfgoedprojecten Helmond 2027 vastgesteld. De regeling treedt in werking op de dag na bekendmaking.",
+   "datum": "2026-12-15T09:00:53.854125+00:00",
+   "eerst_gezien": "2026-12-15T09:00:53.854125+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 10:00"
   },
   "https://www.omroepbrabant.nl/nieuws/6037747/elkerliek-krijgt-70000-euro-voor-onderzoek-littekenbreuken": {
    "titel": "Elkerliek krijgt 70.000 euro voor onderzoek littekenbreuken",
@@ -1778,10 +1795,61 @@
    "prio": false,
    "tijd": "08-12 17:44"
   },
+  "https://www.omroepbrabant.nl/nieuws/6038946/asten-stelt-nieuwe-regels-vast-voor-maatschappelijke-ondersteuning": {
+   "titel": "Asten stelt nieuwe regels vast voor maatschappelijke ondersteuning",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038946/asten-stelt-nieuwe-regels-vast-voor-maatschappelijke-ondersteuning",
+   "tekst": "",
+   "datum": "2026-12-15T09:00:53.854125+00:00",
+   "eerst_gezien": "2026-12-15T09:00:53.854125+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 10:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6038945/asten-stelt-nieuw-beleid-vast-voor-sluiting-van-drugspanden": {
+   "titel": "Asten stelt nieuw beleid vast voor sluiting van drugspanden",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038945/asten-stelt-nieuw-beleid-vast-voor-sluiting-van-drugspanden",
+   "tekst": "De burgemeester van Asten heeft de Beleidsregel Opiumwet 13b Asten 2026 vastgesteld. De nieuwe regels beschrijven welke maatregelen de burgemeester kan nemen bij drugsovertredingen in woningen en andere panden.",
+   "datum": "2026-12-15T09:00:53.854125+00:00",
+   "eerst_gezien": "2026-12-15T09:00:53.854125+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 10:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6038943/asten-wijst-artsen-aan-voor-vrijstelling-van-leerplicht": {
+   "titel": "Asten wijst artsen aan voor vrijstelling van leerplicht",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038943/asten-wijst-artsen-aan-voor-vrijstelling-van-leerplicht",
+   "tekst": "Het college van burgemeester en wethouders van Asten heeft de artsen van JPH Consult aangewezen als onafhankelijke artsen voor vrijstellingen van de leerplicht. Het besluit is op dinsdag 19 mei 2026 vastgesteld.",
+   "datum": "2026-12-15T09:00:53.854125+00:00",
+   "eerst_gezien": "2026-12-15T09:00:53.854125+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 10:00"
+  },
   "https://www.omroepbrabant.nl/nieuws/6038286/dit-dorp-werd-nooit-afgebouwd-en-verdween-bijna-spoorloos": {
    "titel": "Dit dorp werd nooit afgebouwd en verdween (bijna) spoorloos",
    "link": "https://www.omroepbrabant.nl/nieuws/6038286/dit-dorp-werd-nooit-afgebouwd-en-verdween-bijna-spoorloos",
-   "tekst": "",
+   "tekst": "zondag Toos van den Broek uit Asten houdt een oude schoolbel vast. Die was in haar jeugdjaren in de jaren vijftig te horen in Willemsveen. Toos bracht haar jonge jaren door in dit dorp op De Peel, dat nooit werd afgebouwd en waar veel …",
    "datum": "2026-12-13T07:17:16.618930+00:00",
    "eerst_gezien": "2026-12-13T07:17:16.618930+00:00",
    "bron": "Omroep Brabant lokaal Asten",
@@ -1794,57 +1862,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 08:17"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6038601/stroomstoring-in-asten-treft-minder-dan-25-adressen": {
-   "titel": "Stroomstoring in Asten treft minder dan 25 adressen",
-   "link": "https://www.omroepbrabant.nl/nieuws/6038601/stroomstoring-in-asten-treft-minder-dan-25-adressen",
-   "tekst": "De stroomstoring in Asten is zondag om tien voor een ’s nachts opgelost. Minder dan 25 adressen zaten zonder stroom.",
-   "datum": "2026-12-12T22:48:47.405212+00:00",
-   "eerst_gezien": "2026-12-12T22:48:47.405212+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "12-12 23:48"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6038277/nieuwjaarsreceptie-van-gemeente-asten-in-heusden": {
-   "titel": "Nieuwjaarsreceptie van gemeente Asten in Heusden",
-   "link": "https://www.omroepbrabant.nl/nieuws/6038277/nieuwjaarsreceptie-van-gemeente-asten-in-heusden",
-   "tekst": "De gemeente Asten houdt op woensdag 6 januari 2027 een nieuwjaarsreceptie in gemeenschapshuis Hart van Heuze in Heusden.",
-   "datum": "2026-12-10T13:00:38.230284+00:00",
-   "eerst_gezien": "2026-12-10T13:00:38.230284+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 14:00"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6036899/waar-kun-je-schaatsen-in-asten-dit-zijn-alle-ijsbanen-op-een-rij": {
-   "titel": "Waar kun je schaatsen in Asten? Dit zijn alle ijsbanen op een rij",
-   "link": "https://www.omroepbrabant.nl/nieuws/6036899/waar-kun-je-schaatsen-in-asten-dit-zijn-alle-ijsbanen-op-een-rij",
-   "tekst": "woensdag Zodra het gaat vriezen, willen veel Brabanders maar één ding: het ijs op. Er zijn geen schaatsbanen in Asten, maar dat betekent niet dat schaatsen niet mogelijk is! Maar waar moet je dan naartoe? Van kunstijs tot natuurijs: dit …",
-   "datum": "2026-12-09T20:34:47.587195+00:00",
-   "eerst_gezien": "2026-12-09T20:34:47.587195+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 21:34"
   },
   "https://www.omroepbrabant.nl/nieuws/6038381/gemeente-asten-wil-strook-grond-aan-bewoner-burgemeester-wijnenstraat-geven": {
    "titel": "Gemeente Asten wil strook grond aan bewoner Burgemeester Wijnenstraat geven asten",
@@ -1896,6 +1913,57 @@
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 10:29"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6038601/stroomstoring-in-asten-treft-minder-dan-25-adressen": {
+   "titel": "Stroomstoring in Asten treft minder dan 25 adressen",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038601/stroomstoring-in-asten-treft-minder-dan-25-adressen",
+   "tekst": "zaterdag De stroomstoring in Asten is zondag om tien voor een ’s nachts opgelost. Minder dan 25 adressen zaten zonder stroom.",
+   "datum": "2026-12-12T22:48:47.405212+00:00",
+   "eerst_gezien": "2026-12-12T22:48:47.405212+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "12-12 23:48"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6038277/nieuwjaarsreceptie-van-gemeente-asten-in-heusden": {
+   "titel": "Nieuwjaarsreceptie van gemeente Asten in Heusden",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038277/nieuwjaarsreceptie-van-gemeente-asten-in-heusden",
+   "tekst": "donderdag De gemeente Asten houdt op woensdag 6 januari 2027 een nieuwjaarsreceptie in gemeenschapshuis Hart van Heuze in Heusden.",
+   "datum": "2026-12-10T13:00:38.230284+00:00",
+   "eerst_gezien": "2026-12-10T13:00:38.230284+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 14:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6036899/waar-kun-je-schaatsen-in-asten-dit-zijn-alle-ijsbanen-op-een-rij": {
+   "titel": "Waar kun je schaatsen in Asten? Dit zijn alle ijsbanen op een rij",
+   "link": "https://www.omroepbrabant.nl/nieuws/6036899/waar-kun-je-schaatsen-in-asten-dit-zijn-alle-ijsbanen-op-een-rij",
+   "tekst": "woensdag Zodra het gaat vriezen, willen veel Brabanders maar één ding: het ijs op. Er zijn geen schaatsbanen in Asten, maar dat betekent niet dat schaatsen niet mogelijk is! Maar waar moet je dan naartoe? Van kunstijs tot natuurijs: dit …",
+   "datum": "2026-12-09T20:34:47.587195+00:00",
+   "eerst_gezien": "2026-12-09T20:34:47.587195+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 21:34"
   },
   "https://www.omroepbrabant.nl/nieuws/6038077/afvalinzameling-in-december-aangepast-in-asten": {
    "titel": "Afvalinzameling in december aangepast in Asten",
@@ -3990,6 +4058,39 @@
    "prio": false,
    "tijd": "11-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108913317/tunnel-onder-het-hart-van-helmond-lijkt-niet-meer-dan-een-droom-maar-waarom-eigenlijk.html": {
+   "titel": "Tunnel onder het hart van Helmond lijkt niet meer dan een droom, maar waarom eigenlijk'",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108913317/tunnel-onder-het-hart-van-helmond-lijkt-niet-meer-dan-een-droom-maar-waarom-eigenlijk.html",
+   "tekst": "",
+   "datum": "2026-12-15T08:49:09+00:00",
+   "eerst_gezien": "2026-12-15T09:00:53.854125+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108913316/psv-icoon-willy-van-der-kuijlen-krijgt-mogelijk-ook-eerbetoon-in-zijn-eigen-stad.html": {
+   "titel": "PSV-icoon Willy van der Kuijlen krijgt mogelijk ook eerbetoon in zijn eigen stad",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108913316/psv-icoon-willy-van-der-kuijlen-krijgt-mogelijk-ook-eerbetoon-in-zijn-eigen-stad.html",
+   "tekst": "",
+   "datum": "2026-12-15T08:49:09+00:00",
+   "eerst_gezien": "2026-12-15T09:00:53.854125+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 09:49"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108913197/onverwachte-held-brian-koglin-blijkt-het-medicijn-voor-helmondse-uitvirus-de-beste-reactie-die-hij-kon-geven.html": {
    "titel": "Onverwachte held Brian Koglin blijkt hét medicijn voor Helmondse uitvirus: `De beste reactie die hij kon geven`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108913197/onverwachte-held-brian-koglin-blijkt-het-medicijn-voor-helmondse-uitvirus-de-beste-reactie-die-hij-kon-geven.html",
@@ -4002,7 +4103,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 09:36"
@@ -4019,7 +4120,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4171,56 +4272,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108909106/ans-89-ruikt-een-vreemde-geur-bij-haar-droger-even-later-is-ze-alles-kwijt.html": {
-   "titel": "Ans (89) ruikt een vreemde geur bij haar droger, even later is ze alles kwijt",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108909106/ans-89-ruikt-een-vreemde-geur-bij-haar-droger-even-later-is-ze-alles-kwijt.html",
-   "tekst": "",
-   "datum": "2026-12-14T22:19:03+00:00",
-   "eerst_gezien": "2026-12-14T22:19:47.716622+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 23:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108909105/harpmuziek-en-workshops-voor-kinderen-in-museum-klok-peel-in-asten.html": {
-   "titel": "Harpmuziek en workshops voor kinderen in Museum Klok & Peel in Asten",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108909105/harpmuziek-en-workshops-voor-kinderen-in-museum-klok-peel-in-asten.html",
-   "tekst": "",
-   "datum": "2026-12-14T22:19:02+00:00",
-   "eerst_gezien": "2026-12-14T22:19:47.716622+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108909104/geen-treinen-komend-weekend-tussen-eindhoven-en-boxtel-en-dat-raakt-ook-tilburg-en-den-bosch.html": {
-   "titel": "Geen treinen komend weekend tussen Eindhoven en Boxtel, en dat raakt ook Tilburg en Den Bosch",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108909104/geen-treinen-komend-weekend-tussen-eindhoven-en-boxtel-en-dat-raakt-ook-tilburg-en-den-bosch.html",
-   "tekst": "",
-   "datum": "2026-12-14T22:19:02+00:00",
-   "eerst_gezien": "2026-12-14T22:19:47.716622+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 23:19"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108903897/bezoekers-maken-kans-op-prijzen-met-engeltjesspeurtocht-in-deurne.html": {
    "titel": "Bezoekers maken kans op prijzen met Engeltjesspeurtocht in Deurne",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108903897/bezoekers-maken-kans-op-prijzen-met-engeltjesspeurtocht-in-deurne.html",
@@ -4362,6 +4413,22 @@
    "tekst": "",
    "datum": "2026-12-14T23:42:07+00:00",
    "eerst_gezien": "2026-12-15T00:00:14.676995+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108909105/harpmuziek-en-workshops-voor-kinderen-in-museum-klok-peel-in-asten.html": {
+   "titel": "Harpmuziek en workshops voor kinderen in Museum Klok & Peel in Asten",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108909105/harpmuziek-en-workshops-voor-kinderen-in-museum-klok-peel-in-asten.html",
+   "tekst": "",
+   "datum": "2026-12-14T22:19:02+00:00",
+   "eerst_gezien": "2026-12-14T22:19:47.716622+00:00",
    "bron": "Drimble Asten",
    "gemeenten": [
     "Asten"
@@ -4684,6 +4751,57 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108909106/ans-89-ruikt-een-vreemde-geur-bij-haar-droger-even-later-is-ze-alles-kwijt.html": {
+   "titel": "Ans (89) ruikt een vreemde geur bij haar droger, even later is ze alles kwijt",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108909106/ans-89-ruikt-een-vreemde-geur-bij-haar-droger-even-later-is-ze-alles-kwijt.html",
+   "tekst": "",
+   "datum": "2026-12-14T22:19:03+00:00",
+   "eerst_gezien": "2026-12-14T22:19:47.716622+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 23:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108909104/geen-treinen-komend-weekend-tussen-eindhoven-en-boxtel-en-dat-raakt-ook-tilburg-en-den-bosch.html": {
+   "titel": "Geen treinen komend weekend tussen Eindhoven en Boxtel, en dat raakt ook Tilburg en Den Bosch",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108909104/geen-treinen-komend-weekend-tussen-eindhoven-en-boxtel-en-dat-raakt-ook-tilburg-en-den-bosch.html",
+   "tekst": "",
+   "datum": "2026-12-14T22:19:02+00:00",
+   "eerst_gezien": "2026-12-14T22:19:47.716622+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 23:19"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#151226091455a2astenrit149575": {
    "titel": "A2 Asten Rit: 149575",
@@ -5364,23 +5482,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "14-12 14:47"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "18-11 01:00"
   },
   "https://www.ed.nl/helmond/deze-week-in-helmond-conflict-over-boete-voor-de-chinees-en-het-verhaal-van-transferjournalist-mounir~ac371aaf/": {
    "titel": "Deze week in Helmond: conflict over boete voor de Chinees en het verhaal van transferjournalist Mounir",
@@ -11029,13 +11130,15 @@
    "eerst_gezien": "2026-12-08T10:00:07.618297+00:00",
    "bron": "Drimble Deurne",
    "gemeenten": [
-    "Deurne"
+    "Deurne",
+    "Helmond"
    ],
    "soort": "verzamelsite",
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "08-12 10:13"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108880136/predicaat-hofleverancier-voor-jubilerend-familiebedrijf-sweegers.html": {
    "titel": "Predicaat Hofleverancier voor jubilerend familiebedrijf Sweegers",
@@ -16637,41 +16740,6 @@
    "prio": false,
    "tijd": "09-12 06:49"
   },
-  "https://www.ed.nl/helmond/baas-over-de-snoepzakken-jamin-helmond-zoekt-een-nieuwe-eigenaar~a24efc0f/": {
-   "titel": "Baas over de snoepzakken: Jamin Helmond zoekt een nieuwe eigenaar",
-   "link": "https://www.ed.nl/helmond/baas-over-de-snoepzakken-jamin-helmond-zoekt-een-nieuwe-eigenaar~a24efc0f/",
-   "tekst": "Altijd al gedroomd van een eigen snoepwinkel? Dan is dit misschien wel je kans. De Jamin aan de Veestraat in Helmond is op zoek naar een nieuwe eigenaar.",
-   "datum": "2026-12-08T09:00:40+00:00",
-   "eerst_gezien": "2026-12-08T10:00:07.618297+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 10:00"
-  },
-  "https://www.ed.nl/deurne/deurnes-gemengd-koor-sluit-jubileumjaar-af-met-kerstconcert~ac233f60/": {
-   "titel": "Deurnes Gemengd Koor sluit jubileumjaar af met kerstconcert",
-   "link": "https://www.ed.nl/deurne/deurnes-gemengd-koor-sluit-jubileumjaar-af-met-kerstconcert~ac233f60/",
-   "tekst": "Het Deurnes Gemengd Koor geeft een kerstconcert onder leiding van dirigente Janine van den Wittenboer. Zondag 20 december is het concert van 15.00 tot 16.00 uur in de Sint-Willibrorduskerk in Deurne.",
-   "datum": "2026-12-08T08:58:14+00:00",
-   "eerst_gezien": "2026-12-08T10:00:07.618297+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Deurne",
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 09:58"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108850108/7-ton-in-de-kruipruimte-en-enveloppen-met-geld-oud-directeur-bredase-woningcorporatie-moet-na-veertien-jaar-alsnog-de-cel-in.html": {
    "titel": "7 ton in de kruipruimte en enveloppen met geld: oud-directeur Bredase woningcorporatie moet na veertien jaar alsnog de cel in",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108850108/7-ton-in-de-kruipruimte-en-enveloppen-met-geld-oud-directeur-bredase-woningcorporatie-moet-na-veertien-jaar-alsnog-de-cel-in.html",
@@ -16785,7 +16853,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "08-12 23:45"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108848054/nieuwe-aflevering-dicht-op-vitesse-nathan-markelo-de-vechtlust-is-er-niet-het-vertrouwen-is-er-niet.html": {
    "titel": "Nieuwe aflevering Dicht op Vitesse • Nathan Markelo: `De vechtlust is er niet, het vertrouwen is er niet`",
@@ -18140,23 +18209,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108840110/pijlen-voor-mtb-en-graveltocht-massaal-weggehaald-tml-dommelstreek-baalt-van-diefstal.html": {
-   "titel": "Pijlen voor MTB- en graveltocht massaal weggehaald; TML Dommelstreek baalt van diefstal",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108840110/pijlen-voor-mtb-en-graveltocht-massaal-weggehaald-tml-dommelstreek-baalt-van-diefstal.html",
-   "tekst": "",
-   "datum": "2026-12-08T08:49:09+00:00",
-   "eerst_gezien": "2026-12-08T10:00:07.618297+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 09:49"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten",
@@ -18213,7 +18265,7 @@
   },
   "Omroep Brabant lokaal Helmond": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 29,
    "fout": ""
   },
   "Omroep Brabant lokaal Deurne": {
@@ -18223,7 +18275,7 @@
   },
   "Omroep Brabant lokaal Asten": {
    "ok": true,
-   "aantal": 10,
+   "aantal": 13,
    "fout": ""
   },
   "Omroep Brabant lokaal Someren": {
@@ -18273,7 +18325,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 13,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -18283,7 +18335,7 @@
   },
   "Drimble Asten": {
    "ok": true,
-   "aantal": 8,
+   "aantal": 9,
    "fout": ""
   },
   "Drimble Someren": {
@@ -18293,7 +18345,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 40,
+   "aantal": 0,
    "fout": ""
   },
   "112Brabant": {
@@ -21525,10 +21577,6 @@
    "gem": [],
    "datum": "2026-05-21"
   },
-  "ECLI:NL:RVS:2026:2858": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
   "ECLI:NL:RVS:2026:2866": {
    "gem": [],
    "datum": "2026-05-22"
@@ -21541,27 +21589,11 @@
    "gem": [],
    "datum": "2026-05-22"
   },
-  "ECLI:NL:RVS:2026:2931": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
   "ECLI:NL:RVS:2026:2933": {
    "gem": [],
    "datum": "2026-05-22"
   },
-  "ECLI:NL:RVS:2026:2934": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2947": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3008": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3009": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21573,17 +21605,37 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3013": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3015": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3018": {
    "gem": [],
    "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3023": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3027": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3033": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3040": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:5992": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:6003": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6007": {
+   "gem": [],
+   "datum": "2026-10-14"
   }
  }
 }
