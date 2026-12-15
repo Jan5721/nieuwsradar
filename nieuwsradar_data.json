@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "15-12-2026 03:19",
+ "bijgewerkt": "15-12-2026 03:38",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65235/nieuwjaarsfooi-voor-de-bezorger-van-het-weekblad-voor-deurne": {
    "titel": "Nieuwjaarsfooi voor de bezorger van het Weekblad voor Deurne",
@@ -1561,7 +1561,7 @@
   "https://www.omroepbrabant.nl/nieuws/6037728/nieuw-netwerk-voor-de-elektrische-deelfiets-wegen-slibben-dicht": {
    "titel": "Nieuw netwerk voor de elektrische deelfiets: 'Wegen slibben dicht'",
    "link": "https://www.omroepbrabant.nl/nieuws/6037728/nieuw-netwerk-voor-de-elektrische-deelfiets-wegen-slibben-dicht",
-   "tekst": "dinsdag De wegen in Zuidoost-Brabant worden steeds drukker en slibben dicht. Daarom willen ruim twintig gemeentes beginnen met elektrische deelfietsen. Eindhoven is al langer bezig met deelfietsen, sinds maart dit jaar kunnen mensen …",
+   "tekst": "8 december 2026 De wegen in Zuidoost-Brabant worden steeds drukker en slibben dicht. Daarom willen ruim twintig gemeentes beginnen met elektrische deelfietsen. Eindhoven is al langer bezig met deelfietsen, sinds maart dit jaar kunnen …",
    "datum": "2026-12-08T07:11:20.829963+00:00",
    "eerst_gezien": "2026-12-08T07:11:20.829963+00:00",
    "bron": "Omroep Brabant lokaal Deurne",
@@ -4648,7 +4648,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "15-12 03:10"
@@ -4665,7 +4665,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "15-12 03:07"
@@ -7822,23 +7822,6 @@
    "dagen": 2,
    "prio": true,
    "tijd": "13-12 03:49"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226033023a1astenrit148553": {
-   "titel": "A1 Asten Rit: 148553",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226033023a1astenrit148553",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-13T03:30:23+01:00",
-   "eerst_gezien": "2026-12-13T02:43:08.169494+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "13-12 03:30"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108897159/bij-stadion-psv-worden-overleden-supporters-herdacht-met-tranen-of-met-een-biertje-in-de-hand.html": {
    "titel": "Bij stadion PSV worden overleden supporters herdacht: met tranen of met een biertje in de hand",
@@ -21227,7 +21210,19 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3008": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3009": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3010": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3011": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21235,15 +21230,35 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3015": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3018": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3022": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3034": {
+  "ECLI:NL:RVS:2026:3023": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3039": {
+  "ECLI:NL:RVS:2026:3025": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3032": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3033": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3035": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21251,29 +21266,9 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3055": {
+  "ECLI:NL:RVS:2024:5481": {
    "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:5993": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:6010": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:3192": {
-   "gem": [],
-   "datum": "2026-06-03"
-  },
-  "ECLI:NL:RVS:2026:6032": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6155": {
-   "gem": [],
-   "datum": "2026-10-05"
+   "datum": "2024-11-20"
   }
  }
 }
