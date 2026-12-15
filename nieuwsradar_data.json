@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "15-12-2026 09:07",
+ "bijgewerkt": "15-12-2026 09:26",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65247/kerstwandeling-bij-de-ossenbeemd": {
    "titel": "Kerstwandeling bij de Ossenbeemd",
@@ -13,7 +13,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 09:02"
@@ -361,6 +361,23 @@
    "prio": false,
    "tijd": "08-12 12:48"
   },
+  "https://www.peelbelangonline.nl/nieuws/algemeen/65248/hersenstichting-zoekt-collectanten-voor-goede-doelenweek-in-asten": {
+   "titel": "Hersenstichting zoekt collectanten voor goede doelenweek in Asten",
+   "link": "https://www.peelbelangonline.nl/nieuws/algemeen/65248/hersenstichting-zoekt-collectanten-voor-goede-doelenweek-in-asten",
+   "tekst": "ASTEN - De Hersenstichting mikt op deelname aan de jaarlijkse goede doelenweek in de gemeente Asten, maar komt vooralsnog collectanten tekort. De stichting had in eerste instantie voldoende mensen maar een deel van hen heeft zich teruggetrokken.",
+   "datum": "2026-12-15T09:05:00+01:00",
+   "eerst_gezien": "2026-12-15T08:23:27.558018+00:00",
+   "bron": "Peelbelang",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "lokale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 09:05"
+  },
   "https://www.peelbelangonline.nl/nieuws/algemeen/65238/de-mooiste-lezersfotos-van-de-week": {
    "titel": "De mooiste lezersfoto’s van de week",
    "link": "https://www.peelbelangonline.nl/nieuws/algemeen/65238/de-mooiste-lezersfotos-van-de-week",
@@ -568,23 +585,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 10:11"
-  },
-  "https://www.ed.nl/helmond/vvd-wil-nu-eerbetoon-voor-psv-icoon-willy-van-der-kuijlen-in-helmond-onderzoeken~a317772b/": {
-   "titel": "VVD wil nu eerbetoon voor PSV-icoon Willy van der Kuijlen in Helmond onderzoeken",
-   "link": "https://www.ed.nl/helmond/vvd-wil-nu-eerbetoon-voor-psv-icoon-willy-van-der-kuijlen-in-helmond-onderzoeken~a317772b/",
-   "tekst": "Helmonds bekendste voetballer aller tijden verdient ook een mooi eerbetoon in zijn eigen stad. Politieke partij VVD wil daarom nu verkennen in welke vorm oud-PSV’er Willy van der Kuijlen herdacht kan worden.",
-   "datum": "2026-12-15T07:00:03+00:00",
-   "eerst_gezien": "2026-12-15T07:06:32.670289+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 08:00"
   },
   "https://www.ed.nl/deurne/bikkel-blues-houdt-bluesmiddag-met-twee-bands-in-vlierden~ae5490cd/": {
    "titel": "Bikkel Blues houdt bluesmiddag met twee bands in Vlierden",
@@ -2420,7 +2420,7 @@
    ],
    "soort": "gemeente",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 01:00"
@@ -2647,6 +2647,1195 @@
    "dagen": 7,
    "prio": false,
    "tijd": "08-12 11:25"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574605.html": {
+   "titel": "Toestemming voor het wijzigen van de gevel aan Maaslaan 80 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574605.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574231.html": {
+   "titel": "Vertrokken met onbekende bestemming van I. Ilie",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574231.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574238.html": {
+   "titel": "Vertrokken met onbekende bestemming van J.J.A.G. Verheijden",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574238.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574574.html": {
+   "titel": "Buiten behandeling gestelde aanvraag voor het verbouwen van de woning aan Zuidende 59 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574574.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574587.html": {
+   "titel": "Toestemming voor het aanleggen van een warmtewisselsysteem aan Wolfsputterbaan te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574587.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574568.html": {
+   "titel": "Aanvraag vergunning voor het verbouwen van de woning (technisch) aan Branshoef 30 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574568.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574232.html": {
+   "titel": "Vertrokken met onbekende bestemming van E. Ciupitu",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574232.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574239.html": {
+   "titel": "Vertrokken met onbekende bestemming van A.K. Ankiel",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574239.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574613.html": {
+   "titel": "Toestemming voor het oprichten van 11 appartementen en 2 commerciële ruimtes aan Dorpsstraat 21,21A tot en met 21K. 23 en 25 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574613.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574645.html": {
+   "titel": "Toestemming voor het splitsen van het pand naar commerciële ruimte en 2 appartementen aan Molenstraat 203 en Kloostersteeg 2 en 4 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574645.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574252.html": {
+   "titel": "Vertrokken met onbekende bestemming van G. De Graauw",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574252.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574246.html": {
+   "titel": "Vertrokken met onbekende bestemming van C. Ailincăi",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574246.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574227.html": {
+   "titel": "Vertrokken met onbekende bestemming van I.M. Pisat",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574227.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-581132.html": {
+   "titel": "Kennisgeving voornemen wijziging Omgevingsplan gemeente Helmond 'Kasteel-Traverse 66'",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-581132.html",
+   "tekst": "",
+   "datum": "2026-12-11T00:00:00+00:00",
+   "eerst_gezien": "2026-12-11T08:45:00.206632+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574563.html": {
+   "titel": "Aanvraag vergunning voor het plaatsen van een dakkapel (voorzijde) aan Fons Hardenbergstraat 8 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574563.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574544.html": {
+   "titel": "Melding voor het toepassen van grond bij fase 1 van de herinrichting van De Waart te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574544.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574595.html": {
+   "titel": "Toestemming voor het kappen van 1 boom aan Warandelaan 9 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574595.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574538.html": {
+   "titel": "Melding voor het het graven in de bodem voor de herinrichting van De Waart fase 1 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574538.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574240.html": {
+   "titel": "Vertrokken met onbekende bestemming van P. Nowak",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574240.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574608.html": {
+   "titel": "Toestemming voor een kavelsplitsing en het transformeren van het bijgebouw naar woning aan Kanaaldijk N.W. 47 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574608.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574234.html": {
+   "titel": "Vertrokken met onbekende bestemming van I.S. Sprînceană",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574234.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574570.html": {
+   "titel": "Aanvraag vergunning voor het vervangen van sluizen 8 en 9 aan Kanaaldijk Z.O. 14 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574570.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-573103.html": {
+   "titel": "Algemene plaatselijke verordening Helmond 2020",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-573103.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574551.html": {
+   "titel": "Toestemming voor het gebruik van een alcoholwetvergunning aan Sportpark Brandevoort 1 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574551.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574228.html": {
+   "titel": "Vertrokken met onbekende bestemming van G. Tulipán",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574228.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574596.html": {
+   "titel": "Toestemming voor het plaatsen fietsenstalling en berging aan Montgolfierstraat 71 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574596.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574254.html": {
+   "titel": "Vertrokken met onbekende bestemming van B. Ochał",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574254.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574229.html": {
+   "titel": "Vertrokken met onbekende bestemming van K. Rogula",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574229.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574584.html": {
+   "titel": "Toestemming voor het plaatsen van een overkapping aan Neerwal 148 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574584.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574660.html": {
+   "titel": "Aanvraag vergunning voor de oplegger tijdens optocht cv De Rampetampers op 7 februari 2027 aan Kasteel Traverse te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574660.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574622.html": {
+   "titel": "Toestemming voor het wijzigen van het gebruik voor het gedeelte op de 2e verdieping aan Jan van Goyenlaan 1-001 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574622.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574654.html": {
+   "titel": "Aanvraag vergunning voor het Venijn in 't Klein op 27 en 28 februari 2027 aan Scheepsboulevard te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574654.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574616.html": {
+   "titel": "Toestemming voor het wijzigen van de locatie van de fietsenstalling aan Hoofdstraat 97A tot en met 97H te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574616.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574236.html": {
+   "titel": "Vertrokken met onbekende bestemming van M.A. Abdi",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574236.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574591.html": {
+   "titel": "Toestemming voor het oprichten van een tuinhuis aan Burgemeester Krollaan 93 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574591.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574249.html": {
+   "titel": "Vertrokken met onbekende bestemming van J. Van Dijk",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574249.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574553.html": {
+   "titel": "Melding voor graafwerkzaamheden bij de aanleg van glasvezel aan Bakelsedijk-Hortensialaan te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574553.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574566.html": {
+   "titel": "Aanvraag vergunning voor de onderhoudskap van 70 bomen (rand bossen) aan Brouwhuis (3) Warande (9) Stiphout (7) Rijpelberg (44) Industriegebied (7) te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574566.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-577154.html": {
+   "titel": "Gemeente Helmond, besluit verlenging beslistermijn omgevingsvergunning, Gerstdijk 12, Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-577154.html",
+   "tekst": "",
+   "datum": "2026-12-11T00:00:00+00:00",
+   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574243.html": {
+   "titel": "Vertrokken met onbekende bestemming van F. Dudek",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574243.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-573112.html": {
+   "titel": "Verordening naamgeving en nummering (adressen) Helmond 2026",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-573112.html",
+   "tekst": "",
+   "datum": "2026-12-11T00:00:00+00:00",
+   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574237.html": {
+   "titel": "Vertrokken met onbekende bestemming van J.F. Bosek",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574237.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-11T00:03:22.380671+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-574567.html": {
+   "titel": "Aanvraag vergunning voor het wijzigen van de poort en plaatsen van reclame aan Churchill-laan 52 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574567.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-11T00:03:22.380671+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-581878.html": {
+   "titel": "Kennisgeving besluit verlenging beslistermijn Willige Laagt 20 en 22 5757PZ Liessel",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-581878.html",
+   "tekst": "het uitbreiden van een bedrijfspand",
+   "datum": "2026-12-14T00:00:00+00:00",
+   "eerst_gezien": "2026-12-14T08:29:48.041297+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-573335.html": {
+   "titel": "Kennisgeving ontvangst melding Ommezwanksedijk 11 5754PT Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-573335.html",
+   "tekst": "Opslaan van diesel en vloeistoffen die niet brandbaar zijn in bovengrondse opslagtanks",
+   "datum": "2026-12-09T00:00:00+00:00",
+   "eerst_gezien": "2026-12-09T08:28:49.356723+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-580608.html": {
+   "titel": "Kennisgeving besluit op aanvraag omgevingsvergunning voor een buitenplanse omgevingsplanactiviteit (BOPA) Dennenveld 5 5752AD Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-580608.html",
+   "tekst": "het uitbreiden en verbouwen van een woonhuis en het kappen van zes bomen",
+   "datum": "2026-12-14T00:00:00+00:00",
+   "eerst_gezien": "2026-12-14T08:10:11.204736+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-579031.html": {
+   "titel": "Kennisgeving besluit intrekking omgevingsvergunning Ommezwanksedijk 11 5754PT Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-579031.html",
+   "tekst": "het intrekken van een omgevingsvergunning onderdeel bedrijfsmatige veehouderijactiviteiten (HZ-2014-0862 van 09-03-2015)",
+   "datum": "2026-12-11T00:00:00+00:00",
+   "eerst_gezien": "2026-12-11T08:45:00.206632+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-582585.html": {
+   "titel": "Kennisgeving ontvangst aanvraag omgevingsvergunning Goorseberglaan 9 en 11 5752 SM in Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-582585.html",
+   "tekst": "het bouwen van een loods",
+   "datum": "2026-12-15T00:00:00+00:00",
+   "eerst_gezien": "2026-12-15T08:23:27.558018+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-579596.html": {
+   "titel": "Kennisgeving ontvangst aanvraag omgevingsvergunning Heikant 11 5752 AJ Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-579596.html",
+   "tekst": "het Kappen van dode den",
+   "datum": "2026-12-14T00:00:00+00:00",
+   "eerst_gezien": "2026-12-14T08:10:11.204736+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-578896.html": {
+   "titel": "Kennisgeving besluit op aanvraag omgevingsvergunning Zeilbergsestraat 46 5751LL Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-578896.html",
+   "tekst": "het aanpassen van reclame en plaatsen van nieuwe reclame",
+   "datum": "2026-12-11T00:00:00+00:00",
+   "eerst_gezien": "2026-12-11T08:45:00.206632+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-577474.html": {
+   "titel": "Kennisgeving besluit op aanvraag omgevingsvergunning Belgerenseweg 25 5756PP Vlierden",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-577474.html",
+   "tekst": "het plaatsen van een woonunit",
+   "datum": "2026-12-11T00:00:00+00:00",
+   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-573831.html": {
+   "titel": "Kennisgeving ontvangst melding Dennenveld 5 5752AD Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-573831.html",
+   "tekst": "het aanleggen van een inrit",
+   "datum": "2026-12-09T00:00:00+00:00",
+   "eerst_gezien": "2026-12-09T08:28:49.356723+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-572352.html": {
+   "titel": "Kennisgeving ontvangst aanvraag omgevingsvergunning Steenovenweg 19a 5753AJ Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-572352.html",
+   "tekst": "het realiseren van een bergruimte",
+   "datum": "2026-12-09T00:00:00+00:00",
+   "eerst_gezien": "2026-12-09T08:28:49.356723+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-583021.html": {
+   "titel": "Kennisgeving ontvangst melding mobiel breken van bouw- en sloopafval Halvemaanweg 13 5754RB Deurne",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-583021.html",
+   "tekst": "Mobiel breken van bouw- en sloopafvaf",
+   "datum": "2026-12-15T00:00:00+00:00",
+   "eerst_gezien": "2026-12-15T08:23:27.558018+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-578375.html": {
+   "titel": "Gemeente Asten - aanvraag omgevingsvergunning, Ommelsveld 5 5721VT Asten",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-578375.html",
+   "tekst": "het maken van een inrit",
+   "datum": "2026-12-11T00:00:00+00:00",
+   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-576018.html": {
+   "titel": "Rectificatie Gemeente Asten, besluit aanvraag omgevingsvergunning, Ooruilweg 11 te Heusden, kadastraal bekend gemeente Asten, sectie D, nummer 3612 te Heusden, publicatiedatum 2 november 2026 met nummer 509026",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-576018.html",
+   "tekst": "",
+   "datum": "2026-12-10T00:00:00+00:00",
+   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-578382.html": {
+   "titel": "Gemeente Asten - aanvraag omgevingsvergunning, Heizeecht 5 5721VC Asten",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-578382.html",
+   "tekst": "het verbreden van een inrit",
+   "datum": "2026-12-11T00:00:00+00:00",
+   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-578471.html": {
+   "titel": "Gemeente Asten - aanvraag omgevingsvergunning, Wolfsberg 7 5721HR Asten",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-578471.html",
+   "tekst": "het huisvesten van 6 arbeidsmigranten in de woning middels kamerverhuur",
+   "datum": "2026-12-11T00:00:00+00:00",
+   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-577562.html": {
+   "titel": "Bekendmaking voorgenomen ingebruikgeving onroerende zaak door de gemeente Asten",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-577562.html",
+   "tekst": "",
+   "datum": "2026-12-11T00:00:00+00:00",
+   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-573476.html": {
+   "titel": "Gemeente Asten - verleende omgevingsvergunning, Rootweg Asten",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-573476.html",
+   "tekst": "het kappen van een dode boom",
+   "datum": "2026-12-09T00:00:00+00:00",
+   "eerst_gezien": "2026-12-09T08:28:49.356723+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-580248.html": {
+   "titel": "Nadere regels maatschappelijke ondersteuning gemeente Asten 2026",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-580248.html",
+   "tekst": "",
+   "datum": "2026-12-15T00:00:00+00:00",
+   "eerst_gezien": "2026-12-15T08:23:27.558018+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-575885.html": {
+   "titel": "Beleidsregel Opiumwet 13b Asten 2026",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-575885.html",
+   "tekst": "",
+   "datum": "2026-12-15T00:00:00+00:00",
+   "eerst_gezien": "2026-12-15T08:23:27.558018+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-581159.html": {
+   "titel": "Gemeente Asten, melding Besluit activiteiten leefomgeving, Antoniusstraat 32, Heusden",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-581159.html",
+   "tekst": "",
+   "datum": "2026-12-14T00:00:00+00:00",
+   "eerst_gezien": "2026-12-14T08:29:48.041297+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-577260.html": {
+   "titel": "Aanwijzingsbesluit onafhankelijk artsen inzake vrijstelling leerplicht gemeente Asten 2026",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-577260.html",
+   "tekst": "",
+   "datum": "2026-12-15T00:00:00+00:00",
+   "eerst_gezien": "2026-12-15T08:23:27.558018+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-578201.html": {
+   "titel": "Gemeente Asten ​, melding Besluit activiteiten leefomgeving, Meijelseweg 64​ te Heusden",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-578201.html",
+   "tekst": "",
+   "datum": "2026-12-11T00:00:00+00:00",
+   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-582449.html": {
+   "titel": "Gemeente Asten​, melding Besluit activiteiten leefomgeving, Kloostereind 2​ te Asten",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-582449.html",
+   "tekst": "",
+   "datum": "2026-12-15T00:00:00+00:00",
+   "eerst_gezien": "2026-12-15T08:23:27.558018+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-572297.html": {
+   "titel": "Gemeente Asten - sloopmelding ingediend en geaccepteerd voor het verwijderen van asbest uit de woning aan Bergweg 63 5721JB Asten",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-572297.html",
+   "tekst": "het verwijderen van asbest uit de woning",
+   "datum": "2026-12-09T00:00:00+00:00",
+   "eerst_gezien": "2026-12-09T08:28:49.356723+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-572335.html": {
+   "titel": "Verkeersbesluit tot het aanwijzen van 10 parkeerplaatsen voor het opladen van elektrische voertuigen",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-572335.html",
+   "tekst": "",
+   "datum": "2026-12-09T00:00:00+00:00",
+   "eerst_gezien": "2026-12-09T08:28:49.356723+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-572190.html": {
+   "titel": "Gemeente Asten, melding Besluit activiteiten leefomgeving, Voorste Heusden 51d, Heusden",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-572190.html",
+   "tekst": "",
+   "datum": "2026-12-09T00:00:00+00:00",
+   "eerst_gezien": "2026-12-09T08:28:49.356723+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-577592.html": {
+   "titel": "Bekendmaking voorgenomen ingebruikgeving onroerende zaak door de gemeente Asten",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-577592.html",
+   "tekst": "",
+   "datum": "2026-12-11T00:00:00+00:00",
+   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://zoek.officielebekendmakingen.nl/gmb-2026-572945.html": {
    "titel": "Aanvraag omgevingsvergunning Houtbroekdijk 18a te Someren",
@@ -3513,6 +4702,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#151226091455a2astenrit149575": {
+   "titel": "A2 Asten Rit: 149575",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226091455a2astenrit149575",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-15T09:14:55+01:00",
+   "eerst_gezien": "2026-12-15T08:23:27.558018+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "15-12 09:14"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#151226083626a2helmondrit149554": {
    "titel": "A2 Helmond Rit: 149554",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226083626a2helmondrit149554",
@@ -4210,1092 +5416,22 @@
    "prio": false,
    "tijd": "18-11 01:00"
   },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574605.html": {
-   "titel": "Toestemming voor het wijzigen van de gevel aan Maaslaan 80 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574605.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
+  "https://www.ed.nl/helmond/vvd-wil-nu-eerbetoon-voor-psv-icoon-willy-van-der-kuijlen-in-helmond-onderzoeken~a317772b/": {
+   "titel": "VVD wil nu eerbetoon voor PSV-icoon Willy van der Kuijlen in Helmond onderzoeken",
+   "link": "https://www.ed.nl/helmond/vvd-wil-nu-eerbetoon-voor-psv-icoon-willy-van-der-kuijlen-in-helmond-onderzoeken~a317772b/",
+   "tekst": "Helmonds bekendste voetballer aller tijden verdient ook een mooi eerbetoon in zijn eigen stad. Politieke partij VVD wil daarom nu verkennen in welke vorm oud-PSV’er Willy van der Kuijlen herdacht kan worden.",
+   "datum": "2026-12-15T07:00:03+00:00",
+   "eerst_gezien": "2026-12-15T07:06:32.670289+00:00",
+   "bron": "ED Helmond",
    "gemeenten": [
     "Helmond"
    ],
-   "soort": "bekendmaking",
+   "soort": "regionale pers",
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
    "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574231.html": {
-   "titel": "Vertrokken met onbekende bestemming van I. Ilie",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574231.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574238.html": {
-   "titel": "Vertrokken met onbekende bestemming van J.J.A.G. Verheijden",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574238.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574574.html": {
-   "titel": "Buiten behandeling gestelde aanvraag voor het verbouwen van de woning aan Zuidende 59 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574574.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574587.html": {
-   "titel": "Toestemming voor het aanleggen van een warmtewisselsysteem aan Wolfsputterbaan te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574587.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574568.html": {
-   "titel": "Aanvraag vergunning voor het verbouwen van de woning (technisch) aan Branshoef 30 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574568.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574232.html": {
-   "titel": "Vertrokken met onbekende bestemming van E. Ciupitu",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574232.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574239.html": {
-   "titel": "Vertrokken met onbekende bestemming van A.K. Ankiel",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574239.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574613.html": {
-   "titel": "Toestemming voor het oprichten van 11 appartementen en 2 commerciële ruimtes aan Dorpsstraat 21,21A tot en met 21K. 23 en 25 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574613.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574645.html": {
-   "titel": "Toestemming voor het splitsen van het pand naar commerciële ruimte en 2 appartementen aan Molenstraat 203 en Kloostersteeg 2 en 4 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574645.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574252.html": {
-   "titel": "Vertrokken met onbekende bestemming van G. De Graauw",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574252.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574246.html": {
-   "titel": "Vertrokken met onbekende bestemming van C. Ailincăi",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574246.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574227.html": {
-   "titel": "Vertrokken met onbekende bestemming van I.M. Pisat",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574227.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-581132.html": {
-   "titel": "Kennisgeving voornemen wijziging Omgevingsplan gemeente Helmond 'Kasteel-Traverse 66'",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-581132.html",
-   "tekst": "",
-   "datum": "2026-12-11T00:00:00+00:00",
-   "eerst_gezien": "2026-12-11T08:45:00.206632+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574563.html": {
-   "titel": "Aanvraag vergunning voor het plaatsen van een dakkapel (voorzijde) aan Fons Hardenbergstraat 8 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574563.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574544.html": {
-   "titel": "Melding voor het toepassen van grond bij fase 1 van de herinrichting van De Waart te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574544.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574595.html": {
-   "titel": "Toestemming voor het kappen van 1 boom aan Warandelaan 9 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574595.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574538.html": {
-   "titel": "Melding voor het het graven in de bodem voor de herinrichting van De Waart fase 1 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574538.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574240.html": {
-   "titel": "Vertrokken met onbekende bestemming van P. Nowak",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574240.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574608.html": {
-   "titel": "Toestemming voor een kavelsplitsing en het transformeren van het bijgebouw naar woning aan Kanaaldijk N.W. 47 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574608.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574234.html": {
-   "titel": "Vertrokken met onbekende bestemming van I.S. Sprînceană",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574234.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574570.html": {
-   "titel": "Aanvraag vergunning voor het vervangen van sluizen 8 en 9 aan Kanaaldijk Z.O. 14 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574570.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-573103.html": {
-   "titel": "Algemene plaatselijke verordening Helmond 2020",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-573103.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574551.html": {
-   "titel": "Toestemming voor het gebruik van een alcoholwetvergunning aan Sportpark Brandevoort 1 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574551.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574228.html": {
-   "titel": "Vertrokken met onbekende bestemming van G. Tulipán",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574228.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574596.html": {
-   "titel": "Toestemming voor het plaatsen fietsenstalling en berging aan Montgolfierstraat 71 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574596.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574254.html": {
-   "titel": "Vertrokken met onbekende bestemming van B. Ochał",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574254.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574229.html": {
-   "titel": "Vertrokken met onbekende bestemming van K. Rogula",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574229.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574584.html": {
-   "titel": "Toestemming voor het plaatsen van een overkapping aan Neerwal 148 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574584.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574660.html": {
-   "titel": "Aanvraag vergunning voor de oplegger tijdens optocht cv De Rampetampers op 7 februari 2027 aan Kasteel Traverse te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574660.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574622.html": {
-   "titel": "Toestemming voor het wijzigen van het gebruik voor het gedeelte op de 2e verdieping aan Jan van Goyenlaan 1-001 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574622.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574654.html": {
-   "titel": "Aanvraag vergunning voor het Venijn in 't Klein op 27 en 28 februari 2027 aan Scheepsboulevard te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574654.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574616.html": {
-   "titel": "Toestemming voor het wijzigen van de locatie van de fietsenstalling aan Hoofdstraat 97A tot en met 97H te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574616.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574236.html": {
-   "titel": "Vertrokken met onbekende bestemming van M.A. Abdi",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574236.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574591.html": {
-   "titel": "Toestemming voor het oprichten van een tuinhuis aan Burgemeester Krollaan 93 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574591.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574249.html": {
-   "titel": "Vertrokken met onbekende bestemming van J. Van Dijk",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574249.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574553.html": {
-   "titel": "Melding voor graafwerkzaamheden bij de aanleg van glasvezel aan Bakelsedijk-Hortensialaan te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574553.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574566.html": {
-   "titel": "Aanvraag vergunning voor de onderhoudskap van 70 bomen (rand bossen) aan Brouwhuis (3) Warande (9) Stiphout (7) Rijpelberg (44) Industriegebied (7) te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574566.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-577154.html": {
-   "titel": "Gemeente Helmond, besluit verlenging beslistermijn omgevingsvergunning, Gerstdijk 12, Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-577154.html",
-   "tekst": "",
-   "datum": "2026-12-11T00:00:00+00:00",
-   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574243.html": {
-   "titel": "Vertrokken met onbekende bestemming van F. Dudek",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574243.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-573112.html": {
-   "titel": "Verordening naamgeving en nummering (adressen) Helmond 2026",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-573112.html",
-   "tekst": "",
-   "datum": "2026-12-11T00:00:00+00:00",
-   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574237.html": {
-   "titel": "Vertrokken met onbekende bestemming van J.F. Bosek",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574237.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-11T00:03:22.380671+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-574567.html": {
-   "titel": "Aanvraag vergunning voor het wijzigen van de poort en plaatsen van reclame aan Churchill-laan 52 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574567.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-11T00:03:22.380671+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-581878.html": {
-   "titel": "Kennisgeving besluit verlenging beslistermijn Willige Laagt 20 en 22 5757PZ Liessel",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-581878.html",
-   "tekst": "het uitbreiden van een bedrijfspand",
-   "datum": "2026-12-14T00:00:00+00:00",
-   "eerst_gezien": "2026-12-14T08:29:48.041297+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-573335.html": {
-   "titel": "Kennisgeving ontvangst melding Ommezwanksedijk 11 5754PT Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-573335.html",
-   "tekst": "Opslaan van diesel en vloeistoffen die niet brandbaar zijn in bovengrondse opslagtanks",
-   "datum": "2026-12-09T00:00:00+00:00",
-   "eerst_gezien": "2026-12-09T08:28:49.356723+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-580608.html": {
-   "titel": "Kennisgeving besluit op aanvraag omgevingsvergunning voor een buitenplanse omgevingsplanactiviteit (BOPA) Dennenveld 5 5752AD Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-580608.html",
-   "tekst": "het uitbreiden en verbouwen van een woonhuis en het kappen van zes bomen",
-   "datum": "2026-12-14T00:00:00+00:00",
-   "eerst_gezien": "2026-12-14T08:10:11.204736+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-579031.html": {
-   "titel": "Kennisgeving besluit intrekking omgevingsvergunning Ommezwanksedijk 11 5754PT Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-579031.html",
-   "tekst": "het intrekken van een omgevingsvergunning onderdeel bedrijfsmatige veehouderijactiviteiten (HZ-2014-0862 van 09-03-2015)",
-   "datum": "2026-12-11T00:00:00+00:00",
-   "eerst_gezien": "2026-12-11T08:45:00.206632+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-579596.html": {
-   "titel": "Kennisgeving ontvangst aanvraag omgevingsvergunning Heikant 11 5752 AJ Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-579596.html",
-   "tekst": "het Kappen van dode den",
-   "datum": "2026-12-14T00:00:00+00:00",
-   "eerst_gezien": "2026-12-14T08:10:11.204736+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-578896.html": {
-   "titel": "Kennisgeving besluit op aanvraag omgevingsvergunning Zeilbergsestraat 46 5751LL Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-578896.html",
-   "tekst": "het aanpassen van reclame en plaatsen van nieuwe reclame",
-   "datum": "2026-12-11T00:00:00+00:00",
-   "eerst_gezien": "2026-12-11T08:45:00.206632+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-577474.html": {
-   "titel": "Kennisgeving besluit op aanvraag omgevingsvergunning Belgerenseweg 25 5756PP Vlierden",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-577474.html",
-   "tekst": "het plaatsen van een woonunit",
-   "datum": "2026-12-11T00:00:00+00:00",
-   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-573831.html": {
-   "titel": "Kennisgeving ontvangst melding Dennenveld 5 5752AD Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-573831.html",
-   "tekst": "het aanleggen van een inrit",
-   "datum": "2026-12-09T00:00:00+00:00",
-   "eerst_gezien": "2026-12-09T08:28:49.356723+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-572352.html": {
-   "titel": "Kennisgeving ontvangst aanvraag omgevingsvergunning Steenovenweg 19a 5753AJ Deurne",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-572352.html",
-   "tekst": "het realiseren van een bergruimte",
-   "datum": "2026-12-09T00:00:00+00:00",
-   "eerst_gezien": "2026-12-09T08:28:49.356723+00:00",
-   "bron": "Bekendmakingen Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-578375.html": {
-   "titel": "Gemeente Asten - aanvraag omgevingsvergunning, Ommelsveld 5 5721VT Asten",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-578375.html",
-   "tekst": "het maken van een inrit",
-   "datum": "2026-12-11T00:00:00+00:00",
-   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-576018.html": {
-   "titel": "Rectificatie Gemeente Asten, besluit aanvraag omgevingsvergunning, Ooruilweg 11 te Heusden, kadastraal bekend gemeente Asten, sectie D, nummer 3612 te Heusden, publicatiedatum 2 november 2026 met nummer 509026",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-576018.html",
-   "tekst": "",
-   "datum": "2026-12-10T00:00:00+00:00",
-   "eerst_gezien": "2026-12-10T08:31:16.827201+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-578382.html": {
-   "titel": "Gemeente Asten - aanvraag omgevingsvergunning, Heizeecht 5 5721VC Asten",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-578382.html",
-   "tekst": "het verbreden van een inrit",
-   "datum": "2026-12-11T00:00:00+00:00",
-   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-578471.html": {
-   "titel": "Gemeente Asten - aanvraag omgevingsvergunning, Wolfsberg 7 5721HR Asten",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-578471.html",
-   "tekst": "het huisvesten van 6 arbeidsmigranten in de woning middels kamerverhuur",
-   "datum": "2026-12-11T00:00:00+00:00",
-   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-577562.html": {
-   "titel": "Bekendmaking voorgenomen ingebruikgeving onroerende zaak door de gemeente Asten",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-577562.html",
-   "tekst": "",
-   "datum": "2026-12-11T00:00:00+00:00",
-   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-573476.html": {
-   "titel": "Gemeente Asten - verleende omgevingsvergunning, Rootweg Asten",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-573476.html",
-   "tekst": "het kappen van een dode boom",
-   "datum": "2026-12-09T00:00:00+00:00",
-   "eerst_gezien": "2026-12-09T08:28:49.356723+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-581159.html": {
-   "titel": "Gemeente Asten, melding Besluit activiteiten leefomgeving, Antoniusstraat 32, Heusden",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-581159.html",
-   "tekst": "",
-   "datum": "2026-12-14T00:00:00+00:00",
-   "eerst_gezien": "2026-12-14T08:29:48.041297+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-578201.html": {
-   "titel": "Gemeente Asten ​, melding Besluit activiteiten leefomgeving, Meijelseweg 64​ te Heusden",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-578201.html",
-   "tekst": "",
-   "datum": "2026-12-11T00:00:00+00:00",
-   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-572297.html": {
-   "titel": "Gemeente Asten - sloopmelding ingediend en geaccepteerd voor het verwijderen van asbest uit de woning aan Bergweg 63 5721JB Asten",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-572297.html",
-   "tekst": "het verwijderen van asbest uit de woning",
-   "datum": "2026-12-09T00:00:00+00:00",
-   "eerst_gezien": "2026-12-09T08:28:49.356723+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-572335.html": {
-   "titel": "Verkeersbesluit tot het aanwijzen van 10 parkeerplaatsen voor het opladen van elektrische voertuigen",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-572335.html",
-   "tekst": "",
-   "datum": "2026-12-09T00:00:00+00:00",
-   "eerst_gezien": "2026-12-09T08:28:49.356723+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-572190.html": {
-   "titel": "Gemeente Asten, melding Besluit activiteiten leefomgeving, Voorste Heusden 51d, Heusden",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-572190.html",
-   "tekst": "",
-   "datum": "2026-12-09T00:00:00+00:00",
-   "eerst_gezien": "2026-12-09T08:28:49.356723+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-577592.html": {
-   "titel": "Bekendmaking voorgenomen ingebruikgeving onroerende zaak door de gemeente Asten",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-577592.html",
-   "tekst": "",
-   "datum": "2026-12-11T00:00:00+00:00",
-   "eerst_gezien": "2026-12-11T08:25:31.260827+00:00",
-   "bron": "Bekendmakingen Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
+   "tijd": "15-12 08:00"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#141226140359a2helmondrit149211": {
    "titel": "A2 Helmond Rit: 149211",
@@ -8054,23 +8190,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 18:19"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226091238a2astenrit148616": {
-   "titel": "A2 Asten Rit: 148616",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226091238a2astenrit148616",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-13T09:12:38+01:00",
-   "eerst_gezien": "2026-12-13T08:15:38.745442+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "13-12 09:12"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108895816/44-jaar-aagse-knuppels-van-baldadige-fratsen-tot-dierbare-vriendschappen.html": {
    "titel": "44 jaar Aagse Knuppels: van baldadige fratsen tot dierbare vriendschappen",
@@ -11729,23 +11848,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108839844/lego-muziek-en-kinderactiviteiten-tijdens-museum-in-wintersfeer-in-asten.html": {
-   "titel": "Lego, muziek en kinderactiviteiten tijdens Museum in Wintersfeer in Asten",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108839844/lego-muziek-en-kinderactiviteiten-tijdens-museum-in-wintersfeer-in-asten.html",
-   "tekst": "",
-   "datum": "2026-12-08T08:11:28+00:00",
-   "eerst_gezien": "2026-12-08T08:40:15.865810+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 09:11"
   },
   "https://www.ed.nl/helmond/man-uit-helmond-66-aangehouden-na-vondst-van-125-kilo-cocaine-in-trailer-in-venlo~a3a922c8/": {
    "titel": "Man uit Helmond (66) aangehouden na vondst van 125 kilo cocaïne in trailer in Venlo",
@@ -18005,23 +18107,6 @@
    "prio": false,
    "tijd": "08-12 09:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108839858/groot-drempelloos-en-klaar-voor-de-toekomst-dit-is-het-nieuwe-tweespan-in-veldhoven.html": {
-   "titel": "Groot, drempelloos en klaar voor de toekomst: dit is het nieuwe Tweespan in Veldhoven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108839858/groot-drempelloos-en-klaar-voor-de-toekomst-dit-is-het-nieuwe-tweespan-in-veldhoven.html",
-   "tekst": "",
-   "datum": "2026-12-08T08:13:26+00:00",
-   "eerst_gezien": "2026-12-08T08:40:15.865810+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 09:13"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten",
@@ -18048,12 +18133,12 @@
   },
   "Peelbelang": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 13,
    "fout": ""
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 13,
    "fout": ""
   },
   "ED Deurne": {
@@ -18117,19 +18202,19 @@
    "fout": ""
   },
   "Bekendmakingen Helmond": {
-   "ok": false,
-   "aantal": 0,
-   "fout": "HTTPError: HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "aantal": 43,
+   "fout": ""
   },
   "Bekendmakingen Deurne": {
-   "ok": false,
-   "aantal": 0,
-   "fout": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "aantal": 11,
+   "fout": ""
   },
   "Bekendmakingen Asten": {
-   "ok": false,
-   "aantal": 0,
-   "fout": "HTTPError: HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "aantal": 16,
+   "fout": ""
   },
   "Bekendmakingen Someren": {
    "ok": true,
@@ -18158,7 +18243,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 40,
+   "aantal": 41,
    "fout": ""
   },
   "112Brabant": {
@@ -21430,19 +21515,11 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3010": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3011": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3013": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3018": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3020": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21451,6 +21528,10 @@
    "datum": "2026-05-27"
   },
   "ECLI:NL:RVS:2026:3023": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3025": {
    "gem": [],
    "datum": "2026-05-27"
   }
