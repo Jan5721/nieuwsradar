@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "15-12-2026 21:05",
+ "bijgewerkt": "15-12-2026 21:23",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65308/hanne-van-aart-wordt-waarnemend-burgemeester-van-deurne": {
    "titel": "Hanne van Aart wordt waarnemend burgemeester van Deurne",
@@ -13,7 +13,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 20:47"
@@ -613,7 +613,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 20:55"
@@ -3833,6 +3833,54 @@
    "prio": false,
    "tijd": "11-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108919058/hanne-van-aart-waarnemend-burgemeester-van-deurne.html": {
+   "titel": "Hanne van Aart waarnemend burgemeester van Deurne",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108919058/hanne-van-aart-waarnemend-burgemeester-van-deurne.html",
+   "tekst": "",
+   "datum": "2026-12-15T20:13:25+00:00",
+   "eerst_gezien": "2026-12-15T20:20:40.229015+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108919010/man-zwaargewond-aangetroffen-na-beschieting-op-snelfietspad-tussen-eindhoven-en-nuenen.html": {
+   "titel": "Man zwaargewond aangetroffen na beschieting op snelfietspad tussen Eindhoven en Nuenen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108919010/man-zwaargewond-aangetroffen-na-beschieting-op-snelfietspad-tussen-eindhoven-en-nuenen.html",
+   "tekst": "",
+   "datum": "2026-12-15T20:04:28+00:00",
+   "eerst_gezien": "2026-12-15T20:20:40.229015+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108918994/hanne-van-aart-waarnemend-burgemeester-van-deurne.html": {
+   "titel": "Hanne van Aart waarnemend burgemeester van Deurne",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108918994/hanne-van-aart-waarnemend-burgemeester-van-deurne.html",
+   "tekst": "",
+   "datum": "2026-12-15T20:01:16+00:00",
+   "eerst_gezien": "2026-12-15T20:20:40.229015+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108918931/man-zwaargewond-aangetroffen-na-beschieting-op-snelfietspad-tussen-eindhoven-en-nuenen.html": {
    "titel": "Man zwaargewond aangetroffen na beschieting op snelfietspad tussen Eindhoven en Nuenen",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108918931/man-zwaargewond-aangetroffen-na-beschieting-op-snelfietspad-tussen-eindhoven-en-nuenen.html",
@@ -3845,7 +3893,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -3861,7 +3909,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 20:49"
@@ -3878,7 +3926,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -3996,71 +4044,6 @@
    "soort": "verzamelsite",
    "betaald": false,
    "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108917908/homebase-op-de-run-moet-mix-van-bewoners-trekken-van-jonge-starters-tot-tijdelijke-kenniswerkers.html": {
-   "titel": "Homebase op De Run moet mix van bewoners trekken: van jonge starters tot tijdelijke kenniswerkers",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108917908/homebase-op-de-run-moet-mix-van-bewoners-trekken-van-jonge-starters-tot-tijdelijke-kenniswerkers.html",
-   "tekst": "",
-   "datum": "2026-12-15T17:13:26+00:00",
-   "eerst_gezien": "2026-12-15T17:25:13.530458+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108917709/heet-van-de-herdgang-de-dip-zal-dit-seizoen-wel-uitblijven-bij-psv.html": {
-   "titel": "Heet van de Herdgang | `De dip zal dit seizoen wel uitblijven bij PSV`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108917709/heet-van-de-herdgang-de-dip-zal-dit-seizoen-wel-uitblijven-bij-psv.html",
-   "tekst": "",
-   "datum": "2026-12-15T16:49:08+00:00",
-   "eerst_gezien": "2026-12-15T17:05:51.025165+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 17:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108917708/helmondse-twirlvereniging-imagination-wint-nederlands-kampioenschap-in-almere.html": {
-   "titel": "Helmondse Twirlvereniging Imagination wint Nederlands kampioenschap in Almere",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108917708/helmondse-twirlvereniging-imagination-wint-nederlands-kampioenschap-in-almere.html",
-   "tekst": "",
-   "datum": "2026-12-15T16:49:08+00:00",
-   "eerst_gezien": "2026-12-15T17:05:51.025165+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108918959/hanne-van-aart-waarnemend-burgemeester-van-deurne.html": {
-   "titel": "Hanne van Aart waarnemend burgemeester van Deurne",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108918959/hanne-van-aart-waarnemend-burgemeester-van-deurne.html",
-   "tekst": "",
-   "datum": "2026-12-15T19:58:08+00:00",
-   "eerst_gezien": "2026-12-15T20:00:59.330047+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": true,
    "dagen": 7,
    "prio": false
   },
@@ -4576,7 +4559,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "15-12 20:51"
@@ -5124,6 +5107,71 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108917908/homebase-op-de-run-moet-mix-van-bewoners-trekken-van-jonge-starters-tot-tijdelijke-kenniswerkers.html": {
+   "titel": "Homebase op De Run moet mix van bewoners trekken: van jonge starters tot tijdelijke kenniswerkers",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108917908/homebase-op-de-run-moet-mix-van-bewoners-trekken-van-jonge-starters-tot-tijdelijke-kenniswerkers.html",
+   "tekst": "",
+   "datum": "2026-12-15T17:13:26+00:00",
+   "eerst_gezien": "2026-12-15T17:25:13.530458+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108917709/heet-van-de-herdgang-de-dip-zal-dit-seizoen-wel-uitblijven-bij-psv.html": {
+   "titel": "Heet van de Herdgang | `De dip zal dit seizoen wel uitblijven bij PSV`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108917709/heet-van-de-herdgang-de-dip-zal-dit-seizoen-wel-uitblijven-bij-psv.html",
+   "tekst": "",
+   "datum": "2026-12-15T16:49:08+00:00",
+   "eerst_gezien": "2026-12-15T17:05:51.025165+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 17:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108917708/helmondse-twirlvereniging-imagination-wint-nederlands-kampioenschap-in-almere.html": {
+   "titel": "Helmondse Twirlvereniging Imagination wint Nederlands kampioenschap in Almere",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108917708/helmondse-twirlvereniging-imagination-wint-nederlands-kampioenschap-in-almere.html",
+   "tekst": "",
+   "datum": "2026-12-15T16:49:08+00:00",
+   "eerst_gezien": "2026-12-15T17:05:51.025165+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108918959/hanne-van-aart-waarnemend-burgemeester-van-deurne.html": {
+   "titel": "Hanne van Aart waarnemend burgemeester van Deurne",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108918959/hanne-van-aart-waarnemend-burgemeester-van-deurne.html",
+   "tekst": "",
+   "datum": "2026-12-15T19:58:08+00:00",
+   "eerst_gezien": "2026-12-15T20:00:59.330047+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.ed.nl/asten/astens-mannenkoor-verzorgt-muzikale-begeleiding-tijdens-kerstmis-in-asten~adabc89c5/": {
    "titel": "Astens Mannenkoor verzorgt muzikale begeleiding tijdens kerstmis in Asten",
@@ -18203,23 +18251,6 @@
    "prio": false,
    "tijd": "08-12 22:01"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108845765/live-gemeenteraad-politiek-debatteert-over-uitbreiding-philips-stadion-geen-belastinggeld-in-zakken-sterspelers.html": {
-   "titel": "LIVE Gemeenteraad | Politiek debatteert over uitbreiding Philips Stadion: `Geen belastinggeld in zakken sterspelers`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108845765/live-gemeenteraad-politiek-debatteert-over-uitbreiding-philips-stadion-geen-belastinggeld-in-zakken-sterspelers.html",
-   "tekst": "",
-   "datum": "2026-12-08T20:13:26+00:00",
-   "eerst_gezien": "2026-12-08T20:25:15.589954+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 21:13"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108850019/laarbeek-kan-geen-plek-vinden-voor-asielzoekers-een-locatie-in-beeld-voor-oekrainers.html": {
    "titel": "Laarbeek kan geen plek vinden voor asielzoekers; één locatie in beeld voor Oekraïners",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108850019/laarbeek-kan-geen-plek-vinden-voor-asielzoekers-een-locatie-in-beeld-voor-oekrainers.html",
@@ -18236,23 +18267,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 06:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108845645/live-gemeenteraad-politiek-debatteert-over-uitbreiding-philips-stadion-geen-belastinggeld-in-zakken-sterspelers.html": {
-   "titel": "LIVE Gemeenteraad | Politiek debatteert over uitbreiding Philips Stadion: `Geen belastinggeld in zakken sterspelers`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108845645/live-gemeenteraad-politiek-debatteert-over-uitbreiding-philips-stadion-geen-belastinggeld-in-zakken-sterspelers.html",
-   "tekst": "",
-   "datum": "2026-12-08T20:01:05+00:00",
-   "eerst_gezien": "2026-12-08T20:06:16.963453+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 21:01"
   },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
@@ -18375,7 +18389,7 @@
   },
   "Drimble Deurne": {
    "ok": true,
-   "aantal": 8,
+   "aantal": 7,
    "fout": ""
   },
   "Drimble Asten": {
@@ -21662,14 +21676,6 @@
    "gem": [],
    "datum": "2026-05-22"
   },
-  "ECLI:NL:RVS:2026:2934": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2947": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3008": {
    "gem": [],
    "datum": "2026-05-27"
@@ -21683,6 +21689,10 @@
    "datum": "2026-05-27"
   },
   "ECLI:NL:RVS:2026:3013": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3020": {
    "gem": [],
    "datum": "2026-05-27"
   }
