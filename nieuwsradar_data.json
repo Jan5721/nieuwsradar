@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "15-12-2026 18:09",
+ "bijgewerkt": "15-12-2026 18:28",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65306/sjvv-in-knotsgek-duel-voorbij-belfeldia": {
    "titel": "SJVV in knotsgek duel voorbij Belfeldia",
@@ -596,7 +596,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 17:31"
@@ -771,10 +771,27 @@
    "prio": false,
    "tijd": "14-12 15:30"
   },
+  "https://www.omroepbrabant.nl/nieuws/6039093/speelgoedinzameling-bij-stadion-helmond-sport": {
+   "titel": "Speelgoedinzameling bij stadion Helmond Sport",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039093/speelgoedinzameling-bij-stadion-helmond-sport",
+   "tekst": "",
+   "datum": "2026-12-15T17:25:13.530458+00:00",
+   "eerst_gezien": "2026-12-15T17:25:13.530458+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 18:25"
+  },
   "https://www.omroepbrabant.nl/nieuws/6038859/helmond-sport-wint-met-3-2-bij-fc-emmen": {
    "titel": "Helmond Sport wint met 3-2 bij FC Emmen",
    "link": "https://www.omroepbrabant.nl/nieuws/6038859/helmond-sport-wint-met-3-2-bij-fc-emmen",
-   "tekst": "",
+   "tekst": "Helmond Sport heeft in de Keuken Kampioen Divisie met 3-2 gewonnen bij FC Emmen. De Brabantse ploeg leidde bij rust met 1-0.",
    "datum": "2026-12-14T20:58:54.204111+00:00",
    "eerst_gezien": "2026-12-14T20:58:54.204111+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -791,7 +808,7 @@
   "https://www.omroepbrabant.nl/nieuws/6038635/agenten-openen-verdacht-pakket-en-stuiten-op-seksspeeltje-niet-verwacht": {
    "titel": "Agenten openen verdacht pakket en stuiten op seksspeeltje: 'Niet verwacht'",
    "link": "https://www.omroepbrabant.nl/nieuws/6038635/agenten-openen-verdacht-pakket-en-stuiten-op-seksspeeltje-niet-verwacht",
-   "tekst": "Agenten in Helmond knipperden zaterdag even met hun ogen toen zij een verdacht pakketje openden van iemand die de boel niet vertrouwde. Op de doos stond een ander bezorgadres en de tekst 'dangerous'. In het pakketje bleek een seksspeeltje …",
+   "tekst": "zondag Agenten in Helmond knipperden zaterdag even met hun ogen toen zij een verdacht pakketje openden van iemand die de boel niet vertrouwde. Op de doos stond een ander bezorgadres en de tekst 'dangerous'. In het pakketje bleek een …",
    "datum": "2026-12-13T16:37:30.356772+00:00",
    "eerst_gezien": "2026-12-13T16:37:30.356772+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -804,23 +821,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 17:37"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6038525/helmond-sport-verliest-met-4-0-van-vitesse": {
-   "titel": "Helmond Sport verliest met 4-0 van Vitesse",
-   "link": "https://www.omroepbrabant.nl/nieuws/6038525/helmond-sport-verliest-met-4-0-van-vitesse",
-   "tekst": "vrijdag Helmond Sport heeft vrijdag in de Keuken Kampioen Divisie met 4-0 verloren van Vitesse. De Helmonders speelden uit in Arnhem.",
-   "datum": "2026-12-11T20:56:28.162910+00:00",
-   "eerst_gezien": "2026-12-11T20:56:28.162910+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 21:56"
   },
   "https://www.omroepbrabant.nl/nieuws/6038165/gevel-aan-maaslaan-in-helmond-mag-worden-gewijzigd": {
    "titel": "Gevel aan Maaslaan in Helmond mag worden gewijzigd helmond",
@@ -855,6 +855,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 10:43"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6038525/helmond-sport-verliest-met-4-0-van-vitesse": {
+   "titel": "Helmond Sport verliest met 4-0 van Vitesse",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038525/helmond-sport-verliest-met-4-0-van-vitesse",
+   "tekst": "vrijdag Helmond Sport heeft vrijdag in de Keuken Kampioen Divisie met 4-0 verloren van Vitesse. De Helmonders speelden uit in Arnhem.",
+   "datum": "2026-12-11T20:56:28.162910+00:00",
+   "eerst_gezien": "2026-12-11T20:56:28.162910+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 21:56"
   },
   "https://www.omroepbrabant.nl/nieuws/6038441/dure-ferrari-belandt-in-de-greppel-in-helmond-bestuurder-naar-ziekenhuis": {
    "titel": "Dure Ferrari belandt in de greppel in Helmond, bestuurder naar ziekenhuis",
@@ -1246,23 +1263,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 15:00"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6037056/ontwerp-fase-1-berkendonk-vastgesteld": {
-   "titel": "Ontwerp fase 1 Berkendonk vastgesteld",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037056/ontwerp-fase-1-berkendonk-vastgesteld",
-   "tekst": "2 december 2026 Het ontwerp voor de eerste fase van recreatiegebied Berkendonk in Helmond is vastgesteld. Eind 2027 begint de inrichting van het gebied. Het plan voorziet in nieuwe bomen, fiets- en wandelpaden, en een natuurtheater.",
-   "datum": "2026-12-09T10:04:37.054828+00:00",
-   "eerst_gezien": "2026-12-09T10:04:37.054828+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 11:04"
   },
   "https://www.omroepbrabant.nl/nieuws/6038799/extra-raadsvergadering-in-deurne-bij-afscheid-burgemeester-buter": {
    "titel": "Extra raadsvergadering in Deurne bij afscheid burgemeester Buter",
@@ -3816,6 +3816,72 @@
    "prio": false,
    "tijd": "11-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108917948/avondwandeling-ivn-op-stippelberg.html": {
+   "titel": "Avondwandeling IVN op Stippelberg",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108917948/avondwandeling-ivn-op-stippelberg.html",
+   "tekst": "",
+   "datum": "2026-12-15T17:19:04+00:00",
+   "eerst_gezien": "2026-12-15T17:25:13.530458+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 18:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108917946/homebase-op-de-run-moet-mix-van-bewoners-trekken-van-jonge-starters-tot-tijdelijke-kenniswerkers.html": {
+   "titel": "Homebase op De Run moet mix van bewoners trekken: van jonge starters tot tijdelijke kenniswerkers",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108917946/homebase-op-de-run-moet-mix-van-bewoners-trekken-van-jonge-starters-tot-tijdelijke-kenniswerkers.html",
+   "tekst": "",
+   "datum": "2026-12-15T17:19:04+00:00",
+   "eerst_gezien": "2026-12-15T17:25:13.530458+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 18:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108917910/avondwandeling-ivn-op-stippelberg.html": {
+   "titel": "Avondwandeling IVN op Stippelberg",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108917910/avondwandeling-ivn-op-stippelberg.html",
+   "tekst": "",
+   "datum": "2026-12-15T17:13:26+00:00",
+   "eerst_gezien": "2026-12-15T17:25:13.530458+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108917908/homebase-op-de-run-moet-mix-van-bewoners-trekken-van-jonge-starters-tot-tijdelijke-kenniswerkers.html": {
+   "titel": "Homebase op De Run moet mix van bewoners trekken: van jonge starters tot tijdelijke kenniswerkers",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108917908/homebase-op-de-run-moet-mix-van-bewoners-trekken-van-jonge-starters-tot-tijdelijke-kenniswerkers.html",
+   "tekst": "",
+   "datum": "2026-12-15T17:13:26+00:00",
+   "eerst_gezien": "2026-12-15T17:25:13.530458+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108917709/heet-van-de-herdgang-de-dip-zal-dit-seizoen-wel-uitblijven-bij-psv.html": {
    "titel": "Heet van de Herdgang | `De dip zal dit seizoen wel uitblijven bij PSV`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108917709/heet-van-de-herdgang-de-dip-zal-dit-seizoen-wel-uitblijven-bij-psv.html",
@@ -3828,7 +3894,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 17:49"
@@ -3845,7 +3911,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -3861,7 +3927,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 17:49"
@@ -3963,54 +4029,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 16:25"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108916791/twee-weken-vrij-dit-kun-je-doen-in-de-kerstvakantie-in-helmond.html": {
-   "titel": "Twee weken vrij! Dit kun je doen in de kerstvakantie in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108916791/twee-weken-vrij-dit-kun-je-doen-in-de-kerstvakantie-in-helmond.html",
-   "tekst": "",
-   "datum": "2026-12-15T15:19:04+00:00",
-   "eerst_gezien": "2026-12-15T15:27:31.231409+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108916790/niemand-met-kerst-alleen-leerlingen-de-rots-verzorgen-high-tea-voor-ouderen.html": {
-   "titel": "`Niemand met kerst alleen`; leerlingen De Rots verzorgen high tea voor ouderen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108916790/niemand-met-kerst-alleen-leerlingen-de-rots-verzorgen-high-tea-voor-ouderen.html",
-   "tekst": "",
-   "datum": "2026-12-15T15:19:04+00:00",
-   "eerst_gezien": "2026-12-15T15:27:31.231409+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108916732/twee-weken-vrij-dit-kun-je-doen-in-de-kerstvakantie-in-helmond.html": {
-   "titel": "Twee weken vrij! Dit kun je doen in de kerstvakantie in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108916732/twee-weken-vrij-dit-kun-je-doen-in-de-kerstvakantie-in-helmond.html",
-   "tekst": "",
-   "datum": "2026-12-15T15:13:26+00:00",
-   "eerst_gezien": "2026-12-15T15:27:31.231409+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108916385/deurne-hoopte-op-een-top-2000-sensatie-maar-het-dorp-blijft-steken-op-de-46ste-plaats.html": {
    "titel": "Deurne hoopte op een Top 2000-sensatie, maar Het Dorp blijft steken op de 46ste plaats",
@@ -4540,7 +4558,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "15-12 17:50"
@@ -4557,7 +4575,7 @@
    ],
    "soort": "112 politie",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "15-12 17:49"
@@ -5106,40 +5124,6 @@
    "prio": true,
    "tijd": "15-12 06:23"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#151226044446a1helmondrit149497": {
-   "titel": "A1 Helmond Rit: 149497",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226044446a1helmondrit149497",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-15T04:44:46+01:00",
-   "eerst_gezien": "2026-12-15T03:52:22.596811+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "15-12 04:44"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#151226044307a2astenrit149496": {
-   "titel": "A2 Asten Rit: 149496",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226044307a2astenrit149496",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-15T04:43:07+01:00",
-   "eerst_gezien": "2026-12-15T03:52:22.596811+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "15-12 04:43"
-  },
   "https://112brabant.nl/2026/12/15/video/man-zwaargewond-bij-mogelijk-schietincident-forensische-opsporing-doet-onderzoek/": {
    "titel": "Man zwaargewond bij mogelijk schietincident, Forensische Opsporing doet onderzoek",
    "link": "https://112brabant.nl/2026/12/15/video/man-zwaargewond-bij-mogelijk-schietincident-forensische-opsporing-doet-onderzoek/",
@@ -5173,6 +5157,105 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6037056/ontwerp-fase-1-berkendonk-vastgesteld": {
+   "titel": "Ontwerp fase 1 Berkendonk vastgesteld",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037056/ontwerp-fase-1-berkendonk-vastgesteld",
+   "tekst": "2 december 2026 Het ontwerp voor de eerste fase van recreatiegebied Berkendonk in Helmond is vastgesteld. Eind 2027 begint de inrichting van het gebied. Het plan voorziet in nieuwe bomen, fiets- en wandelpaden, en een natuurtheater.",
+   "datum": "2026-12-09T10:04:37.054828+00:00",
+   "eerst_gezien": "2026-12-09T10:04:37.054828+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "09-12 11:04"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108916791/twee-weken-vrij-dit-kun-je-doen-in-de-kerstvakantie-in-helmond.html": {
+   "titel": "Twee weken vrij! Dit kun je doen in de kerstvakantie in Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108916791/twee-weken-vrij-dit-kun-je-doen-in-de-kerstvakantie-in-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-15T15:19:04+00:00",
+   "eerst_gezien": "2026-12-15T15:27:31.231409+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108916790/niemand-met-kerst-alleen-leerlingen-de-rots-verzorgen-high-tea-voor-ouderen.html": {
+   "titel": "`Niemand met kerst alleen`; leerlingen De Rots verzorgen high tea voor ouderen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108916790/niemand-met-kerst-alleen-leerlingen-de-rots-verzorgen-high-tea-voor-ouderen.html",
+   "tekst": "",
+   "datum": "2026-12-15T15:19:04+00:00",
+   "eerst_gezien": "2026-12-15T15:27:31.231409+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108916732/twee-weken-vrij-dit-kun-je-doen-in-de-kerstvakantie-in-helmond.html": {
+   "titel": "Twee weken vrij! Dit kun je doen in de kerstvakantie in Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108916732/twee-weken-vrij-dit-kun-je-doen-in-de-kerstvakantie-in-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-15T15:13:26+00:00",
+   "eerst_gezien": "2026-12-15T15:27:31.231409+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#151226044446a1helmondrit149497": {
+   "titel": "A1 Helmond Rit: 149497",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226044446a1helmondrit149497",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-15T04:44:46+01:00",
+   "eerst_gezien": "2026-12-15T03:52:22.596811+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "15-12 04:44"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#151226044307a2astenrit149496": {
+   "titel": "A2 Asten Rit: 149496",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226044307a2astenrit149496",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-15T04:43:07+01:00",
+   "eerst_gezien": "2026-12-15T03:52:22.596811+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "15-12 04:43"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108916613/man-zwaargewond-bij-mogelijk-schietincident-forensische-opsporing-doet-onderzoek.html": {
    "titel": "Man zwaargewond bij mogelijk schietincident, Forensische Opsporing doet onderzoek",
@@ -18188,89 +18271,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108844674/bij-buurthuizen-kom-je-uit-je-isolement-maar-lia-en-hans-weten-ook-in-hun-eentje-komen-mensen-niet.html": {
-   "titel": "Bij buurthuizen kom je uit je isolement, maar Lia en Hans weten ook: `In hun eentje komen mensen niet`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108844674/bij-buurthuizen-kom-je-uit-je-isolement-maar-lia-en-hans-weten-ook-in-hun-eentje-komen-mensen-niet.html",
-   "tekst": "",
-   "datum": "2026-12-08T17:25:13+00:00",
-   "eerst_gezien": "2026-12-08T17:50:04.490140+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 18:25"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108844607/wethouder-samir-toub-legt-werk-tijdelijk-neer-na-vragen-over-zijn-integriteit.html": {
-   "titel": "Wethouder Samir Toub legt werk tijdelijk neer na vragen over zijn integriteit",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108844607/wethouder-samir-toub-legt-werk-tijdelijk-neer-na-vragen-over-zijn-integriteit.html",
-   "tekst": "",
-   "datum": "2026-12-08T17:19:04+00:00",
-   "eerst_gezien": "2026-12-08T17:50:04.490140+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 18:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108844605/bij-buurthuizen-kom-je-uit-je-isolement-maar-lia-en-hans-weten-ook-in-hun-eentje-komen-mensen-niet.html": {
-   "titel": "Bij buurthuizen kom je uit je isolement, maar Lia en Hans weten ook: `In hun eentje komen mensen niet`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108844605/bij-buurthuizen-kom-je-uit-je-isolement-maar-lia-en-hans-weten-ook-in-hun-eentje-komen-mensen-niet.html",
-   "tekst": "",
-   "datum": "2026-12-08T17:19:04+00:00",
-   "eerst_gezien": "2026-12-08T17:50:04.490140+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108844569/zoveel-kans-heeft-psv-volgens-supercomputer-op-het-bereiken-van-de-volgende-ronde-in-de-champions-league.html": {
-   "titel": "Zoveel kans heeft PSV volgens supercomputer op het bereiken van de volgende ronde in de Champions League",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108844569/zoveel-kans-heeft-psv-volgens-supercomputer-op-het-bereiken-van-de-volgende-ronde-in-de-champions-league.html",
-   "tekst": "",
-   "datum": "2026-12-08T17:13:26+00:00",
-   "eerst_gezien": "2026-12-08T17:50:04.490140+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 18:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108844567/wethouder-samir-toub-legt-werk-tijdelijk-neer-na-vragen-over-zijn-integriteit.html": {
-   "titel": "Wethouder Samir Toub legt werk tijdelijk neer na vragen over zijn integriteit",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108844567/wethouder-samir-toub-legt-werk-tijdelijk-neer-na-vragen-over-zijn-integriteit.html",
-   "tekst": "",
-   "datum": "2026-12-08T17:13:26+00:00",
-   "eerst_gezien": "2026-12-08T17:50:04.490140+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108845645/live-gemeenteraad-politiek-debatteert-over-uitbreiding-philips-stadion-geen-belastinggeld-in-zakken-sterspelers.html": {
    "titel": "LIVE Gemeenteraad | Politiek debatteert over uitbreiding Philips Stadion: `Geen belastinggeld in zakken sterspelers`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108845645/live-gemeenteraad-politiek-debatteert-over-uitbreiding-philips-stadion-geen-belastinggeld-in-zakken-sterspelers.html",
@@ -18420,7 +18420,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 13,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -18440,7 +18440,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 36,
+   "aantal": 34,
    "fout": ""
   },
   "112Brabant": {
@@ -21712,23 +21712,27 @@
    "gem": [],
    "datum": "2026-05-22"
   },
+  "ECLI:NL:RVS:2026:2934": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2947": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3008": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3013": {
+  "ECLI:NL:RVS:2026:3009": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3023": {
+  "ECLI:NL:RVS:2026:3010": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3033": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3034": {
+  "ECLI:NL:RVS:2026:3020": {
    "gem": [],
    "datum": "2026-05-27"
   }
