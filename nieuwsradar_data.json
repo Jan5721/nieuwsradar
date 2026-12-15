@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "15-12-2026 02:59",
+ "bijgewerkt": "15-12-2026 03:19",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65235/nieuwjaarsfooi-voor-de-bezorger-van-het-weekblad-voor-deurne": {
    "titel": "Nieuwjaarsfooi voor de bezorger van het Weekblad voor Deurne",
@@ -4636,6 +4636,40 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#151226031029a2deurnerit149488": {
+   "titel": "A2 Deurne Rit: 149488",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226031029a2deurnerit149488",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-15T03:10:29+01:00",
+   "eerst_gezien": "2026-12-15T02:14:41.366453+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "15-12 03:10"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#151226030703a1helmondrit149487": {
+   "titel": "A1 Helmond Rit: 149487",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226030703a1helmondrit149487",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-15T03:07:03+01:00",
+   "eerst_gezien": "2026-12-15T02:14:41.366453+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "15-12 03:07"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#151226021501a1helmondrit149482": {
    "titel": "A1 Helmond Rit: 149482",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226021501a1helmondrit149482",
@@ -7805,23 +7839,6 @@
    "dagen": 2,
    "prio": true,
    "tijd": "13-12 03:30"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#131226030728a2helmondrit148551": {
-   "titel": "A2 Helmond Rit: 148551",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#131226030728a2helmondrit148551",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-13T03:07:28+01:00",
-   "eerst_gezien": "2026-12-13T02:23:50.961770+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "13-12 03:07"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108897159/bij-stadion-psv-worden-overleden-supporters-herdacht-met-tranen-of-met-een-biertje-in-de-hand.html": {
    "titel": "Bij stadion PSV worden overleden supporters herdacht: met tranen of met een biertje in de hand",
@@ -17958,7 +17975,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 32,
+   "aantal": 34,
    "fout": ""
   },
   "112Brabant": {
@@ -21210,19 +21227,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3008": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3009": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3010": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3011": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21230,31 +21235,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3015": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3018": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3020": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3022": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3027": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3032": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3033": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21262,17 +21243,37 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3035": {
+  "ECLI:NL:RVS:2026:3039": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3048": {
+  "ECLI:NL:RVS:2026:3046": {
    "gem": [],
    "datum": "2026-05-27"
   },
   "ECLI:NL:RVS:2026:3055": {
    "gem": [],
    "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:5993": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:6010": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:3192": {
+   "gem": [],
+   "datum": "2026-06-03"
+  },
+  "ECLI:NL:RVS:2026:6032": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6155": {
+   "gem": [],
+   "datum": "2026-10-05"
   }
  }
 }
