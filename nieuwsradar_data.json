@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "15-12-2026 23:37",
+ "bijgewerkt": "15-12-2026 23:57",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65308/hanne-van-aart-wordt-waarnemend-burgemeester-van-deurne": {
    "titel": "Hanne van Aart wordt waarnemend burgemeester van Deurne",
@@ -3849,6 +3849,22 @@
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108922110/eindhovense-ereburger-hugo-van-rooij-geemotioneerd-bij-eerste-helmondse-diner-alles-is-top-top-top.html": {
+   "titel": "Eindhovense ereburger Hugo van Rooij geëmotioneerd bij eerste Helmondse diner: `Alles is top, top, top`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108922110/eindhovense-ereburger-hugo-van-rooij-geemotioneerd-bij-eerste-helmondse-diner-alles-is-top-top-top.html",
+   "tekst": "",
+   "datum": "2026-12-15T22:42:09+00:00",
+   "eerst_gezien": "2026-12-15T22:53:14.742841+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108920495/man-zwaargewond-aangetroffen-na-beschieting-op-snelfietspad-tussen-eindhoven-en-nuenen.html": {
    "titel": "Man zwaargewond aangetroffen na beschieting op snelfietspad tussen Eindhoven en Nuenen",
@@ -10931,23 +10947,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108848626/boer-henk-teelt-frambozen-zonder-gif-maar-krijgt-toch-een-waarschuwing-van-de-overheid.html": {
-   "titel": "Boer Henk teelt frambozen zonder gif, maar krijgt tóch een waarschuwing van de overheid",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108848626/boer-henk-teelt-frambozen-zonder-gif-maar-krijgt-toch-een-waarschuwing-van-de-overheid.html",
-   "tekst": "",
-   "datum": "2026-12-08T22:42:13+00:00",
-   "eerst_gezien": "2026-12-08T22:45:30.084299+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 23:42"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108890531/van-brabant-naar-de-grootste-podia-ter-wereld-hoe-mauro-24-en-jessy-21-zichzelf-niet-verliezen.html": {
    "titel": "Van Brabant naar de grootste podia ter wereld: hoe Mauro (24) en Jessy (21) zichzelf niet verliezen",
@@ -18182,23 +18181,6 @@
    "prio": false,
    "tijd": "09-12 07:30"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108848697/baas-over-de-snoepzakken-jamin-helmond-zoekt-een-nieuwe-eigenaar.html": {
-   "titel": "Baas over de snoepzakken: Jamin Helmond zoekt een nieuwe eigenaar",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108848697/baas-over-de-snoepzakken-jamin-helmond-zoekt-een-nieuwe-eigenaar.html",
-   "tekst": "",
-   "datum": "2026-12-08T22:45:04+00:00",
-   "eerst_gezien": "2026-12-08T22:45:30.084299+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 23:45"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108850019/laarbeek-kan-geen-plek-vinden-voor-asielzoekers-een-locatie-in-beeld-voor-oekrainers.html": {
    "titel": "Laarbeek kan geen plek vinden voor asielzoekers; één locatie in beeld voor Oekraïners",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108850019/laarbeek-kan-geen-plek-vinden-voor-asielzoekers-een-locatie-in-beeld-voor-oekrainers.html",
@@ -18332,7 +18314,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 13,
+   "aantal": 14,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -21632,7 +21614,15 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3013": {
+  "ECLI:NL:RVS:2026:3008": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3009": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3010": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21640,15 +21630,19 @@
    "gem": [],
    "datum": "2026-05-27"
   },
+  "ECLI:NL:RVS:2026:3020": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3022": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3023": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
   "ECLI:NL:RVS:2026:3025": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3027": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3032": {
    "gem": [],
    "datum": "2026-05-27"
   }
