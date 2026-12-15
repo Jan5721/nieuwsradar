@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "15-12-2026 21:23",
+ "bijgewerkt": "15-12-2026 21:42",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65308/hanne-van-aart-wordt-waarnemend-burgemeester-van-deurne": {
    "titel": "Hanne van Aart wordt waarnemend burgemeester van Deurne",
@@ -3845,7 +3845,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -3861,7 +3861,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -3877,7 +3877,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4546,6 +4546,23 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#151226213430a2helmondrit149903": {
+   "titel": "A2 Helmond Rit: 149903",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226213430a2helmondrit149903",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-15T21:34:30+01:00",
+   "eerst_gezien": "2026-12-15T20:39:20.175797+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "15-12 21:34"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#151226205149a1deurnerit149891": {
    "titel": "A1 Deurne Rit: 149891",
@@ -18404,7 +18421,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 31,
+   "aantal": 32,
    "fout": ""
   },
   "112Brabant": {
@@ -21644,31 +21661,7 @@
    "gem": [],
    "datum": "2026-05-20"
   },
-  "ECLI:NL:RVS:2026:2843": {
-   "gem": [],
-   "datum": "2026-05-21"
-  },
-  "ECLI:NL:RVS:2026:2944": {
-   "gem": [],
-   "datum": "2026-05-21"
-  },
-  "ECLI:NL:RVS:2026:2858": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
   "ECLI:NL:RVS:2026:2866": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2878": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2879": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2931": {
    "gem": [],
    "datum": "2026-05-22"
   },
@@ -21676,7 +21669,7 @@
    "gem": [],
    "datum": "2026-05-22"
   },
-  "ECLI:NL:RVS:2026:3008": {
+  "ECLI:NL:RVS:2026:2947": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21688,13 +21681,81 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3013": {
+  "ECLI:NL:RVS:2026:3011": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3020": {
+  "ECLI:NL:RVS:2026:3022": {
    "gem": [],
    "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3025": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3032": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3046": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3049": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:5992": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:6006": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6025": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6106": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:6107": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:5905": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:6210": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6211": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5884": {
+   "gem": [],
+   "datum": "2026-10-06"
+  },
+  "ECLI:NL:RVS:2026:5807": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5239": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:6196": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6186": {
+   "gem": [],
+   "datum": "2026-10-22"
   }
  }
 }
