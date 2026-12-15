@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "15-12-2026 20:06",
+ "bijgewerkt": "15-12-2026 20:26",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65306/sjvv-in-knotsgek-duel-voorbij-belfeldia": {
    "titel": "SJVV in knotsgek duel voorbij Belfeldia",
@@ -588,7 +588,7 @@
    "titel": "Eindhovense ereburger Hugo van Rooij geëmotioneerd bij eerste Helmondse diner: ‘Alles is top, top, top’",
    "link": "https://www.ed.nl/helmond/eindhovense-ereburger-hugo-van-rooij-geemotioneerd-bij-eerste-helmondse-diner-alles-is-top-top-top~a6f83644/",
    "tekst": "De kersverse Eindhovense ereburger Hugo van Rooij gaf toe: het eerste Grand Diner voor de Medemens in Helmond raakte hem. „Als ik zie hoe fijn de mensen het hebben, dan krijg ik een brok in mijn keel”, zei hij. En, beloofde hij: „Dit is nog maar het begin.”",
-   "datum": "2026-12-15T18:30:10+00:00",
+   "datum": "2026-12-15T18:30:00+00:00",
    "eerst_gezien": "2026-12-15T18:42:21.360195+00:00",
    "bron": "ED Helmond",
    "gemeenten": [
@@ -3828,7 +3828,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4546,6 +4546,23 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#151226202103a1deurnerit149882": {
+   "titel": "A1 Deurne Rit: 149882",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226202103a1deurnerit149882",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-15T20:21:03+01:00",
+   "eerst_gezien": "2026-12-15T19:21:59.951309+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "15-12 20:21"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#151226175035a2helmondrit149827": {
    "titel": "A2 Helmond Rit: 149827",
@@ -18120,39 +18137,6 @@
    "prio": false,
    "tijd": "09-12 06:13"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108845416/live-gemeenteraad-politiek-debatteert-over-uitbreiding-philips-stadion-het-zou-mooi-zijn-als-ook-taylor-swift-coldplay.html": {
-   "titel": "LIVE Gemeenteraad | Politiek debatteert over uitbreiding Philips Stadion: `Het zou mooi zijn als ook Taylor Swift, Coldplay...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108845416/live-gemeenteraad-politiek-debatteert-over-uitbreiding-philips-stadion-het-zou-mooi-zijn-als-ook-taylor-swift-coldplay.html",
-   "tekst": "",
-   "datum": "2026-12-08T19:19:05+00:00",
-   "eerst_gezien": "2026-12-08T19:28:25.359777+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108845374/live-gemeenteraad-politiek-debatteert-over-uitbreiding-philips-stadion-ieder-wedstrijdkaartje-zou-een-ov-kaartje-moeten.html": {
-   "titel": "LIVE Gemeenteraad | Politiek debatteert over uitbreiding Philips Stadion: `Ieder wedstrijdkaartje zou een OV-kaartje moeten...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108845374/live-gemeenteraad-politiek-debatteert-over-uitbreiding-philips-stadion-ieder-wedstrijdkaartje-zou-een-ov-kaartje-moeten.html",
-   "tekst": "",
-   "datum": "2026-12-08T19:13:26+00:00",
-   "eerst_gezien": "2026-12-08T19:28:25.359777+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "08-12 20:13"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108845645/live-gemeenteraad-politiek-debatteert-over-uitbreiding-philips-stadion-geen-belastinggeld-in-zakken-sterspelers.html": {
    "titel": "LIVE Gemeenteraad | Politiek debatteert over uitbreiding Philips Stadion: `Geen belastinggeld in zakken sterspelers`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108845645/live-gemeenteraad-politiek-debatteert-over-uitbreiding-philips-stadion-geen-belastinggeld-in-zakken-sterspelers.html",
@@ -18306,7 +18290,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 29,
+   "aantal": 30,
    "fout": ""
   },
   "112Brabant": {
@@ -21578,19 +21562,11 @@
    "gem": [],
    "datum": "2026-05-22"
   },
-  "ECLI:NL:RVS:2026:2934": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
   "ECLI:NL:RVS:2026:2947": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3008": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3009": {
+  "ECLI:NL:RVS:2026:3010": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21598,9 +21574,105 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3022": {
+  "ECLI:NL:RVS:2026:3013": {
    "gem": [],
    "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3018": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3032": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3034": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3048": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3050": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3055": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:5990": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5993": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:6025": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6043": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6049": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:5919": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:6346": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:4486": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:5798": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5809": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5337": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5408": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:4837": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4034": {
+   "gem": [],
+   "datum": "2026-07-14"
+  },
+  "ECLI:NL:RVS:2026:4992": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:4191": {
+   "gem": [],
+   "datum": "2026-07-16"
+  },
+  "ECLI:NL:RVS:2026:5005": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:5925": {
+   "gem": [],
+   "datum": "2026-10-07"
   }
  }
 }
