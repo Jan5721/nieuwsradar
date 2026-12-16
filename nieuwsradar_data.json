@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "16-12-2026 14:32",
+ "bijgewerkt": "16-12-2026 14:51",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65318/vrijwilligers-planten-700-bomen-bij-dn-vurpeelhoeve": {
    "titel": "Vrijwilligers planten 700 bomen bij D’n Vurpeelhoeve",
@@ -2111,7 +2111,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 14:28"
@@ -2711,57 +2711,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 14:55"
-  },
-  "https://www.asten.nl/nieuws/artikel/open-dag-tijdelijke-locatie-asielopvang-kanaalweg-1": {
-   "titel": "Open dag tijdelijke locatie asielopvang Kanaalweg",
-   "link": "https://www.asten.nl/nieuws/artikel/open-dag-tijdelijke-locatie-asielopvang-kanaalweg-1",
-   "tekst": "U bent welkom op woensdag 16 december tussen 17.00 en 20.00 uur.",
-   "datum": "2026-12-09T13:44:08+00:00",
-   "eerst_gezien": "2026-12-09T14:00:38.956902+00:00",
-   "bron": "Gemeente Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 14:44"
-  },
-  "https://www.asten.nl/nieuws/artikel/wijzigingen-afvalinzameling-december": {
-   "titel": "Wijzigingen afvalinzameling december",
-   "link": "https://www.asten.nl/nieuws/artikel/wijzigingen-afvalinzameling-december",
-   "tekst": "Check de deze gewijzigde inzameldata in december.",
-   "datum": "2026-12-09T13:35:08+00:00",
-   "eerst_gezien": "2026-12-09T14:00:38.956902+00:00",
-   "bron": "Gemeente Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 14:35"
-  },
-  "https://www.asten.nl/nieuws/artikel/hulp-bij-aanvraag-noodfonds-energie": {
-   "titel": "Hulp bij aanvraag Noodfonds Energie",
-   "link": "https://www.asten.nl/nieuws/artikel/hulp-bij-aanvraag-noodfonds-energie",
-   "tekst": "Heeft u een laag inkomen en hoge energiekosten? Dan kunt u misschien geld krijgen van het Noodfonds Energie.",
-   "datum": "2026-12-09T13:29:22+00:00",
-   "eerst_gezien": "2026-12-09T13:40:02.192446+00:00",
-   "bron": "Gemeente Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 14:29"
   },
   "https://www.someren.nl/nieuws/artikel/gemeente-someren-trakteert-inwoners-op-gratis-schaatsen": {
    "titel": "Gemeente Someren trakteert inwoners op gratis schaatsen",
@@ -4185,7 +4134,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 14:13"
@@ -4868,6 +4817,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#161226144558p2bob04nacontrolekruipheidehelmond223231": {
+   "titel": "P 2 BOB-04 Nacontrole Kruipheide Helmond 223231",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226144558p2bob04nacontrolekruipheidehelmond223231",
+   "tekst": "Centrum monitorcode Brandweer Helmond BrabantZuidOost",
+   "datum": "2026-12-16T14:45:58+01:00",
+   "eerst_gezien": "2026-12-16T13:48:20.933616+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 brandweer",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "16-12 14:45"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#161226141359a1helmondrit150187": {
    "titel": "A1 Helmond Rit: 150187",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226141359a1helmondrit150187",
@@ -4880,7 +4846,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "16-12 14:13"
@@ -9217,23 +9183,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 23:19"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#141226144744a2somerenrit149237": {
-   "titel": "A2 Someren Rit: 149237",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#141226144744a2somerenrit149237",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-14T14:47:44+01:00",
-   "eerst_gezien": "2026-12-14T13:53:48.301195+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "14-12 14:47"
   },
   "https://www.ed.nl/helmond/deze-week-in-helmond-conflict-over-boete-voor-de-chinees-en-het-verhaal-van-transferjournalist-mounir~ac371aaf/": {
    "titel": "Deze week in Helmond: conflict over boete voor de Chinees en het verhaal van transferjournalist Mounir",
@@ -18292,7 +18241,7 @@
   },
   "Gemeente Asten": {
    "ok": true,
-   "aantal": 5,
+   "aantal": 2,
    "fout": ""
   },
   "Gemeente Someren": {
@@ -18342,7 +18291,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 27,
+   "aantal": 28,
    "fout": ""
   },
   "112Brabant": {
@@ -21794,6 +21743,14 @@
    "gem": [],
    "datum": "2026-12-16"
   },
+  "ECLI:NL:RVS:2025:4538": {
+   "gem": [],
+   "datum": "2025-09-24"
+  },
+  "ECLI:NL:RVS:2026:3406": {
+   "gem": [],
+   "datum": "2026-06-24"
+  },
   "ECLI:NL:RVS:2026:3497": {
    "gem": [],
    "datum": "2026-06-17"
@@ -22150,6 +22107,10 @@
    "gem": [],
    "datum": "2026-05-13"
   },
+  "ECLI:NL:RVS:2026:3004": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
   "ECLI:NL:RVS:2026:2721": {
    "gem": [],
    "datum": "2026-05-19"
@@ -22162,89 +22123,21 @@
    "gem": [],
    "datum": "2026-05-19"
   },
-  "ECLI:NL:RVS:2026:2806": {
+  "ECLI:NL:RVS:2026:2788": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2810": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2811": {
    "gem": [],
    "datum": "2026-05-19"
   },
   "ECLI:NL:RVS:2026:2820": {
    "gem": [],
    "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2822": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2872": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2843": {
-   "gem": [],
-   "datum": "2026-05-21"
-  },
-  "ECLI:NL:RVS:2026:2931": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2933": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2947": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3011": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3015": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3032": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3035": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3046": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3049": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:6010": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:5919": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:6115": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:4486": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:6199": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:5254": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:4537": {
-   "gem": [],
-   "datum": "2026-08-12"
   }
  }
 }
