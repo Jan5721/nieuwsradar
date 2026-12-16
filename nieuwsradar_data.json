@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "16-12-2026 14:12",
+ "bijgewerkt": "16-12-2026 14:32",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65318/vrijwilligers-planten-700-bomen-bij-dn-vurpeelhoeve": {
    "titel": "Vrijwilligers planten 700 bomen bij D’n Vurpeelhoeve",
@@ -1022,7 +1022,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 14:10"
@@ -2099,10 +2099,27 @@
    "prio": false,
    "tijd": "10-12 14:00"
   },
+  "https://www.omroepbrabant.nl/nieuws/6039302/gemeenschapshuis-de-einder-sluit-tijdelijk-de-deuren": {
+   "titel": "Gemeenschapshuis De Einder sluit tijdelijk de deuren",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039302/gemeenschapshuis-de-einder-sluit-tijdelijk-de-deuren",
+   "tekst": "",
+   "datum": "2026-12-16T13:28:27.484532+00:00",
+   "eerst_gezien": "2026-12-16T13:28:27.484532+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 14:28"
+  },
   "https://www.omroepbrabant.nl/nieuws/6039121/someren-trakteert-inwoners-op-gratis-schaatsen": {
    "titel": "Someren trakteert inwoners op gratis schaatsen",
    "link": "https://www.omroepbrabant.nl/nieuws/6039121/someren-trakteert-inwoners-op-gratis-schaatsen",
-   "tekst": "",
+   "tekst": "Inwoners van Someren kunnen maandag 28 december gratis schaatsen op het Wilhelminaplein. De gemeente organiseert de dag vanwege het 725-jarig bestaan van de plaats. Ook kinderen kunnen gratis een ritje maken in een draaimolen.",
    "datum": "2026-12-16T08:56:49.719092+00:00",
    "eerst_gezien": "2026-12-16T08:56:49.719092+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -2136,26 +2153,9 @@
   "https://www.omroepbrabant.nl/nieuws/6039111/alzheimer-cafe-bespreekt-hoe-mantelzorgers-overeind-blijven": {
    "titel": "Alzheimer Café bespreekt hoe mantelzorgers overeind blijven",
    "link": "https://www.omroepbrabant.nl/nieuws/6039111/alzheimer-cafe-bespreekt-hoe-mantelzorgers-overeind-blijven",
-   "tekst": "In het Alzheimer Café stond dinsdag 1 december de vraag centraal hoe mantelzorgers de zorg voor iemand met dementie kunnen volhouden. Casemanager dementie Nicole Helling gaf in Asten advies aan ruim vijftig aanwezigen.",
+   "tekst": "",
    "datum": "2026-12-16T08:19:34.774290+00:00",
    "eerst_gezien": "2026-12-16T08:19:34.774290+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 09:19"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6038711/someren-stelt-nieuwe-afspraken-over-informatie-aan-de-raad-vast": {
-   "titel": "Someren stelt nieuwe afspraken over informatie aan de raad vast",
-   "link": "https://www.omroepbrabant.nl/nieuws/6038711/someren-stelt-nieuwe-afspraken-over-informatie-aan-de-raad-vast",
-   "tekst": "maandag De gemeenteraad van Someren heeft het Protocol actieve en passieve informatieplicht gemeente Someren 2026 vastgesteld. Daarin staan afspraken over hoe en wanneer het college de raad informeert.",
-   "datum": "2026-12-14T09:07:15.520304+00:00",
-   "eerst_gezien": "2026-12-14T09:07:15.520304+00:00",
    "bron": "Omroep Brabant lokaal Someren",
    "gemeenten": [
     "Someren"
@@ -2165,7 +2165,7 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false,
-   "tijd": "14-12 10:07"
+   "tijd": "16-12 09:19"
   },
   "https://www.omroepbrabant.nl/nieuws/6039179/maatwerkvoorschriften-voor-verontreinigde-grond-aan-hollandseweg-in-someren": {
    "titel": "Maatwerkvoorschriften voor verontreinigde grond aan Hollandseweg in Someren someren",
@@ -2183,6 +2183,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 10:17"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6038711/someren-stelt-nieuwe-afspraken-over-informatie-aan-de-raad-vast": {
+   "titel": "Someren stelt nieuwe afspraken over informatie aan de raad vast",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038711/someren-stelt-nieuwe-afspraken-over-informatie-aan-de-raad-vast",
+   "tekst": "maandag De gemeenteraad van Someren heeft het Protocol actieve en passieve informatieplicht gemeente Someren 2026 vastgesteld. Daarin staan afspraken over hoe en wanneer het college de raad informeert.",
+   "datum": "2026-12-14T09:07:15.520304+00:00",
+   "eerst_gezien": "2026-12-14T09:07:15.520304+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 10:07"
   },
   "https://www.omroepbrabant.nl/nieuws/6038687/evelien-van-de-moosdijk-wint-maestro-finale-2026": {
    "titel": "Evelien van de Moosdijk wint Maestro-finale 2026",
@@ -4156,12 +4173,12 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108927234/wandelaars-negeren-massaal-afzettingen-bij-recreatieplas-hanevoet-gemeente-dreigt-met-extra-maatregelen.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/108927369/wandelaars-negeren-massaal-afzettingen-bij-recreatieplas-hanevoet-gemeente-dreigt-met-extra-maatregelen.html": {
    "titel": "Wandelaars negeren massaal afzettingen bij recreatieplas Hanevoet: gemeente dreigt met extra maatregelen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108927234/wandelaars-negeren-massaal-afzettingen-bij-recreatieplas-hanevoet-gemeente-dreigt-met-extra-maatregelen.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108927369/wandelaars-negeren-massaal-afzettingen-bij-recreatieplas-hanevoet-gemeente-dreigt-met-extra-maatregelen.html",
    "tekst": "",
-   "datum": "2026-12-16T13:01:05+00:00",
-   "eerst_gezien": "2026-12-16T13:10:31.913975+00:00",
+   "datum": "2026-12-16T13:13:25+00:00",
+   "eerst_gezien": "2026-12-16T13:28:27.484532+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -4171,7 +4188,7 @@
    "nieuw": true,
    "dagen": 7,
    "prio": false,
-   "tijd": "16-12 14:01"
+   "tijd": "16-12 14:13"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108927028/sloop-laatste-seniorenwoningen-aan-liessels-hofke-om-narigheid-te-voorkomen.html": {
    "titel": "Sloop laatste seniorenwoningen aan Liessels Hofke; `Om narigheid te voorkomen`",
@@ -4420,22 +4437,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 11:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108925885/carolus-glazen-huis-deze-jongens-rennen-24-uur-op-een-loopband-voor-het-goede-doel.html": {
-   "titel": "Carolus Glazen Huis: deze jongens rennen 24 uur op een loopband voor het goede doel",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108925885/carolus-glazen-huis-deze-jongens-rennen-24-uur-op-een-loopband-voor-het-goede-doel.html",
-   "tekst": "",
-   "datum": "2026-12-16T10:31:03+00:00",
-   "eerst_gezien": "2026-12-16T10:32:57.856360+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108920406/hanne-van-aart-waarnemend-burgemeester-van-deurne.html": {
    "titel": "Hanne van Aart waarnemend burgemeester van Deurne",
@@ -4866,6 +4867,23 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#161226141359a1helmondrit150187": {
+   "titel": "A1 Helmond Rit: 150187",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226141359a1helmondrit150187",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-16T14:13:59+01:00",
+   "eerst_gezien": "2026-12-16T13:28:27.484532+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "16-12 14:13"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#161226131312a1helmondrit150154": {
    "titel": "A1 Helmond Rit: 150154",
@@ -5325,6 +5343,39 @@
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 16:10"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108927234/wandelaars-negeren-massaal-afzettingen-bij-recreatieplas-hanevoet-gemeente-dreigt-met-extra-maatregelen.html": {
+   "titel": "Wandelaars negeren massaal afzettingen bij recreatieplas Hanevoet: gemeente dreigt met extra maatregelen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108927234/wandelaars-negeren-massaal-afzettingen-bij-recreatieplas-hanevoet-gemeente-dreigt-met-extra-maatregelen.html",
+   "tekst": "",
+   "datum": "2026-12-16T13:01:05+00:00",
+   "eerst_gezien": "2026-12-16T13:10:31.913975+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 14:01"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108925885/carolus-glazen-huis-deze-jongens-rennen-24-uur-op-een-loopband-voor-het-goede-doel.html": {
+   "titel": "Carolus Glazen Huis: deze jongens rennen 24 uur op een loopband voor het goede doel",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108925885/carolus-glazen-huis-deze-jongens-rennen-24-uur-op-een-loopband-voor-het-goede-doel.html",
+   "tekst": "",
+   "datum": "2026-12-16T10:31:03+00:00",
+   "eerst_gezien": "2026-12-16T10:32:57.856360+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.omroepbrabant.nl/nieuws/6037140/vrouw-valt-na-botsing-met-andere-fietsers-in-helmond": {
    "titel": "Vrouw valt na botsing met andere fietsers in Helmond",
@@ -9250,23 +9301,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 23:19"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#141226142639a2helmondrit149224": {
-   "titel": "A2 Helmond Rit: 149224",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#141226142639a2helmondrit149224",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-14T14:26:39+01:00",
-   "eerst_gezien": "2026-12-14T13:34:54.423171+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "14-12 14:26"
   },
   "https://www.ed.nl/helmond/vvd-wil-nu-eerbetoon-voor-psv-icoon-willy-van-der-kuijlen-in-helmond-onderzoeken~a317772b/": {
    "titel": "VVD wil nu eerbetoon voor PSV-icoon Willy van der Kuijlen in Helmond onderzoeken",
@@ -18172,40 +18206,6 @@
    "prio": false,
    "tijd": "09-12 14:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108853851/hoe-komen-dieren-de-winter-door.html": {
-   "titel": "Hoe komen dieren de winter door'",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108853851/hoe-komen-dieren-de-winter-door.html",
-   "tekst": "",
-   "datum": "2026-12-09T13:13:26+00:00",
-   "eerst_gezien": "2026-12-09T13:40:02.192446+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 14:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108853850/live-psv-onder-19-kan-grote-stap-naar-volgende-ronde-zetten-in-youth-league-talenten-van-atletico-komen-op-bezoek.html": {
-   "titel": "LIVE | PSV Onder 19 kan grote stap naar volgende ronde zetten in Youth League: talenten van Atlético komen op bezoek",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108853850/live-psv-onder-19-kan-grote-stap-naar-volgende-ronde-zetten-in-youth-league-talenten-van-atletico-komen-op-bezoek.html",
-   "tekst": "",
-   "datum": "2026-12-09T13:13:26+00:00",
-   "eerst_gezien": "2026-12-09T13:40:02.192446+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 14:13"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten",
@@ -18277,7 +18277,7 @@
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 29,
    "fout": ""
   },
   "Gemeente Helmond": {
@@ -18322,7 +18322,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 17,
+   "aantal": 16,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -18342,7 +18342,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 26,
+   "aantal": 27,
    "fout": ""
   },
   "112Brabant": {
@@ -22150,10 +22150,6 @@
    "gem": [],
    "datum": "2026-05-13"
   },
-  "ECLI:NL:RVS:2026:3004": {
-   "gem": [],
-   "datum": "2026-05-13"
-  },
   "ECLI:NL:RVS:2026:2721": {
    "gem": [],
    "datum": "2026-05-19"
@@ -22166,31 +22162,7 @@
    "gem": [],
    "datum": "2026-05-19"
   },
-  "ECLI:NL:RVS:2026:2788": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2789": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2793": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
   "ECLI:NL:RVS:2026:2806": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2810": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2811": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2812": {
    "gem": [],
    "datum": "2026-05-19"
   },
@@ -22202,49 +22174,13 @@
    "gem": [],
    "datum": "2026-05-20"
   },
-  "ECLI:NL:RVS:2026:2823": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
   "ECLI:NL:RVS:2026:2872": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2874": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2875": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2876": {
    "gem": [],
    "datum": "2026-05-20"
   },
   "ECLI:NL:RVS:2026:2843": {
    "gem": [],
    "datum": "2026-05-21"
-  },
-  "ECLI:NL:RVS:2026:2944": {
-   "gem": [],
-   "datum": "2026-05-21"
-  },
-  "ECLI:NL:RVS:2026:2858": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2866": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2878": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2879": {
-   "gem": [],
-   "datum": "2026-05-22"
   },
   "ECLI:NL:RVS:2026:2931": {
    "gem": [],
@@ -22254,23 +22190,7 @@
    "gem": [],
    "datum": "2026-05-22"
   },
-  "ECLI:NL:RVS:2026:2934": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
   "ECLI:NL:RVS:2026:2947": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3008": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3009": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3010": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -22278,35 +22198,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3013": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3015": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3018": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3020": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3022": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3023": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3025": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3027": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -22314,23 +22206,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3033": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3034": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3035": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3039": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3040": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -22338,61 +22214,37 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3048": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:3049": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3050": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3055": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3056": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2024:5481": {
-   "gem": [],
-   "datum": "2024-11-20"
-  },
-  "ECLI:NL:RVS:2026:5982": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:5984": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:5990": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:5992": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:6004": {
+  "ECLI:NL:RVS:2026:6010": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6006": {
+  "ECLI:NL:RVS:2026:5919": {
    "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-10-07"
   },
-  "ECLI:NL:RVS:2026:6019": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6025": {
+  "ECLI:NL:RVS:2026:6115": {
    "gem": [],
    "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:4486": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:6199": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5254": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:4537": {
+   "gem": [],
+   "datum": "2026-08-12"
   }
  }
 }
