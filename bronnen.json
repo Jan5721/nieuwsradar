@@ -11,7 +11,8 @@
     ],
     "verborgen_onder_alles": [
       "112"
-    ]
+    ],
+    "eigen_omroepen_prefix": "omroep "
   },
   "gemeenten": {
     "Helmond": {
@@ -73,6 +74,31 @@
     }
   },
   "bronnen": [
+    {
+      "naam": "DitisHelmond",
+      "type": "rss",
+      "url": "https://ditishelmond.nl/feed/",
+      "soort": "omroep DitisHelmond",
+      "standaard_gemeente": "Helmond"
+    },
+    {
+      "naam": "DMG Deurne",
+      "type": "rss",
+      "url": "https://dmgdeurne.nl/feed/",
+      "soort": "omroep DMG",
+      "standaard_gemeente": "Deurne"
+    },
+    {
+      "naam": "Siris",
+      "type": "html",
+      "url": "https://siris.nl/nieuws",
+      "link_patroon": "/nieuws/artikel/",
+      "soort": "omroep Siris",
+      "standaard_gemeente": [
+        "Asten",
+        "Someren"
+      ]
+    },
     {
       "naam": "Weekblad voor Deurne",
       "type": "rss",
