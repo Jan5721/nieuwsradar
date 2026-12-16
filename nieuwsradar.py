@@ -422,6 +422,7 @@ def dienst_112(titel, tekst):
 
 # ---------------------------------------------------------------- filter
 def bepaal_gemeenten(tekst, cfg, standaard):
+    stand = standaard if isinstance(standaard, list) else ([standaard] if standaard else [])
     gevonden = []
     for gem, w in cfg["gemeenten"].items():
         for woord in w["sterk"]:
@@ -430,10 +431,10 @@ def bepaal_gemeenten(tekst, cfg, standaard):
                 break
         else:
             # zwakke trefwoorden (bijv. Heusden) tellen alleen bij een lokale bron van die gemeente
-            if standaard == gem and any(re.search(r"\b" + re.escape(z) + r"\b", tekst, re.I) for z in w["zwak"]):
+            if gem in stand and any(re.search(r"\b" + re.escape(z) + r"\b", tekst, re.I) for z in w["zwak"]):
                 gevonden.append(gem)
-    if not gevonden and standaard:
-        gevonden = [standaard]
+    if not gevonden and stand:
+        gevonden = list(stand)
     return gevonden
 
 
@@ -460,14 +461,23 @@ def maak_pagina(cfg, items, bronstatus, laatst):
         f'{s["aantal"] if s["ok"] else html.escape(s["fout"])}</li>' for n, s in bronstatus.items())
     verb = cfg["instellingen"].get("verborgen_onder_alles", [])
     apart = cfg["instellingen"].get("alleen_via_eigen_knop", ["112 ambulance"])
-    gewoon = [s for s in soorten if not any(s.startswith(x) for x in verb)]
+    eigen = inst.get("eigen_omroepen_prefix", "omroep ")
+    s_eigen = [s for s in soorten if s.startswith(eigen)]
+    gewoon = [s for s in soorten if not any(s.startswith(x) for x in verb) and s not in s_eigen]
     knoppen_s = "".join(f'<button data-f="soort" data-v="{html.escape(s)}">{html.escape(s)}</button>' for s in gewoon)
     menu_g = ('<div class="menu" data-menu="gem"><button class="hoofd" data-leeg="Gemeenten">Gemeenten ▾</button><div class="lijst">'
               '<button data-f="gem" data-v="" data-label="Gemeenten">Alle gemeenten</button>'
               + "".join(f'<button data-f="gem" data-v="{g}" data-label="{g}">{g}</button>' for g in gemeenten)
               + '</div></div>')
     volg = ["brandweer", "politie", "overig", "ambulance"]
-    s112 = sorted([s for s in soorten if s not in gewoon],
+    menu_eigen = ""
+    if s_eigen:
+        menu_eigen = ('<div class="menu" data-menu="eigen"><button class="hoofd" data-leeg="Eigen omroepen">Eigen omroepen ▾</button><div class="lijst">'
+                      f'<button data-f="soort" data-v="{html.escape(eigen)}*" data-label="Eigen omroepen: alle">Alle drie</button>'
+                      + "".join(f'<button data-f="soort" data-v="{html.escape(s)}" data-label="{html.escape(s[len(eigen):])}">'
+                                f'{html.escape(s[len(eigen):])}</button>' for s in s_eigen)
+                      + '</div></div>')
+    s112 = sorted([s for s in soorten if s not in gewoon and s not in s_eigen],
                   key=lambda s: volg.index(s.split(" ", 1)[-1]) if s.split(" ", 1)[-1] in volg else 9)
     menu_112 = ""
     if s112:
@@ -510,6 +520,7 @@ main{{max-width:1000px;margin:20px auto;padding:0 20px}}
 .g-helmond{{background:#1E5AA8}}.g-deurne{{background:#2E7D5B}}.g-asten{{background:#8A4FA3}}.g-someren{{background:#B85E12}}
 .prio{{background:#B3261E;color:#fff;padding:1px 6px;border-radius:8px;font-weight:700}}
 .sep{{color:#F6F3EC;font-size:13px;margin-left:10px;opacity:.8}}
+.item[data-soort^="omroep "] .bron{{color:var(--orange);font-weight:600}}
 .menu{{position:relative;display:inline-block}}.menu .lijst{{display:none;position:absolute;top:110%;left:0;background:var(--ink);border:1px solid #9FB0C6;border-radius:10px;padding:6px;z-index:5;min-width:190px;flex-direction:column;gap:4px}}
 .menu.open .lijst{{display:flex}}.menu .lijst button{{text-align:left;border-radius:8px}}a.knop{{border:1px solid #9FB0C6;color:#F6F3EC;border-radius:8px;padding:4px 12px;font-size:13px;text-decoration:none;display:block}}a.knop:hover{{background:#F6F3EC;color:var(--ink)}}.menu .hoofd.gekozen{{background:#F6F3EC;color:var(--ink);border-color:#F6F3EC}}
 .nieuwlabel{{background:var(--orange);color:#fff;padding:1px 6px;border-radius:8px}}
@@ -518,7 +529,7 @@ footer li.fout{{color:#B3261E}}
 </style></head><body>
 <header><h1>{html.escape(inst['pagina_titel'])}</h1>
 <div class="sub">Bijgewerkt {html.escape(laatst)} · {len(items)} berichten van de afgelopen {inst['dagen_tonen']} dagen · <span class="nieuwlabel">{n_nieuw} nieuw</span> sinds de vorige ronde <button id="ververs" title="Nieuwste versie ophalen">↻ Ververs</button></div>
-<div class="balk">{menu_g}<button data-f="soort" data-v="" class="aan">Alle bronnen</button>{knoppen_s}{menu_112}{menu_ob}
+<div class="balk">{menu_g}<button data-f="soort" data-v="" class="aan">Alle bronnen</button>{menu_eigen}{knoppen_s}{menu_112}{menu_ob}
 <button id="alleennieuw">Alleen nieuw</button><input id="zoek" placeholder="Zoeken in koppen…"></div></header>
 <main id="lijst">{''.join(rijen) or '<p>Nog geen berichten.</p>'}</main>
 <footer><b>Status bronnen</b> (aantal berichten bij de laatste ronde)<ul>{status}</ul>
