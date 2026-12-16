@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "16-12-2026 07:47",
+ "bijgewerkt": "16-12-2026 08:07",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65308/hanne-van-aart-wordt-waarnemend-burgemeester-van-deurne": {
    "titel": "Hanne van Aart wordt waarnemend burgemeester van Deurne",
@@ -613,7 +613,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 07:30"
@@ -1651,7 +1651,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 07:44"
@@ -1846,7 +1846,7 @@
   "https://www.omroepbrabant.nl/nieuws/6038077/afvalinzameling-in-december-aangepast-in-asten": {
    "titel": "Afvalinzameling in december aangepast in Asten",
    "link": "https://www.omroepbrabant.nl/nieuws/6038077/afvalinzameling-in-december-aangepast-in-asten",
-   "tekst": "woensdag De afvalinzameling in Asten is in december gewijzigd. De juiste data staan in de MijnBlink-app.",
+   "tekst": "9 december 2026 De afvalinzameling in Asten is in december gewijzigd. De juiste data staan in de MijnBlink-app.",
    "datum": "2026-12-09T14:39:42.570747+00:00",
    "eerst_gezien": "2026-12-09T14:39:42.570747+00:00",
    "bron": "Omroep Brabant lokaal Asten",
@@ -3709,7 +3709,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4198,7 +4198,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4795,6 +4795,40 @@
    "prio": false,
    "tijd": "15-12 11:13"
   },
+  "https://112brabant.nl/2026/12/15/video/man-zwaargewond-bij-mogelijk-schietincident-forensische-opsporing-doet-onderzoek/": {
+   "titel": "Man zwaargewond bij mogelijk schietincident, Forensische Opsporing doet onderzoek",
+   "link": "https://112brabant.nl/2026/12/15/video/man-zwaargewond-bij-mogelijk-schietincident-forensische-opsporing-doet-onderzoek/",
+   "tekst": "NUENEN – Bij een mogelijk schietincident op het nieuwe snelfietspad tussen Helmond en Eindhoven is dinsdagmiddag een man ernstig gewond geraakt. Het incident gebeurde ter hoogte van Eeneind, naast het spoor. Rond 15.10 uur kwam de melding bij de hulpdiensten binnen.",
+   "datum": "2026-12-15T15:10:28+00:00",
+   "eerst_gezien": "2026-12-15T15:27:31.231409+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 16:10"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
+   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
+   "datum": "2026-11-18T00:00:00+00:00",
+   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "18-11 01:00"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#151226110904a2astenrit149625": {
    "titel": "A2 Asten Rit: 149625",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226110904a2astenrit149625",
@@ -4862,40 +4896,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "15-12 10:26"
-  },
-  "https://112brabant.nl/2026/12/15/video/man-zwaargewond-bij-mogelijk-schietincident-forensische-opsporing-doet-onderzoek/": {
-   "titel": "Man zwaargewond bij mogelijk schietincident, Forensische Opsporing doet onderzoek",
-   "link": "https://112brabant.nl/2026/12/15/video/man-zwaargewond-bij-mogelijk-schietincident-forensische-opsporing-doet-onderzoek/",
-   "tekst": "NUENEN – Bij een mogelijk schietincident op het nieuwe snelfietspad tussen Helmond en Eindhoven is dinsdagmiddag een man ernstig gewond geraakt. Het incident gebeurde ter hoogte van Eeneind, naast het spoor. Rond 15.10 uur kwam de melding bij de hulpdiensten binnen.",
-   "datum": "2026-12-15T15:10:28+00:00",
-   "eerst_gezien": "2026-12-15T15:27:31.231409+00:00",
-   "bron": "112Brabant",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112-nieuws",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 16:10"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863": {
-   "titel": "Bij besluit van 24 oktober 2023 heeft het college van gedeputeerde staten van Noord-Brabant het verzoek van MOB en Leefmilieu tot intrekking van de natuurvergunning van, dan wel het opleggen van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:6863",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:6863",
-   "datum": "2026-11-18T00:00:00+00:00",
-   "eerst_gezien": "2026-11-27T21:00:37.007506+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "18-11 01:00"
   },
   "https://www.ed.nl/deurne/bikkel-blues-houdt-bluesmiddag-met-twee-bands-in-vlierden~ae5490cd/": {
    "titel": "Bikkel Blues houdt bluesmiddag met twee bands in Vlierden",
@@ -17645,57 +17645,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850529/er-werd-700000-euro-in-kruipruimte-van-zijn-eindhovense-villa-gevonden-na-veertien-jaar-moet-oud-directeur-laurentius-alsnog.html": {
-   "titel": "Er werd 700.000 euro in kruipruimte van zijn Eindhovense villa gevonden, na veertien jaar moet oud-directeur Laurentius alsnog...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850529/er-werd-700000-euro-in-kruipruimte-van-zijn-eindhovense-villa-gevonden-na-veertien-jaar-moet-oud-directeur-laurentius-alsnog.html",
-   "tekst": "",
-   "datum": "2026-12-09T06:49:07+00:00",
-   "eerst_gezien": "2026-12-09T06:53:32.891259+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 07:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850528/atletico-trainer-simeone-complimenteert-moedig-psv-en-bedankt-bosz-voor-zijn-vriendelijke-woorden.html": {
-   "titel": "Atlético-trainer Simeone complimenteert `moedig` PSV en bedankt Bosz `voor zijn vriendelijke woorden`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850528/atletico-trainer-simeone-complimenteert-moedig-psv-en-bedankt-bosz-voor-zijn-vriendelijke-woorden.html",
-   "tekst": "",
-   "datum": "2026-12-09T06:49:07+00:00",
-   "eerst_gezien": "2026-12-09T06:53:32.891259+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 07:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850526/jip-30-vult-elke-dag-haar-taartenautomaat-met-honderden-brownies-koekjes-en-andere-lekkernijen-op-tiktok-is-het-ontploft.html": {
-   "titel": "Jip (30) vult elke dag haar taartenautomaat met honderden brownies, koekjes en andere lekkernijen: op TikTok is het `ontploft`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850526/jip-30-vult-elke-dag-haar-taartenautomaat-met-honderden-brownies-koekjes-en-andere-lekkernijen-op-tiktok-is-het-ontploft.html",
-   "tekst": "",
-   "datum": "2026-12-09T06:49:07+00:00",
-   "eerst_gezien": "2026-12-09T06:53:32.891259+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 07:49"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108851433/weekendtips-deze-dingen-doe-je-in-helmond-11-13-december.html": {
    "titel": "Weekendtips: deze dingen doe je in Helmond (11-13 december)",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108851433/weekendtips-deze-dingen-doe-je-in-helmond-11-13-december.html",
@@ -17848,7 +17797,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 27,
+   "aantal": 23,
    "fout": ""
   },
   "112Brabant": {
@@ -21076,18 +21025,6 @@
    "gem": [],
    "datum": "2026-05-20"
   },
-  "ECLI:NL:RVS:2026:2874": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2875": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2876": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
   "ECLI:NL:RVS:2026:2843": {
    "gem": [],
    "datum": "2026-05-21"
@@ -21104,23 +21041,7 @@
    "gem": [],
    "datum": "2026-05-22"
   },
-  "ECLI:NL:RVS:2026:2878": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2879": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2931": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
   "ECLI:NL:RVS:2026:2933": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2934": {
    "gem": [],
    "datum": "2026-05-22"
   },
@@ -21132,15 +21053,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3009": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3011": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3015": {
+  "ECLI:NL:RVS:2026:3018": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21148,17 +21061,69 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3025": {
+  "ECLI:NL:RVS:2026:3035": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3027": {
+  "ECLI:NL:RVS:2026:3046": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3032": {
+  "ECLI:NL:RVS:2026:3056": {
    "gem": [],
    "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:5993": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:6025": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6049": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:5905": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:4486": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:6212": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5884": {
+   "gem": [],
+   "datum": "2026-10-06"
+  },
+  "ECLI:NL:RVS:2026:5791": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5814": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:3977": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:5348": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:4790": {
+   "gem": [],
+   "datum": "2026-08-18"
+  },
+  "ECLI:NL:RVS:2026:4074": {
+   "gem": [],
+   "datum": "2026-07-16"
   }
  }
 }
