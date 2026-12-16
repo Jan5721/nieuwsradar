@@ -182,6 +182,52 @@ def lees_html(bron):
     return items[:30]
 
 
+MAAND_KORT = {"jan": 1, "feb": 2, "mrt": 3, "maa": 3, "apr": 4, "mei": 5, "jun": 6, "jul": 7,
+           "aug": 8, "sep": 9, "okt": 10, "nov": 11, "dec": 12}
+
+
+def datum_uit_artikel(url):
+    """Publicatiedatum uit een artikelpagina (voor bronnen zonder datum in het overzicht, zoals Siris).
+    Eerst gestructureerde velden; anders de zichtbare tekst 'Geplaatst vandaag 17:45 uur' e.d."""
+    data, cs = haal(url)
+    t = data.decode(cs, errors="replace")
+    for pat in (r'"publish_on"\s*:\s*"([^"]+)"', r'"datePublished"\s*:\s*"([^"]+)"',
+                r'article:published_time"\s+content="([^"]+)"', r'<time[^>]+datetime="([^"]+)"'):
+        m = re.search(pat, t)
+        if m and datum(m.group(1)):
+            return datum(m.group(1))
+    tekst = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t)))
+    m = re.search(r"Geplaatst\s+(.{0,40}?)\b(\d{1,2})[:.](\d{2})\b", tekst, re.I)
+    if not m:
+        return None
+    dag, uur, minuut = m.group(1).strip().lower(), int(m.group(2)), int(m.group(3))
+    nu = datetime.now().astimezone()
+    if dag.startswith("vandaag"):
+        d = nu.date()
+    elif dag.startswith("eergisteren"):
+        d = nu.date() - timedelta(days=2)
+    elif dag.startswith("gisteren"):
+        d = nu.date() - timedelta(days=1)
+    else:
+        mm = re.search(r"(\d{1,2})[ \-/.]+(\d{1,2}|[a-z]{3})[a-z]*\.?(?:[ \-/.]+(\d{4}))?", dag)
+        if not mm:
+            return None
+        maand = int(mm.group(2)) if mm.group(2).isdigit() else MAAND_KORT.get(mm.group(2)[:3])
+        if not maand:
+            return None
+        jaar = int(mm.group(3)) if mm.group(3) else nu.year
+        try:
+            d = datetime(jaar, maand, int(mm.group(1))).date()
+        except ValueError:
+            return None
+        if not mm.group(3) and d > nu.date() + timedelta(days=1):
+            d = d.replace(year=jaar - 1)
+    try:
+        return datetime(d.year, d.month, d.day, uur, minuut, tzinfo=nu.tzinfo).astimezone(timezone.utc)
+    except ValueError:
+        return None
+
+
 def lees_p2000monitor(bron):
     """P2000-tabel van p2000monitor.eu (één regel per capcode; zelfde melding samenvoegen)."""
     data, cs = haal(bron["url"])
@@ -606,6 +652,28 @@ def main():
                 ruw = lees_persagenda(bron)
             else:
                 ruw = []
+            if bron.get("datum_uit_artikel"):
+                # bron zonder datum in het overzicht: datum eenmalig uit het artikel lezen en onthouden
+                opgehaald = 0
+                for it in ruw:
+                    if it.get("datum") or not it.get("link"):
+                        continue
+                    vorig = eerdere.get(it["link"], {})
+                    it["datum_pogingen"] = int(vorig.get("datum_pogingen", 0))
+                    if vorig.get("datum_bron"):
+                        it["datum"], it["datum_bron"] = datum(vorig.get("datum")), True
+                        continue
+                    if it["datum_pogingen"] >= 3 or opgehaald >= int(bron.get("max_artikelen_per_ronde", 30)):
+                        continue
+                    opgehaald += 1
+                    it["datum_pogingen"] += 1
+                    try:
+                        d_art = datum_uit_artikel(it["link"])
+                    except Exception:
+                        d_art = None
+                    if d_art:
+                        it["datum"], it["datum_bron"] = d_art, True
+                    time.sleep(0.3)
             n = 0
             bron_dagen = int(bron.get("dagen_tonen", dagen))
             niet_als = [re.compile(r, re.I) for r in bron.get("niet_als", [])]
@@ -645,6 +713,9 @@ def main():
                     "betaald": it.get("betaald", False), "nieuw": sleutel not in eerdere,
                     "dagen": bron_dagen, "prio": any(r.search(it["titel"]) for r in prio_als),
                 }
+                if bron.get("datum_uit_artikel"):
+                    alle[sleutel]["datum_bron"] = bool(it.get("datum_bron"))
+                    alle[sleutel]["datum_pogingen"] = it.get("datum_pogingen", 0)
                 n += 1
             bronstatus[naam] = {"ok": True, "aantal": n, "fout": ""}
         except Exception as e:  # één kapotte bron mag de rest niet stoppen
