@@ -723,7 +723,19 @@ def main():
         time.sleep(0.5)
 
     # berichten die eerder gezien zijn maar nu niet meer in de feed staan, blijven binnen de termijn zichtbaar
+    met_artikeldatum = {b["naam"] for b in cfg["bronnen"] if b.get("datum_uit_artikel")}
     for k, v in eerdere.items():
+        if (k not in alle and v.get("bron") in met_artikeldatum and not v.get("datum_bron")
+                and int(v.get("datum_pogingen") or 0) < 3):
+            # nog geen echte datum (bijv. van vóór deze functie): alsnog uit het artikel halen
+            v["datum_pogingen"] = int(v.get("datum_pogingen") or 0) + 1
+            try:
+                d_art = datum_uit_artikel(k)
+            except Exception:
+                d_art = None
+            if d_art:
+                v["datum"], v["datum_bron"] = d_art.isoformat(), True
+            time.sleep(0.3)
         if k not in alle and datum(v.get("datum")) and datum(v["datum"]) >= NU - timedelta(days=int(v.get("dagen", dagen))):
             v = dict(v); v["nieuw"] = False
             if datum(v["datum"]) > NU + timedelta(minutes=10) and v.get("eerst_gezien"):
