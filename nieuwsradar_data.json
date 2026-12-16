@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "16-12-2026 09:04",
+ "bijgewerkt": "16-12-2026 09:22",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65308/hanne-van-aart-wordt-waarnemend-burgemeester-van-deurne": {
    "titel": "Hanne van Aart wordt waarnemend burgemeester van Deurne",
@@ -732,7 +732,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 08:50"
@@ -1929,10 +1929,27 @@
    "prio": false,
    "tijd": "10-12 14:00"
   },
+  "https://www.omroepbrabant.nl/nieuws/6039111/alzheimer-cafe-bespreekt-hoe-mantelzorgers-overeind-blijven": {
+   "titel": "Alzheimer Café bespreekt hoe mantelzorgers overeind blijven",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039111/alzheimer-cafe-bespreekt-hoe-mantelzorgers-overeind-blijven",
+   "tekst": "",
+   "datum": "2026-12-16T08:19:34.774290+00:00",
+   "eerst_gezien": "2026-12-16T08:19:34.774290+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 09:19"
+  },
   "https://www.omroepbrabant.nl/nieuws/6038711/someren-stelt-nieuwe-afspraken-over-informatie-aan-de-raad-vast": {
    "titel": "Someren stelt nieuwe afspraken over informatie aan de raad vast",
    "link": "https://www.omroepbrabant.nl/nieuws/6038711/someren-stelt-nieuwe-afspraken-over-informatie-aan-de-raad-vast",
-   "tekst": "",
+   "tekst": "De gemeenteraad van Someren heeft het Protocol actieve en passieve informatieplicht gemeente Someren 2026 vastgesteld. Daarin staan afspraken over hoe en wanneer het college de raad informeert.",
    "datum": "2026-12-14T09:07:15.520304+00:00",
    "eerst_gezien": "2026-12-14T09:07:15.520304+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -1966,7 +1983,7 @@
   "https://www.omroepbrabant.nl/nieuws/6038652/kerststal-opgebouwd-in-de-gildekapel": {
    "titel": "Kerststal opgebouwd in de Gildekapel",
    "link": "https://www.omroepbrabant.nl/nieuws/6038652/kerststal-opgebouwd-in-de-gildekapel",
-   "tekst": "De kerststal in de Gildekapel is weer opgebouwd. Gildebroeders van Gilde Sint Lambertus hebben de kapel ingericht als kerstplek.",
+   "tekst": "zondag De kerststal in de Gildekapel is weer opgebouwd. Gildebroeders van Gilde Sint Lambertus hebben de kapel ingericht als kerstplek.",
    "datum": "2026-12-14T08:48:09.408628+00:00",
    "eerst_gezien": "2026-12-14T08:48:09.408628+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -3120,6 +3137,23 @@
    "prio": false,
    "tijd": "10-12 01:00"
   },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-584946.html": {
+   "titel": "Nadere regels subsidie taalondersteuning primair onderwijs Helmond 2027 – 2028",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-584946.html",
+   "tekst": "",
+   "datum": "2026-12-16T00:00:00+00:00",
+   "eerst_gezien": "2026-12-16T08:19:34.774290+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 01:00"
+  },
   "https://zoek.officielebekendmakingen.nl/gmb-2026-574236.html": {
    "titel": "Vertrokken met onbekende bestemming van M.A. Abdi",
    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574236.html",
@@ -3545,6 +3579,23 @@
    "prio": false,
    "tijd": "15-12 01:00"
   },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-584653.html": {
+   "titel": "Gemeente Asten - aanvraag omgevingsvergunning, Jan van der Diesduncstraat 10 5721VM Asten",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-584653.html",
+   "tekst": "het plaatsen van een dakkapel op dakvlak aan voorzijde van de woning",
+   "datum": "2026-12-16T00:00:00+00:00",
+   "eerst_gezien": "2026-12-16T08:19:34.774290+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 01:00"
+  },
   "https://zoek.officielebekendmakingen.nl/gmb-2026-581159.html": {
    "titel": "Gemeente Asten, melding Besluit activiteiten leefomgeving, Antoniusstraat 32, Heusden",
    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-581159.html",
@@ -3730,6 +3781,56 @@
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108924716/cameras-moeten-dealers-en-verslaafden-weren-uit-anthony-van-leeuwenhoekpark-in-eindhoven.html": {
+   "titel": "Camera`s moeten dealers en verslaafden weren uit Anthony van Leeuwenhoekpark in Eindhoven",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108924716/cameras-moeten-dealers-en-verslaafden-weren-uit-anthony-van-leeuwenhoekpark-in-eindhoven.html",
+   "tekst": "",
+   "datum": "2026-12-16T08:13:25+00:00",
+   "eerst_gezien": "2026-12-16T08:19:34.774290+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 09:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108924604/slachtoffer-opgewacht-en-mishandeld-door-groep-jongeren-bij-zwembad-in-veldhoven-politie-zoekt-getuigen.html": {
+   "titel": "Slachtoffer opgewacht en mishandeld door groep jongeren bij zwembad in Veldhoven, politie zoekt getuigen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108924604/slachtoffer-opgewacht-en-mishandeld-door-groep-jongeren-bij-zwembad-in-veldhoven-politie-zoekt-getuigen.html",
+   "tekst": "",
+   "datum": "2026-12-16T08:01:06+00:00",
+   "eerst_gezien": "2026-12-16T08:19:34.774290+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 09:01"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108924602/cameras-moeten-dealers-en-verslaafden-weren-uit-anthony-van-leeuwenhoekpark-in-eindhoven.html": {
+   "titel": "Camera`s moeten dealers en verslaafden weren uit Anthony van Leeuwenhoekpark in Eindhoven",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108924602/cameras-moeten-dealers-en-verslaafden-weren-uit-anthony-van-leeuwenhoekpark-in-eindhoven.html",
+   "tekst": "",
+   "datum": "2026-12-16T08:01:06+00:00",
+   "eerst_gezien": "2026-12-16T08:19:34.774290+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108924461/als-je-niet-aan-tafel-zit-sta-je-op-het-menu-waarom-nederland-steeds-vaker-doelwit-is-van-rusland-china-en-iran.html": {
    "titel": "`Als je niet aan tafel zit, sta je op het menu`: Waarom Nederland steeds vaker doelwit is van Rusland, China en Iran",
@@ -3941,55 +4042,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 20:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108918889/man-zwaargewond-aangetroffen-na-beschieting-op-snelfietspad-tussen-eindhoven-en-nuenen.html": {
-   "titel": "Man zwaargewond aangetroffen na beschieting op snelfietspad tussen Eindhoven en Nuenen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108918889/man-zwaargewond-aangetroffen-na-beschieting-op-snelfietspad-tussen-eindhoven-en-nuenen.html",
-   "tekst": "",
-   "datum": "2026-12-15T19:45:01+00:00",
-   "eerst_gezien": "2026-12-15T20:00:59.330047+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108918782/schuddebuikjes-zetten-elk-jaar-een-joekel-van-een-kerstboom-op-het-kerkplein-van-milheeze.html": {
-   "titel": "Schuddebuikjes zetten elk jaar een joekel van een kerstboom op het Kerkplein van Milheeze",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108918782/schuddebuikjes-zetten-elk-jaar-een-joekel-van-een-kerstboom-op-het-kerkplein-van-milheeze.html",
-   "tekst": "",
-   "datum": "2026-12-15T19:25:13+00:00",
-   "eerst_gezien": "2026-12-15T19:41:37.383156+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 20:25"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108918596/eindhovense-ereburger-hugo-van-rooij-geemotioneerd-bij-eerste-helmondse-diner-alles-is-top-top-top.html": {
-   "titel": "Eindhovense ereburger Hugo van Rooij geëmotioneerd bij eerste Helmondse diner: `Alles is top, top, top`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108918596/eindhovense-ereburger-hugo-van-rooij-geemotioneerd-bij-eerste-helmondse-diner-alles-is-top-top-top.html",
-   "tekst": "",
-   "datum": "2026-12-15T18:49:09+00:00",
-   "eerst_gezien": "2026-12-15T19:02:21.681184+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108920406/hanne-van-aart-waarnemend-burgemeester-van-deurne.html": {
    "titel": "Hanne van Aart waarnemend burgemeester van Deurne",
@@ -4913,6 +4965,55 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108918889/man-zwaargewond-aangetroffen-na-beschieting-op-snelfietspad-tussen-eindhoven-en-nuenen.html": {
+   "titel": "Man zwaargewond aangetroffen na beschieting op snelfietspad tussen Eindhoven en Nuenen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108918889/man-zwaargewond-aangetroffen-na-beschieting-op-snelfietspad-tussen-eindhoven-en-nuenen.html",
+   "tekst": "",
+   "datum": "2026-12-15T19:45:01+00:00",
+   "eerst_gezien": "2026-12-15T20:00:59.330047+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108918782/schuddebuikjes-zetten-elk-jaar-een-joekel-van-een-kerstboom-op-het-kerkplein-van-milheeze.html": {
+   "titel": "Schuddebuikjes zetten elk jaar een joekel van een kerstboom op het Kerkplein van Milheeze",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108918782/schuddebuikjes-zetten-elk-jaar-een-joekel-van-een-kerstboom-op-het-kerkplein-van-milheeze.html",
+   "tekst": "",
+   "datum": "2026-12-15T19:25:13+00:00",
+   "eerst_gezien": "2026-12-15T19:41:37.383156+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 20:25"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108918596/eindhovense-ereburger-hugo-van-rooij-geemotioneerd-bij-eerste-helmondse-diner-alles-is-top-top-top.html": {
+   "titel": "Eindhovense ereburger Hugo van Rooij geëmotioneerd bij eerste Helmondse diner: `Alles is top, top, top`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108918596/eindhovense-ereburger-hugo-van-rooij-geemotioneerd-bij-eerste-helmondse-diner-alles-is-top-top-top.html",
+   "tekst": "",
+   "datum": "2026-12-15T18:49:09+00:00",
+   "eerst_gezien": "2026-12-15T19:02:21.681184+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#151226114052a2astenrit149645": {
    "titel": "A2 Asten Rit: 149645",
@@ -17751,7 +17852,7 @@
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 24,
+   "aantal": 25,
    "fout": ""
   },
   "Gemeente Helmond": {
@@ -17776,7 +17877,7 @@
   },
   "Bekendmakingen Helmond": {
    "ok": true,
-   "aantal": 43,
+   "aantal": 44,
    "fout": ""
   },
   "Bekendmakingen Deurne": {
@@ -17786,7 +17887,7 @@
   },
   "Bekendmakingen Asten": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 13,
    "fout": ""
   },
   "Bekendmakingen Someren": {
@@ -21048,7 +21149,35 @@
    "gem": [],
    "datum": "2026-05-20"
   },
+  "ECLI:NL:RVS:2026:2875": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2876": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2843": {
+   "gem": [],
+   "datum": "2026-05-21"
+  },
+  "ECLI:NL:RVS:2026:2944": {
+   "gem": [],
+   "datum": "2026-05-21"
+  },
+  "ECLI:NL:RVS:2026:2858": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
   "ECLI:NL:RVS:2026:2866": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2878": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2879": {
    "gem": [],
    "datum": "2026-05-22"
   },
@@ -21056,53 +21185,29 @@
    "gem": [],
    "datum": "2026-05-22"
   },
+  "ECLI:NL:RVS:2026:2933": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
   "ECLI:NL:RVS:2026:2934": {
    "gem": [],
    "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2947": {
+   "gem": [],
+   "datum": "2026-05-27"
   },
   "ECLI:NL:RVS:2026:3009": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3018": {
+  "ECLI:NL:RVS:2026:3010": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3034": {
+  "ECLI:NL:RVS:2026:3013": {
    "gem": [],
    "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3048": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2024:5481": {
-   "gem": [],
-   "datum": "2024-11-20"
-  },
-  "ECLI:NL:RVS:2026:5982": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:6043": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2024:5438": {
-   "gem": [],
-   "datum": "2024-12-24"
-  },
-  "ECLI:NL:RVS:2026:4486": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:5794": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:4740": {
-   "gem": [],
-   "datum": "2026-08-12"
   }
  }
 }
