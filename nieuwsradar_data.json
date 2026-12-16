@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "16-12-2026 15:10",
+ "bijgewerkt": "16-12-2026 15:30",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65318/vrijwilligers-planten-700-bomen-bij-dn-vurpeelhoeve": {
    "titel": "Vrijwilligers planten 700 bomen bij D’n Vurpeelhoeve",
@@ -937,7 +937,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 14:56"
@@ -2678,6 +2678,40 @@
    "prio": false,
    "tijd": "10-12 01:00"
   },
+  "https://www.asten.nl/nieuws/artikel/weekmarkt-vanaf-2027-in-de-even-weken": {
+   "titel": "Weekmarkt vanaf 2027 in de even weken",
+   "link": "https://www.asten.nl/nieuws/artikel/weekmarkt-vanaf-2027-in-de-even-weken",
+   "tekst": "Vanaf januari 2027 vindt de tweewekelijkse markt op het Burgemeester Ruttenplein plaats in de even weken.",
+   "datum": "2026-12-16T14:18:28+00:00",
+   "eerst_gezien": "2026-12-16T14:26:22.178665+00:00",
+   "bron": "Gemeente Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 15:18"
+  },
+  "https://www.asten.nl/nieuws/artikel/verwijderen-bladkorven": {
+   "titel": "Verwijderen bladkorven",
+   "link": "https://www.asten.nl/nieuws/artikel/verwijderen-bladkorven",
+   "tekst": "Vanaf maandag 14 december 2026 verwijderen we de bladkorven weer.",
+   "datum": "2026-12-16T14:15:22+00:00",
+   "eerst_gezien": "2026-12-16T14:26:22.178665+00:00",
+   "bron": "Gemeente Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 15:15"
+  },
   "https://www.asten.nl/nieuws/artikel/uitnodiging-nieuwjaarsreceptie": {
    "titel": "Uitnodiging nieuwjaarsreceptie",
    "link": "https://www.asten.nl/nieuws/artikel/uitnodiging-nieuwjaarsreceptie",
@@ -4105,6 +4139,40 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108927918/na-klachten-over-samenwerking-praat-eindhoven-met-organisator-van-tentoonstelling-in-stadhuis.html": {
+   "titel": "Na klachten over samenwerking praat Eindhoven met organisator van tentoonstelling in stadhuis",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108927918/na-klachten-over-samenwerking-praat-eindhoven-met-organisator-van-tentoonstelling-in-stadhuis.html",
+   "tekst": "",
+   "datum": "2026-12-16T14:13:25+00:00",
+   "eerst_gezien": "2026-12-16T14:26:22.178665+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 15:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108927916/met-dit-nepwapen-liep-vanmiddag-iemand-door-eindhoven-politie-rukt-uit.html": {
+   "titel": "Met dit nepwapen liep vanmiddag iemand door Eindhoven, politie rukt uit",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108927916/met-dit-nepwapen-liep-vanmiddag-iemand-door-eindhoven-politie-rukt-uit.html",
+   "tekst": "",
+   "datum": "2026-12-16T14:13:25+00:00",
+   "eerst_gezien": "2026-12-16T14:26:22.178665+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 15:13"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108927369/wandelaars-negeren-massaal-afzettingen-bij-recreatieplas-hanevoet-gemeente-dreigt-met-extra-maatregelen.html": {
    "titel": "Wandelaars negeren massaal afzettingen bij recreatieplas Hanevoet: gemeente dreigt met extra maatregelen",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108927369/wandelaars-negeren-massaal-afzettingen-bij-recreatieplas-hanevoet-gemeente-dreigt-met-extra-maatregelen.html",
@@ -4328,39 +4396,6 @@
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Deurne",
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 11:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108925887/afgelopen-week-10-meldingen-van-de-gemeente-over-sloop-en-bomenkap-in-helmond.html": {
-   "titel": "Afgelopen week 10 meldingen van de gemeente over sloop en bomenkap in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108925887/afgelopen-week-10-meldingen-van-de-gemeente-over-sloop-en-bomenkap-in-helmond.html",
-   "tekst": "",
-   "datum": "2026-12-16T10:31:03+00:00",
-   "eerst_gezien": "2026-12-16T10:32:57.856360+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108925886/etb-sweegers-blaast-honderd-kaarsjes-uit-en-krijgt-koninklijke-onderscheiding-als-kroon-op-het-werk.html": {
-   "titel": "ETB Sweegers blaast honderd kaarsjes uit en krijgt koninklijke onderscheiding: `Als kroon op het werk`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108925886/etb-sweegers-blaast-honderd-kaarsjes-uit-en-krijgt-koninklijke-onderscheiding-als-kroon-op-het-werk.html",
-   "tekst": "",
-   "datum": "2026-12-16T10:31:03+00:00",
-   "eerst_gezien": "2026-12-16T10:32:57.856360+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
     "Helmond"
    ],
    "soort": "verzamelsite",
@@ -4800,6 +4835,74 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#161226152341a0helmondrit150232": {
+   "titel": "A0 Helmond Rit: 150232",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226152341a0helmondrit150232",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-16T15:23:41+01:00",
+   "eerst_gezien": "2026-12-16T14:26:22.178665+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "16-12 15:23"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#161226152254p1bob02reanimatiebijdeessenhelmond223231": {
+   "titel": "P 1 BOB-02 Reanimatie bij de Essen Helmond 223231",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226152254p1bob02reanimatiebijdeessenhelmond223231",
+   "tekst": "Centrum monitorcode Brandweer Helmond BrabantZuidOost",
+   "datum": "2026-12-16T15:22:54+01:00",
+   "eerst_gezien": "2026-12-16T14:26:22.178665+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 brandweer",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "16-12 15:22"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#161226152000a1helmondrit150229": {
+   "titel": "A1 Helmond Rit: 150229",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226152000a1helmondrit150229",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-16T15:20:00+01:00",
+   "eerst_gezien": "2026-12-16T14:26:22.178665+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "16-12 15:20"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#161226150752a2helmondrit150220": {
+   "titel": "A2 Helmond Rit: 150220",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226150752a2helmondrit150220",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-16T15:07:52+01:00",
+   "eerst_gezien": "2026-12-16T14:26:22.178665+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "16-12 15:07"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#161226150547a2somerenrit150219": {
    "titel": "A2 Someren Rit: 150219",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226150547a2somerenrit150219",
@@ -4812,7 +4915,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "16-12 15:05"
@@ -4829,7 +4932,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "16-12 15:05"
@@ -5309,6 +5412,39 @@
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 16:10"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108925887/afgelopen-week-10-meldingen-van-de-gemeente-over-sloop-en-bomenkap-in-helmond.html": {
+   "titel": "Afgelopen week 10 meldingen van de gemeente over sloop en bomenkap in Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108925887/afgelopen-week-10-meldingen-van-de-gemeente-over-sloop-en-bomenkap-in-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-16T10:31:03+00:00",
+   "eerst_gezien": "2026-12-16T10:32:57.856360+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108925886/etb-sweegers-blaast-honderd-kaarsjes-uit-en-krijgt-koninklijke-onderscheiding-als-kroon-op-het-werk.html": {
+   "titel": "ETB Sweegers blaast honderd kaarsjes uit en krijgt koninklijke onderscheiding: `Als kroon op het werk`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108925886/etb-sweegers-blaast-honderd-kaarsjes-uit-en-krijgt-koninklijke-onderscheiding-als-kroon-op-het-werk.html",
+   "tekst": "",
+   "datum": "2026-12-16T10:31:03+00:00",
+   "eerst_gezien": "2026-12-16T10:32:57.856360+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 11:31"
   },
   "https://www.ed.nl/helmond/helmondse-twirlvereniging-imagination-wint-nederlands-kampioenschap-in-almere~aa6c8f14/": {
    "titel": "Helmondse Twirlvereniging Imagination wint Nederlands kampioenschap in Almere",
@@ -18089,72 +18225,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108854405/shanesca-wil-relatie-beeindigen-en-wordt-op-haar-verjaardag-met-een-hamer-doodgeslagen-eis-15-jaar-en-tbs.html": {
-   "titel": "Shanesca wil relatie beëindigen en wordt op haar verjaardag met een hamer doodgeslagen; eis 15 jaar en tbs",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108854405/shanesca-wil-relatie-beeindigen-en-wordt-op-haar-verjaardag-met-een-hamer-doodgeslagen-eis-15-jaar-en-tbs.html",
-   "tekst": "",
-   "datum": "2026-12-09T14:25:20+00:00",
-   "eerst_gezien": "2026-12-09T14:39:42.570747+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 15:25"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108854370/voor-rc-de-oude-molen-is-kerstrollershow-spektakelstuk-daar-leven-we-naartoe.html": {
-   "titel": "Voor RC De Oude Molen is kerstrollershow spektakelstuk: `Daar leven we naartoe`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108854370/voor-rc-de-oude-molen-is-kerstrollershow-spektakelstuk-daar-leven-we-naartoe.html",
-   "tekst": "",
-   "datum": "2026-12-09T14:19:04+00:00",
-   "eerst_gezien": "2026-12-09T14:19:18.223023+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 15:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108854369/shanesca-wil-relatie-beeindigen-en-wordt-op-haar-verjaardag-met-een-hamer-doodgeslagen-eis-15-jaar-en-tbs.html": {
-   "titel": "Shanesca wil relatie beëindigen en wordt op haar verjaardag met een hamer doodgeslagen; eis 15 jaar en tbs",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108854369/shanesca-wil-relatie-beeindigen-en-wordt-op-haar-verjaardag-met-een-hamer-doodgeslagen-eis-15-jaar-en-tbs.html",
-   "tekst": "",
-   "datum": "2026-12-09T14:19:04+00:00",
-   "eerst_gezien": "2026-12-09T14:19:18.223023+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108854332/voor-rc-de-oude-molen-is-kerstrollershow-spektakelstuk-daar-leven-we-naartoe.html": {
-   "titel": "Voor RC De Oude Molen is kerstrollershow spektakelstuk: `Daar leven we naartoe`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108854332/voor-rc-de-oude-molen-is-kerstrollershow-spektakelstuk-daar-leven-we-naartoe.html",
-   "tekst": "",
-   "datum": "2026-12-09T14:13:26+00:00",
-   "eerst_gezien": "2026-12-09T14:19:18.223023+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten",
@@ -18241,7 +18311,7 @@
   },
   "Gemeente Asten": {
    "ok": true,
-   "aantal": 1,
+   "aantal": 3,
    "fout": ""
   },
   "Gemeente Someren": {
@@ -18291,7 +18361,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 29,
+   "aantal": 33,
    "fout": ""
   },
   "112Brabant": {
@@ -22091,10 +22161,6 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:745": {
-   "gem": [],
-   "datum": "2026-02-11"
-  },
   "ECLI:NL:RVS:2026:1814": {
    "gem": [],
    "datum": "2026-04-01"
@@ -22142,6 +22208,210 @@
   "ECLI:NL:RVS:2026:2806": {
    "gem": [],
    "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2810": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2811": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2812": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2820": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2822": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2823": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2872": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2874": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2875": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2876": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2843": {
+   "gem": [],
+   "datum": "2026-05-21"
+  },
+  "ECLI:NL:RVS:2026:2944": {
+   "gem": [],
+   "datum": "2026-05-21"
+  },
+  "ECLI:NL:RVS:2026:2858": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2866": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2878": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2879": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2931": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2933": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2934": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2947": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3008": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3009": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3010": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3011": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3013": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3015": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3018": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3020": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3022": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3023": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3025": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3027": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3032": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3033": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3034": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3035": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3039": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3040": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3046": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3048": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3049": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3050": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3055": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3056": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2024:5481": {
+   "gem": [],
+   "datum": "2024-11-20"
+  },
+  "ECLI:NL:RVS:2026:5982": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5984": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5990": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5992": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5993": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:6003": {
+   "gem": [],
+   "datum": "2026-10-14"
   }
  }
 }
