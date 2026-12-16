@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "16-12-2026 16:09",
+ "bijgewerkt": "16-12-2026 16:28",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65318/vrijwilligers-planten-700-bomen-bij-dn-vurpeelhoeve": {
    "titel": "Vrijwilligers planten 700 bomen bij D’n Vurpeelhoeve",
@@ -613,7 +613,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 16:01"
@@ -2064,6 +2064,23 @@
    "prio": false,
    "tijd": "09-12 21:34"
   },
+  "https://www.omroepbrabant.nl/nieuws/6038077/afvalinzameling-in-december-aangepast-in-asten": {
+   "titel": "Afvalinzameling in december aangepast in Asten",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038077/afvalinzameling-in-december-aangepast-in-asten",
+   "tekst": "9 december 2026 De afvalinzameling in Asten is in december gewijzigd. De juiste data staan in de MijnBlink-app.",
+   "datum": "2026-12-16T15:24:55.674833+00:00",
+   "eerst_gezien": "2026-12-16T15:24:55.674833+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 16:24"
+  },
   "https://www.omroepbrabant.nl/nieuws/6038021/gillis-vecht-door-en-wil-documenten-via-rechter-boven-tafel-krijgen": {
    "titel": "Gillis vecht door en wil documenten via rechter boven tafel krijgen",
    "link": "https://www.omroepbrabant.nl/nieuws/6038021/gillis-vecht-door-en-wil-documenten-via-rechter-boven-tafel-krijgen",
@@ -2690,7 +2707,7 @@
    ],
    "soort": "gemeente",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 15:26"
@@ -4156,6 +4173,22 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108928379/een-paalwoning-in-je-kerstboom-marc-en-marion-maken-kerstballen-met-een-helmonds-tintje.html": {
+   "titel": "Een paalwoning in je kerstboom: Marc en Marion maken kerstballen met een Helmonds tintje",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108928379/een-paalwoning-in-je-kerstboom-marc-en-marion-maken-kerstballen-met-een-helmonds-tintje.html",
+   "tekst": "",
+   "datum": "2026-12-16T15:13:25+00:00",
+   "eerst_gezien": "2026-12-16T15:24:55.674833+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108928053/na-klachten-over-samenwerking-praat-eindhoven-met-organisator-van-tentoonstelling-in-stadhuis.html": {
    "titel": "Na klachten over samenwerking praat Eindhoven met organisator van tentoonstelling in stadhuis",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108928053/na-klachten-over-samenwerking-praat-eindhoven-met-organisator-van-tentoonstelling-in-stadhuis.html",
@@ -4168,7 +4201,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 15:31"
@@ -4185,7 +4218,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 15:31"
@@ -4419,22 +4452,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 11:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108926077/kerstconcert-met-fanfare-de-vooruitgang-en-vrouwenkoor-confetti-in-stiphout.html": {
-   "titel": "Kerstconcert met Fanfare De Vooruitgang en Vrouwenkoor Confetti in Stiphout",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108926077/kerstconcert-met-fanfare-de-vooruitgang-en-vrouwenkoor-confetti-in-stiphout.html",
-   "tekst": "",
-   "datum": "2026-12-16T10:49:09+00:00",
-   "eerst_gezien": "2026-12-16T10:51:57.770652+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108925888/groep-burgers-wil-deurnes-kasteelpark-nieuw-leven-inblazen-vrouwen-lopen-er-nu-liever-niet-alleen.html": {
    "titel": "Groep burgers wil Deurnes kasteelpark nieuw leven inblazen: vrouwen lopen er nu liever niet alleen",
@@ -4712,7 +4729,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4912,7 +4929,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "16-12 15:45"
@@ -5478,6 +5495,22 @@
    "prio": false,
    "tijd": "15-12 16:10"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108926077/kerstconcert-met-fanfare-de-vooruitgang-en-vrouwenkoor-confetti-in-stiphout.html": {
+   "titel": "Kerstconcert met Fanfare De Vooruitgang en Vrouwenkoor Confetti in Stiphout",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108926077/kerstconcert-met-fanfare-de-vooruitgang-en-vrouwenkoor-confetti-in-stiphout.html",
+   "tekst": "",
+   "datum": "2026-12-16T10:49:09+00:00",
+   "eerst_gezien": "2026-12-16T10:51:57.770652+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#151226161126a2somerenrit149778": {
    "titel": "A2 Someren Rit: 149778",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226161126a2somerenrit149778",
@@ -5594,23 +5627,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.omroepbrabant.nl/nieuws/6037140/vrouw-valt-na-botsing-met-andere-fietsers-in-helmond": {
-   "titel": "Vrouw valt na botsing met andere fietsers in Helmond",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037140/vrouw-valt-na-botsing-met-andere-fietsers-in-helmond",
-   "tekst": "2 december 2026 Een vrouw is woensdagmiddag gevallen met haar fiets in Helmond nadat ze in botsing kwam met andere fietsers. Het ongeluk gebeurde op de Uiverlaan in de stad.",
-   "datum": "2026-12-09T15:20:03.624216+00:00",
-   "eerst_gezien": "2026-12-09T15:20:03.624216+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 16:20"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108925748/groep-burgers-wil-deurnes-kasteelpark-nieuw-leven-inblazen-vrouwen-lopen-er-nu-liever-niet-alleen.html": {
    "titel": "Groep burgers wil Deurnes kasteelpark nieuw leven inblazen: vrouwen lopen er nu liever niet alleen",
@@ -18036,40 +18052,6 @@
    "prio": false,
    "tijd": "09-12 16:25"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108854897/vakbonden-krijgen-inspraak-bij-ai-toepassingen-bij-bedrijven-als-asml-en-daf.html": {
-   "titel": "Vakbonden krijgen inspraak bij AI-toepassingen bij bedrijven als ASML en DAF",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108854897/vakbonden-krijgen-inspraak-bij-ai-toepassingen-bij-bedrijven-als-asml-en-daf.html",
-   "tekst": "",
-   "datum": "2026-12-09T15:19:04+00:00",
-   "eerst_gezien": "2026-12-09T15:20:03.624216+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 16:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108854896/live-van-nistelrooy-mist-twee-grote-kansen-voor-psv-onder-19-in-youth-league-tegen-atletico-madrid.html": {
-   "titel": "LIVE | Van Nistelrooy mist twee grote kansen voor PSV Onder 19 in Youth League tegen Atlético Madrid",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108854896/live-van-nistelrooy-mist-twee-grote-kansen-voor-psv-onder-19-in-youth-league-tegen-atletico-madrid.html",
-   "tekst": "",
-   "datum": "2026-12-09T15:19:04+00:00",
-   "eerst_gezien": "2026-12-09T15:20:03.624216+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 16:19"
-  },
   "https://www.ed.nl/deurne/wat-gaat-er-veranderen-aan-de-wegen-rond-helmond-en-deurne-vijf-vragen-beantwoord~abbe879e/": {
    "titel": "Wat gaat er veranderen aan de wegen rond Helmond en Deurne? Vijf vragen beantwoord",
    "link": "https://www.ed.nl/deurne/wat-gaat-er-veranderen-aan-de-wegen-rond-helmond-en-deurne-vijf-vragen-beantwoord~abbe879e/",
@@ -18087,22 +18069,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 17:30"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108854860/vakbonden-krijgen-inspraak-bij-ai-toepassingen-bij-bedrijven-als-asml-en-daf.html": {
-   "titel": "Vakbonden krijgen inspraak bij AI-toepassingen bij bedrijven als ASML en DAF",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108854860/vakbonden-krijgen-inspraak-bij-ai-toepassingen-bij-bedrijven-als-asml-en-daf.html",
-   "tekst": "",
-   "datum": "2026-12-09T15:13:25+00:00",
-   "eerst_gezien": "2026-12-09T15:20:03.624216+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
@@ -18170,7 +18136,7 @@
   },
   "Omroep Brabant lokaal Asten": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 13,
    "fout": ""
   },
   "Omroep Brabant lokaal Someren": {
@@ -22092,37 +22058,17 @@
    "gem": [],
    "datum": "2026-05-19"
   },
+  "ECLI:NL:RVS:2026:2810": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2811": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
   "ECLI:NL:RVS:2026:2820": {
    "gem": [],
    "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2823": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2874": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2876": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2843": {
-   "gem": [],
-   "datum": "2026-05-21"
-  },
-  "ECLI:NL:RVS:2026:2944": {
-   "gem": [],
-   "datum": "2026-05-21"
-  },
-  "ECLI:NL:RVS:2026:2866": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2931": {
-   "gem": [],
-   "datum": "2026-05-22"
   }
  }
 }
