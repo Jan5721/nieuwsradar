@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "16-12-2026 07:29",
+ "bijgewerkt": "16-12-2026 07:47",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65308/hanne-van-aart-wordt-waarnemend-burgemeester-van-deurne": {
    "titel": "Hanne van Aart wordt waarnemend burgemeester van Deurne",
@@ -601,6 +601,23 @@
    "prio": false,
    "tijd": "10-12 10:00"
   },
+  "https://www.ed.nl/someren/someren-protesteert-tegen-verdwijnen-van-buslijn-320-s-avonds-en-in-het-weekend~af8335ae/": {
+   "titel": "Someren protesteert tegen verdwijnen van buslijn 320 ’s avonds en in het weekend",
+   "link": "https://www.ed.nl/someren/someren-protesteert-tegen-verdwijnen-van-buslijn-320-s-avonds-en-in-het-weekend~af8335ae/",
+   "tekst": "Somerense busreizigers dreigen vanaf 2029 de dupe te worden van een nieuwe dienstregeling: lijn 320 gaat minder vaak rijden en verdwijnt in de weekenden en avonduren.",
+   "datum": "2026-12-16T06:30:06+00:00",
+   "eerst_gezien": "2026-12-16T06:44:26.724743+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 07:30"
+  },
   "https://www.ed.nl/deurne/hanne-van-aart-waarnemend-burgemeester-van-deurne~a7667bf8/": {
    "titel": "Hanne van Aart waarnemend burgemeester van Deurne",
    "link": "https://www.ed.nl/deurne/hanne-van-aart-waarnemend-burgemeester-van-deurne~a7667bf8/",
@@ -719,23 +736,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 11:40"
-  },
-  "https://www.ed.nl/deurne/bikkel-blues-houdt-bluesmiddag-met-twee-bands-in-vlierden~ae5490cd/": {
-   "titel": "Bikkel Blues houdt bluesmiddag met twee bands in Vlierden",
-   "link": "https://www.ed.nl/deurne/bikkel-blues-houdt-bluesmiddag-met-twee-bands-in-vlierden~ae5490cd/",
-   "tekst": "Bikkel Blues houdt een bluesmiddag met optredens van Robbert Duijf Band en Dirty Groundhog. Zondag 3 januari begint het concert om 15.00 uur in Zaal Thijssen in Vlierden.",
-   "datum": "2026-12-15T06:53:00+00:00",
-   "eerst_gezien": "2026-12-15T07:06:32.670289+00:00",
-   "bron": "ED Asten",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 07:53"
   },
   "https://www.ed.nl/someren/gemeente-someren-trakteert-inwoners-op-gratis-schaatsmiddag-en-meer-voor-725-jarig-bestaan~ac298344/": {
    "titel": "Gemeente Someren trakteert inwoners op gratis schaatsmiddag en meer voor 725-jarig bestaan",
@@ -1639,22 +1639,22 @@
    "prio": false,
    "tijd": "09-12 10:05"
   },
-  "https://www.omroepbrabant.nl/nieuws/6039104/einde-in-zicht-voor-peter-gillis-in-belgie-lommel-wil-niet-verlengen": {
-   "titel": "Einde in zicht voor Peter Gillis in België: 'Lommel wil niet verlengen'",
-   "link": "https://www.omroepbrabant.nl/nieuws/6039104/einde-in-zicht-voor-peter-gillis-in-belgie-lommel-wil-niet-verlengen",
+  "https://www.omroepbrabant.nl/nieuws/6039104/peter-gillis-ook-weg-uit-belgie-alles-verkopen-en-focus-op-kroatie": {
+   "titel": "Peter Gillis ook weg uit België: 'Alles verkopen en focus op Kroatië'",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039104/peter-gillis-ook-weg-uit-belgie-alles-verkopen-en-focus-op-kroatie",
    "tekst": "",
-   "datum": "2026-12-16T05:45:57.630505+00:00",
-   "eerst_gezien": "2026-12-16T05:45:57.630505+00:00",
+   "datum": "2026-12-16T06:44:26.724743+00:00",
+   "eerst_gezien": "2026-12-16T06:44:26.724743+00:00",
    "bron": "Omroep Brabant lokaal Asten",
    "gemeenten": [
     "Asten"
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false,
-   "tijd": "16-12 06:45"
+   "tijd": "16-12 07:44"
   },
   "https://www.omroepbrabant.nl/nieuws/6039075/peter-gillis-denkt-soms-aan-gevangenis-kan-gebeuren-maar-ik-vecht-door": {
    "titel": "Peter Gillis denkt soms aan gevangenis: 'Kan gebeuren, maar ik vecht door'",
@@ -3697,6 +3697,22 @@
    "prio": false,
    "tijd": "11-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108924125/someren-protesteert-tegen-verdwijnen-van-buslijn-320-s-avonds-en-in-het-weekend.html": {
+   "titel": "Someren protesteert tegen verdwijnen van buslijn 320 `s avonds en in het weekend",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108924125/someren-protesteert-tegen-verdwijnen-van-buslijn-320-s-avonds-en-in-het-weekend.html",
+   "tekst": "",
+   "datum": "2026-12-16T06:37:34+00:00",
+   "eerst_gezien": "2026-12-16T06:44:26.724743+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108923193/man-zwaargewond-aangetroffen-na-beschieting-op-snelfietspad-tussen-eindhoven-en-nuenen.html": {
    "titel": "Man zwaargewond aangetroffen na beschieting op snelfietspad tussen Eindhoven en Nuenen",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108923193/man-zwaargewond-aangetroffen-na-beschieting-op-snelfietspad-tussen-eindhoven-en-nuenen.html",
@@ -3906,23 +3922,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108918466/lezer-peter-worstelt-met-aanschaf-thuisbatterij.html": {
-   "titel": "Lezer Peter worstelt met aanschaf thuisbatterij",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108918466/lezer-peter-worstelt-met-aanschaf-thuisbatterij.html",
-   "tekst": "",
-   "datum": "2026-12-15T18:31:03+00:00",
-   "eerst_gezien": "2026-12-15T18:42:21.360195+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 19:31"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108920406/hanne-van-aart-waarnemend-burgemeester-van-deurne.html": {
    "titel": "Hanne van Aart waarnemend burgemeester van Deurne",
@@ -4187,6 +4186,22 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108924148/someren-protesteert-tegen-verdwijnen-van-buslijn-320-s-avonds-en-in-het-weekend.html": {
+   "titel": "Someren protesteert tegen verdwijnen van buslijn 320 `s avonds en in het weekend",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108924148/someren-protesteert-tegen-verdwijnen-van-buslijn-320-s-avonds-en-in-het-weekend.html",
+   "tekst": "",
+   "datum": "2026-12-16T06:41:11+00:00",
+   "eerst_gezien": "2026-12-16T06:44:26.724743+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108917102/hermode-uit-someren-eind-gaat-in-2026-nog-een-keer-aan-de-wandel.html": {
    "titel": "Hermode uit Someren-Eind gaat in 2026 nog &é&én keer aan de wandel",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108917102/hermode-uit-someren-eind-gaat-in-2026-nog-een-keer-aan-de-wandel.html",
@@ -4388,39 +4403,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "12-12 11:53"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108878537/video-vrouwen-centraal-someren-steunt-gevangen-en-onderdrukte-mensen-met-schrijfactie-write-for-rights.html": {
-   "titel": "[VIDEO] Vrouwen Centraal Someren steunt gevangen en onderdrukte mensen met schrijfactie Write for Rights",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108878537/video-vrouwen-centraal-someren-steunt-gevangen-en-onderdrukte-mensen-met-schrijfactie-write-for-rights.html",
-   "tekst": "In actie komen voor mensen die gevangen zitten of onderdrukt worden vanwege hun werk, mening of om wie ze zijn: dat doet Amnesty International...",
-   "datum": "2026-12-11T15:53:03+00:00",
-   "eerst_gezien": "2026-12-11T16:11:15.597467+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 16:53"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108875314/cursus-respectvol-omgaan-met-elkaar-nutteloos-in-raad-someren-wat-een-kleuterklas-niet-normaal.html": {
-   "titel": "Cursus `respectvol omgaan met elkaar` nutteloos in raad Someren: `Wat een kleuterklas, niet normaal`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108875314/cursus-respectvol-omgaan-met-elkaar-nutteloos-in-raad-someren-wat-een-kleuterklas-niet-normaal.html",
-   "tekst": "",
-   "datum": "2026-12-11T10:19:03+00:00",
-   "eerst_gezien": "2026-12-11T10:21:52.761553+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#161226022150a0deurnerit149955": {
    "titel": "A0 Deurne Rit: 149955",
@@ -4914,6 +4896,90 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://www.ed.nl/deurne/bikkel-blues-houdt-bluesmiddag-met-twee-bands-in-vlierden~ae5490cd/": {
+   "titel": "Bikkel Blues houdt bluesmiddag met twee bands in Vlierden",
+   "link": "https://www.ed.nl/deurne/bikkel-blues-houdt-bluesmiddag-met-twee-bands-in-vlierden~ae5490cd/",
+   "tekst": "Bikkel Blues houdt een bluesmiddag met optredens van Robbert Duijf Band en Dirty Groundhog. Zondag 3 januari begint het concert om 15.00 uur in Zaal Thijssen in Vlierden.",
+   "datum": "2026-12-15T06:53:00+00:00",
+   "eerst_gezien": "2026-12-15T07:06:32.670289+00:00",
+   "bron": "ED Asten",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 07:53"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6039104/einde-in-zicht-voor-peter-gillis-in-belgie-lommel-wil-niet-verlengen": {
+   "titel": "Einde in zicht voor Peter Gillis in België: 'Lommel wil niet verlengen'",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039104/einde-in-zicht-voor-peter-gillis-in-belgie-lommel-wil-niet-verlengen",
+   "tekst": "",
+   "datum": "2026-12-16T05:45:57.630505+00:00",
+   "eerst_gezien": "2026-12-16T05:45:57.630505+00:00",
+   "bron": "Omroep Brabant lokaal Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 06:45"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108918466/lezer-peter-worstelt-met-aanschaf-thuisbatterij.html": {
+   "titel": "Lezer Peter worstelt met aanschaf thuisbatterij",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108918466/lezer-peter-worstelt-met-aanschaf-thuisbatterij.html",
+   "tekst": "",
+   "datum": "2026-12-15T18:31:03+00:00",
+   "eerst_gezien": "2026-12-15T18:42:21.360195+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 19:31"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108878537/video-vrouwen-centraal-someren-steunt-gevangen-en-onderdrukte-mensen-met-schrijfactie-write-for-rights.html": {
+   "titel": "[VIDEO] Vrouwen Centraal Someren steunt gevangen en onderdrukte mensen met schrijfactie Write for Rights",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108878537/video-vrouwen-centraal-someren-steunt-gevangen-en-onderdrukte-mensen-met-schrijfactie-write-for-rights.html",
+   "tekst": "In actie komen voor mensen die gevangen zitten of onderdrukt worden vanwege hun werk, mening of om wie ze zijn: dat doet Amnesty International...",
+   "datum": "2026-12-11T15:53:03+00:00",
+   "eerst_gezien": "2026-12-11T16:11:15.597467+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 16:53"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108875314/cursus-respectvol-omgaan-met-elkaar-nutteloos-in-raad-someren-wat-een-kleuterklas-niet-normaal.html": {
+   "titel": "Cursus `respectvol omgaan met elkaar` nutteloos in raad Someren: `Wat een kleuterklas, niet normaal`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108875314/cursus-respectvol-omgaan-met-elkaar-nutteloos-in-raad-someren-wat-een-kleuterklas-niet-normaal.html",
+   "tekst": "",
+   "datum": "2026-12-11T10:19:03+00:00",
+   "eerst_gezien": "2026-12-11T10:21:52.761553+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#151226101358a2deurnerit149598": {
    "titel": "A2 Deurne Rit: 149598",
@@ -16082,23 +16148,6 @@
    "prio": false,
    "tijd": "09-12 11:02"
   },
-  "https://www.ed.nl/someren/werknemer-valt-van-pallet-en-sterft-in-lierop-transportbedrijf-moet-nu-90-000-euro-betalen~ad48d885/": {
-   "titel": "Werknemer valt van pallet en sterft in Lierop, transportbedrijf moet nu 90.000 euro betalen",
-   "link": "https://www.ed.nl/someren/werknemer-valt-van-pallet-en-sterft-in-lierop-transportbedrijf-moet-nu-90-000-euro-betalen~ad48d885/",
-   "tekst": "Een dodelijke val in Lierop tijdens het schuren en schilderen van een container komt Rutom Cargo op een boete van 90.000 euro te staan.",
-   "datum": "2026-12-09T06:30:00+00:00",
-   "eerst_gezien": "2026-12-09T10:23:14.746064+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 07:30"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108861715/waarom-is-de-eindhovense-marathon-zo-duur-voor-deelnemers-we-leggen-de-lat-hoog.html": {
    "titel": "Waarom is de Eindhovense marathon zo duur voor deelnemers' `We leggen de lat hoog`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108861715/waarom-is-de-eindhovense-marathon-zo-duur-voor-deelnemers-we-leggen-de-lat-hoog.html",
@@ -17527,7 +17576,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "09-12 08:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108850712/de-taartenautomaat-van-jip-30-ontploft-op-tiktok-soms-moet-ik-zelfs-op-vrije-dagen-aan-de-slag.html": {
    "titel": "De taartenautomaat van Jip (30) ontploft op Tiktok: `Soms moet ik zelfs op vrije dagen aan de slag`",
@@ -17578,23 +17628,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "09-12 11:23"
-  },
-  "https://www.ed.nl/someren/werknemer-valt-van-pallet-en-sterft-in-lierop-transportbedrijf-moet-nu-35-000-euro-betalen~ad48d885/": {
-   "titel": "Werknemer valt van pallet en sterft in Lierop, transportbedrijf moet nu 35.000 euro betalen",
-   "link": "https://www.ed.nl/someren/werknemer-valt-van-pallet-en-sterft-in-lierop-transportbedrijf-moet-nu-35-000-euro-betalen~ad48d885/",
-   "tekst": "Een dodelijke val in Lierop tijdens het schuren en schilderen van een container komt Rutom Cargo op een boete van 90.000 euro te staan.",
-   "datum": "2026-12-09T06:30:00+00:00",
-   "eerst_gezien": "2026-12-09T07:12:34.958014+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 07:30"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108850678/de-taartenautomaat-van-jip-30-ontploft-op-tiktok-soms-moet-ik-zelfs-op-vrije-dagen-aan-de-slag.html": {
    "titel": "De taartenautomaat van Jip (30) ontploft op Tiktok: `Soms moet ik zelfs op vrije dagen aan de slag`",
@@ -17679,87 +17712,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850437/transportbedrijf-in-lierop-krijgt-boete-van-35000-euro-na-dodelijke-val-van-poolse-werknemer.html": {
-   "titel": "Transportbedrijf in Lierop krijgt boete van 35.000 euro na dodelijke val van Poolse werknemer",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850437/transportbedrijf-in-lierop-krijgt-boete-van-35000-euro-na-dodelijke-val-van-poolse-werknemer.html",
-   "tekst": "",
-   "datum": "2026-12-09T06:37:13+00:00",
-   "eerst_gezien": "2026-12-09T06:53:32.891259+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850397/atletico-trainer-simeone-complimenteert-moedig-psv-en-bedankt-bosz-voor-zijn-vriendelijke-woorden.html": {
-   "titel": "Atlético-trainer Simeone complimenteert `moedig` PSV en bedankt Bosz `voor zijn vriendelijke woorden`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850397/atletico-trainer-simeone-complimenteert-moedig-psv-en-bedankt-bosz-voor-zijn-vriendelijke-woorden.html",
-   "tekst": "",
-   "datum": "2026-12-09T06:31:03+00:00",
-   "eerst_gezien": "2026-12-09T06:33:58.700581+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850395/jip-30-vult-elke-dag-haar-taartenautomaat-met-honderden-brownies-koekjes-en-andere-lekkernijen-op-tiktok-is-het-ontploft.html": {
-   "titel": "Jip (30) vult elke dag haar taartenautomaat met honderden brownies, koekjes en andere lekkernijen: op TikTok is het `ontploft`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850395/jip-30-vult-elke-dag-haar-taartenautomaat-met-honderden-brownies-koekjes-en-andere-lekkernijen-op-tiktok-is-het-ontploft.html",
-   "tekst": "",
-   "datum": "2026-12-09T06:31:03+00:00",
-   "eerst_gezien": "2026-12-09T06:33:58.700581+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108850394/transportbedrijf-in-lierop-krijgt-boete-van-35000-euro-na-dodelijke-val-van-poolse-werknemer.html": {
-   "titel": "Transportbedrijf in Lierop krijgt boete van 35.000 euro na dodelijke val van Poolse werknemer",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108850394/transportbedrijf-in-lierop-krijgt-boete-van-35000-euro-na-dodelijke-val-van-poolse-werknemer.html",
-   "tekst": "",
-   "datum": "2026-12-09T06:31:03+00:00",
-   "eerst_gezien": "2026-12-09T06:33:58.700581+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://www.ed.nl/someren/transportbedrijf-in-lierop-krijgt-boete-van-35-000-euro-na-dodelijke-val-van-poolse-werknemer~ad48d885/": {
-   "titel": "Transportbedrijf in Lierop krijgt boete van 35.000 euro na dodelijke val van Poolse werknemer",
-   "link": "https://www.ed.nl/someren/transportbedrijf-in-lierop-krijgt-boete-van-35-000-euro-na-dodelijke-val-van-poolse-werknemer~ad48d885/",
-   "tekst": "Een dodelijke val in Lierop tijdens het schuren en schilderen van een container komt Rutom Cargo op een boete van 35.000 euro te staan.",
-   "datum": "2026-12-09T06:30:21+00:00",
-   "eerst_gezien": "2026-12-09T06:33:58.700581+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 07:30"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten",
@@ -17791,7 +17743,7 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 6,
+   "aantal": 7,
    "fout": ""
   },
   "ED Deurne": {
@@ -17801,7 +17753,7 @@
   },
   "ED Asten": {
    "ok": true,
-   "aantal": 1,
+   "aantal": 0,
    "fout": ""
   },
   "ED Someren": {
@@ -17891,7 +17843,7 @@
   },
   "Drimble Someren": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 13,
    "fout": ""
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
@@ -21184,7 +21136,7 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3010": {
+  "ECLI:NL:RVS:2026:3011": {
    "gem": [],
    "datum": "2026-05-27"
   },
@@ -21192,15 +21144,19 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3018": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3023": {
+  "ECLI:NL:RVS:2026:3020": {
    "gem": [],
    "datum": "2026-05-27"
   },
   "ECLI:NL:RVS:2026:3025": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3027": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3032": {
    "gem": [],
    "datum": "2026-05-27"
   }
