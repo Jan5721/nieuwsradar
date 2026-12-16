@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "16-12-2026 19:57",
+ "bijgewerkt": "16-12-2026 20:16",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65318/vrijwilligers-planten-700-bomen-bij-dn-vurpeelhoeve": {
    "titel": "Vrijwilligers planten 700 bomen bij D’n Vurpeelhoeve",
@@ -601,6 +601,23 @@
    "prio": false,
    "tijd": "10-12 10:00"
   },
+  "https://www.ed.nl/helmond/nieuw-wijkgebouw-in-rijpelberg-gebruikt-warmtenet-alleen-voor-piek-en-douchewater-leidt-dat-tot-hogere-rekening-voor-andere-helmonders~a1ff65e6/": {
+   "titel": "Nieuw wijkgebouw in Rijpelberg gebruikt warmtenet alleen voor piek en douchewater: leidt dat tot hogere rekening voor andere Helmonders?",
+   "link": "https://www.ed.nl/helmond/nieuw-wijkgebouw-in-rijpelberg-gebruikt-warmtenet-alleen-voor-piek-en-douchewater-leidt-dat-tot-hogere-rekening-voor-andere-helmonders~a1ff65e6/",
+   "tekst": "Een nieuw wijkgebouw in Rijpelberg vervangt vier panden die nu op de stadsverwarming zijn aangesloten. Dat nieuwe gebouw maakt straks echter maar voor 13 procent gebruik van dit warmtenet. Moeten andere gebruikers in Helmond hierdoor meer gaan betalen?",
+   "datum": "2026-12-16T19:00:46+00:00",
+   "eerst_gezien": "2026-12-16T19:13:24.146023+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 20:00"
+  },
   "https://www.ed.nl/asten/waarom-asten-en-someren-een-eigen-winkeltje-wifi-en-extra-veiligheid-regelen-voor-de-asielopvang~a77e8b05/": {
    "titel": "Waarom Asten en Someren een eigen winkeltje, wifi en extra veiligheid regelen voor de asielopvang",
    "link": "https://www.ed.nl/asten/waarom-asten-en-someren-een-eigen-winkeltje-wifi-en-extra-veiligheid-regelen-voor-de-asielopvang~a77e8b05/",
@@ -858,23 +875,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 20:55"
-  },
-  "https://www.ed.nl/helmond/eindhovense-ereburger-hugo-van-rooij-geemotioneerd-bij-eerste-helmondse-diner-alles-is-top-top-top~a6f83644/": {
-   "titel": "Eindhovense ereburger Hugo van Rooij geëmotioneerd bij eerste Helmondse diner: ‘Alles is top, top, top’",
-   "link": "https://www.ed.nl/helmond/eindhovense-ereburger-hugo-van-rooij-geemotioneerd-bij-eerste-helmondse-diner-alles-is-top-top-top~a6f83644/",
-   "tekst": "De kersverse Eindhovense ereburger Hugo van Rooij gaf toe: het eerste Grand Diner voor de Medemens in Helmond raakte hem. „Als ik zie hoe fijn de mensen het hebben, dan krijg ik een brok in mijn keel”, zei hij. En, beloofde hij: „Dit is nog maar het begin.”",
-   "datum": "2026-12-15T18:30:00+00:00",
-   "eerst_gezien": "2026-12-15T18:42:21.360195+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 19:30"
   },
   "https://www.ed.nl/asten/spreidingswet-asten-moet-komende-twee-jaar-plek-hebben-voor-204-asielzoekers~a73d39f9/": {
    "titel": "Spreidingswet: Asten moet komende twee jaar plek hebben voor 204 asielzoekers",
@@ -4311,6 +4311,22 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108930393/nieuw-wijkgebouw-in-rijpelberg-gebruikt-warmtenet-alleen-voor-piek-en-douchewater-leidt-dat-tot-hogere-rekening-voor-andere.html": {
+   "titel": "Nieuw wijkgebouw in Rijpelberg gebruikt warmtenet alleen voor piek en douchewater: leidt dat tot hogere rekening voor andere...",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108930393/nieuw-wijkgebouw-in-rijpelberg-gebruikt-warmtenet-alleen-voor-piek-en-douchewater-leidt-dat-tot-hogere-rekening-voor-andere.html",
+   "tekst": "",
+   "datum": "2026-12-16T19:11:17+00:00",
+   "eerst_gezien": "2026-12-16T19:13:24.146023+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108930208/wielrenner-joris-54-uit-sint-michielsgestel-rijdt-perfect-uitgedoste-kerstman-dwars-door-brabant.html": {
    "titel": "Wielrenner Joris (54) uit Sint-Michielsgestel rijdt perfect uitgedoste kerstman dwars door Brabant",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108930208/wielrenner-joris-54-uit-sint-michielsgestel-rijdt-perfect-uitgedoste-kerstman-dwars-door-brabant.html",
@@ -4323,7 +4339,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 19:49"
@@ -4341,7 +4357,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4357,7 +4373,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 19:49"
@@ -4546,47 +4562,15 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108928654/resterende-gasten-van-prinsenmeer-krijgen-alsnog-forse-rekening-van-gillis-te-gek-voor-woorden.html": {
-   "titel": "Resterende gasten van Prinsenmeer krijgen alsnog forse rekening van Gillis: `Te gek voor woorden`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108928654/resterende-gasten-van-prinsenmeer-krijgen-alsnog-forse-rekening-van-gillis-te-gek-voor-woorden.html",
-   "tekst": "",
-   "datum": "2026-12-16T15:49:08+00:00",
-   "eerst_gezien": "2026-12-16T16:03:06.443945+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108928649/deurne-opgetogen-over-hanne-van-aart-als-waarnemend-burgemeester-straalde-energie-en-bevlogenheid-uit.html": {
    "titel": "Deurne opgetogen over Hanne van Aart als waarnemend burgemeester; `Straalde energie en bevlogenheid uit`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108928649/deurne-opgetogen-over-hanne-van-aart-als-waarnemend-burgemeester-straalde-energie-en-bevlogenheid-uit.html",
    "tekst": "",
    "datum": "2026-12-16T15:49:08+00:00",
    "eerst_gezien": "2026-12-16T16:03:06.443945+00:00",
-   "bron": "Drimble Helmond",
+   "bron": "Drimble Deurne",
    "gemeenten": [
     "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108928648/resterende-gasten-van-prinsenmeer-krijgen-alsnog-forse-rekening-van-gillis-te-gek-voor-woorden.html": {
-   "titel": "Resterende gasten van Prinsenmeer krijgen alsnog forse rekening van Gillis: `Te gek voor woorden`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108928648/resterende-gasten-van-prinsenmeer-krijgen-alsnog-forse-rekening-van-gillis-te-gek-voor-woorden.html",
-   "tekst": "",
-   "datum": "2026-12-16T15:49:08+00:00",
-   "eerst_gezien": "2026-12-16T16:03:06.443945+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
    ],
    "soort": "verzamelsite",
    "betaald": false,
@@ -4989,6 +4973,23 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#161226200640a2helmondrit150329": {
+   "titel": "A2 Helmond Rit: 150329",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226200640a2helmondrit150329",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-16T20:06:40+01:00",
+   "eerst_gezien": "2026-12-16T19:13:24.146023+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "16-12 20:06"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#161226191600a2helmondrit150315": {
    "titel": "A2 Helmond Rit: 150315",
@@ -5618,6 +5619,55 @@
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 16:10"
+  },
+  "https://www.ed.nl/helmond/eindhovense-ereburger-hugo-van-rooij-geemotioneerd-bij-eerste-helmondse-diner-alles-is-top-top-top~a6f83644/": {
+   "titel": "Eindhovense ereburger Hugo van Rooij geëmotioneerd bij eerste Helmondse diner: ‘Alles is top, top, top’",
+   "link": "https://www.ed.nl/helmond/eindhovense-ereburger-hugo-van-rooij-geemotioneerd-bij-eerste-helmondse-diner-alles-is-top-top-top~a6f83644/",
+   "tekst": "De kersverse Eindhovense ereburger Hugo van Rooij gaf toe: het eerste Grand Diner voor de Medemens in Helmond raakte hem. „Als ik zie hoe fijn de mensen het hebben, dan krijg ik een brok in mijn keel”, zei hij. En, beloofde hij: „Dit is nog maar het begin.”",
+   "datum": "2026-12-15T18:30:00+00:00",
+   "eerst_gezien": "2026-12-15T18:42:21.360195+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 19:30"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108928654/resterende-gasten-van-prinsenmeer-krijgen-alsnog-forse-rekening-van-gillis-te-gek-voor-woorden.html": {
+   "titel": "Resterende gasten van Prinsenmeer krijgen alsnog forse rekening van Gillis: `Te gek voor woorden`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108928654/resterende-gasten-van-prinsenmeer-krijgen-alsnog-forse-rekening-van-gillis-te-gek-voor-woorden.html",
+   "tekst": "",
+   "datum": "2026-12-16T15:49:08+00:00",
+   "eerst_gezien": "2026-12-16T16:03:06.443945+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108928648/resterende-gasten-van-prinsenmeer-krijgen-alsnog-forse-rekening-van-gillis-te-gek-voor-woorden.html": {
+   "titel": "Resterende gasten van Prinsenmeer krijgen alsnog forse rekening van Gillis: `Te gek voor woorden`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108928648/resterende-gasten-van-prinsenmeer-krijgen-alsnog-forse-rekening-van-gillis-te-gek-voor-woorden.html",
+   "tekst": "",
+   "datum": "2026-12-16T15:49:08+00:00",
+   "eerst_gezien": "2026-12-16T16:03:06.443945+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108928515/een-paalwoning-in-je-kerstboom-marc-en-marion-maken-kerstballen-met-een-helmonds-tintje.html": {
    "titel": "Een paalwoning in je kerstboom: Marc en Marion maken kerstballen met een Helmonds tintje",
@@ -17840,54 +17890,6 @@
    "prio": false,
    "tijd": "10-12 00:13"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108856762/zijn-zoon-trof-bart-56-laveloos-aan-in-de-hondenmand-nu-vertelt-hij-zijn-aangrijpende-weg-naar-herstel.html": {
-   "titel": "Zijn zoon trof Bart (56) laveloos aan in de hondenmand, nu vertelt hij zijn aangrijpende weg naar herstel",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108856762/zijn-zoon-trof-bart-56-laveloos-aan-in-de-hondenmand-nu-vertelt-hij-zijn-aangrijpende-weg-naar-herstel.html",
-   "tekst": "",
-   "datum": "2026-12-09T19:13:23+00:00",
-   "eerst_gezien": "2026-12-09T19:15:25.058539+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108856760/weekendtips-deze-dingen-doe-je-in-eindhoven-11-13-december.html": {
-   "titel": "Weekendtips: deze dingen doe je in Eindhoven (11-13 december)",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108856760/weekendtips-deze-dingen-doe-je-in-eindhoven-11-13-december.html",
-   "tekst": "",
-   "datum": "2026-12-09T19:13:23+00:00",
-   "eerst_gezien": "2026-12-09T19:15:25.058539+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108856544/na-vier-herseninfarcten-staat-minan-47-uit-den-bosch-niet-meer-voor-de-klas-in-een-computerwinkel-leeft-hij-weer-op.html": {
-   "titel": "Na vier herseninfarcten staat Minan (47) uit Den Bosch niet meer voor de klas, in een computerwinkel leeft hij weer op",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108856544/na-vier-herseninfarcten-staat-minan-47-uit-den-bosch-niet-meer-voor-de-klas-in-een-computerwinkel-leeft-hij-weer-op.html",
-   "tekst": "",
-   "datum": "2026-12-09T18:55:06+00:00",
-   "eerst_gezien": "2026-12-09T18:56:23.655355+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108857033/december-mag-bol-staan-van-de-comedy-maar-niet-iedereen-haakt-aan-bij-de-oudejaars.html": {
    "titel": "December mag bol staan van de comedy, maar niet iedereen haakt aan bij `de oudejaars`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108857033/december-mag-bol-staan-van-de-comedy-maar-niet-iedereen-haakt-aan-bij-de-oudejaars.html",
@@ -17952,12 +17954,12 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 9,
+   "aantal": 10,
    "fout": ""
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 7,
+   "aantal": 6,
    "fout": ""
   },
   "ED Asten": {
@@ -18037,12 +18039,12 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 17,
+   "aantal": 15,
    "fout": ""
   },
   "Drimble Deurne": {
    "ok": true,
-   "aantal": 7,
+   "aantal": 8,
    "fout": ""
   },
   "Drimble Asten": {
@@ -18057,7 +18059,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 36,
+   "aantal": 37,
    "fout": ""
   },
   "112Brabant": {
@@ -21853,6 +21855,14 @@
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:3965": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3970": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
   "ECLI:NL:RVS:2026:745": {
    "gem": [],
    "datum": "2026-02-11"
@@ -21861,7 +21871,11 @@
    "gem": [],
    "datum": "2026-04-01"
   },
-  "ECLI:NL:RVS:2026:2971": {
+  "ECLI:NL:RVS:2026:629": {
+   "gem": [],
+   "datum": "2026-02-04"
+  },
+  "ECLI:NL:RVS:2026:2964": {
    "gem": [],
    "datum": "2026-05-13"
   },
@@ -21869,19 +21883,23 @@
    "gem": [],
    "datum": "2026-05-13"
   },
-  "ECLI:NL:RVS:2026:2721": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2722": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
   "ECLI:NL:RVS:2026:2723": {
    "gem": [],
    "datum": "2026-05-19"
   },
-  "ECLI:NL:RVS:2026:2789": {
+  "ECLI:NL:RVS:2026:2788": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2793": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2806": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2812": {
    "gem": [],
    "datum": "2026-05-19"
   },
@@ -21889,49 +21907,13 @@
    "gem": [],
    "datum": "2026-05-20"
   },
-  "ECLI:NL:RVS:2026:2876": {
+  "ECLI:NL:RVS:2026:2822": {
    "gem": [],
    "datum": "2026-05-20"
   },
-  "ECLI:NL:RVS:2026:2843": {
+  "ECLI:NL:RVS:2026:2872": {
    "gem": [],
-   "datum": "2026-05-21"
-  },
-  "ECLI:NL:RVS:2026:2858": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2866": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2933": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:3015": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3034": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:5982": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:6118": {
-   "gem": [],
-   "datum": "2026-10-16"
-  },
-  "ECLI:NL:RVS:2026:5254": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5297": {
-   "gem": [],
-   "datum": "2026-09-09"
+   "datum": "2026-05-20"
   }
  }
 }
