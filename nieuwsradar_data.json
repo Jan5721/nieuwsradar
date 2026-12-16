@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "16-12-2026 16:46",
+ "bijgewerkt": "16-12-2026 17:06",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65318/vrijwilligers-planten-700-bomen-bij-dn-vurpeelhoeve": {
    "titel": "Vrijwilligers planten 700 bomen bij D’n Vurpeelhoeve",
@@ -609,11 +609,12 @@
    "eerst_gezien": "2026-12-16T15:43:41.605332+00:00",
    "bron": "ED Helmond",
    "gemeenten": [
-    "Asten"
+    "Asten",
+    "Helmond"
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 16:30"
@@ -767,7 +768,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 20:55"
@@ -992,23 +993,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 11:01"
-  },
-  "https://www.ed.nl/someren/gemeente-someren-trakteert-inwoners-op-gratis-schaatsmiddag-en-meer-voor-725-jarig-bestaan~ac298344/": {
-   "titel": "Gemeente Someren trakteert inwoners op gratis schaatsmiddag en meer voor 725-jarig bestaan",
-   "link": "https://www.ed.nl/someren/gemeente-someren-trakteert-inwoners-op-gratis-schaatsmiddag-en-meer-voor-725-jarig-bestaan~ac298344/",
-   "tekst": "De gemeente Someren trakteert inwoners op gratis schaatsen vanwege het 725-jarig bestaan van Someren. Maandag 28 december is de schaatsbaan op het Wilhelminaplein gratis toegankelijk en opent het college van burgemeester en wethouders de dag om 10.00 uur.",
-   "datum": "2026-12-15T14:46:30+00:00",
-   "eerst_gezien": "2026-12-15T14:50:17.002871+00:00",
-   "bron": "ED Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 15:46"
   },
   "https://www.omroepbrabant.nl/nieuws/6039289/gewonde-man-bij-spoor-in-nuenen-is-somerenaar-70-patronen-gevonden": {
    "titel": "Gewonde man bij spoor in Nuenen is Somerenaar (70), patronen gevonden",
@@ -1549,7 +1533,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 16:43"
@@ -1906,7 +1890,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 16:43"
@@ -1923,7 +1907,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 16:43"
@@ -2728,108 +2712,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "10-12 01:00"
-  },
-  "https://www.asten.nl/nieuws/artikel/een-inkijkje-in-het-werkleven-van-de-burgemeester-2": {
-   "titel": "Blog 41: Een inkijkje in het werkleven van de burgemeester",
-   "link": "https://www.asten.nl/nieuws/artikel/een-inkijkje-in-het-werkleven-van-de-burgemeester-2",
-   "tekst": "Burgemeester Anke van Extel-van Katwijk schrijft in deze rubriek regelmatig over haar ervaringen, bevindingen en ontmoetingen tijdens haar werk als burgemeester.",
-   "datum": "2026-12-16T14:26:42+00:00",
-   "eerst_gezien": "2026-12-16T15:05:36.380541+00:00",
-   "bron": "Gemeente Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 15:26"
-  },
-  "https://www.asten.nl/nieuws/artikel/weekmarkt-vanaf-2027-in-de-even-weken": {
-   "titel": "Weekmarkt vanaf 2027 in de even weken",
-   "link": "https://www.asten.nl/nieuws/artikel/weekmarkt-vanaf-2027-in-de-even-weken",
-   "tekst": "Vanaf januari 2027 vindt de tweewekelijkse markt op het Burgemeester Ruttenplein plaats in de even weken.",
-   "datum": "2026-12-16T14:18:28+00:00",
-   "eerst_gezien": "2026-12-16T14:26:22.178665+00:00",
-   "bron": "Gemeente Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 15:18"
-  },
-  "https://www.asten.nl/nieuws/artikel/verwijderen-bladkorven": {
-   "titel": "Verwijderen bladkorven",
-   "link": "https://www.asten.nl/nieuws/artikel/verwijderen-bladkorven",
-   "tekst": "Vanaf maandag 14 december 2026 verwijderen we de bladkorven weer.",
-   "datum": "2026-12-16T14:15:22+00:00",
-   "eerst_gezien": "2026-12-16T14:26:22.178665+00:00",
-   "bron": "Gemeente Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 15:15"
-  },
-  "https://www.asten.nl/nieuws/artikel/uitnodiging-nieuwjaarsreceptie": {
-   "titel": "Uitnodiging nieuwjaarsreceptie",
-   "link": "https://www.asten.nl/nieuws/artikel/uitnodiging-nieuwjaarsreceptie",
-   "tekst": "Graag nodigt het gemeentebestuur van Asten u uit voor de nieuwjaarsreceptie op woensdag 6 januari 2027.",
-   "datum": "2026-12-10T11:48:41+00:00",
-   "eerst_gezien": "2026-12-10T12:02:49.065391+00:00",
-   "bron": "Gemeente Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 12:48"
-  },
-  "https://www.someren.nl/nieuws/artikel/gemeente-someren-trakteert-inwoners-op-gratis-schaatsen": {
-   "titel": "Gemeente Someren trakteert inwoners op gratis schaatsen",
-   "link": "https://www.someren.nl/nieuws/artikel/gemeente-someren-trakteert-inwoners-op-gratis-schaatsen",
-   "tekst": "Someren bestaat 725 jaar en dat vieren we samen! Op maandag 28 december trakteert de gemeente alle inwoners uit heel de gemeente Someren op een dag gratis schaatsen op het Wilhelminaplein. Het wordt een gezellige winterdag met muziek, iets lekkers en volop winterse sfeer.",
-   "datum": "2026-12-15T21:02:40+00:00",
-   "eerst_gezien": "2026-12-15T21:19:02.370078+00:00",
-   "bron": "Gemeente Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 22:02"
-  },
-  "https://www.someren.nl/nieuws/artikel/herstel-asfalt-lavallestraat-en-vlasstraat": {
-   "titel": "Herstel asfalt Lavallestraat en Vlasstraat",
-   "link": "https://www.someren.nl/nieuws/artikel/herstel-asfalt-lavallestraat-en-vlasstraat",
-   "tekst": "",
-   "datum": "2026-12-11T11:20:35+00:00",
-   "eerst_gezien": "2026-12-11T11:38:18.292581+00:00",
-   "bron": "Gemeente Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 12:20"
   },
   "https://zoek.officielebekendmakingen.nl/gmb-2026-574605.html": {
    "titel": "Toestemming voor het wijzigen van de gevel aan Maaslaan 80 te Helmond",
@@ -4207,6 +4089,88 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108928782/twee-brabantse-drone-projecten-krijgen-paar-miljoen-van-provincie.html": {
+   "titel": "Twee Brabantse drone-projecten krijgen paar miljoen van provincie",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108928782/twee-brabantse-drone-projecten-krijgen-paar-miljoen-van-provincie.html",
+   "tekst": "",
+   "datum": "2026-12-16T16:01:05+00:00",
+   "eerst_gezien": "2026-12-16T16:03:06.443945+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 17:01"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108928724/is-het-wel-gezond-en-veilig-wonen-aan-de-run-8000-eerst-onderzoek-dan-pas-gesprek-met-provincie.html": {
+   "titel": "Is het wel gezond en veilig wonen aan De Run 8000' Eerst onderzoek, dan pas gesprek met provincie",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108928724/is-het-wel-gezond-en-veilig-wonen-aan-de-run-8000-eerst-onderzoek-dan-pas-gesprek-met-provincie.html",
+   "tekst": "",
+   "datum": "2026-12-16T15:55:05+00:00",
+   "eerst_gezien": "2026-12-16T16:03:06.443945+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 16:55"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108928654/resterende-gasten-van-prinsenmeer-krijgen-alsnog-forse-rekening-van-gillis-te-gek-voor-woorden.html": {
+   "titel": "Resterende gasten van Prinsenmeer krijgen alsnog forse rekening van Gillis: `Te gek voor woorden`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108928654/resterende-gasten-van-prinsenmeer-krijgen-alsnog-forse-rekening-van-gillis-te-gek-voor-woorden.html",
+   "tekst": "",
+   "datum": "2026-12-16T15:49:08+00:00",
+   "eerst_gezien": "2026-12-16T16:03:06.443945+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108928649/deurne-opgetogen-over-hanne-van-aart-als-waarnemend-burgemeester-straalde-energie-en-bevlogenheid-uit.html": {
+   "titel": "Deurne opgetogen over Hanne van Aart als waarnemend burgemeester; `Straalde energie en bevlogenheid uit`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108928649/deurne-opgetogen-over-hanne-van-aart-als-waarnemend-burgemeester-straalde-energie-en-bevlogenheid-uit.html",
+   "tekst": "",
+   "datum": "2026-12-16T15:49:08+00:00",
+   "eerst_gezien": "2026-12-16T16:03:06.443945+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108928648/resterende-gasten-van-prinsenmeer-krijgen-alsnog-forse-rekening-van-gillis-te-gek-voor-woorden.html": {
+   "titel": "Resterende gasten van Prinsenmeer krijgen alsnog forse rekening van Gillis: `Te gek voor woorden`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108928648/resterende-gasten-van-prinsenmeer-krijgen-alsnog-forse-rekening-van-gillis-te-gek-voor-woorden.html",
+   "tekst": "",
+   "datum": "2026-12-16T15:49:08+00:00",
+   "eerst_gezien": "2026-12-16T16:03:06.443945+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108928515/een-paalwoning-in-je-kerstboom-marc-en-marion-maken-kerstballen-met-een-helmonds-tintje.html": {
    "titel": "Een paalwoning in je kerstboom: Marc en Marion maken kerstballen met een Helmonds tintje",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108928515/een-paalwoning-in-je-kerstboom-marc-en-marion-maken-kerstballen-met-een-helmonds-tintje.html",
@@ -4219,7 +4183,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4419,56 +4383,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 12:57"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108926626/slachtoffer-beschieting-op-snelfietspad-in-nuenen-is-70-jarige-man-uit-someren-dit-is-wat-we-tot-nu-toe-weten.html": {
-   "titel": "Slachtoffer beschieting op snelfietspad in Nuenen is 70-jarige man uit Someren: dit is wat we tot nu toe weten",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108926626/slachtoffer-beschieting-op-snelfietspad-in-nuenen-is-70-jarige-man-uit-someren-dit-is-wat-we-tot-nu-toe-weten.html",
-   "tekst": "",
-   "datum": "2026-12-16T11:49:09+00:00",
-   "eerst_gezien": "2026-12-16T12:12:21.024137+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108926621/nuenen-vangt-jongeren-op-die-nergens-in-passen-van-de-bank-naar-een-stage.html": {
-   "titel": "Nuenen vangt jongeren op die `nergens in passen`: van de bank naar een stage",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108926621/nuenen-vangt-jongeren-op-die-nergens-in-passen-van-de-bank-naar-een-stage.html",
-   "tekst": "",
-   "datum": "2026-12-16T11:49:08+00:00",
-   "eerst_gezien": "2026-12-16T12:12:21.024137+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 12:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108926276/lunch-diner-een-dansje-en-een-sjansje-cafe-katrien-opent-de-deuren-aan-de-kerkstraat.html": {
-   "titel": "Lunch, diner, een dansje en een sjansje: café Katrien opent de deuren aan de Kerkstraat",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108926276/lunch-diner-een-dansje-en-een-sjansje-cafe-katrien-opent-de-deuren-aan-de-kerkstraat.html",
-   "tekst": "",
-   "datum": "2026-12-16T11:13:25+00:00",
-   "eerst_gezien": "2026-12-16T11:33:18.897695+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 12:13"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108925888/groep-burgers-wil-deurnes-kasteelpark-nieuw-leven-inblazen-vrouwen-lopen-er-nu-liever-niet-alleen.html": {
    "titel": "Groep burgers wil Deurnes kasteelpark nieuw leven inblazen: vrouwen lopen er nu liever niet alleen",
@@ -4750,6 +4664,22 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108926626/slachtoffer-beschieting-op-snelfietspad-in-nuenen-is-70-jarige-man-uit-someren-dit-is-wat-we-tot-nu-toe-weten.html": {
+   "titel": "Slachtoffer beschieting op snelfietspad in Nuenen is 70-jarige man uit Someren: dit is wat we tot nu toe weten",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108926626/slachtoffer-beschieting-op-snelfietspad-in-nuenen-is-70-jarige-man-uit-someren-dit-is-wat-we-tot-nu-toe-weten.html",
+   "tekst": "",
+   "datum": "2026-12-16T11:49:09+00:00",
+   "eerst_gezien": "2026-12-16T12:12:21.024137+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108924148/someren-protesteert-tegen-verdwijnen-van-buslijn-320-s-avonds-en-in-het-weekend.html": {
    "titel": "Someren protesteert tegen verdwijnen van buslijn 320 `s avonds en in het weekend",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108924148/someren-protesteert-tegen-verdwijnen-van-buslijn-320-s-avonds-en-in-het-weekend.html",
@@ -4933,6 +4863,176 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://112brabant.nl/2026/12/15/video/man-zwaargewond-bij-mogelijk-schietincident-forensische-opsporing-doet-onderzoek/": {
+   "titel": "Man zwaargewond bij mogelijk schietincident, Forensische Opsporing doet onderzoek",
+   "link": "https://112brabant.nl/2026/12/15/video/man-zwaargewond-bij-mogelijk-schietincident-forensische-opsporing-doet-onderzoek/",
+   "tekst": "NUENEN – Bij een mogelijk schietincident op het nieuwe snelfietspad tussen Helmond en Eindhoven is dinsdagmiddag een man ernstig gewond geraakt. Het incident gebeurde ter hoogte van Eeneind, naast het spoor. Rond 15.10 uur kwam de melding bij de hulpdiensten binnen.",
+   "datum": "2026-12-15T15:10:28+00:00",
+   "eerst_gezien": "2026-12-15T15:27:31.231409+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 16:10"
+  },
+  "https://www.ed.nl/someren/gemeente-someren-trakteert-inwoners-op-gratis-schaatsmiddag-en-meer-voor-725-jarig-bestaan~ac298344/": {
+   "titel": "Gemeente Someren trakteert inwoners op gratis schaatsmiddag en meer voor 725-jarig bestaan",
+   "link": "https://www.ed.nl/someren/gemeente-someren-trakteert-inwoners-op-gratis-schaatsmiddag-en-meer-voor-725-jarig-bestaan~ac298344/",
+   "tekst": "De gemeente Someren trakteert inwoners op gratis schaatsen vanwege het 725-jarig bestaan van Someren. Maandag 28 december is de schaatsbaan op het Wilhelminaplein gratis toegankelijk en opent het college van burgemeester en wethouders de dag om 10.00 uur.",
+   "datum": "2026-12-15T14:46:30+00:00",
+   "eerst_gezien": "2026-12-15T14:50:17.002871+00:00",
+   "bron": "ED Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 15:46"
+  },
+  "https://www.asten.nl/nieuws/artikel/een-inkijkje-in-het-werkleven-van-de-burgemeester-2": {
+   "titel": "Blog 41: Een inkijkje in het werkleven van de burgemeester",
+   "link": "https://www.asten.nl/nieuws/artikel/een-inkijkje-in-het-werkleven-van-de-burgemeester-2",
+   "tekst": "Burgemeester Anke van Extel-van Katwijk schrijft in deze rubriek regelmatig over haar ervaringen, bevindingen en ontmoetingen tijdens haar werk als burgemeester.",
+   "datum": "2026-12-16T14:26:42+00:00",
+   "eerst_gezien": "2026-12-16T15:05:36.380541+00:00",
+   "bron": "Gemeente Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 15:26"
+  },
+  "https://www.asten.nl/nieuws/artikel/weekmarkt-vanaf-2027-in-de-even-weken": {
+   "titel": "Weekmarkt vanaf 2027 in de even weken",
+   "link": "https://www.asten.nl/nieuws/artikel/weekmarkt-vanaf-2027-in-de-even-weken",
+   "tekst": "Vanaf januari 2027 vindt de tweewekelijkse markt op het Burgemeester Ruttenplein plaats in de even weken.",
+   "datum": "2026-12-16T14:18:28+00:00",
+   "eerst_gezien": "2026-12-16T14:26:22.178665+00:00",
+   "bron": "Gemeente Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 15:18"
+  },
+  "https://www.asten.nl/nieuws/artikel/verwijderen-bladkorven": {
+   "titel": "Verwijderen bladkorven",
+   "link": "https://www.asten.nl/nieuws/artikel/verwijderen-bladkorven",
+   "tekst": "Vanaf maandag 14 december 2026 verwijderen we de bladkorven weer.",
+   "datum": "2026-12-16T14:15:22+00:00",
+   "eerst_gezien": "2026-12-16T14:26:22.178665+00:00",
+   "bron": "Gemeente Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 15:15"
+  },
+  "https://www.asten.nl/nieuws/artikel/uitnodiging-nieuwjaarsreceptie": {
+   "titel": "Uitnodiging nieuwjaarsreceptie",
+   "link": "https://www.asten.nl/nieuws/artikel/uitnodiging-nieuwjaarsreceptie",
+   "tekst": "Graag nodigt het gemeentebestuur van Asten u uit voor de nieuwjaarsreceptie op woensdag 6 januari 2027.",
+   "datum": "2026-12-10T11:48:41+00:00",
+   "eerst_gezien": "2026-12-10T12:02:49.065391+00:00",
+   "bron": "Gemeente Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "10-12 12:48"
+  },
+  "https://www.someren.nl/nieuws/artikel/gemeente-someren-trakteert-inwoners-op-gratis-schaatsen": {
+   "titel": "Gemeente Someren trakteert inwoners op gratis schaatsen",
+   "link": "https://www.someren.nl/nieuws/artikel/gemeente-someren-trakteert-inwoners-op-gratis-schaatsen",
+   "tekst": "Someren bestaat 725 jaar en dat vieren we samen! Op maandag 28 december trakteert de gemeente alle inwoners uit heel de gemeente Someren op een dag gratis schaatsen op het Wilhelminaplein. Het wordt een gezellige winterdag met muziek, iets lekkers en volop winterse sfeer.",
+   "datum": "2026-12-15T21:02:40+00:00",
+   "eerst_gezien": "2026-12-15T21:19:02.370078+00:00",
+   "bron": "Gemeente Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 22:02"
+  },
+  "https://www.someren.nl/nieuws/artikel/herstel-asfalt-lavallestraat-en-vlasstraat": {
+   "titel": "Herstel asfalt Lavallestraat en Vlasstraat",
+   "link": "https://www.someren.nl/nieuws/artikel/herstel-asfalt-lavallestraat-en-vlasstraat",
+   "tekst": "",
+   "datum": "2026-12-11T11:20:35+00:00",
+   "eerst_gezien": "2026-12-11T11:38:18.292581+00:00",
+   "bron": "Gemeente Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "11-12 12:20"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108926621/nuenen-vangt-jongeren-op-die-nergens-in-passen-van-de-bank-naar-een-stage.html": {
+   "titel": "Nuenen vangt jongeren op die `nergens in passen`: van de bank naar een stage",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108926621/nuenen-vangt-jongeren-op-die-nergens-in-passen-van-de-bank-naar-een-stage.html",
+   "tekst": "",
+   "datum": "2026-12-16T11:49:08+00:00",
+   "eerst_gezien": "2026-12-16T12:12:21.024137+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 12:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108926276/lunch-diner-een-dansje-en-een-sjansje-cafe-katrien-opent-de-deuren-aan-de-kerkstraat.html": {
+   "titel": "Lunch, diner, een dansje en een sjansje: café Katrien opent de deuren aan de Kerkstraat",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108926276/lunch-diner-een-dansje-en-een-sjansje-cafe-katrien-opent-de-deuren-aan-de-kerkstraat.html",
+   "tekst": "",
+   "datum": "2026-12-16T11:13:25+00:00",
+   "eerst_gezien": "2026-12-16T11:33:18.897695+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 12:13"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#161226154525a2somerenrit150246": {
    "titel": "A2 Someren Rit: 150246",
@@ -5477,23 +5577,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "15-12 17:03"
-  },
-  "https://112brabant.nl/2026/12/15/video/man-zwaargewond-bij-mogelijk-schietincident-forensische-opsporing-doet-onderzoek/": {
-   "titel": "Man zwaargewond bij mogelijk schietincident, Forensische Opsporing doet onderzoek",
-   "link": "https://112brabant.nl/2026/12/15/video/man-zwaargewond-bij-mogelijk-schietincident-forensische-opsporing-doet-onderzoek/",
-   "tekst": "NUENEN – Bij een mogelijk schietincident op het nieuwe snelfietspad tussen Helmond en Eindhoven is dinsdagmiddag een man ernstig gewond geraakt. Het incident gebeurde ter hoogte van Eeneind, naast het spoor. Rond 15.10 uur kwam de melding bij de hulpdiensten binnen.",
-   "datum": "2026-12-15T15:10:28+00:00",
-   "eerst_gezien": "2026-12-15T15:27:31.231409+00:00",
-   "bron": "112Brabant",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112-nieuws",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 16:10"
   },
   "https://www.ed.nl/deurne/hanne-van-aart-waarnemend-burgemeester-van-deurne~a7667bf8/": {
    "titel": "Hanne van Aart waarnemend burgemeester van Deurne",
@@ -17968,107 +18051,6 @@
    "prio": false,
    "tijd": "09-12 17:13"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855162/live-youth-league-talenten-psv-weer-naast-leeftijdsgenoten-atletico-ditmer-scoort-met-zijn-rug.html": {
-   "titel": "LIVE Youth League | Talenten PSV weer naast leeftijdsgenoten Atlético: Ditmer scoort met zijn rug",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855162/live-youth-league-talenten-psv-weer-naast-leeftijdsgenoten-atletico-ditmer-scoort-met-zijn-rug.html",
-   "tekst": "",
-   "datum": "2026-12-09T15:55:06+00:00",
-   "eerst_gezien": "2026-12-09T15:59:19.671243+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 16:55"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855160/politie-vindt-43-kilo-vuurwerk-en-zelfgemaakte-explosieven-in-gemert-twee-jongeren-aangehouden.html": {
-   "titel": "Politie vindt 43 kilo vuurwerk en zelfgemaakte explosieven in Gemert: twee jongeren aangehouden",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855160/politie-vindt-43-kilo-vuurwerk-en-zelfgemaakte-explosieven-in-gemert-twee-jongeren-aangehouden.html",
-   "tekst": "",
-   "datum": "2026-12-09T15:55:06+00:00",
-   "eerst_gezien": "2026-12-09T15:59:19.671243+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 16:55"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855127/live-youth-league-talenten-psv-geven-voorsprong-uit-handen-tegen-leeftijdsgenoten-atletico.html": {
-   "titel": "LIVE Youth League | Talenten PSV geven voorsprong uit handen tegen leeftijdsgenoten Atlético",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855127/live-youth-league-talenten-psv-geven-voorsprong-uit-handen-tegen-leeftijdsgenoten-atletico.html",
-   "tekst": "",
-   "datum": "2026-12-09T15:49:10+00:00",
-   "eerst_gezien": "2026-12-09T15:59:19.671243+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 16:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855125/ggd-opent-nieuwe-jeugdgezondheidslocatie-in-helmond.html": {
-   "titel": "GGD opent nieuwe jeugdgezondheidslocatie in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855125/ggd-opent-nieuwe-jeugdgezondheidslocatie-in-helmond.html",
-   "tekst": "",
-   "datum": "2026-12-09T15:49:10+00:00",
-   "eerst_gezien": "2026-12-09T15:59:19.671243+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855124/huisgenoot-zwaargewond-na-steekpartij-in-eindhoven-dader-moet-7-maanden-de-cel-in.html": {
-   "titel": "Huisgenoot zwaargewond na steekpartij in Eindhoven, dader moet 7 maanden de cel in",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855124/huisgenoot-zwaargewond-na-steekpartij-in-eindhoven-dader-moet-7-maanden-de-cel-in.html",
-   "tekst": "",
-   "datum": "2026-12-09T15:49:10+00:00",
-   "eerst_gezien": "2026-12-09T15:59:19.671243+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 16:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855122/live-vlak-voor-rust-draait-atletico-madrid-het-helemaal-om-tegen-psv-onder-19.html": {
-   "titel": "LIVE | Vlak voor rust draait Atlético Madrid het helemaal om tegen PSV Onder 19",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855122/live-vlak-voor-rust-draait-atletico-madrid-het-helemaal-om-tegen-psv-onder-19.html",
-   "tekst": "",
-   "datum": "2026-12-09T15:49:09+00:00",
-   "eerst_gezien": "2026-12-09T15:59:19.671243+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 16:49"
-  },
   "https://www.ed.nl/deurne/wat-gaat-er-veranderen-aan-de-wegen-rond-helmond-en-deurne-vijf-vragen-beantwoord~abbe879e/": {
    "titel": "Wat gaat er veranderen aan de wegen rond Helmond en Deurne? Vijf vragen beantwoord",
    "link": "https://www.ed.nl/deurne/wat-gaat-er-veranderen-aan-de-wegen-rond-helmond-en-deurne-vijf-vragen-beantwoord~abbe879e/",
@@ -18133,7 +18115,7 @@
   },
   "ED Someren": {
    "ok": true,
-   "aantal": 4,
+   "aantal": 3,
    "fout": ""
   },
   "Omroep Brabant": {
@@ -18172,14 +18154,14 @@
    "fout": ""
   },
   "Gemeente Asten": {
-   "ok": true,
-   "aantal": 4,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   "Gemeente Someren": {
-   "ok": true,
-   "aantal": 2,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   "Bekendmakingen Helmond": {
    "ok": true,
@@ -18203,7 +18185,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 16,
+   "aantal": 18,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -18218,12 +18200,12 @@
   },
   "Drimble Someren": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 13,
    "fout": ""
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 32,
+   "aantal": 0,
    "fout": ""
   },
   "112Brabant": {
@@ -21675,6 +21657,10 @@
    "gem": [],
    "datum": "2026-12-16"
   },
+  "ECLI:NL:RVS:2025:5794": {
+   "gem": [],
+   "datum": "2025-11-28"
+  },
   "ECLI:NL:RVS:2026:5954": {
    "gem": [],
    "datum": "2026-10-09"
@@ -22047,6 +22033,46 @@
    "gem": [],
    "datum": "2026-05-13"
   },
+  "ECLI:NL:RVS:2026:2721": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2722": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2723": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2788": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2789": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2793": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2806": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2810": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2811": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2812": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
   "ECLI:NL:RVS:2026:2820": {
    "gem": [],
    "datum": "2026-05-20"
@@ -22055,19 +22081,55 @@
    "gem": [],
    "datum": "2026-05-20"
   },
+  "ECLI:NL:RVS:2026:2823": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2872": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2874": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
   "ECLI:NL:RVS:2026:2875": {
    "gem": [],
    "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2876": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2843": {
+   "gem": [],
+   "datum": "2026-05-21"
   },
   "ECLI:NL:RVS:2026:2944": {
    "gem": [],
    "datum": "2026-05-21"
   },
+  "ECLI:NL:RVS:2026:2858": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
   "ECLI:NL:RVS:2026:2866": {
    "gem": [],
    "datum": "2026-05-22"
   },
+  "ECLI:NL:RVS:2026:2878": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
   "ECLI:NL:RVS:2026:2879": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2931": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2933": {
    "gem": [],
    "datum": "2026-05-22"
   },
@@ -22078,6 +22140,122 @@
   "ECLI:NL:RVS:2026:2947": {
    "gem": [],
    "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3008": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3009": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3010": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3011": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3013": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3015": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3018": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3020": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3022": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3023": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3025": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3027": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3032": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3033": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3034": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3035": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3039": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3040": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3046": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3048": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3049": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3050": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3055": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3056": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2024:5481": {
+   "gem": [],
+   "datum": "2024-11-20"
+  },
+  "ECLI:NL:RVS:2026:5982": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5984": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5990": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:5992": {
+   "gem": [],
+   "datum": "2026-10-13"
   }
  }
 }
