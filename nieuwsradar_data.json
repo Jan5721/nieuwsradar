@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "16-12-2026 17:43",
+ "bijgewerkt": "16-12-2026 18:02",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65318/vrijwilligers-planten-700-bomen-bij-dn-vurpeelhoeve": {
    "titel": "Vrijwilligers planten 700 bomen bij D’n Vurpeelhoeve",
@@ -2418,10 +2418,27 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 17:40"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6038094/kerststal-opgebouwd-op-het-einderplein": {
+   "titel": "Kerststal opgebouwd op het Einderplein",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038094/kerststal-opgebouwd-op-het-einderplein",
+   "tekst": "9 december 2026 Vrijwilligers hebben dinsdag de kerststal op het Einderplein opgebouwd. Het is een jaarlijkse traditie die door een werkgroep wordt verzorgd.",
+   "datum": "2026-12-16T16:59:14.793643+00:00",
+   "eerst_gezien": "2026-12-16T16:59:14.793643+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 17:59"
   },
   "https://www.omroepbrabant.nl/nieuws/6037970/someren-stelt-nieuwe-regels-voor-maatschappelijke-ondersteuning-vast": {
    "titel": "Someren stelt nieuwe regels voor maatschappelijke ondersteuning vast",
@@ -4169,7 +4186,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 17:25"
@@ -4933,6 +4950,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#161226174534a2deurnerit150278": {
+   "titel": "A2 Deurne Rit: 150278",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226174534a2deurnerit150278",
+   "tekst": "Ambulance 22-108 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-16T17:45:34+01:00",
+   "eerst_gezien": "2026-12-16T16:59:14.793643+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "16-12 17:45"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#161226173811a1helmondrit150275": {
    "titel": "A1 Helmond Rit: 150275",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226173811a1helmondrit150275",
@@ -4945,7 +4979,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "16-12 17:38"
@@ -9086,23 +9120,6 @@
    "prio": false,
    "tijd": "14-12 18:11"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#141226175806a2helmondrit149327": {
-   "titel": "A2 Helmond Rit: 149327",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#141226175806a2helmondrit149327",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-14T17:58:06+01:00",
-   "eerst_gezien": "2026-12-14T17:09:51.019992+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "14-12 17:58"
-  },
   "https://www.ed.nl/helmond/parochie-h-lambertus-houdt-kerstvieringen-in-helmond~aaa86fae/": {
    "titel": "Parochie H. Lambertus houdt kerstvieringen in Helmond",
    "link": "https://www.ed.nl/helmond/parochie-h-lambertus-houdt-kerstvieringen-in-helmond~aaa86fae/",
@@ -12433,24 +12450,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855630/wat-gaat-er-veranderen-aan-de-wegen-rond-helmond-en-deurne-vijf-vragen-beantwoord.html": {
-   "titel": "Wat gaat er veranderen aan de wegen rond Helmond en Deurne' Vijf vragen beantwoord",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855630/wat-gaat-er-veranderen-aan-de-wegen-rond-helmond-en-deurne-vijf-vragen-beantwoord.html",
-   "tekst": "",
-   "datum": "2026-12-09T16:49:08+00:00",
-   "eerst_gezien": "2026-12-09T16:59:41.724145+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Helmond",
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 17:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108890531/van-brabant-naar-de-grootste-podia-ter-wereld-hoe-mauro-24-en-jessy-21-zichzelf-niet-verliezen.html": {
    "titel": "Van Brabant naar de grootste podia ter wereld: hoe Mauro (24) en Jessy (21) zichzelf niet verliezen",
@@ -17969,122 +17968,6 @@
    "prio": false,
    "tijd": "09-12 18:01"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855631/valkenswaardse-houthandel-zou-rol-spelen-in-internationale-cocainehandel-twee-eigenaren-opgepakt.html": {
-   "titel": "Valkenswaardse houthandel zou rol spelen in internationale cocaïnehandel: twee eigenaren opgepakt",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855631/valkenswaardse-houthandel-zou-rol-spelen-in-internationale-cocainehandel-twee-eigenaren-opgepakt.html",
-   "tekst": "",
-   "datum": "2026-12-09T16:49:08+00:00",
-   "eerst_gezien": "2026-12-09T16:59:41.724145+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 17:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855628/na-vier-herseninfarcten-moet-minan-stoppen-als-docent-maar-stilzitten-is-niks-voor-hem-ik-sta-weer-in-de-maatschappij.html": {
-   "titel": "Na vier herseninfarcten moet Minan stoppen als docent, maar stilzitten is niks voor hem: `Ik sta weer in de maatschappij`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855628/na-vier-herseninfarcten-moet-minan-stoppen-als-docent-maar-stilzitten-is-niks-voor-hem-ik-sta-weer-in-de-maatschappij.html",
-   "tekst": "",
-   "datum": "2026-12-09T16:49:08+00:00",
-   "eerst_gezien": "2026-12-09T16:59:41.724145+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 17:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855627/live-youth-league-talenten-psv-jagen-in-slotfase-op-gelijkmaker-tegen-leeftijdsgenoten-atletico.html": {
-   "titel": "LIVE Youth League | Talenten PSV jagen in slotfase op gelijkmaker tegen leeftijdsgenoten Atlético",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855627/live-youth-league-talenten-psv-jagen-in-slotfase-op-gelijkmaker-tegen-leeftijdsgenoten-atletico.html",
-   "tekst": "",
-   "datum": "2026-12-09T16:49:08+00:00",
-   "eerst_gezien": "2026-12-09T16:59:41.724145+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 17:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855624/goed-in-het-vak-maar-geen-diploma-internationale-mbo-studenten-lopen-vast-op-taaleis-nederlands.html": {
-   "titel": "Goed in het vak, maar geen diploma: internationale mbo-studenten lopen vast op taaleis Nederlands",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855624/goed-in-het-vak-maar-geen-diploma-internationale-mbo-studenten-lopen-vast-op-taaleis-nederlands.html",
-   "tekst": "",
-   "datum": "2026-12-09T16:49:08+00:00",
-   "eerst_gezien": "2026-12-09T16:59:41.724145+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 17:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855621/organisatie-marathon-eindhoven-komt-met-nieuwe-hardloopwedstrijd-op-strijp-s-eindhoven-ten-miles.html": {
-   "titel": "Organisatie Marathon Eindhoven komt met nieuwe hardloopwedstrijd op Strijp-S: Eindhoven Ten Miles",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855621/organisatie-marathon-eindhoven-komt-met-nieuwe-hardloopwedstrijd-op-strijp-s-eindhoven-ten-miles.html",
-   "tekst": "",
-   "datum": "2026-12-09T16:49:08+00:00",
-   "eerst_gezien": "2026-12-09T16:59:41.724145+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855617/na-vier-herseninfarcten-moet-minan-stoppen-als-docent-maar-stilzitten-is-niks-voor-hem-ik-sta-weer-in-de-maatschappij.html": {
-   "titel": "Na vier herseninfarcten moet Minan stoppen als docent, maar stilzitten is niks voor hem: `Ik sta weer in de maatschappij`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855617/na-vier-herseninfarcten-moet-minan-stoppen-als-docent-maar-stilzitten-is-niks-voor-hem-ik-sta-weer-in-de-maatschappij.html",
-   "tekst": "",
-   "datum": "2026-12-09T16:49:08+00:00",
-   "eerst_gezien": "2026-12-09T16:59:41.724145+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108855558/goed-in-het-vak-maar-geen-diploma-internationale-mbo-studenten-lopen-vast-op-taaleis-nederlands.html": {
-   "titel": "Goed in het vak, maar geen diploma: internationale mbo-studenten lopen vast op taaleis Nederlands",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108855558/goed-in-het-vak-maar-geen-diploma-internationale-mbo-studenten-lopen-vast-op-taaleis-nederlands.html",
-   "tekst": "",
-   "datum": "2026-12-09T16:43:17+00:00",
-   "eerst_gezien": "2026-12-09T16:59:41.724145+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten",
@@ -18156,7 +18039,7 @@
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 29,
    "fout": ""
   },
   "Gemeente Helmond": {
@@ -18221,7 +18104,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 33,
+   "aantal": 34,
    "fout": ""
   },
   "112Brabant": {
@@ -22009,6 +21892,26 @@
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:3963": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3964": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3965": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3970": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:745": {
+   "gem": [],
+   "datum": "2026-02-11"
+  },
   "ECLI:NL:RVS:2026:1814": {
    "gem": [],
    "datum": "2026-04-01"
@@ -22021,11 +21924,15 @@
    "gem": [],
    "datum": "2026-05-13"
   },
-  "ECLI:NL:RVS:2026:2721": {
+  "ECLI:NL:RVS:2026:3004": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:2722": {
    "gem": [],
    "datum": "2026-05-19"
   },
-  "ECLI:NL:RVS:2026:2723": {
+  "ECLI:NL:RVS:2026:2788": {
    "gem": [],
    "datum": "2026-05-19"
   },
@@ -22033,15 +21940,7 @@
    "gem": [],
    "datum": "2026-05-19"
   },
-  "ECLI:NL:RVS:2026:2806": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2810": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2820": {
+  "ECLI:NL:RVS:2026:2823": {
    "gem": [],
    "datum": "2026-05-20"
   },
@@ -22049,45 +21948,17 @@
    "gem": [],
    "datum": "2026-05-20"
   },
-  "ECLI:NL:RVS:2026:2878": {
+  "ECLI:NL:RVS:2026:2866": {
    "gem": [],
    "datum": "2026-05-22"
   },
-  "ECLI:NL:RVS:2026:2934": {
+  "ECLI:NL:RVS:2026:2879": {
    "gem": [],
    "datum": "2026-05-22"
   },
-  "ECLI:NL:RVS:2026:3015": {
+  "ECLI:NL:RVS:2026:3013": {
    "gem": [],
    "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3048": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:5984": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:6044": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2024:4624": {
-   "gem": [],
-   "datum": "2024-11-13"
-  },
-  "ECLI:NL:RVS:2026:4589": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:6218": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:5125": {
-   "gem": [],
-   "datum": "2026-09-09"
   }
  }
 }
