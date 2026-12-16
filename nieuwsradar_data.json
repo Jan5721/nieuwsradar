@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "16-12-2026 13:15",
+ "bijgewerkt": "16-12-2026 13:34",
  "items": {
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65318/vrijwilligers-planten-700-bomen-bij-dn-vurpeelhoeve": {
    "titel": "Vrijwilligers planten 700 bomen bij D’n Vurpeelhoeve",
@@ -630,7 +630,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 13:08"
@@ -643,11 +643,12 @@
    "eerst_gezien": "2026-12-16T12:12:21.024137+00:00",
    "bron": "ED Helmond",
    "gemeenten": [
-    "Deurne"
+    "Deurne",
+    "Helmond"
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 13:05"
@@ -788,6 +789,23 @@
    "prio": false,
    "tijd": "15-12 17:31"
   },
+  "https://www.ed.nl/deurne/lev-deurne-start-cursus-samen-sterk-in-mantelzorg-voor-mantelzorgers~a5b7e137/": {
+   "titel": "LEV Deurne start cursus Samen sterk in Mantelzorg voor mantelzorgers",
+   "link": "https://www.ed.nl/deurne/lev-deurne-start-cursus-samen-sterk-in-mantelzorg-voor-mantelzorgers~a5b7e137/",
+   "tekst": "LEV Deurne houdt de cursus Samen sterk in Mantelzorg voor mantelzorgers. De eerste bijeenkomst is dinsdag 19 januari van 19.00 tot 21.00 uur in het Huis voor de Samenleving aan Markt 1 in Deurne.",
+   "datum": "2026-12-16T12:16:33+00:00",
+   "eerst_gezien": "2026-12-16T12:31:11.649318+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 13:16"
+  },
   "https://www.ed.nl/deurne/spreidingswet-deurne-moet-komende-twee-jaar-plek-hebben-voor-175-asielzoekers~af518acb/": {
    "titel": "Spreidingswet: Deurne moet komende twee jaar plek hebben voor 175 asielzoekers",
    "link": "https://www.ed.nl/deurne/spreidingswet-deurne-moet-komende-twee-jaar-plek-hebben-voor-175-asielzoekers~af518acb/",
@@ -800,7 +818,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 13:08"
@@ -885,7 +903,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 13:08"
@@ -953,7 +971,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 13:08"
@@ -991,6 +1009,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 15:46"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6039289/gewonde-man-die-in-nuenen-werd-gevonden-is-70-jarige-somerenaar": {
+   "titel": "Gewonde man die in Nuenen werd gevonden is 70-jarige Somerenaar",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039289/gewonde-man-die-in-nuenen-werd-gevonden-is-70-jarige-somerenaar",
+   "tekst": "De man die dinsdagmiddag gewond werd gevonden aan de Molendijk in Nuenen, is een 70-jarige man uit Someren. Hij ligt nog in het ziekenhuis, meldt de politie. Hoe ernstig hij gewond is en hoe het nu met hem gaat, kan de politie niet zeggen. Toen de hulpdiensten aankwamen, was de …",
+   "datum": "2026-12-16T12:07:45+00:00",
+   "eerst_gezien": "2026-12-16T12:31:11.649318+00:00",
+   "bron": "Omroep Brabant",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 13:07"
   },
   "https://www.omroepbrabant.nl/nieuws/6039093/speelgoedinzameling-bij-stadion-helmond-sport": {
    "titel": "Speelgoedinzameling bij stadion Helmond Sport",
@@ -1871,7 +1906,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 13:12"
@@ -4155,6 +4190,55 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108926878/eindhovense-raad-unaniem-over-geld-voor-nieuwe-streekomroep.html": {
+   "titel": "Eindhovense raad unaniem over geld voor nieuwe streekomroep",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108926878/eindhovense-raad-unaniem-over-geld-voor-nieuwe-streekomroep.html",
+   "tekst": "",
+   "datum": "2026-12-16T12:13:25+00:00",
+   "eerst_gezien": "2026-12-16T12:31:11.649318+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 13:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108926875/sloop-laatste-seniorenwoningen-aan-liessels-hofke-om-narigheid-te-voorkomen.html": {
+   "titel": "Sloop laatste seniorenwoningen aan Liessels Hofke; `Om narigheid te voorkomen`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108926875/sloop-laatste-seniorenwoningen-aan-liessels-hofke-om-narigheid-te-voorkomen.html",
+   "tekst": "",
+   "datum": "2026-12-16T12:13:25+00:00",
+   "eerst_gezien": "2026-12-16T12:31:11.649318+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108926874/spreidingswet-helmond-moet-komende-twee-jaar-plek-hebben-voor-350-asielzoekers.html": {
+   "titel": "Spreidingswet: Helmond moet komende twee jaar plek hebben voor 350 asielzoekers",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108926874/spreidingswet-helmond-moet-komende-twee-jaar-plek-hebben-voor-350-asielzoekers.html",
+   "tekst": "",
+   "datum": "2026-12-16T12:13:25+00:00",
+   "eerst_gezien": "2026-12-16T12:31:11.649318+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108926727/eindhovense-raad-unaniem-over-geld-voor-nieuwe-streekomroep.html": {
    "titel": "Eindhovense raad unaniem over geld voor nieuwe streekomroep",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108926727/eindhovense-raad-unaniem-over-geld-voor-nieuwe-streekomroep.html",
@@ -4167,10 +4251,9 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 13:01"
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108926693/voorstellen-haorendamse-kletsavond-rob-scheepers.html": {
    "titel": "Voorstellen Haorendamse Kletsavond: Rob Scheepers",
@@ -4184,7 +4267,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 12:57"
@@ -4201,7 +4284,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4217,7 +4300,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 12:49"
@@ -4377,39 +4460,6 @@
    "tekst": "",
    "datum": "2026-12-16T10:13:26+00:00",
    "eerst_gezien": "2026-12-16T10:14:06.802935+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108925461/frans-89-en-ine-84-zijn-60-jaar-samen-het-geheim-is-op-tijd-je-mond-houden.html": {
-   "titel": "Frans (89) en Ine (84) zijn 60 jaar samen: `Het geheim is op tijd je mond houden`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108925461/frans-89-en-ine-84-zijn-60-jaar-samen-het-geheim-is-op-tijd-je-mond-houden.html",
-   "tekst": "",
-   "datum": "2026-12-16T09:49:08+00:00",
-   "eerst_gezien": "2026-12-16T09:55:12.392097+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 10:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108925284/schaatsen-of-sleeen-in-helmond-dit-is-het-weerbericht-voor-de-kerstvakantie.html": {
-   "titel": "Schaatsen of sleeën in Helmond' Dit is het weerbericht voor de kerstvakantie",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108925284/schaatsen-of-sleeen-in-helmond-dit-is-het-weerbericht-voor-de-kerstvakantie.html",
-   "tekst": "",
-   "datum": "2026-12-16T09:31:04+00:00",
-   "eerst_gezien": "2026-12-16T09:36:38.770411+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -4850,6 +4900,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#161226131312a1helmondrit150154": {
+   "titel": "A1 Helmond Rit: 150154",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226131312a1helmondrit150154",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-16T13:13:12+01:00",
+   "eerst_gezien": "2026-12-16T12:31:11.649318+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "16-12 13:13"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#161226123134a2helmondrit150138": {
    "titel": "A2 Helmond Rit: 150138",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226123134a2helmondrit150138",
@@ -5275,23 +5342,6 @@
    "prio": false,
    "tijd": "15-12 15:27"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#151226141712a1liesselrit149716": {
-   "titel": "A1 Liessel Rit: 149716",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226141712a1liesselrit149716",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-15T14:17:12+01:00",
-   "eerst_gezien": "2026-12-15T13:53:02.826321+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "15-12 14:17"
-  },
   "https://112brabant.nl/2026/12/15/video/man-zwaargewond-bij-mogelijk-schietincident-forensische-opsporing-doet-onderzoek/": {
    "titel": "Man zwaargewond bij mogelijk schietincident, Forensische Opsporing doet onderzoek",
    "link": "https://112brabant.nl/2026/12/15/video/man-zwaargewond-bij-mogelijk-schietincident-forensische-opsporing-doet-onderzoek/",
@@ -5325,6 +5375,56 @@
    "dagen": 30,
    "prio": false,
    "tijd": "18-11 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108925461/frans-89-en-ine-84-zijn-60-jaar-samen-het-geheim-is-op-tijd-je-mond-houden.html": {
+   "titel": "Frans (89) en Ine (84) zijn 60 jaar samen: `Het geheim is op tijd je mond houden`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108925461/frans-89-en-ine-84-zijn-60-jaar-samen-het-geheim-is-op-tijd-je-mond-houden.html",
+   "tekst": "",
+   "datum": "2026-12-16T09:49:08+00:00",
+   "eerst_gezien": "2026-12-16T09:55:12.392097+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 10:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108925284/schaatsen-of-sleeen-in-helmond-dit-is-het-weerbericht-voor-de-kerstvakantie.html": {
+   "titel": "Schaatsen of sleeën in Helmond' Dit is het weerbericht voor de kerstvakantie",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108925284/schaatsen-of-sleeen-in-helmond-dit-is-het-weerbericht-voor-de-kerstvakantie.html",
+   "tekst": "",
+   "datum": "2026-12-16T09:31:04+00:00",
+   "eerst_gezien": "2026-12-16T09:36:38.770411+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#151226141712a1liesselrit149716": {
+   "titel": "A1 Liessel Rit: 149716",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226141712a1liesselrit149716",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-15T14:17:12+01:00",
+   "eerst_gezien": "2026-12-15T13:53:02.826321+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "15-12 14:17"
   },
   "https://www.ed.nl/nuenen-gerwen-en-nederwetten/man-zwaargewond-aangetroffen-na-beschieting-op-snelfietspad-tussen-eindhoven-en-nuenen~afe7172e/": {
    "titel": "Man zwaargewond aangetroffen na beschieting op snelfietspad tussen Eindhoven en Nuenen",
@@ -18206,40 +18306,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108853295/jaarlijks-darttoernooi-bij-sv-de-braak-in-helmond.html": {
-   "titel": "Jaarlijks darttoernooi bij SV de Braak in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108853295/jaarlijks-darttoernooi-bij-sv-de-braak-in-helmond.html",
-   "tekst": "",
-   "datum": "2026-12-09T12:13:25+00:00",
-   "eerst_gezien": "2026-12-09T12:20:17.585452+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 13:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108853294/vrouw-46-uit-eindhoven-opgepakt-voor-grootschalig-witwassen-van-crimineel-geld.html": {
-   "titel": "Vrouw (46) uit Eindhoven opgepakt voor grootschalig witwassen van crimineel geld",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108853294/vrouw-46-uit-eindhoven-opgepakt-voor-grootschalig-witwassen-van-crimineel-geld.html",
-   "tekst": "",
-   "datum": "2026-12-09T12:13:25+00:00",
-   "eerst_gezien": "2026-12-09T12:20:17.585452+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "09-12 13:13"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten": {
    "titel": "Zitting: Bestemmingsplan voor appartementencomplex in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#maandag-30-november-2026-10-00-uur-bestemmingsplan-voor-appartementencomplex-in-asten",
@@ -18276,7 +18342,7 @@
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 5,
+   "aantal": 6,
    "fout": ""
   },
   "ED Asten": {
@@ -18291,7 +18357,7 @@
   },
   "Omroep Brabant": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 1,
    "fout": ""
   },
   "Omroep Brabant lokaal Helmond": {
@@ -18356,7 +18422,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 16,
+   "aantal": 17,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -21828,6 +21894,14 @@
    "gem": [],
    "datum": "2026-12-16"
   },
+  "ECLI:NL:RVS:2025:4133": {
+   "gem": [],
+   "datum": "2025-08-27"
+  },
+  "ECLI:NL:RVS:2025:2207": {
+   "gem": [],
+   "datum": "2025-05-14"
+  },
   "ECLI:NL:RVS:2026:3946": {
    "gem": [],
    "datum": "2026-07-08"
@@ -22215,14 +22289,6 @@
   "ECLI:NL:RVS:2026:2944": {
    "gem": [],
    "datum": "2026-05-21"
-  },
-  "ECLI:NL:RVS:2026:2858": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2866": {
-   "gem": [],
-   "datum": "2026-05-22"
   }
  }
 }
