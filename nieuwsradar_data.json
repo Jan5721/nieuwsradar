@@ -1,6 +1,23 @@
 {
- "bijgewerkt": "17-12-2026 16:45",
+ "bijgewerkt": "17-12-2026 17:06",
  "items": {
+  "https://ditishelmond.nl/nieuwe-mfa-rijpelberg-miljoenen-duurder-zorgen-over-hogere-warmterekening/": {
+   "titel": "Nieuwe MFA Rijpelberg miljoenen duurder, zorgen over hogere warmterekening",
+   "link": "https://ditishelmond.nl/nieuwe-mfa-rijpelberg-miljoenen-duurder-zorgen-over-hogere-warmterekening/",
+   "tekst": "De bouw van de nieuwe multifunctionele accommodatie (MFA) in Rijpelberg […]",
+   "datum": "2026-12-17T15:52:49+00:00",
+   "eerst_gezien": "2026-12-17T16:02:36.933842+00:00",
+   "bron": "DitisHelmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "omroep DitisHelmond",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 16:52"
+  },
   "https://ditishelmond.nl/toekomstige-streekomroep-in-de-peel-kan-rekenen-op-financiele-steun-van-deurnese-gemeenteraad/": {
    "titel": "Toekomstige streekomroep in de Peel kan rekenen op financiële steun van Deurnese gemeenteraad",
    "link": "https://ditishelmond.nl/toekomstige-streekomroep-in-de-peel-kan-rekenen-op-financiele-steun-van-deurnese-gemeenteraad/",
@@ -409,23 +426,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 12:00"
-  },
-  "https://ditishelmond.nl/regenval-van-laatste-tijd-niet-voldoende-voor-herstel-watersysteem-in-regio-kleine-slok-na-droge-zomer/": {
-   "titel": "Regenval van laatste tijd niet voldoende voor herstel watersysteem in regio: ‘Kleine slok na droge zomer’",
-   "link": "https://ditishelmond.nl/regenval-van-laatste-tijd-niet-voldoende-voor-herstel-watersysteem-in-regio-kleine-slok-na-droge-zomer/",
-   "tekst": "Waterschap Aa en Maas meldt dat het watersysteem zich in […]",
-   "datum": "2026-12-13T09:00:44+00:00",
-   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
-   "bron": "DitisHelmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "omroep DitisHelmond",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "13-12 10:00"
   },
   "https://dmgdeurne.nl/gemeente-deurne-haalt-bladkorven-weer-op-beginnen-in-neerkant-helenaveen-vlierden-en-liessel/": {
    "titel": "Gemeente Deurne haalt bladkorven weer op: ‘Beginnen in Neerkant, Helenaveen, Vlierden en Liessel’",
@@ -865,7 +865,7 @@
    ],
    "soort": "omroep Siris",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "datum_bron": true,
@@ -1887,7 +1887,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 16:35"
@@ -2011,24 +2011,6 @@
    "prio": false,
    "tijd": "16-12 20:00"
   },
-  "https://www.ed.nl/asten/waarom-asten-en-someren-een-eigen-winkeltje-wifi-en-extra-veiligheid-regelen-voor-de-asielopvang~a77e8b05/": {
-   "titel": "Waarom Asten en Someren een eigen winkeltje, wifi en extra veiligheid regelen voor de asielopvang",
-   "link": "https://www.ed.nl/asten/waarom-asten-en-someren-een-eigen-winkeltje-wifi-en-extra-veiligheid-regelen-voor-de-asielopvang~a77e8b05/",
-   "tekst": "Wat schuttingen plaatsen, infoborden beplakken en de asielopvang van Asten en Someren is klaar. Het ED kreeg een kijkje achter de schermen aan de Kanaalweg. Hoe leven de bewoners daar straks?",
-   "datum": "2026-12-16T18:30:27+00:00",
-   "eerst_gezien": "2026-12-16T18:35:09.314771+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 19:30"
-  },
   "https://www.ed.nl/deurne/deurne-start-groot-onderhoud-aan-twee-monumentale-gebouwen-op-de-markt~a068404d/": {
    "titel": "Deurne start groot onderhoud aan twee monumentale gebouwen op de Markt",
    "link": "https://www.ed.nl/deurne/deurne-start-groot-onderhoud-aan-twee-monumentale-gebouwen-op-de-markt~a068404d/",
@@ -2045,6 +2027,24 @@
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 14:46"
+  },
+  "https://www.ed.nl/asten/waarom-asten-en-someren-een-eigen-winkeltje-wifi-en-extra-veiligheid-regelen-voor-de-asielopvang~a77e8b05/": {
+   "titel": "Waarom Asten en Someren een eigen winkeltje, wifi en extra veiligheid regelen voor de asielopvang",
+   "link": "https://www.ed.nl/asten/waarom-asten-en-someren-een-eigen-winkeltje-wifi-en-extra-veiligheid-regelen-voor-de-asielopvang~a77e8b05/",
+   "tekst": "Wat schuttingen plaatsen, infoborden beplakken en de asielopvang van Asten en Someren is klaar. Het ED kreeg een kijkje achter de schermen aan de Kanaalweg. Hoe leven de bewoners daar straks?",
+   "datum": "2026-12-16T18:30:27+00:00",
+   "eerst_gezien": "2026-12-16T18:35:09.314771+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Asten",
+    "Someren"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 19:30"
   },
   "https://www.ed.nl/asten/boze-bewoners-van-vakantiepark-prinsenmeer-over-rekening-van-peter-gillis-hij-heeft-zeker-geld-nodig~a18e1eb7/": {
    "titel": "Boze bewoners van vakantiepark Prinsenmeer over rekening van Peter Gillis: ‘Hij heeft zeker geld nodig’",
@@ -2459,7 +2459,7 @@
   "https://www.omroepbrabant.nl/nieuws/6038382/helmond-stelt-nieuwe-regels-vast-voor-straatnamen-en-huisnummers": {
    "titel": "Helmond stelt nieuwe regels vast voor straatnamen en huisnummers",
    "link": "https://www.omroepbrabant.nl/nieuws/6038382/helmond-stelt-nieuwe-regels-vast-voor-straatnamen-en-huisnummers",
-   "tekst": "vrijdag De gemeenteraad van Helmond heeft op 1 december 2026 de Verordening naamgeving en nummering (adressen) Helmond 2026 vastgesteld. De nieuwe regels gaan in op de dag na de bekendmaking.",
+   "tekst": "11 december 2026 De gemeenteraad van Helmond heeft op 1 december 2026 de Verordening naamgeving en nummering (adressen) Helmond 2026 vastgesteld. De nieuwe regels gaan in op de dag na de bekendmaking.",
    "datum": "2026-12-11T08:45:00.206632+00:00",
    "eerst_gezien": "2026-12-11T08:45:00.206632+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -2745,10 +2745,27 @@
    "prio": false,
    "tijd": "11-12 12:00"
   },
+  "https://www.omroepbrabant.nl/nieuws/6039613/deurne-vraagt-om-betere-busverbindingen-in-alle-dorpen": {
+   "titel": "Deurne vraagt om betere busverbindingen in alle dorpen",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039613/deurne-vraagt-om-betere-busverbindingen-in-alle-dorpen",
+   "tekst": "",
+   "datum": "2026-12-17T16:02:36.933842+00:00",
+   "eerst_gezien": "2026-12-17T16:02:36.933842+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 17:02"
+  },
   "https://www.omroepbrabant.nl/nieuws/6039577/deurne-houdt-nieuwjaarsmoment-bij-het-ijsfestijn": {
    "titel": "Deurne houdt nieuwjaarsmoment bij het IJsfestijn",
    "link": "https://www.omroepbrabant.nl/nieuws/6039577/deurne-houdt-nieuwjaarsmoment-bij-het-ijsfestijn",
-   "tekst": "",
+   "tekst": "De gemeente Deurne houdt op vrijdag 1 januari een nieuwjaarsmoment in het horecapaviljoen van het IJsfestijn. Het vervangt de traditionele nieuwjaarsreceptie.",
    "datum": "2026-12-17T13:26:26.993382+00:00",
    "eerst_gezien": "2026-12-17T13:26:26.993382+00:00",
    "bron": "Omroep Brabant lokaal Deurne",
@@ -2782,7 +2799,7 @@
   "https://www.omroepbrabant.nl/nieuws/6039443/waterstoring-rond-de-goorsebergweg-in-deurne": {
    "titel": "Waterstoring rond de Goorsebergweg in Deurne",
    "link": "https://www.omroepbrabant.nl/nieuws/6039443/waterstoring-rond-de-goorsebergweg-in-deurne",
-   "tekst": "Een lekkage heeft donderdagochtend een waterstoring veroorzaakt rond de Goorsebergweg in Deurne. Brabant Water werkt aan de reparatie. Je kunt last hebben van geen water, bruin water of een lagere waterdruk.",
+   "tekst": "",
    "datum": "2026-12-17T10:35:15.361458+00:00",
    "eerst_gezien": "2026-12-17T10:35:15.361458+00:00",
    "bron": "Omroep Brabant lokaal Deurne",
@@ -2795,23 +2812,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 11:35"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6039371/weer-heel-veel-gestolen-boodschappen-gevonden-in-vakantiehuis-nu-in-deurne": {
-   "titel": "Weer heel veel gestolen boodschappen gevonden in vakantiehuis, nu in Deurne",
-   "link": "https://www.omroepbrabant.nl/nieuws/6039371/weer-heel-veel-gestolen-boodschappen-gevonden-in-vakantiehuis-nu-in-deurne",
-   "tekst": "",
-   "datum": "2026-12-16T21:31:04.018130+00:00",
-   "eerst_gezien": "2026-12-16T21:31:04.018130+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 22:31"
   },
   "https://www.omroepbrabant.nl/nieuws/6039534/vergunning-voor-dakkapel-aan-sint-vincentiusstraat-in-neerkant": {
    "titel": "Vergunning voor dakkapel aan Sint Vincentiusstraat in Neerkant deurne",
@@ -2863,6 +2863,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 11:36"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6039371/weer-heel-veel-gestolen-boodschappen-gevonden-in-vakantiehuis-nu-in-deurne": {
+   "titel": "Weer heel veel gestolen boodschappen gevonden in vakantiehuis, nu in Deurne",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039371/weer-heel-veel-gestolen-boodschappen-gevonden-in-vakantiehuis-nu-in-deurne",
+   "tekst": "",
+   "datum": "2026-12-16T21:31:04.018130+00:00",
+   "eerst_gezien": "2026-12-16T21:31:04.018130+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 22:31"
   },
   "https://www.omroepbrabant.nl/nieuws/6039322/deurne-veranderde-in-honderd-jaar": {
    "titel": "Deurne veranderde in honderd jaar",
@@ -3389,10 +3406,27 @@
    "prio": false,
    "tijd": "16-12 12:33"
   },
+  "https://www.omroepbrabant.nl/nieuws/6039637/someren-krijgt-nieuwe-komborden-met-welkom-en-houdoe": {
+   "titel": "Someren krijgt nieuwe komborden met ‘Welkom!’ en ‘Houdoe!’",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039637/someren-krijgt-nieuwe-komborden-met-welkom-en-houdoe",
+   "tekst": "",
+   "datum": "2026-12-17T16:02:36.933842+00:00",
+   "eerst_gezien": "2026-12-17T16:02:36.933842+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 17:02"
+  },
   "https://www.omroepbrabant.nl/nieuws/6039596/vrijwilligers-stellen-dorpsblad-dend-samen-met-de-hand-samen": {
    "titel": "Vrijwilligers stellen dorpsblad D’end Samen met de hand samen",
    "link": "https://www.omroepbrabant.nl/nieuws/6039596/vrijwilligers-stellen-dorpsblad-dend-samen-met-de-hand-samen",
-   "tekst": "",
+   "tekst": "Het dorpsblad D’end Samen wordt de komende dagen bezorgd in Someren-Eind en Sluis 13. Zo’n veertig vrijwilligers drukken, verzamelen en verspreiden het blad.",
    "datum": "2026-12-17T14:26:33.787796+00:00",
    "eerst_gezien": "2026-12-17T14:26:33.787796+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -3426,23 +3460,6 @@
   "https://www.omroepbrabant.nl/nieuws/6039363/oud-papier-in-deel-someren-heide-voortaan-op-vrijdag-opgehaald": {
    "titel": "Oud papier in deel Someren-Heide voortaan op vrijdag opgehaald",
    "link": "https://www.omroepbrabant.nl/nieuws/6039363/oud-papier-in-deel-someren-heide-voortaan-op-vrijdag-opgehaald",
-   "tekst": "De inzameling van oud papier in een deel van Someren-Heide verandert in 2027. Het papier wordt voortaan op vrijdag vanaf half acht ’s ochtends opgehaald. Dat geldt voor de straten binnen de kom en een deel van het buitengebied.",
-   "datum": "2026-12-17T14:06:47.874224+00:00",
-   "eerst_gezien": "2026-12-17T14:06:47.874224+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 15:06"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6039361/weekmarkt-someren-staat-anders-opgesteld-door-schaatsbaan": {
-   "titel": "Weekmarkt Someren staat anders opgesteld door schaatsbaan",
-   "link": "https://www.omroepbrabant.nl/nieuws/6039361/weekmarkt-someren-staat-anders-opgesteld-door-schaatsbaan",
    "tekst": "",
    "datum": "2026-12-17T14:06:47.874224+00:00",
    "eerst_gezien": "2026-12-17T14:06:47.874224+00:00",
@@ -3490,6 +3507,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 10:17"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6039361/weekmarkt-someren-staat-anders-opgesteld-door-schaatsbaan": {
+   "titel": "Weekmarkt Someren staat anders opgesteld door schaatsbaan",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039361/weekmarkt-someren-staat-anders-opgesteld-door-schaatsbaan",
+   "tekst": "",
+   "datum": "2026-12-17T14:06:47.874224+00:00",
+   "eerst_gezien": "2026-12-17T14:06:47.874224+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 15:06"
   },
   "https://www.omroepbrabant.nl/nieuws/6039360/someren-heeft-nog-ruim-9000-euro-subsidie-voor-duurzame-projecten": {
    "titel": "Someren heeft nog ruim 9000 euro subsidie voor duurzame projecten",
@@ -3881,22 +3915,22 @@
    "prio": false,
    "tijd": "15-12 16:08"
   },
-  "https://www.omroepbrabant.nl/nieuws/6037854/grote-partij-namaakwasmiddel-ontdekt-in-someren": {
-   "titel": "Grote partij namaakwasmiddel ontdekt in Someren",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037854/grote-partij-namaakwasmiddel-ontdekt-in-someren",
-   "tekst": "8 december 2026 Bij een controle van garageboxen in Someren is een grote partij namaakwasmiddel gevonden. De controle werd vorige week donderdag uitgevoerd door het Peelland Interventieteam. In totaal zijn 230 garageboxen onderzocht. In …",
-   "datum": "2026-12-15T15:08:47.195354+00:00",
-   "eerst_gezien": "2026-12-15T15:08:47.195354+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
+  "https://www.helmond.nl/1/nieuws/2026/december/potentieel-pfas-verdachte-locaties-helmond": {
+   "titel": "Potentieel PFAS-verdachte locaties Helmond",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/potentieel-pfas-verdachte-locaties-helmond",
+   "tekst": "PFAS komt op veel plekken in Nederland voor. Daarom houdt de gemeente Helmond goed in de gaten waar PFAS mogelijk aanwezig is. Dit doen we door onderzoek uit te voeren, vergunningen te verlenen, toezicht te houden en regels voor de bodem toe te passen. Zo houden we mogelijke …",
+   "datum": "2026-12-16T16:52:30+00:00",
+   "eerst_gezien": "2026-12-17T16:02:36.933842+00:00",
+   "bron": "Gemeente Helmond",
    "gemeenten": [
-    "Someren"
+    "Helmond"
    ],
-   "soort": "regionale omroep",
+   "soort": "gemeente",
    "betaald": false,
-   "nieuw": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false,
-   "tijd": "15-12 16:08"
+   "tijd": "16-12 17:52"
   },
   "https://www.deurne.nl/nieuws/gemeente-deurne-wil-betere-busverbindingen": {
    "titel": "Gemeente Deurne wil betere busverbindingen voor alle dorpen",
@@ -5427,12 +5461,45 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108940702/drie-jaar-cel-voor-nepagent-20-die-ouderen-oplichtte-in-helmond-geldrop-en-sint-michielsgestel.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/108940834/potentieel-pfas-verdachte-locaties-helmond.html": {
+   "titel": "Potentieel PFAS-verdachte locaties Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108940834/potentieel-pfas-verdachte-locaties-helmond.html",
+   "tekst": "PFAS komt op veel plekken in Nederland voor. Daarom houdt de gemeente Helmond goed in de gaten waar PFAS mogelijk aanwezig is. Dit doen...",
+   "datum": "2026-12-17T15:58:05+00:00",
+   "eerst_gezien": "2026-12-17T16:02:36.933842+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108940806/toekomstige-streekomroep-in-de-peel-kan-rekenen-op-financiele-steun-van-deurnese-gemeenteraad.html": {
+   "titel": "Toekomstige streekomroep in de Peel kan rekenen op financiële steun van Deurnese gemeenteraad",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108940806/toekomstige-streekomroep-in-de-peel-kan-rekenen-op-financiele-steun-van-deurnese-gemeenteraad.html",
+   "tekst": "Lokale omroepen SIRIS, DMG en Dit is Helmond kunnen bij de vorming van een streekomroep in de Peel rekenen op financiële steun van de Deurnese...",
+   "datum": "2026-12-17T15:53:03+00:00",
+   "eerst_gezien": "2026-12-17T16:02:36.933842+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Deurne",
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108940770/drie-jaar-cel-voor-nepagent-20-die-ouderen-oplichtte-in-helmond-geldrop-en-sint-michielsgestel.html": {
    "titel": "Drie jaar cel voor nepagent (20) die ouderen oplichtte in Helmond, Geldrop en Sint-Michielsgestel",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108940702/drie-jaar-cel-voor-nepagent-20-die-ouderen-oplichtte-in-helmond-geldrop-en-sint-michielsgestel.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108940770/drie-jaar-cel-voor-nepagent-20-die-ouderen-oplichtte-in-helmond-geldrop-en-sint-michielsgestel.html",
    "tekst": "",
-   "datum": "2026-12-17T15:40:06+00:00",
-   "eerst_gezien": "2026-12-17T15:41:54.081651+00:00",
+   "datum": "2026-12-17T15:49:09+00:00",
+   "eerst_gezien": "2026-12-17T16:02:36.933842+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -5455,7 +5522,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5608,73 +5675,6 @@
    "prio": false,
    "tijd": "17-12 15:31"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108939758/ik-ben-geen-voorstander-van-collectief-straffen.html": {
-   "titel": "Ik ben geen voorstander van collectief straffen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108939758/ik-ben-geen-voorstander-van-collectief-straffen.html",
-   "tekst": "",
-   "datum": "2026-12-17T13:58:10+00:00",
-   "eerst_gezien": "2026-12-17T14:06:47.874224+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 14:58"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108939695/vrouw-22-uit-eindhoven-deelt-06-nummer-van-leeftijdsgenoot-uit-valkenswaard-live-op-tiktok-slachtoffer-platgebeld-dit.html": {
-   "titel": "Vrouw (22) uit Eindhoven deelt 06-nummer van leeftijdsgenoot uit Valkenswaard live op TikTok, slachtoffer platgebeld: `Dit...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108939695/vrouw-22-uit-eindhoven-deelt-06-nummer-van-leeftijdsgenoot-uit-valkenswaard-live-op-tiktok-slachtoffer-platgebeld-dit.html",
-   "tekst": "",
-   "datum": "2026-12-17T13:49:09+00:00",
-   "eerst_gezien": "2026-12-17T14:06:47.874224+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 14:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108939526/ik-ben-geen-voorstander-van-collectief-straffen.html": {
-   "titel": "Ik ben geen voorstander van collectief straffen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108939526/ik-ben-geen-voorstander-van-collectief-straffen.html",
-   "tekst": "",
-   "datum": "2026-12-17T13:28:01+00:00",
-   "eerst_gezien": "2026-12-17T13:46:01.735152+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108939504/onderzoek-naar-integriteit-eindhovense-pro-wethouder-samir-toub.html": {
-   "titel": "Onderzoek naar integriteit Eindhovense PRO-wethouder Samir Toub",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108939504/onderzoek-naar-integriteit-eindhovense-pro-wethouder-samir-toub.html",
-   "tekst": "",
-   "datum": "2026-12-17T13:25:16+00:00",
-   "eerst_gezien": "2026-12-17T13:26:26.993382+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 14:25"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108939540/honderden-gestolen-boodschappen-gevonden-in-vakantiehuisje.html": {
    "titel": "Honderden gestolen boodschappen gevonden in vakantiehuisje",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108939540/honderden-gestolen-boodschappen-gevonden-in-vakantiehuisje.html",
@@ -5815,22 +5815,6 @@
    "tekst": "",
    "datum": "2026-12-15T22:12:20+00:00",
    "eerst_gezien": "2026-12-15T22:16:43.798890+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108916385/deurne-hoopte-op-een-top-2000-sensatie-maar-het-dorp-blijft-steken-op-de-46ste-plaats.html": {
-   "titel": "Deurne hoopte op een Top 2000-sensatie, maar Het Dorp blijft steken op de 46ste plaats",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108916385/deurne-hoopte-op-een-top-2000-sensatie-maar-het-dorp-blijft-steken-op-de-46ste-plaats.html",
-   "tekst": "",
-   "datum": "2026-12-15T14:31:04+00:00",
-   "eerst_gezien": "2026-12-15T14:32:16.479935+00:00",
    "bron": "Drimble Deurne",
    "gemeenten": [
     "Deurne"
@@ -6135,6 +6119,40 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#171226170333a2astenrit150705": {
+   "titel": "A2 Asten Rit: 150705",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#171226170333a2astenrit150705",
+   "tekst": "Ambulance 22-114 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-17T17:03:33+01:00",
+   "eerst_gezien": "2026-12-17T16:02:36.933842+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "17-12 17:03"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#171226164715a2astenrit150697": {
+   "titel": "A2 Asten Rit: 150697",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#171226164715a2astenrit150697",
+   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-17T16:47:15+01:00",
+   "eerst_gezien": "2026-12-17T16:02:36.933842+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "17-12 16:47"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#171226160322a2helmondrit150681": {
    "titel": "A2 Helmond Rit: 150681",
@@ -6628,6 +6646,139 @@
    "dagen": 2,
    "prio": false,
    "tijd": "16-12 23:06"
+  },
+  "https://ditishelmond.nl/regenval-van-laatste-tijd-niet-voldoende-voor-herstel-watersysteem-in-regio-kleine-slok-na-droge-zomer/": {
+   "titel": "Regenval van laatste tijd niet voldoende voor herstel watersysteem in regio: ‘Kleine slok na droge zomer’",
+   "link": "https://ditishelmond.nl/regenval-van-laatste-tijd-niet-voldoende-voor-herstel-watersysteem-in-regio-kleine-slok-na-droge-zomer/",
+   "tekst": "Waterschap Aa en Maas meldt dat het watersysteem zich in […]",
+   "datum": "2026-12-13T09:00:44+00:00",
+   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
+   "bron": "DitisHelmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "omroep DitisHelmond",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "13-12 10:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6037854/grote-partij-namaakwasmiddel-ontdekt-in-someren": {
+   "titel": "Grote partij namaakwasmiddel ontdekt in Someren",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037854/grote-partij-namaakwasmiddel-ontdekt-in-someren",
+   "tekst": "8 december 2026 Bij een controle van garageboxen in Someren is een grote partij namaakwasmiddel gevonden. De controle werd vorige week donderdag uitgevoerd door het Peelland Interventieteam. In totaal zijn 230 garageboxen onderzocht. In …",
+   "datum": "2026-12-15T15:08:47.195354+00:00",
+   "eerst_gezien": "2026-12-15T15:08:47.195354+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 16:08"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108940702/drie-jaar-cel-voor-nepagent-20-die-ouderen-oplichtte-in-helmond-geldrop-en-sint-michielsgestel.html": {
+   "titel": "Drie jaar cel voor nepagent (20) die ouderen oplichtte in Helmond, Geldrop en Sint-Michielsgestel",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108940702/drie-jaar-cel-voor-nepagent-20-die-ouderen-oplichtte-in-helmond-geldrop-en-sint-michielsgestel.html",
+   "tekst": "",
+   "datum": "2026-12-17T15:40:06+00:00",
+   "eerst_gezien": "2026-12-17T15:41:54.081651+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108939758/ik-ben-geen-voorstander-van-collectief-straffen.html": {
+   "titel": "Ik ben geen voorstander van collectief straffen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108939758/ik-ben-geen-voorstander-van-collectief-straffen.html",
+   "tekst": "",
+   "datum": "2026-12-17T13:58:10+00:00",
+   "eerst_gezien": "2026-12-17T14:06:47.874224+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 14:58"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108939695/vrouw-22-uit-eindhoven-deelt-06-nummer-van-leeftijdsgenoot-uit-valkenswaard-live-op-tiktok-slachtoffer-platgebeld-dit.html": {
+   "titel": "Vrouw (22) uit Eindhoven deelt 06-nummer van leeftijdsgenoot uit Valkenswaard live op TikTok, slachtoffer platgebeld: `Dit...",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108939695/vrouw-22-uit-eindhoven-deelt-06-nummer-van-leeftijdsgenoot-uit-valkenswaard-live-op-tiktok-slachtoffer-platgebeld-dit.html",
+   "tekst": "",
+   "datum": "2026-12-17T13:49:09+00:00",
+   "eerst_gezien": "2026-12-17T14:06:47.874224+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 14:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108939526/ik-ben-geen-voorstander-van-collectief-straffen.html": {
+   "titel": "Ik ben geen voorstander van collectief straffen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108939526/ik-ben-geen-voorstander-van-collectief-straffen.html",
+   "tekst": "",
+   "datum": "2026-12-17T13:28:01+00:00",
+   "eerst_gezien": "2026-12-17T13:46:01.735152+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108939504/onderzoek-naar-integriteit-eindhovense-pro-wethouder-samir-toub.html": {
+   "titel": "Onderzoek naar integriteit Eindhovense PRO-wethouder Samir Toub",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108939504/onderzoek-naar-integriteit-eindhovense-pro-wethouder-samir-toub.html",
+   "tekst": "",
+   "datum": "2026-12-17T13:25:16+00:00",
+   "eerst_gezien": "2026-12-17T13:26:26.993382+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 14:25"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108916385/deurne-hoopte-op-een-top-2000-sensatie-maar-het-dorp-blijft-steken-op-de-46ste-plaats.html": {
+   "titel": "Deurne hoopte op een Top 2000-sensatie, maar Het Dorp blijft steken op de 46ste plaats",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108916385/deurne-hoopte-op-een-top-2000-sensatie-maar-het-dorp-blijft-steken-op-de-46ste-plaats.html",
+   "tekst": "",
+   "datum": "2026-12-15T14:31:04+00:00",
+   "eerst_gezien": "2026-12-15T14:32:16.479935+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#161226223447a2liesselrit150354": {
    "titel": "A2 Liessel Rit: 150354",
@@ -10160,23 +10311,6 @@
    "prio": false,
    "tijd": "16-12 11:49"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#151226165418a1liesselrit149801": {
-   "titel": "A1 Liessel Rit: 149801",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226165418a1liesselrit149801",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-15T16:54:18+01:00",
-   "eerst_gezien": "2026-12-15T16:06:47.167954+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "15-12 16:54"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108926077/kerstconcert-met-fanfare-de-vooruitgang-en-vrouwenkoor-confetti-in-stiphout.html": {
    "titel": "Kerstconcert met Fanfare De Vooruitgang en Vrouwenkoor Confetti in Stiphout",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108926077/kerstconcert-met-fanfare-de-vooruitgang-en-vrouwenkoor-confetti-in-stiphout.html",
@@ -12780,7 +12914,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "11-12 00:42"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108913414/turkse-arbeidsmigratie-krijgt-een-warm-podium-in-eindhoven-verhalen-over-familie-en-gastvrijheid-in-hosgeldin.html": {
    "titel": "Turkse arbeidsmigratie krijgt een warm podium in Eindhoven: verhalen over familie en gastvrijheid in Hoşgeldin",
@@ -14145,23 +14280,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108866733/hollandse-kost-keert-terug-vier-verschillende-bands-spelen-nederlandstalige-covers-en-eigen-werk.html": {
-   "titel": "Hollandse Kost keert terug: vier verschillende bands spelen Nederlandstalige covers en eigen werk",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108866733/hollandse-kost-keert-terug-vier-verschillende-bands-spelen-nederlandstalige-covers-en-eigen-werk.html",
-   "tekst": "Het jaarlijkse muziekspektakel Hollandse Kost keert terug in het Somerense OJC Comeet. Vier uiteenlopende bands spelen op 19 december...",
-   "datum": "2026-12-10T15:53:03+00:00",
-   "eerst_gezien": "2026-12-10T15:56:28.397614+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 16:53"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108905279/rutger-van-barneveld-staat-erin-frans-bauer-al-15-jaar-niet-en-nog-meer-brabantse-top-2000-feitjes.html": {
    "titel": "Rutger van Barneveld staat erin, Frans Bauer al 15 jaar niet (en nog meer Brabantse Top 2000-feitjes)",
@@ -18399,23 +18517,6 @@
    "prio": false,
    "tijd": "11-12 12:49"
   },
-  "https://www.ed.nl/someren/zeldzame-tumor-bij-daley-12-zet-leven-van-restaurantfamilie-uit-someren-op-zijn-kop-nog-52-chemos-te-gaan~ae8ec76b/": {
-   "titel": "Zeldzame tumor bij Daley (12) zet leven van restaurant­fa­mi­lie uit Someren op zijn kop: nog 52 chemo’s te gaan",
-   "link": "https://www.ed.nl/someren/zeldzame-tumor-bij-daley-12-zet-leven-van-restaurantfamilie-uit-someren-op-zijn-kop-nog-52-chemos-te-gaan~ae8ec76b/",
-   "tekst": "De beterschapskaartjes zijn niet meer te tellen en voelen als een grote steun. Eind november kregen Leon en Ellen Sleegers te horen dat hun jongste zoon Daley (12) een kwaadaardige tumor heeft.",
-   "datum": "2026-12-10T16:00:00+00:00",
-   "eerst_gezien": "2026-12-10T19:10:56.132759+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "10-12 17:00"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108877531/vuurwerkoverlast-in-asten-fors-gedaald-dit-jaar-7-meldingen-in-2025-nog-16.html": {
    "titel": "Vuurwerkoverlast in Asten fors gedaald: dit jaar 7 meldingen, in 2025 nog 16",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108877531/vuurwerkoverlast-in-asten-fors-gedaald-dit-jaar-7-meldingen-in-2025-nog-16.html",
@@ -19760,12 +19861,12 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 9,
+   "aantal": 8,
    "fout": ""
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 5,
+   "aantal": 6,
    "fout": ""
   },
   "ED Asten": {
@@ -19790,7 +19891,7 @@
   },
   "Omroep Brabant lokaal Deurne": {
    "ok": true,
-   "aantal": 23,
+   "aantal": 24,
    "fout": ""
   },
   "Omroep Brabant lokaal Asten": {
@@ -19805,7 +19906,7 @@
   },
   "Gemeente Helmond": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 1,
    "fout": ""
   },
   "Gemeente Deurne": {
@@ -19845,12 +19946,12 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 15,
+   "aantal": 13,
    "fout": ""
   },
   "Drimble Deurne": {
    "ok": true,
-   "aantal": 10,
+   "aantal": 9,
    "fout": ""
   },
   "Drimble Asten": {
@@ -19865,7 +19966,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 32,
+   "aantal": 31,
    "fout": ""
   },
   "112Brabant": {
@@ -23641,7 +23742,11 @@
    "gem": [],
    "datum": "2026-10-08"
   },
-  "ECLI:NL:RVS:2026:5878": {
+  "ECLI:NL:RVS:2026:5876": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5880": {
    "gem": [],
    "datum": "2026-10-08"
   },
@@ -23649,17 +23754,13 @@
    "gem": [],
    "datum": "2026-10-08"
   },
-  "ECLI:NL:RVS:2026:5981": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
   "ECLI:NL:RVS:2026:5971": {
    "gem": [],
    "datum": "2026-10-12"
   },
-  "ECLI:NL:RVS:2026:6002": {
+  "ECLI:NL:RVS:2026:6069": {
    "gem": [],
-   "datum": "2026-10-12"
+   "datum": "2026-10-14"
   }
  }
 }
