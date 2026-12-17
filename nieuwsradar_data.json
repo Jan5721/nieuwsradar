@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "17-12-2026 21:34",
+ "bijgewerkt": "17-12-2026 21:52",
  "items": {
   "https://ditishelmond.nl/nieuwe-mfa-rijpelberg-miljoenen-duurder-zorgen-over-hogere-warmterekening/": {
    "titel": "Nieuwe MFA Rijpelberg miljoenen duurder, zorgen over hogere warmterekening",
@@ -6765,23 +6765,6 @@
    "prio": false,
    "tijd": "17-12 08:50"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#171226073311a1helmondrit150428": {
-   "titel": "A1 Helmond Rit: 150428",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#171226073311a1helmondrit150428",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-17T07:33:11+01:00",
-   "eerst_gezien": "2026-12-17T06:39:41.002952+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "17-12 07:33"
-  },
   "https://112brabant.nl/2026/12/17/video/28-jarige-man-aangehouden-na-beschieten-brommobiel-met-luchtdrukwapen/": {
    "titel": "28-jarige man aangehouden na beschieten brommobiel met luchtdrukwapen",
    "link": "https://112brabant.nl/2026/12/17/video/28-jarige-man-aangehouden-na-beschieten-brommobiel-met-luchtdrukwapen/",
@@ -6798,6 +6781,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 17:10"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#171226073311a1helmondrit150428": {
+   "titel": "A1 Helmond Rit: 150428",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#171226073311a1helmondrit150428",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-17T07:33:11+01:00",
+   "eerst_gezien": "2026-12-17T06:39:41.002952+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "17-12 07:33"
   },
   "https://www.ed.nl/asten/boze-bewoners-van-vakantiepark-prinsenmeer-over-rekening-van-peter-gillis-hij-heeft-zeker-geld-nodig~a18e1eb7/": {
    "titel": "Boze bewoners van vakantiepark Prinsenmeer over rekening van Peter Gillis: ‘Hij heeft zeker geld nodig’",
@@ -10044,23 +10044,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#151226213430a2helmondrit149903": {
-   "titel": "A2 Helmond Rit: 149903",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226213430a2helmondrit149903",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-15T21:34:30+01:00",
-   "eerst_gezien": "2026-12-15T20:39:20.175797+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "15-12 21:34"
   },
   "https://www.omroepbrabant.nl/nieuws/6039289/gewonde-man-bij-spoor-in-nuenen-is-somerenaar-70-patronen-gevonden": {
    "titel": "Gewonde man bij spoor in Nuenen is Somerenaar (70), patronen gevonden",
@@ -20283,7 +20266,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 34,
+   "aantal": 33,
    "fout": ""
   },
   "112Brabant": {
@@ -24063,7 +24046,7 @@
    "gem": [],
    "datum": "2026-10-08"
   },
-  "ECLI:NL:RVS:2026:5880": {
+  "ECLI:NL:RVS:2026:5876": {
    "gem": [],
    "datum": "2026-10-08"
   },
@@ -24071,25 +24054,9 @@
    "gem": [],
    "datum": "2026-10-08"
   },
-  "ECLI:NL:RVS:2026:5971": {
+  "ECLI:NL:RVS:2026:5981": {
    "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:6002": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:5962": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:5965": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6068": {
-   "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-10-08"
   }
  }
 }
