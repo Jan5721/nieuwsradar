@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "17-12-2026 03:48",
+ "bijgewerkt": "17-12-2026 04:08",
  "items": {
   "https://ditishelmond.nl/extra-koopavond-in-helmond-centrum-op-woensdag-23-december/": {
    "titel": "Extra koopavond in Helmond Centrum op woensdag 23 december",
@@ -5095,6 +5095,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108935647/weer-honderden-gestolen-boodschappen-gevonden-in-een-vakantiehuisje-in-brabant.html": {
+   "titel": "Weer honderden gestolen boodschappen gevonden in een vakantiehuisje in Brabant",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108935647/weer-honderden-gestolen-boodschappen-gevonden-in-een-vakantiehuisje-in-brabant.html",
+   "tekst": "In Noord-Brabant zijn de afgelopen tijd in drie vakantiewoningen in drie verschillende dorpen grote hoeveelheden gestolen boodschappen...",
+   "datum": "2026-12-17T03:00:04+00:00",
+   "eerst_gezien": "2026-12-17T03:04:13.503007+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 04:00"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108932505/weer-heel-veel-gestolen-boodschappen-gevonden-in-vakantiehuis-nu-in-deurne.html": {
    "titel": "Weer heel veel gestolen boodschappen gevonden in vakantiehuis, nu in Deurne",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108932505/weer-heel-veel-gestolen-boodschappen-gevonden-in-vakantiehuis-nu-in-deurne.html",
@@ -5225,23 +5242,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 13:01"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108915112/ossenaar-krijgt-drie-jaar-cel-voor-doden-terminale-schoonvader-in-deurnes-zorgcentrum.html": {
-   "titel": "Ossenaar krijgt drie jaar cel voor doden terminale schoonvader in Deurnes zorgcentrum",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108915112/ossenaar-krijgt-drie-jaar-cel-voor-doden-terminale-schoonvader-in-deurnes-zorgcentrum.html",
-   "tekst": "",
-   "datum": "2026-12-15T11:55:06+00:00",
-   "eerst_gezien": "2026-12-15T11:58:06.220522+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 12:55"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108934035/waarom-asten-en-someren-een-eigen-winkeltje-wifi-en-extra-veiligheid-regelen-voor-de-asielopvang.html": {
    "titel": "Waarom Asten en Someren een eigen winkeltje, wifi en extra veiligheid regelen voor de asielopvang",
@@ -6218,23 +6218,6 @@
    "prio": true,
    "tijd": "16-12 02:21"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#161226021649a2deurnerit149954": {
-   "titel": "A2 Deurne Rit: 149954",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226021649a2deurnerit149954",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-16T02:16:49+01:00",
-   "eerst_gezien": "2026-12-16T01:32:38.631303+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "16-12 02:16"
-  },
   "https://112brabant.nl/2026/12/15/video/man-zwaargewond-bij-mogelijk-schietincident-forensische-opsporing-doet-onderzoek/": {
    "titel": "Man zwaargewond bij mogelijk schietincident, Forensische Opsporing doet onderzoek",
    "link": "https://112brabant.nl/2026/12/15/video/man-zwaargewond-bij-mogelijk-schietincident-forensische-opsporing-doet-onderzoek/",
@@ -6251,6 +6234,40 @@
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 16:10"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108915112/ossenaar-krijgt-drie-jaar-cel-voor-doden-terminale-schoonvader-in-deurnes-zorgcentrum.html": {
+   "titel": "Ossenaar krijgt drie jaar cel voor doden terminale schoonvader in Deurnes zorgcentrum",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108915112/ossenaar-krijgt-drie-jaar-cel-voor-doden-terminale-schoonvader-in-deurnes-zorgcentrum.html",
+   "tekst": "",
+   "datum": "2026-12-15T11:55:06+00:00",
+   "eerst_gezien": "2026-12-15T11:58:06.220522+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "15-12 12:55"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#161226021649a2deurnerit149954": {
+   "titel": "A2 Deurne Rit: 149954",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226021649a2deurnerit149954",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-16T02:16:49+01:00",
+   "eerst_gezien": "2026-12-16T01:32:38.631303+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "16-12 02:16"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108930627/bijna-heel-brabant-kiest-voor-bohemian-rhapsody-in-de-top-2000-behalve-in-deze-vier-gemeenten.html": {
    "titel": "Bijna heel Brabant kiest voor Bohemian Rhapsody in de Top 2000, behalve in deze vier gemeenten",
@@ -18816,7 +18833,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 43,
+   "aantal": 42,
    "fout": ""
   },
   "112Brabant": {
@@ -22556,7 +22573,35 @@
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:745": {
+   "gem": [],
+   "datum": "2026-02-11"
+  },
+  "ECLI:NL:RVS:2026:1814": {
+   "gem": [],
+   "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:629": {
+   "gem": [],
+   "datum": "2026-02-04"
+  },
+  "ECLI:NL:RVS:2026:2964": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:2971": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:3004": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
   "ECLI:NL:RVS:2026:2721": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2722": {
    "gem": [],
    "datum": "2026-05-19"
   },
@@ -22564,45 +22609,29 @@
    "gem": [],
    "datum": "2026-05-19"
   },
+  "ECLI:NL:RVS:2026:2788": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
   "ECLI:NL:RVS:2026:2793": {
    "gem": [],
    "datum": "2026-05-19"
   },
-  "ECLI:NL:RVS:2026:2872": {
+  "ECLI:NL:RVS:2026:2810": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2811": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2820": {
    "gem": [],
    "datum": "2026-05-20"
   },
-  "ECLI:NL:RVS:2026:2843": {
+  "ECLI:NL:RVS:2026:2822": {
    "gem": [],
-   "datum": "2026-05-21"
-  },
-  "ECLI:NL:RVS:2026:3022": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2024:5481": {
-   "gem": [],
-   "datum": "2024-11-20"
-  },
-  "ECLI:NL:RVS:2024:4624": {
-   "gem": [],
-   "datum": "2024-11-13"
-  },
-  "ECLI:NL:RVS:2026:6130": {
-   "gem": [],
-   "datum": "2026-10-19"
-  },
-  "ECLI:NL:RVS:2026:5333": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5372": {
-   "gem": [],
-   "datum": "2026-09-11"
-  },
-  "ECLI:NL:RVS:2026:4730": {
-   "gem": [],
-   "datum": "2026-08-12"
+   "datum": "2026-05-20"
   }
  }
 }
