@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "17-12-2026 04:26",
+ "bijgewerkt": "17-12-2026 04:45",
  "items": {
   "https://ditishelmond.nl/extra-koopavond-in-helmond-centrum-op-woensdag-23-december/": {
    "titel": "Extra koopavond in Helmond Centrum op woensdag 23 december",
@@ -5504,6 +5504,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#171226043755a2helmondrit150403": {
+   "titel": "A2 Helmond Rit: 150403",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#171226043755a2helmondrit150403",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-17T04:37:55+01:00",
+   "eerst_gezien": "2026-12-17T03:42:15.869738+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "17-12 04:37"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#171226041121a2helmondrit150400": {
    "titel": "A2 Helmond Rit: 150400",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#171226041121a2helmondrit150400",
@@ -5516,7 +5533,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "17-12 04:11"
@@ -18850,7 +18867,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 42,
+   "aantal": 43,
    "fout": ""
   },
   "112Brabant": {
@@ -22634,29 +22651,25 @@
    "gem": [],
    "datum": "2026-05-19"
   },
-  "ECLI:NL:RVS:2026:2811": {
+  "ECLI:NL:RVS:2026:2793": {
    "gem": [],
    "datum": "2026-05-19"
   },
-  "ECLI:NL:RVS:2026:2812": {
+  "ECLI:NL:RVS:2026:2806": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2810": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2811": {
    "gem": [],
    "datum": "2026-05-19"
   },
   "ECLI:NL:RVS:2026:2820": {
    "gem": [],
    "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2822": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2876": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2843": {
-   "gem": [],
-   "datum": "2026-05-21"
   }
  }
 }
