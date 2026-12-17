@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "17-12-2026 04:08",
+ "bijgewerkt": "17-12-2026 04:26",
  "items": {
   "https://ditishelmond.nl/extra-koopavond-in-helmond-centrum-op-woensdag-23-december/": {
    "titel": "Extra koopavond in Helmond Centrum op woensdag 23 december",
@@ -5107,7 +5107,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 04:00"
@@ -5503,6 +5503,23 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#171226041121a2helmondrit150400": {
+   "titel": "A2 Helmond Rit: 150400",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#171226041121a2helmondrit150400",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-17T04:11:21+01:00",
+   "eerst_gezien": "2026-12-17T03:23:38.586177+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "17-12 04:11"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#171226031016a2helmondrit150394": {
    "titel": "A2 Helmond Rit: 150394",
@@ -6201,23 +6218,6 @@
    "prio": false,
    "tijd": "16-12 08:11"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#161226022150a0deurnerit149955": {
-   "titel": "A0 Deurne Rit: 149955",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226022150a0deurnerit149955",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-16T02:21:50+01:00",
-   "eerst_gezien": "2026-12-16T01:32:38.631303+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "16-12 02:21"
-  },
   "https://112brabant.nl/2026/12/15/video/man-zwaargewond-bij-mogelijk-schietincident-forensische-opsporing-doet-onderzoek/": {
    "titel": "Man zwaargewond bij mogelijk schietincident, Forensische Opsporing doet onderzoek",
    "link": "https://112brabant.nl/2026/12/15/video/man-zwaargewond-bij-mogelijk-schietincident-forensische-opsporing-doet-onderzoek/",
@@ -6234,6 +6234,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 16:10"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#161226022150a0deurnerit149955": {
+   "titel": "A0 Deurne Rit: 149955",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226022150a0deurnerit149955",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-16T02:21:50+01:00",
+   "eerst_gezien": "2026-12-16T01:32:38.631303+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "16-12 02:21"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108915112/ossenaar-krijgt-drie-jaar-cel-voor-doden-terminale-schoonvader-in-deurnes-zorgcentrum.html": {
    "titel": "Ossenaar krijgt drie jaar cel voor doden terminale schoonvader in Deurnes zorgcentrum",
@@ -22613,15 +22630,15 @@
    "gem": [],
    "datum": "2026-05-19"
   },
-  "ECLI:NL:RVS:2026:2793": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2810": {
+  "ECLI:NL:RVS:2026:2789": {
    "gem": [],
    "datum": "2026-05-19"
   },
   "ECLI:NL:RVS:2026:2811": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2812": {
    "gem": [],
    "datum": "2026-05-19"
   },
@@ -22632,6 +22649,14 @@
   "ECLI:NL:RVS:2026:2822": {
    "gem": [],
    "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2876": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2843": {
+   "gem": [],
+   "datum": "2026-05-21"
   }
  }
 }
