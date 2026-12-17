@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "17-12-2026 03:09",
+ "bijgewerkt": "17-12-2026 03:28",
  "items": {
   "https://ditishelmond.nl/extra-koopavond-in-helmond-centrum-op-woensdag-23-december/": {
    "titel": "Extra koopavond in Helmond Centrum op woensdag 23 december",
@@ -5504,6 +5504,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#171226031016a2helmondrit150394": {
+   "titel": "A2 Helmond Rit: 150394",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#171226031016a2helmondrit150394",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-17T03:10:16+01:00",
+   "eerst_gezien": "2026-12-17T02:25:09.503748+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "17-12 03:10"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#161226231444a2helmondrit150366": {
    "titel": "A2 Helmond Rit: 150366",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226231444a2helmondrit150366",
@@ -9520,40 +9537,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 20:30"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#151226031029a2deurnerit149488": {
-   "titel": "A2 Deurne Rit: 149488",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226031029a2deurnerit149488",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-15T03:10:29+01:00",
-   "eerst_gezien": "2026-12-15T02:14:41.366453+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "15-12 03:10"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#151226030703a1helmondrit149487": {
-   "titel": "A1 Helmond Rit: 149487",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#151226030703a1helmondrit149487",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-15T03:07:03+01:00",
-   "eerst_gezien": "2026-12-15T02:14:41.366453+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "15-12 03:07"
   },
   "https://www.ed.nl/nuenen-gerwen-en-nederwetten/live-zwaargewonde-man-aangetroffen-op-snelfietspad-tussen-eindhoven-en-nuenen-werd-mogelijk-beschoten~afe7172e/": {
    "titel": "LIVE | Zwaargewonde man aangetroffen op snelfietspad tussen Eindhoven en Nuenen, werd mogelijk beschoten",
@@ -18833,7 +18816,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 42,
+   "aantal": 43,
    "fout": ""
   },
   "112Brabant": {
@@ -22613,6 +22596,14 @@
    "gem": [],
    "datum": "2026-05-19"
   },
+  "ECLI:NL:RVS:2026:2789": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2793": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
   "ECLI:NL:RVS:2026:2806": {
    "gem": [],
    "datum": "2026-05-19"
@@ -22620,14 +22611,6 @@
   "ECLI:NL:RVS:2026:2812": {
    "gem": [],
    "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2823": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2874": {
-   "gem": [],
-   "datum": "2026-05-20"
   }
  }
 }
