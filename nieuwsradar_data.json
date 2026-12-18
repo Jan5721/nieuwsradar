@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "18-12-2026 17:06",
+ "bijgewerkt": "18-12-2026 17:26",
  "items": {
   "https://ditishelmond.nl/video-garolus-glazen-huis-haalt-meer-dan-53-000-euro-op/": {
    "titel": "[VIDEO] Garolus Glazen Huis haalt meer dan 53.000 euro op",
@@ -481,7 +481,7 @@
   "https://dmgdeurne.nl/brand-in-papiercontainer-bij-bedrijf-aan-vuurijzer-in-deurne-snel-geblust/": {
    "titel": "Brand in papiercontainer bij bedrijf aan Vuurijzer in Deurne snel geblust",
    "link": "https://dmgdeurne.nl/brand-in-papiercontainer-bij-bedrijf-aan-vuurijzer-in-deurne-snel-geblust/",
-   "tekst": "De brandweer heeft vrijdagochtend een beginnende brand in een papiercontainer aan de Vuurijzer in Deurne snel weten te blussen. Het is nog duidelijk hoe het materiaal vlam heeft kunnen vatten. De container van het bedrijf XXL Nutrition stond klaar om opgehaald en weggebracht te …",
+   "tekst": "De brandweer heeft vrijdagochtend een beginnende brand in een papiercontainer aan de Vuurijzer in Deurne snel weten te blussen. Het is nog niet duidelijk hoe het materiaal vlam heeft kunnen vatten. De container van het bedrijf XXL Nutrition stond klaar om opgehaald en …",
    "datum": "2026-12-18T10:08:00+00:00",
    "eerst_gezien": "2026-12-18T10:12:27.019307+00:00",
    "bron": "DMG Deurne",
@@ -865,7 +865,7 @@
    ],
    "soort": "omroep Siris",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "datum_bron": true,
@@ -1867,6 +1867,23 @@
    "prio": false,
    "tijd": "14-12 09:12"
   },
+  "https://www.ed.nl/helmond/zwaar-illegaal-vuurwerk-gevonden-op-zolder-in-helmond-na-anonieme-tip~a7216457/": {
+   "titel": "Zwaar illegaal vuurwerk gevonden op zolder in Helmond na anonieme tip",
+   "link": "https://www.ed.nl/helmond/zwaar-illegaal-vuurwerk-gevonden-op-zolder-in-helmond-na-anonieme-tip~a7216457/",
+   "tekst": "Op de zolder van een woning in Helmond hebben politieagenten zwaar illegaal vuurwerk gevonden. De politie is vrijdag de woning aan de Bisschop Herincxstraat binnengegaan na een anonieme tip over het verhandelen van illegaal vuurwerk.",
+   "datum": "2026-12-18T16:05:30+00:00",
+   "eerst_gezien": "2026-12-18T16:21:56.402050+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 17:05"
+  },
   "https://www.ed.nl/deurne/deurne-kiest-voor-duurdere-vuilnisrekening-ondanks-verzet-van-de-vvd~ab5dbeb11/": {
    "titel": "Deurne kiest voor duurdere vuilnisrekening, ondanks verzet van de VVD",
    "link": "https://www.ed.nl/deurne/deurne-kiest-voor-duurdere-vuilnisrekening-ondanks-verzet-van-de-vvd~ab5dbeb11/",
@@ -2006,23 +2023,6 @@
    "prio": false,
    "tijd": "18-12 06:00"
   },
-  "https://www.ed.nl/someren/van-kleuters-tot-groep-8-aan-een-tafel-in-een-restaurant-dit-schooluitje-vergeten-deze-somerense-kinderen-niet-snel~a72a95ec/": {
-   "titel": "Van kleuters tot groep 8 aan één tafel in een restaurant: dit schooluitje vergeten deze Somerense kinderen niet snel",
-   "link": "https://www.ed.nl/someren/van-kleuters-tot-groep-8-aan-een-tafel-in-een-restaurant-dit-schooluitje-vergeten-deze-somerense-kinderen-niet-snel~a72a95ec/",
-   "tekst": "De open haard knispert, de kaarsen branden. Als de kinderen van basisschool De Diamant uit Someren pannenkoekenrestaurant Herberghe de Coeckepanne binnenkomen, kijken ze hun ogen uit.",
-   "datum": "2026-12-17T17:59:19+00:00",
-   "eerst_gezien": "2026-12-17T18:16:06.245283+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 18:59"
-  },
   "https://www.ed.nl/deurne/kunstenaar-stefan-bleekrode-ontmoet-bezoekers-tijdens-meet-and-greet-in-deurne~a20d9404/": {
    "titel": "Kunstenaar Stefan Bleekrode ontmoet bezoekers tijdens meet-and-greet in Deurne",
    "link": "https://www.ed.nl/deurne/kunstenaar-stefan-bleekrode-ontmoet-bezoekers-tijdens-meet-and-greet-in-deurne~a20d9404/",
@@ -2159,23 +2159,6 @@
    "prio": false,
    "tijd": "17-12 10:08"
   },
-  "https://www.ed.nl/helmond/kerstelfjes-rendieren-en-meer-zo-ziet-santas-village-in-helmond-eruit-video~a7930b28/": {
-   "titel": "Kerstelfjes, rendieren en meer: zo ziet Santa’s Village in Helmond eruit (video)",
-   "link": "https://www.ed.nl/helmond/kerstelfjes-rendieren-en-meer-zo-ziet-santas-village-in-helmond-eruit-video~a7930b28/",
-   "tekst": "Hoe ziet de slaapkamer van de kerstman eruit? En waar staan de rendieren te wachten tot ze de lucht in mogen? In Santa’s Village in de Elzas Passage kun je het met eigen ogen bekijken. Wij maakten al een ommetje door het tijdelijke kerstdorp.",
-   "datum": "2026-12-17T09:00:08+00:00",
-   "eerst_gezien": "2026-12-17T09:00:19.606638+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 10:00"
-  },
   "https://www.ed.nl/asten/kinderartiest-rolando-brengt-kerstshow-met-goocheltrucs-naar-museum-klok-en-peel-in-asten~a9bd6b9b/": {
    "titel": "Kinderartiest Rolando brengt kerstshow met goocheltrucs naar Museum Klok & Peel in Asten",
    "link": "https://www.ed.nl/asten/kinderartiest-rolando-brengt-kerstshow-met-goocheltrucs-naar-museum-klok-en-peel-in-asten~a9bd6b9b/",
@@ -2209,6 +2192,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 07:45"
+  },
+  "https://www.ed.nl/someren/van-kleuters-tot-groep-8-aan-een-tafel-in-een-restaurant-dit-schooluitje-vergeten-deze-somerense-kinderen-niet-snel~a72a95ec/": {
+   "titel": "Van kleuters tot groep 8 aan één tafel in een restaurant: dit schooluitje vergeten deze Somerense kinderen niet snel",
+   "link": "https://www.ed.nl/someren/van-kleuters-tot-groep-8-aan-een-tafel-in-een-restaurant-dit-schooluitje-vergeten-deze-somerense-kinderen-niet-snel~a72a95ec/",
+   "tekst": "De open haard knispert, de kaarsen branden. Als de kinderen van basisschool De Diamant uit Someren pannenkoekenrestaurant Herberghe de Coeckepanne binnenkomen, kijken ze hun ogen uit.",
+   "datum": "2026-12-17T17:59:19+00:00",
+   "eerst_gezien": "2026-12-17T18:16:06.245283+00:00",
+   "bron": "ED Asten",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 18:59"
   },
   "https://www.ed.nl/asten/stroomnet-in-asten-is-rond-etenstijd-55-procent-drukker-dan-gemiddeld-zo-piekt-het-in-jouw-buurt~a9b63bed/": {
    "titel": "Stroomnet in Asten is rond etenstijd 55 procent drukker dan gemiddeld: zo piekt het in jouw buurt",
@@ -2261,6 +2261,23 @@
    "prio": false,
    "tijd": "18-12 11:04"
   },
+  "https://www.omroepbrabant.nl/nieuws/6039824/meer-dan-27-kilo-zwaar-illegaal-vuurwerk-gevonden-in-huis-in-helmond": {
+   "titel": "Meer dan 27 kilo zwaar illegaal vuurwerk gevonden in huis in Helmond",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039824/meer-dan-27-kilo-zwaar-illegaal-vuurwerk-gevonden-in-huis-in-helmond",
+   "tekst": "In een huis aan de Bisschop Herincxstraat in Helmond is vrijdagmiddag meer dan 27 kilo zwaar illegaal vuurwerk gevonden. Zo lagen er onder andere 22 grote shells en 18 kleinere shell. Dat is zwaar illegaal categorie F4 vuurwerk. De politie kreeg een anonieme tip dat er op de …",
+   "datum": "2026-12-18T15:52:57+00:00",
+   "eerst_gezien": "2026-12-18T16:21:56.402050+00:00",
+   "bron": "Omroep Brabant",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 16:52"
+  },
   "https://www.omroepbrabant.nl/nieuws/6039809/vrijwilligers-lassen-festiviteiten-af-na-vernieling-van-kerstboom-in-deurne": {
    "titel": "Vrijwilligers lassen festiviteiten af na vernieling van kerstboom in Deurne",
    "link": "https://www.omroepbrabant.nl/nieuws/6039809/vrijwilligers-lassen-festiviteiten-af-na-vernieling-van-kerstboom-in-deurne",
@@ -2295,10 +2312,27 @@
    "prio": false,
    "tijd": "18-12 11:27"
   },
+  "https://www.omroepbrabant.nl/nieuws/6039824/politie-vindt-275-kilo-zwaar-illegaal-vuurwerk-in-huis-in-helmond": {
+   "titel": "Politie vindt 27,5 kilo zwaar illegaal vuurwerk in huis in Helmond",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039824/politie-vindt-275-kilo-zwaar-illegaal-vuurwerk-in-huis-in-helmond",
+   "tekst": "",
+   "datum": "2026-12-18T16:21:56.402050+00:00",
+   "eerst_gezien": "2026-12-18T16:21:56.402050+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 17:21"
+  },
   "https://www.omroepbrabant.nl/nieuws/6039787/helmond-legt-vast-hoe-inwoners-kunnen-meepraten": {
    "titel": "Helmond legt vast hoe inwoners kunnen meepraten",
    "link": "https://www.omroepbrabant.nl/nieuws/6039787/helmond-legt-vast-hoe-inwoners-kunnen-meepraten",
-   "tekst": "",
+   "tekst": "De Helmondse participatieverordening is vanaf eind 2026 van kracht. Daarin staat hoe de gemeente inwoners, verenigingen, maatschappelijke organisaties en ondernemers betrekt bij plannen en beleid.",
    "datum": "2026-12-18T13:28:29.070870+00:00",
    "eerst_gezien": "2026-12-18T13:28:29.070870+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -2332,7 +2366,7 @@
   "https://www.omroepbrabant.nl/nieuws/6039662/helmond-houdt-pfas-verdachte-plekken-in-de-gaten": {
    "titel": "Helmond houdt PFAS-verdachte plekken in de gaten",
    "link": "https://www.omroepbrabant.nl/nieuws/6039662/helmond-houdt-pfas-verdachte-plekken-in-de-gaten",
-   "tekst": "De gemeente Helmond heeft geen aanwijzingen dat bekende plekken waar mogelijk met PFAS is gewerkt risico’s vormen voor mensen, dieren of planten. De gemeente laat onderzoek doen en houdt bij werkzaamheden en vergunningen rekening met de …",
+   "tekst": "",
    "datum": "2026-12-17T17:57:18.213585+00:00",
    "eerst_gezien": "2026-12-17T17:57:18.213585+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -2345,23 +2379,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 18:57"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6039402/roel-pakt-zijn-huis-in-tegen-kou-en-hitte-net-als-veel-andere-brabanders": {
-   "titel": "Roel pakt zijn huis in tegen kou én hitte, net als veel andere Brabanders",
-   "link": "https://www.omroepbrabant.nl/nieuws/6039402/roel-pakt-zijn-huis-in-tegen-kou-en-hitte-net-als-veel-andere-brabanders",
-   "tekst": "",
-   "datum": "2026-12-17T18:16:06.245283+00:00",
-   "eerst_gezien": "2026-12-17T18:16:06.245283+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 19:16"
   },
   "https://www.omroepbrabant.nl/nieuws/6039506/woning-aan-schutterslaan-in-helmond-mag-worden-uitgebreid": {
    "titel": "Woning aan Schutterslaan in Helmond mag worden uitgebreid helmond",
@@ -2413,6 +2430,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 10:17"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6039402/roel-pakt-zijn-huis-in-tegen-kou-en-hitte-net-als-veel-andere-brabanders": {
+   "titel": "Roel pakt zijn huis in tegen kou én hitte, net als veel andere Brabanders",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039402/roel-pakt-zijn-huis-in-tegen-kou-en-hitte-net-als-veel-andere-brabanders",
+   "tekst": "",
+   "datum": "2026-12-17T18:16:06.245283+00:00",
+   "eerst_gezien": "2026-12-17T18:16:06.245283+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 19:16"
   },
   "https://www.omroepbrabant.nl/nieuws/6039609/nepagent-20-maakt-ouderen-geld-en-sieraden-afhandig-2-jaar-cel": {
    "titel": "Nepagent (20) maakt ouderen geld en sieraden afhandig: 2 jaar cel",
@@ -2787,23 +2821,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 09:10"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6037589/sinterklaas-weg-kerstboom-erin-zoektocht-naar-perfecte-boom-is-begonnen": {
-   "titel": "Sinterklaas weg, kerstboom erin: zoektocht naar perfecte boom is begonnen",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037589/sinterklaas-weg-kerstboom-erin-zoektocht-naar-perfecte-boom-is-begonnen",
-   "tekst": "6 december 2026 Sinterklaas heeft net zijn hielen gelicht, waardoor er voor liefhebbers alle ruimte is om zich over te geven aan de volgende traditie: het in huis halen van de kerstboom. In het Helmondse kerstbomenbos werd zondag al volop …",
-   "datum": "2026-12-13T15:58:49.790526+00:00",
-   "eerst_gezien": "2026-12-13T15:58:49.790526+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "13-12 16:58"
   },
   "https://www.omroepbrabant.nl/nieuws/6039770/brand-in-container-met-papier-in-deurne": {
    "titel": "Brand in container met papier in Deurne",
@@ -5406,6 +5423,22 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108952795/zwaar-illegaal-vuurwerk-gevonden-op-zolder-in-helmond-na-anonieme-tip.html": {
+   "titel": "Zwaar illegaal vuurwerk gevonden op zolder in Helmond na anonieme tip",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108952795/zwaar-illegaal-vuurwerk-gevonden-op-zolder-in-helmond-na-anonieme-tip.html",
+   "tekst": "",
+   "datum": "2026-12-18T16:19:03+00:00",
+   "eerst_gezien": "2026-12-18T16:21:56.402050+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108952548/vlak-voor-de-jaarafsluiting-blikt-psv-trainer-bosz-terug-op-de-eerste-seizoenshelft-trots-want-dit-is-niet-vanzelfsprekend.html": {
    "titel": "Vlak voor de `jaarafsluiting` blikt PSV-trainer Bosz terug op de eerste seizoenshelft: `Trots, want dit is niet vanzelfsprekend`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108952548/vlak-voor-de-jaarafsluiting-blikt-psv-trainer-bosz-terug-op-de-eerste-seizoenshelft-trots-want-dit-is-niet-vanzelfsprekend.html",
@@ -5418,7 +5451,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 16:49"
@@ -5435,7 +5468,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 16:49"
@@ -5624,56 +5657,6 @@
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108951407/potentieel-pfas-verdachte-locaties-helmond.html",
    "tekst": "PFAS komt op veel plekken in Nederland voor. Daarom houdt de gemeente Helmond goed in de gaten waar PFAS mogelijk aanwezig is. Dit doen...",
    "datum": "2026-12-18T13:51:02+00:00",
-   "eerst_gezien": "2026-12-18T14:06:02.343062+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108951389/ondernemers-in-eindhovens-centrum-stemmen-voor-verlenging-samenwerking.html": {
-   "titel": "Ondernemers in Eindhovens centrum stemmen voor verlenging samenwerking",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951389/ondernemers-in-eindhovens-centrum-stemmen-voor-verlenging-samenwerking.html",
-   "tekst": "",
-   "datum": "2026-12-18T13:49:08+00:00",
-   "eerst_gezien": "2026-12-18T14:06:02.343062+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 14:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108951387/psv-mist-geblesseerde-verdediger-yarek-gasiorowski-tegen-pec-zwolle.html": {
-   "titel": "PSV mist geblesseerde verdediger Yarek Gasiorowski tegen PEC Zwolle",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951387/psv-mist-geblesseerde-verdediger-yarek-gasiorowski-tegen-pec-zwolle.html",
-   "tekst": "",
-   "datum": "2026-12-18T13:49:08+00:00",
-   "eerst_gezien": "2026-12-18T14:06:02.343062+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 14:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108951381/ondernemers-in-eindhovens-centrum-stemmen-voor-verlenging-samenwerking.html": {
-   "titel": "Ondernemers in Eindhovens centrum stemmen voor verlenging samenwerking",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951381/ondernemers-in-eindhovens-centrum-stemmen-voor-verlenging-samenwerking.html",
-   "tekst": "",
-   "datum": "2026-12-18T13:49:07+00:00",
    "eerst_gezien": "2026-12-18T14:06:02.343062+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
@@ -6230,6 +6213,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#181226171124a2helmondrit151198": {
+   "titel": "A2 Helmond Rit: 151198",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#181226171124a2helmondrit151198",
+   "tekst": "Ambulance 22-121 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-18T17:11:24+01:00",
+   "eerst_gezien": "2026-12-18T16:21:56.402050+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "18-12 17:11"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#181226164121a2astenrit151182": {
    "titel": "A2 Asten Rit: 151182",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#181226164121a2astenrit151182",
@@ -6621,6 +6621,107 @@
    "prio": false,
    "tijd": "18-12 03:39"
   },
+  "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/": {
+   "titel": "Papiercontainer vliegt in brand bij XXL Nutrition",
+   "link": "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/",
+   "tekst": "DEURNE – Bij het bedrijf XXL Nutrition in Deurne brak vrijdag brand uit in een papiercontainer. De container stond op een vrachtwagen en zou worden afgevoerd toen de brand werd ontdekt.",
+   "datum": "2026-12-18T10:48:02+00:00",
+   "eerst_gezien": "2026-12-18T10:53:12.995049+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 11:48"
+  },
+  "https://www.ed.nl/helmond/kerstelfjes-rendieren-en-meer-zo-ziet-santas-village-in-helmond-eruit-video~a7930b28/": {
+   "titel": "Kerstelfjes, rendieren en meer: zo ziet Santa’s Village in Helmond eruit (video)",
+   "link": "https://www.ed.nl/helmond/kerstelfjes-rendieren-en-meer-zo-ziet-santas-village-in-helmond-eruit-video~a7930b28/",
+   "tekst": "Hoe ziet de slaapkamer van de kerstman eruit? En waar staan de rendieren te wachten tot ze de lucht in mogen? In Santa’s Village in de Elzas Passage kun je het met eigen ogen bekijken. Wij maakten al een ommetje door het tijdelijke kerstdorp.",
+   "datum": "2026-12-17T09:00:08+00:00",
+   "eerst_gezien": "2026-12-17T09:00:19.606638+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 10:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6037589/sinterklaas-weg-kerstboom-erin-zoektocht-naar-perfecte-boom-is-begonnen": {
+   "titel": "Sinterklaas weg, kerstboom erin: zoektocht naar perfecte boom is begonnen",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037589/sinterklaas-weg-kerstboom-erin-zoektocht-naar-perfecte-boom-is-begonnen",
+   "tekst": "6 december 2026 Sinterklaas heeft net zijn hielen gelicht, waardoor er voor liefhebbers alle ruimte is om zich over te geven aan de volgende traditie: het in huis halen van de kerstboom. In het Helmondse kerstbomenbos werd zondag al volop …",
+   "datum": "2026-12-13T15:58:49.790526+00:00",
+   "eerst_gezien": "2026-12-13T15:58:49.790526+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "13-12 16:58"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108951389/ondernemers-in-eindhovens-centrum-stemmen-voor-verlenging-samenwerking.html": {
+   "titel": "Ondernemers in Eindhovens centrum stemmen voor verlenging samenwerking",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951389/ondernemers-in-eindhovens-centrum-stemmen-voor-verlenging-samenwerking.html",
+   "tekst": "",
+   "datum": "2026-12-18T13:49:08+00:00",
+   "eerst_gezien": "2026-12-18T14:06:02.343062+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 14:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108951387/psv-mist-geblesseerde-verdediger-yarek-gasiorowski-tegen-pec-zwolle.html": {
+   "titel": "PSV mist geblesseerde verdediger Yarek Gasiorowski tegen PEC Zwolle",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951387/psv-mist-geblesseerde-verdediger-yarek-gasiorowski-tegen-pec-zwolle.html",
+   "tekst": "",
+   "datum": "2026-12-18T13:49:08+00:00",
+   "eerst_gezien": "2026-12-18T14:06:02.343062+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 14:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108951381/ondernemers-in-eindhovens-centrum-stemmen-voor-verlenging-samenwerking.html": {
+   "titel": "Ondernemers in Eindhovens centrum stemmen voor verlenging samenwerking",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951381/ondernemers-in-eindhovens-centrum-stemmen-voor-verlenging-samenwerking.html",
+   "tekst": "",
+   "datum": "2026-12-18T13:49:07+00:00",
+   "eerst_gezien": "2026-12-18T14:06:02.343062+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#181226004210a2deurnerit150820": {
    "titel": "A2 Deurne Rit: 150820",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#181226004210a2deurnerit150820",
@@ -6654,23 +6755,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "17-12 23:22"
-  },
-  "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/": {
-   "titel": "Papiercontainer vliegt in brand bij XXL Nutrition",
-   "link": "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/",
-   "tekst": "DEURNE – Bij het bedrijf XXL Nutrition in Deurne brak vrijdag brand uit in een papiercontainer. De container stond op een vrachtwagen en zou worden afgevoerd toen de brand werd ontdekt.",
-   "datum": "2026-12-18T10:48:02+00:00",
-   "eerst_gezien": "2026-12-18T10:53:12.995049+00:00",
-   "bron": "112Brabant",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112-nieuws",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 11:48"
   },
   "https://siris.nl/nieuws/artikel/fotos-vrienden-van-de-koepelkerk-ontfermen-zich-over-kerk-wilde-bijzonder-uitpakken": {
    "titel": "[FOTO'S] Vrienden van de Koepelkerk ontfermen zich over kerk: 'Wilde bijzonder uitpakken'",
@@ -9480,23 +9564,6 @@
    "prio": false,
    "tijd": "17-12 03:10"
   },
-  "https://www.omroepbrabant.nl/nieuws/6037480/helmondse-horecabaas-onder-vuur-om-niet-betalen-salarissen-en-rekeningen": {
-   "titel": "Helmondse horecabaas onder vuur om niet betalen salarissen en rekeningen",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037480/helmondse-horecabaas-onder-vuur-om-niet-betalen-salarissen-en-rekeningen",
-   "tekst": "4 december 2026 Een groep oud-medewerkers is boos op de Helmondse horecaondernemer Björn van de Brug, die meerdere zaken heeft in de binnenstad. Volgens hen hebben ze achterstallig salaris tegoed. Ook twee leveranciers zeggen dat ze …",
-   "datum": "2026-12-11T16:11:15.597467+00:00",
-   "eerst_gezien": "2026-12-11T16:11:15.597467+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 17:11"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108940624/man-zonder-rijbewijs-32-rijdt-helmonder-aan-taakstraf-en-geldboete-dreigen.html": {
    "titel": "Man zonder rijbewijs (32) rijdt Helmonder aan; taakstraf en geldboete dreigen",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108940624/man-zonder-rijbewijs-32-rijdt-helmonder-aan-taakstraf-en-geldboete-dreigen.html",
@@ -10623,23 +10690,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#161226171901a2deurnerit150273": {
-   "titel": "A2 Deurne Rit: 150273",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226171901a2deurnerit150273",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-16T17:19:01+01:00",
-   "eerst_gezien": "2026-12-16T16:21:51.571716+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "16-12 17:19"
   },
   "https://ditishelmond.nl/trust-advocaten-en-aben-slag-advocaten-bundelen-hun-krachten-in-helmond/": {
    "titel": "Trust Advocaten en Aben & Slag Advocaten bundelen hun krachten in Helmond",
@@ -17413,22 +17463,6 @@
    "prio": false,
    "tijd": "13-12 19:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108878785/samenscholingsverbod-voor-jongeren-in-wijk-deurne-na-hardnekkige-overlast.html": {
-   "titel": "Samenscholingsverbod voor jongeren in wijk Deurne na hardnekkige overlast",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108878785/samenscholingsverbod-voor-jongeren-in-wijk-deurne-na-hardnekkige-overlast.html",
-   "tekst": "",
-   "datum": "2026-12-11T16:19:03+00:00",
-   "eerst_gezien": "2026-12-11T16:29:12.999426+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.ed.nl/asten/buren-met-elkaar-overhoop-om-zwembad-in-tuin-dit-komt-nooit-meer-goed~a091d3a3/": {
    "titel": "Buren met elkaar overhoop om zwembad in tuin: ‘Dit komt nooit meer goed’",
    "link": "https://www.ed.nl/asten/buren-met-elkaar-overhoop-om-zwembad-in-tuin-dit-komt-nooit-meer-goed~a091d3a3/",
@@ -19918,23 +19952,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108878735/hoe-verhoog-je-de-weerbaarheid-van-een-stad-als-het-fout-gaat-weet-wie-je-buren-zijn.html": {
-   "titel": "Hoe verhoog je de weerbaarheid van een stad als het fout gaat' `Weet wie je buren zijn`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108878735/hoe-verhoog-je-de-weerbaarheid-van-een-stad-als-het-fout-gaat-weet-wie-je-buren-zijn.html",
-   "tekst": "",
-   "datum": "2026-12-11T16:13:24+00:00",
-   "eerst_gezien": "2026-12-11T16:29:12.999426+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 17:13"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108879421/man-uit-weert-reed-motorrijder-omver-maar-nu-hebben-ze-een-warme-en-goede-band.html": {
    "titel": "Man uit Weert reed motorrijder omver, maar nu hebben ze een `warme en goede band`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108879421/man-uit-weert-reed-motorrijder-omver-maar-nu-hebben-ze-een-warme-en-goede-band.html",
@@ -19968,22 +19985,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 17:25"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108878698/samenscholingsverbod-voor-jongeren-in-wijk-deurne-na-hardnekkige-overlast.html": {
-   "titel": "Samenscholingsverbod voor jongeren in wijk Deurne na hardnekkige overlast",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108878698/samenscholingsverbod-voor-jongeren-in-wijk-deurne-na-hardnekkige-overlast.html",
-   "tekst": "",
-   "datum": "2026-12-11T16:10:08+00:00",
-   "eerst_gezien": "2026-12-11T16:11:15.597467+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten": {
    "titel": "Zitting: Dwangsom vanwege zwembad zonder vergunning in Asten",
@@ -20053,12 +20054,12 @@
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 9,
+   "aantal": 8,
    "fout": ""
   },
   "ED Asten": {
    "ok": true,
-   "aantal": 3,
+   "aantal": 4,
    "fout": ""
   },
   "ED Someren": {
@@ -20068,7 +20069,7 @@
   },
   "Omroep Brabant": {
    "ok": true,
-   "aantal": 2,
+   "aantal": 3,
    "fout": ""
   },
   "Omroep Brabant lokaal Helmond": {
@@ -20133,7 +20134,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 17,
+   "aantal": 15,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -20153,7 +20154,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 25,
+   "aantal": 24,
    "fout": ""
   },
   "112Brabant": {
@@ -23821,22 +23822,6 @@
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:5234": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:6227": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6326": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6079": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
   "ECLI:NL:RVS:2024:5478": {
    "gem": [],
    "datum": "2024-12-18"
@@ -23853,14 +23838,6 @@
    "gem": [],
    "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:5894": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5494": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5481": {
    "gem": [],
    "datum": "2026-09-16"
@@ -23869,25 +23846,77 @@
    "gem": [],
    "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:5787": {
+  "ECLI:NL:RVS:2026:5793": {
    "gem": [],
    "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:5788": {
+  "ECLI:NL:RVS:2026:6094": {
    "gem": [],
-   "datum": "2026-09-30"
+   "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:2145": {
+  "ECLI:NL:RVS:2026:6134": {
    "gem": [],
-   "datum": "2026-04-22"
-  },
-  "ECLI:NL:RVS:2026:5776": {
-   "gem": [],
-   "datum": "2026-09-30"
+   "datum": "2026-10-21"
   },
   "ECLI:NL:RVS:2026:5857": {
    "gem": [],
    "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5876": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5878": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5885": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5963": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6070": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6074": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6082": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:2964": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:2723": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2858": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:3013": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3056": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:6209": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5371": {
+   "gem": [],
+   "datum": "2026-09-11"
   }
  }
 }
