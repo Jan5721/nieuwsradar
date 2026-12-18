@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "18-12-2026 05:07",
+ "bijgewerkt": "18-12-2026 05:27",
  "items": {
   "https://ditishelmond.nl/nieuwe-mfa-rijpelberg-miljoenen-duurder-zorgen-over-hogere-warmterekening/": {
    "titel": "Nieuwe MFA Rijpelberg miljoenen duurder, zorgen over hogere warmterekening",
@@ -6032,6 +6032,40 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#181226051026a2helmondrit150875": {
+   "titel": "A2 Helmond Rit: 150875",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#181226051026a2helmondrit150875",
+   "tekst": "Ambulance 22-111 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-18T05:10:26+01:00",
+   "eerst_gezien": "2026-12-18T04:22:55.651197+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "18-12 05:10"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#181226050628a2helmondrit150869": {
+   "titel": "A2 Helmond Rit: 150869",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#181226050628a2helmondrit150869",
+   "tekst": "Ambulance 22-109 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-18T05:06:28+01:00",
+   "eerst_gezien": "2026-12-18T04:22:55.651197+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "18-12 05:06"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#181226050146a2helmondrit150867": {
    "titel": "A2 Helmond Rit: 150867",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#181226050146a2helmondrit150867",
@@ -6044,7 +6078,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "18-12 05:01"
@@ -6593,23 +6627,6 @@
    "prio": false,
    "tijd": "17-12 11:29"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#171226110551a1helmondrit150529": {
-   "titel": "A1 Helmond Rit: 150529",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#171226110551a1helmondrit150529",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-17T11:05:51+01:00",
-   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "17-12 11:05"
-  },
   "https://112brabant.nl/2026/12/17/video/28-jarige-man-aangehouden-na-beschieten-brommobiel-met-luchtdrukwapen/": {
    "titel": "28-jarige man aangehouden na beschieten brommobiel met luchtdrukwapen",
    "link": "https://112brabant.nl/2026/12/17/video/28-jarige-man-aangehouden-na-beschieten-brommobiel-met-luchtdrukwapen/",
@@ -6626,6 +6643,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 17:10"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#171226110551a1helmondrit150529": {
+   "titel": "A1 Helmond Rit: 150529",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#171226110551a1helmondrit150529",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-17T11:05:51+01:00",
+   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "17-12 11:05"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#171226104751a2helmondrit150514": {
    "titel": "A2 Helmond Rit: 150514",
@@ -20153,7 +20187,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 34,
+   "aantal": 35,
    "fout": ""
   },
   "112Brabant": {
@@ -23853,49 +23887,17 @@
    "gem": [],
    "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:5857": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
   "ECLI:NL:RVS:2026:5865": {
    "gem": [],
    "datum": "2026-10-07"
   },
-  "ECLI:NL:RVS:2026:5889": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5861": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
-  "ECLI:NL:RVS:2026:5876": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
-  "ECLI:NL:RVS:2026:5878": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
   "ECLI:NL:RVS:2026:5880": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
-  "ECLI:NL:RVS:2026:5885": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
-  "ECLI:NL:RVS:2026:5981": {
    "gem": [],
    "datum": "2026-10-08"
   },
   "ECLI:NL:RVS:2026:5953": {
    "gem": [],
    "datum": "2026-10-09"
-  },
-  "ECLI:NL:RVS:2026:5971": {
-   "gem": [],
-   "datum": "2026-10-12"
   },
   "ECLI:NL:RVS:2026:6002": {
    "gem": [],
@@ -23905,35 +23907,11 @@
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:5962": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:5963": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:5965": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
   "ECLI:NL:RVS:2026:6065": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6068": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
   "ECLI:NL:RVS:2026:6069": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6070": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6071": {
    "gem": [],
    "datum": "2026-10-14"
   },
@@ -23945,145 +23923,49 @@
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6075": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6076": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6082": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6083": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6084": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6096": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6098": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:3962": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3963": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3964": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
   "ECLI:NL:RVS:2026:3965": {
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3970": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:745": {
-   "gem": [],
-   "datum": "2026-02-11"
-  },
-  "ECLI:NL:RVS:2026:1814": {
-   "gem": [],
-   "datum": "2026-04-01"
-  },
-  "ECLI:NL:RVS:2026:629": {
-   "gem": [],
-   "datum": "2026-02-04"
-  },
-  "ECLI:NL:RVS:2026:3004": {
-   "gem": [],
-   "datum": "2026-05-13"
-  },
-  "ECLI:NL:RVS:2026:2721": {
+  "ECLI:NL:RVS:2026:2788": {
    "gem": [],
    "datum": "2026-05-19"
   },
-  "ECLI:NL:RVS:2026:2722": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2723": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2811": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2823": {
+  "ECLI:NL:RVS:2026:2874": {
    "gem": [],
    "datum": "2026-05-20"
   },
-  "ECLI:NL:RVS:2026:2872": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2876": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2944": {
-   "gem": [],
-   "datum": "2026-05-21"
-  },
-  "ECLI:NL:RVS:2026:2934": {
+  "ECLI:NL:RVS:2026:2866": {
    "gem": [],
    "datum": "2026-05-22"
   },
-  "ECLI:NL:RVS:2026:3010": {
+  "ECLI:NL:RVS:2026:3020": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3011": {
+  "ECLI:NL:RVS:2026:3025": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3015": {
+  "ECLI:NL:RVS:2026:6107": {
    "gem": [],
-   "datum": "2026-05-27"
+   "datum": "2026-10-16"
   },
-  "ECLI:NL:RVS:2026:3035": {
+  "ECLI:NL:RVS:2026:5800": {
    "gem": [],
-   "datum": "2026-05-27"
+   "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:3049": {
+  "ECLI:NL:RVS:2026:5311": {
    "gem": [],
-   "datum": "2026-05-27"
+   "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:6019": {
+  "ECLI:NL:RVS:2026:5343": {
    "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:6025": {
+  "ECLI:NL:RVS:2026:5515": {
    "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6043": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:5900": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:6206": {
-   "gem": [],
-   "datum": "2026-10-21"
+   "datum": "2026-09-16"
   }
  }
 }
