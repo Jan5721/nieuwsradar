@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "19-12-2026 00:17",
+ "bijgewerkt": "19-12-2026 00:35",
  "items": {
   "https://ditishelmond.nl/moeizame-zege-helmond-sport-op-jong-az/": {
    "titel": "Moeizame zege Helmond Sport op Jong AZ",
@@ -5384,7 +5384,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5400,7 +5400,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5416,7 +5416,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -6285,6 +6285,23 @@
    "prio": false,
    "tijd": "16-12 23:17"
   },
+  "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/": {
+   "titel": "Papiercontainer vliegt in brand bij XXL Nutrition",
+   "link": "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/",
+   "tekst": "DEURNE – Bij het bedrijf XXL Nutrition in Deurne brak vrijdag brand uit in een papiercontainer. De container stond op een vrachtwagen en zou worden afgevoerd toen de brand werd ontdekt.",
+   "datum": "2026-12-18T10:48:02+00:00",
+   "eerst_gezien": "2026-12-18T10:53:12.995049+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 11:48"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#191226000643a2helmondrit151345": {
    "titel": "A2 Helmond Rit: 151345",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226000643a2helmondrit151345",
@@ -6297,7 +6314,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "19-12 00:06"
@@ -6314,7 +6331,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "19-12 00:01"
@@ -6675,23 +6692,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "18-12 10:56"
-  },
-  "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/": {
-   "titel": "Papiercontainer vliegt in brand bij XXL Nutrition",
-   "link": "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/",
-   "tekst": "DEURNE – Bij het bedrijf XXL Nutrition in Deurne brak vrijdag brand uit in een papiercontainer. De container stond op een vrachtwagen en zou worden afgevoerd toen de brand werd ontdekt.",
-   "datum": "2026-12-18T10:48:02+00:00",
-   "eerst_gezien": "2026-12-18T10:53:12.995049+00:00",
-   "bron": "112Brabant",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112-nieuws",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 11:48"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108954259/motorzaak-in-helmond-stopt-na-bijna-50-jaar-want-de-drie-drijvende-krachten-gaan-met-pensioen.html": {
    "titel": "Motorzaak in Helmond stopt na bijna 50 jaar, want de drie drijvende krachten gaan met pensioen",
@@ -20526,7 +20526,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 23,
+   "aantal": 0,
    "fout": ""
   },
   "112Brabant": {
@@ -24218,10 +24218,6 @@
    "gem": [],
    "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:6328": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
   "ECLI:NL:RVS:2026:5784": {
    "gem": [],
    "datum": "2026-09-30"
@@ -24230,27 +24226,11 @@
    "gem": [],
    "datum": "2026-10-07"
   },
-  "ECLI:NL:RVS:2026:5494": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5481": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5804": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5787": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
   "ECLI:NL:RVS:2026:5793": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5788": {
    "gem": [],
    "datum": "2026-09-30"
   },
@@ -24258,17 +24238,25 @@
    "gem": [],
    "datum": "2020-01-07"
   },
-  "ECLI:NL:RVS:2026:2145": {
+  "ECLI:NL:RVS:2026:6134": {
    "gem": [],
-   "datum": "2026-04-22"
+   "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:6094": {
+  "ECLI:NL:RVS:2026:5889": {
    "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-10-07"
   },
-  "ECLI:NL:RVS:2026:5776": {
+  "ECLI:NL:RVS:2026:5878": {
    "gem": [],
-   "datum": "2026-09-30"
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5885": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5981": {
+   "gem": [],
+   "datum": "2026-10-08"
   }
  }
 }
