@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "18-12-2026 18:03",
+ "bijgewerkt": "18-12-2026 18:23",
  "items": {
   "https://ditishelmond.nl/video-garolus-glazen-huis-haalt-meer-dan-53-000-euro-op/": {
    "titel": "[VIDEO] Garolus Glazen Huis haalt meer dan 53.000 euro op",
@@ -1332,7 +1332,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 18:00"
@@ -1896,7 +1896,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 17:57"
@@ -2040,23 +2040,6 @@
    "prio": false,
    "tijd": "18-12 09:50"
   },
-  "https://www.ed.nl/helmond/helmond-laat-extra-heffing-op-leegstaande-huizen-vallen-kosten-wegen-niet-op-tegen-de-baten~a140273f/": {
-   "titel": "Helmond laat extra heffing op leegstaande huizen vallen: kosten wegen niet op tegen de baten",
-   "link": "https://www.ed.nl/helmond/helmond-laat-extra-heffing-op-leegstaande-huizen-vallen-kosten-wegen-niet-op-tegen-de-baten~a140273f/",
-   "tekst": "Eigenaren van woningen in Helmond die meer dan een jaar leegstaan, krijgen geen extra heffing. Helmond ziet net als andere regiogemeenten af van de zogeheten leegstandsheffing. De kosten wegen momenteel niet op tegen de baten.",
-   "datum": "2026-12-18T05:00:18+00:00",
-   "eerst_gezien": "2026-12-18T05:04:34.795941+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 06:00"
-  },
   "https://www.ed.nl/deurne/kunstenaar-stefan-bleekrode-ontmoet-bezoekers-tijdens-meet-and-greet-in-deurne~a20d9404/": {
    "titel": "Kunstenaar Stefan Bleekrode ontmoet bezoekers tijdens meet-and-greet in Deurne",
    "link": "https://www.ed.nl/deurne/kunstenaar-stefan-bleekrode-ontmoet-bezoekers-tijdens-meet-and-greet-in-deurne~a20d9404/",
@@ -2090,6 +2073,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 11:29"
+  },
+  "https://www.ed.nl/helmond/helmond-laat-extra-heffing-op-leegstaande-huizen-vallen-kosten-wegen-niet-op-tegen-de-baten~a140273f/": {
+   "titel": "Helmond laat extra heffing op leegstaande huizen vallen: kosten wegen niet op tegen de baten",
+   "link": "https://www.ed.nl/helmond/helmond-laat-extra-heffing-op-leegstaande-huizen-vallen-kosten-wegen-niet-op-tegen-de-baten~a140273f/",
+   "tekst": "Eigenaren van woningen in Helmond die meer dan een jaar leegstaan, krijgen geen extra heffing. Helmond ziet net als andere regiogemeenten af van de zogeheten leegstandsheffing. De kosten wegen momenteel niet op tegen de baten.",
+   "datum": "2026-12-18T05:00:18+00:00",
+   "eerst_gezien": "2026-12-18T05:04:34.795941+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 06:00"
   },
   "https://www.ed.nl/helmond/veilig-verkeer-nederland-in-helmond-stopt-verkeersexamens-op-scholen-lijken-door-te-gaan~a88e096f/": {
    "titel": "Veilig Verkeer Nederland in Helmond stopt: verkeersexamens op scholen lijken door te gaan",
@@ -2158,23 +2158,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 16:00"
-  },
-  "https://www.ed.nl/deurne/deurne-start-groot-onderhoud-aan-twee-monumentale-gebouwen-op-de-markt~a068404d/": {
-   "titel": "Deurne start groot onderhoud aan twee monumentale gebouwen op de Markt",
-   "link": "https://www.ed.nl/deurne/deurne-start-groot-onderhoud-aan-twee-monumentale-gebouwen-op-de-markt~a068404d/",
-   "tekst": "De gemeente Deurne begint met groot onderhoud aan twee monumentale gebouwen op de Markt. Het gaat om het historische raadhuis van het Huis voor de samenleving en het voormalige postkantoor, die allebei rijksmonumenten zijn.",
-   "datum": "2026-12-17T13:46:56+00:00",
-   "eerst_gezien": "2026-12-17T14:06:47.874224+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 14:46"
   },
   "https://www.ed.nl/asten/kinderartiest-rolando-brengt-kerstshow-met-goocheltrucs-naar-museum-klok-en-peel-in-asten~a9bd6b9b/": {
    "titel": "Kinderartiest Rolando brengt kerstshow met goocheltrucs naar Museum Klok & Peel in Asten",
@@ -2290,7 +2273,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 16:52"
@@ -2307,7 +2290,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 15:29"
@@ -4131,210 +4114,6 @@
    "prio": false,
    "tijd": "14-12 01:00"
   },
-  "https://www.asten.nl/nieuws/artikel/een-inkijkje-in-het-werkleven-van-de-burgemeester-2": {
-   "titel": "Blog 41: Een inkijkje in het werkleven van de burgemeester",
-   "link": "https://www.asten.nl/nieuws/artikel/een-inkijkje-in-het-werkleven-van-de-burgemeester-2",
-   "tekst": "Burgemeester Anke van Extel-van Katwijk schrijft in deze rubriek regelmatig over haar ervaringen, bevindingen en ontmoetingen tijdens haar werk als burgemeester.",
-   "datum": "2026-12-16T14:26:42+00:00",
-   "eerst_gezien": "2026-12-16T15:05:36.380541+00:00",
-   "bron": "Gemeente Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 15:26"
-  },
-  "https://www.asten.nl/nieuws/artikel/weekmarkt-vanaf-2027-in-de-even-weken": {
-   "titel": "Weekmarkt vanaf 2027 in de even weken",
-   "link": "https://www.asten.nl/nieuws/artikel/weekmarkt-vanaf-2027-in-de-even-weken",
-   "tekst": "Vanaf januari 2027 vindt de tweewekelijkse markt op het Burgemeester Ruttenplein plaats in de even weken.",
-   "datum": "2026-12-16T14:18:28+00:00",
-   "eerst_gezien": "2026-12-16T14:26:22.178665+00:00",
-   "bron": "Gemeente Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 15:18"
-  },
-  "https://www.asten.nl/nieuws/artikel/verwijderen-bladkorven": {
-   "titel": "Verwijderen bladkorven",
-   "link": "https://www.asten.nl/nieuws/artikel/verwijderen-bladkorven",
-   "tekst": "Vanaf maandag 14 december 2026 verwijderen we de bladkorven weer.",
-   "datum": "2026-12-16T14:15:22+00:00",
-   "eerst_gezien": "2026-12-16T14:26:22.178665+00:00",
-   "bron": "Gemeente Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 15:15"
-  },
-  "https://www.someren.nl/nieuws/artikel/dinsdag-5-januari-as-nieuwjaarsreceptie": {
-   "titel": "Dinsdag 5 januari: Nieuwjaarsreceptie",
-   "link": "https://www.someren.nl/nieuws/artikel/dinsdag-5-januari-as-nieuwjaarsreceptie",
-   "tekst": "‘Samen proosten op een mooi 2027!’",
-   "datum": "2026-12-18T10:48:22+00:00",
-   "eerst_gezien": "2026-12-18T11:13:22.367978+00:00",
-   "bron": "Gemeente Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 11:48"
-  },
-  "https://www.someren.nl/nieuws/artikel/bedankt-voor-jarenlange-inzet-bij-oud-papier-inzameling": {
-   "titel": "Bedankt voor jarenlange inzet bij oud papier inzameling",
-   "link": "https://www.someren.nl/nieuws/artikel/bedankt-voor-jarenlange-inzet-bij-oud-papier-inzameling",
-   "tekst": "",
-   "datum": "2026-12-17T11:09:48+00:00",
-   "eerst_gezien": "2026-12-17T11:32:38.116702+00:00",
-   "bron": "Gemeente Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 12:09"
-  },
-  "https://www.someren.nl/nieuws/artikel/gemeente-someren-trakteert-inwoners-op-gratis-schaatsen": {
-   "titel": "Gemeente Someren trakteert inwoners op gratis schaatsen",
-   "link": "https://www.someren.nl/nieuws/artikel/gemeente-someren-trakteert-inwoners-op-gratis-schaatsen",
-   "tekst": "Someren bestaat 725 jaar en dat vieren we samen! Op maandag 28 december trakteert de gemeente alle inwoners uit heel de gemeente Someren op een dag gratis schaatsen op het Wilhelminaplein. Het wordt een gezellige winterdag met muziek, iets lekkers en volop winterse sfeer.",
-   "datum": "2026-12-16T18:45:00+00:00",
-   "eerst_gezien": "2026-12-15T21:19:02.370078+00:00",
-   "bron": "Gemeente Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 19:45"
-  },
-  "https://www.someren.nl/nieuws/artikel/subsidie-voor-duurzame-projecten": {
-   "titel": "Subsidie voor duurzame projecten",
-   "link": "https://www.someren.nl/nieuws/artikel/subsidie-voor-duurzame-projecten",
-   "tekst": "Heeft u een goed idee om Someren duurzamer te maken? Dan kunt u hiervoor mogelijk subsidie aanvragen via de Subsidieregeling Duurzaamheidsfonds gemeente Someren 2026. Er is dit jaar nog ruim € 9.000 beschikbaar. Aanvragen kunnen worden ingediend tot en met 31 december 2026. …",
-   "datum": "2026-12-16T18:25:12+00:00",
-   "eerst_gezien": "2026-12-16T18:35:09.314771+00:00",
-   "bron": "Gemeente Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 19:25"
-  },
-  "https://www.someren.nl/nieuws/artikel/afvalkalender-2027": {
-   "titel": "Afvalkalender 2027",
-   "link": "https://www.someren.nl/nieuws/artikel/afvalkalender-2027",
-   "tekst": "",
-   "datum": "2026-12-16T18:20:37+00:00",
-   "eerst_gezien": "2026-12-16T18:35:09.314771+00:00",
-   "bron": "Gemeente Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 19:20"
-  },
-  "https://www.someren.nl/nieuws/artikel/extra-parkeermogelijkheid-tijdens-die-somerensche-weihnachten": {
-   "titel": "Extra mogelijkheid om te parkeren tijdens Die Somerensche Weihnachten",
-   "link": "https://www.someren.nl/nieuws/artikel/extra-parkeermogelijkheid-tijdens-die-somerensche-weihnachten",
-   "tekst": "",
-   "datum": "2026-12-16T18:16:57+00:00",
-   "eerst_gezien": "2026-12-16T18:35:09.314771+00:00",
-   "bron": "Gemeente Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 19:16"
-  },
-  "https://www.someren.nl/nieuws/artikel/weekmarkt-someren-dit-verandert-er": {
-   "titel": "Weekmarkt Someren: dit verandert er!",
-   "link": "https://www.someren.nl/nieuws/artikel/weekmarkt-someren-dit-verandert-er",
-   "tekst": "",
-   "datum": "2026-12-16T18:11:05+00:00",
-   "eerst_gezien": "2026-12-16T18:35:09.314771+00:00",
-   "bron": "Gemeente Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 19:11"
-  },
-  "https://www.someren.nl/nieuws/artikel/wijziging-inzameldag-oud-papier-gedeelte-van-someren-heide": {
-   "titel": "Wijziging inzameldag oud papier gedeelte van Someren-Heide",
-   "link": "https://www.someren.nl/nieuws/artikel/wijziging-inzameldag-oud-papier-gedeelte-van-someren-heide",
-   "tekst": "",
-   "datum": "2026-12-16T18:04:49+00:00",
-   "eerst_gezien": "2026-12-16T18:35:09.314771+00:00",
-   "bron": "Gemeente Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 19:04"
-  },
-  "https://www.someren.nl/nieuws/artikel/hoge-energierekening-het-noodfonds-energie-kan-helpen": {
-   "titel": "Hoge energierekening? Het Noodfonds Energie kan helpen!",
-   "link": "https://www.someren.nl/nieuws/artikel/hoge-energierekening-het-noodfonds-energie-kan-helpen",
-   "tekst": "Heeft u moeite om uw energierekening te betalen? Dan kunt u misschien hulp krijgen van het Noodfonds Energie. Dit fonds is bedoeld voor huishoudens met een laag inkomen en hoge energiekosten.",
-   "datum": "2026-12-16T18:00:01+00:00",
-   "eerst_gezien": "2026-12-16T18:35:09.314771+00:00",
-   "bron": "Gemeente Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 19:00"
-  },
   "https://zoek.officielebekendmakingen.nl/gmb-2026-586804.html": {
    "titel": "Vertrokken met onbekende bestemming van V. Dincea",
    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586804.html",
@@ -5423,6 +5202,137 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108953256/feestelijk-voorgerecht-zalmtartaar-die-je-grotendeels-van-tevoren-maakt.html": {
+   "titel": "Feestelijk voorgerecht: zalmtartaar die je grotendeels van tevoren maakt",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108953256/feestelijk-voorgerecht-zalmtartaar-die-je-grotendeels-van-tevoren-maakt.html",
+   "tekst": "",
+   "datum": "2026-12-18T17:19:04+00:00",
+   "eerst_gezien": "2026-12-18T17:19:47.592094+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 18:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108953255/feestelijk-hoofdgerecht-een-boterzachte-minirollade-van-kip-met-port-salut-en-biersaus.html": {
+   "titel": "Feestelijk hoofdgerecht: een boterzachte minirollade van kip met port-salut en biersaus",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108953255/feestelijk-hoofdgerecht-een-boterzachte-minirollade-van-kip-met-port-salut-en-biersaus.html",
+   "tekst": "",
+   "datum": "2026-12-18T17:19:04+00:00",
+   "eerst_gezien": "2026-12-18T17:19:47.592094+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 18:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108953226/aangifte-na-vernieling-van-verlichte-kerstboom-in-deurne-en-afgelasting-dit-heeft-geen-zin-meer-zo.html": {
+   "titel": "Aangifte na vernieling van verlichte kerstboom in Deurne en afgelasting: `Dit heeft geen zin meer zo`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108953226/aangifte-na-vernieling-van-verlichte-kerstboom-in-deurne-en-afgelasting-dit-heeft-geen-zin-meer-zo.html",
+   "tekst": "",
+   "datum": "2026-12-18T17:13:25+00:00",
+   "eerst_gezien": "2026-12-18T17:19:47.592094+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108953225/feestelijk-voorgerecht-zalmtartaar-die-je-grotendeels-van-tevoren-maakt.html": {
+   "titel": "Feestelijk voorgerecht: zalmtartaar die je grotendeels van tevoren maakt",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108953225/feestelijk-voorgerecht-zalmtartaar-die-je-grotendeels-van-tevoren-maakt.html",
+   "tekst": "",
+   "datum": "2026-12-18T17:13:25+00:00",
+   "eerst_gezien": "2026-12-18T17:19:47.592094+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108953224/feestelijk-nagerecht-een-versierde-romige-chocolademousse.html": {
+   "titel": "Feestelijk nagerecht: een versierde romige chocolademousse",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108953224/feestelijk-nagerecht-een-versierde-romige-chocolademousse.html",
+   "tekst": "",
+   "datum": "2026-12-18T17:13:24+00:00",
+   "eerst_gezien": "2026-12-18T17:19:47.592094+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 18:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108953223/feestelijk-hoofdgerecht-een-boterzachte-minirollade-van-kip-met-port-salut-en-biersaus.html": {
+   "titel": "Feestelijk hoofdgerecht: een boterzachte minirollade van kip met port-salut en biersaus",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108953223/feestelijk-hoofdgerecht-een-boterzachte-minirollade-van-kip-met-port-salut-en-biersaus.html",
+   "tekst": "",
+   "datum": "2026-12-18T17:13:24+00:00",
+   "eerst_gezien": "2026-12-18T17:19:47.592094+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108953097/aangifte-na-vernieling-van-verlichte-kerstboom-in-deurne-en-afgelasting-dit-heeft-geen-zin-meer-zo.html": {
+   "titel": "Aangifte na vernieling van verlichte kerstboom in Deurne en afgelasting: `Dit heeft geen zin meer zo`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108953097/aangifte-na-vernieling-van-verlichte-kerstboom-in-deurne-en-afgelasting-dit-heeft-geen-zin-meer-zo.html",
+   "tekst": "",
+   "datum": "2026-12-18T17:01:05+00:00",
+   "eerst_gezien": "2026-12-18T17:19:47.592094+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108953096/feestelijk-nagerecht-een-versierde-romige-chocolademousse.html": {
+   "titel": "Feestelijk nagerecht: een versierde romige chocolademousse",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108953096/feestelijk-nagerecht-een-versierde-romige-chocolademousse.html",
+   "tekst": "",
+   "datum": "2026-12-18T17:01:05+00:00",
+   "eerst_gezien": "2026-12-18T17:19:47.592094+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108952795/zwaar-illegaal-vuurwerk-gevonden-op-zolder-in-helmond-na-anonieme-tip.html": {
    "titel": "Zwaar illegaal vuurwerk gevonden op zolder in Helmond na anonieme tip",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108952795/zwaar-illegaal-vuurwerk-gevonden-op-zolder-in-helmond-na-anonieme-tip.html",
@@ -5587,87 +5497,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108952075/deurne-kiest-voor-duurdere-vuilnisrekening-ondanks-verzet-van-de-vvd.html": {
-   "titel": "Deurne kiest voor duurdere vuilnisrekening, ondanks verzet van de VVD",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108952075/deurne-kiest-voor-duurdere-vuilnisrekening-ondanks-verzet-van-de-vvd.html",
-   "tekst": "",
-   "datum": "2026-12-18T15:01:05+00:00",
-   "eerst_gezien": "2026-12-18T15:05:56.179736+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108951999/helmond-verliest-grip-op-varenschut-grondeigenaren-mogen-nu-ook-aan-speculanten-verkopen.html": {
-   "titel": "Helmond verliest grip op Varenschut, grondeigenaren mogen nu ook aan speculanten verkopen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951999/helmond-verliest-grip-op-varenschut-grondeigenaren-mogen-nu-ook-aan-speculanten-verkopen.html",
-   "tekst": "",
-   "datum": "2026-12-18T14:49:08+00:00",
-   "eerst_gezien": "2026-12-18T15:05:56.179736+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108951997/psv-trainer-bosz-over-kerstgedachte-kerstborrel-en-een-kerstspeech-van-marcel-brands-niet-alles-was-goed.html": {
-   "titel": "PSV-trainer Bosz over kerstgedachte, kerstborrel én een kerstspeech van Marcel Brands: `Niet alles was goed`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951997/psv-trainer-bosz-over-kerstgedachte-kerstborrel-en-een-kerstspeech-van-marcel-brands-niet-alles-was-goed.html",
-   "tekst": "",
-   "datum": "2026-12-18T14:49:07+00:00",
-   "eerst_gezien": "2026-12-18T15:05:56.179736+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 15:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108951875/helmond-verliest-grip-op-varenschut-grondeigenaren-mogen-nu-ook-aan-speculanten-verkopen.html": {
-   "titel": "Helmond verliest grip op Varenschut, grondeigenaren mogen nu ook aan speculanten verkopen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951875/helmond-verliest-grip-op-varenschut-grondeigenaren-mogen-nu-ook-aan-speculanten-verkopen.html",
-   "tekst": "",
-   "datum": "2026-12-18T14:34:05+00:00",
-   "eerst_gezien": "2026-12-18T14:46:27.150384+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108951407/potentieel-pfas-verdachte-locaties-helmond.html": {
-   "titel": "Potentieel PFAS-verdachte locaties Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951407/potentieel-pfas-verdachte-locaties-helmond.html",
-   "tekst": "PFAS komt op veel plekken in Nederland voor. Daarom houdt de gemeente Helmond goed in de gaten waar PFAS mogelijk aanwezig is. Dit doen...",
-   "datum": "2026-12-18T13:51:02+00:00",
-   "eerst_gezien": "2026-12-18T14:06:02.343062+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108951070/zes-dagen-klussen-in-georgie-deze-brabantse-tieners-gaan-er-een-jongerencentrum-opknappen.html": {
    "titel": "Zes dagen klussen in Georgië: deze Brabantse tieners gaan er een jongerencentrum opknappen",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108951070/zes-dagen-klussen-in-georgie-deze-brabantse-tieners-gaan-er-een-jongerencentrum-opknappen.html",
@@ -5761,39 +5590,6 @@
    "bron": "Drimble Deurne",
    "gemeenten": [
     "Helmond",
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108939540/honderden-gestolen-boodschappen-gevonden-in-vakantiehuisje.html": {
-   "titel": "Honderden gestolen boodschappen gevonden in vakantiehuisje",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108939540/honderden-gestolen-boodschappen-gevonden-in-vakantiehuisje.html",
-   "tekst": "In Noord-Brabant zijn de afgelopen tijd in vakantiehuisjes in drie verschillende dorpen heel veel gestolen boodschappen gevonden. Ook gisteren...",
-   "datum": "2026-12-17T13:28:09+00:00",
-   "eerst_gezien": "2026-12-17T13:46:01.735152+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 14:28"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108937525/angela-groothuizen-brengt-theatershow-sexy-sixty-naar-cultuurcentrum-deurne.html": {
-   "titel": "Angela Groothuizen brengt theatershow Sexy Sixty naar Cultuurcentrum Deurne",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108937525/angela-groothuizen-brengt-theatershow-sexy-sixty-naar-cultuurcentrum-deurne.html",
-   "tekst": "",
-   "datum": "2026-12-17T09:31:03+00:00",
-   "eerst_gezien": "2026-12-17T09:38:00.953832+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
     "Deurne"
    ],
    "soort": "verzamelsite",
@@ -5994,7 +5790,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -6637,6 +6433,341 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 11:48"
+  },
+  "https://www.ed.nl/deurne/deurne-start-groot-onderhoud-aan-twee-monumentale-gebouwen-op-de-markt~a068404d/": {
+   "titel": "Deurne start groot onderhoud aan twee monumentale gebouwen op de Markt",
+   "link": "https://www.ed.nl/deurne/deurne-start-groot-onderhoud-aan-twee-monumentale-gebouwen-op-de-markt~a068404d/",
+   "tekst": "De gemeente Deurne begint met groot onderhoud aan twee monumentale gebouwen op de Markt. Het gaat om het historische raadhuis van het Huis voor de samenleving en het voormalige postkantoor, die allebei rijksmonumenten zijn.",
+   "datum": "2026-12-17T13:46:56+00:00",
+   "eerst_gezien": "2026-12-17T14:06:47.874224+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 14:46"
+  },
+  "https://www.asten.nl/nieuws/artikel/een-inkijkje-in-het-werkleven-van-de-burgemeester-2": {
+   "titel": "Blog 41: Een inkijkje in het werkleven van de burgemeester",
+   "link": "https://www.asten.nl/nieuws/artikel/een-inkijkje-in-het-werkleven-van-de-burgemeester-2",
+   "tekst": "Burgemeester Anke van Extel-van Katwijk schrijft in deze rubriek regelmatig over haar ervaringen, bevindingen en ontmoetingen tijdens haar werk als burgemeester.",
+   "datum": "2026-12-16T14:26:42+00:00",
+   "eerst_gezien": "2026-12-16T15:05:36.380541+00:00",
+   "bron": "Gemeente Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 15:26"
+  },
+  "https://www.asten.nl/nieuws/artikel/weekmarkt-vanaf-2027-in-de-even-weken": {
+   "titel": "Weekmarkt vanaf 2027 in de even weken",
+   "link": "https://www.asten.nl/nieuws/artikel/weekmarkt-vanaf-2027-in-de-even-weken",
+   "tekst": "Vanaf januari 2027 vindt de tweewekelijkse markt op het Burgemeester Ruttenplein plaats in de even weken.",
+   "datum": "2026-12-16T14:18:28+00:00",
+   "eerst_gezien": "2026-12-16T14:26:22.178665+00:00",
+   "bron": "Gemeente Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 15:18"
+  },
+  "https://www.asten.nl/nieuws/artikel/verwijderen-bladkorven": {
+   "titel": "Verwijderen bladkorven",
+   "link": "https://www.asten.nl/nieuws/artikel/verwijderen-bladkorven",
+   "tekst": "Vanaf maandag 14 december 2026 verwijderen we de bladkorven weer.",
+   "datum": "2026-12-16T14:15:22+00:00",
+   "eerst_gezien": "2026-12-16T14:26:22.178665+00:00",
+   "bron": "Gemeente Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 15:15"
+  },
+  "https://www.someren.nl/nieuws/artikel/dinsdag-5-januari-as-nieuwjaarsreceptie": {
+   "titel": "Dinsdag 5 januari: Nieuwjaarsreceptie",
+   "link": "https://www.someren.nl/nieuws/artikel/dinsdag-5-januari-as-nieuwjaarsreceptie",
+   "tekst": "‘Samen proosten op een mooi 2027!’",
+   "datum": "2026-12-18T10:48:22+00:00",
+   "eerst_gezien": "2026-12-18T11:13:22.367978+00:00",
+   "bron": "Gemeente Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 11:48"
+  },
+  "https://www.someren.nl/nieuws/artikel/bedankt-voor-jarenlange-inzet-bij-oud-papier-inzameling": {
+   "titel": "Bedankt voor jarenlange inzet bij oud papier inzameling",
+   "link": "https://www.someren.nl/nieuws/artikel/bedankt-voor-jarenlange-inzet-bij-oud-papier-inzameling",
+   "tekst": "",
+   "datum": "2026-12-17T11:09:48+00:00",
+   "eerst_gezien": "2026-12-17T11:32:38.116702+00:00",
+   "bron": "Gemeente Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 12:09"
+  },
+  "https://www.someren.nl/nieuws/artikel/gemeente-someren-trakteert-inwoners-op-gratis-schaatsen": {
+   "titel": "Gemeente Someren trakteert inwoners op gratis schaatsen",
+   "link": "https://www.someren.nl/nieuws/artikel/gemeente-someren-trakteert-inwoners-op-gratis-schaatsen",
+   "tekst": "Someren bestaat 725 jaar en dat vieren we samen! Op maandag 28 december trakteert de gemeente alle inwoners uit heel de gemeente Someren op een dag gratis schaatsen op het Wilhelminaplein. Het wordt een gezellige winterdag met muziek, iets lekkers en volop winterse sfeer.",
+   "datum": "2026-12-16T18:45:00+00:00",
+   "eerst_gezien": "2026-12-15T21:19:02.370078+00:00",
+   "bron": "Gemeente Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 19:45"
+  },
+  "https://www.someren.nl/nieuws/artikel/subsidie-voor-duurzame-projecten": {
+   "titel": "Subsidie voor duurzame projecten",
+   "link": "https://www.someren.nl/nieuws/artikel/subsidie-voor-duurzame-projecten",
+   "tekst": "Heeft u een goed idee om Someren duurzamer te maken? Dan kunt u hiervoor mogelijk subsidie aanvragen via de Subsidieregeling Duurzaamheidsfonds gemeente Someren 2026. Er is dit jaar nog ruim € 9.000 beschikbaar. Aanvragen kunnen worden ingediend tot en met 31 december 2026. …",
+   "datum": "2026-12-16T18:25:12+00:00",
+   "eerst_gezien": "2026-12-16T18:35:09.314771+00:00",
+   "bron": "Gemeente Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 19:25"
+  },
+  "https://www.someren.nl/nieuws/artikel/afvalkalender-2027": {
+   "titel": "Afvalkalender 2027",
+   "link": "https://www.someren.nl/nieuws/artikel/afvalkalender-2027",
+   "tekst": "",
+   "datum": "2026-12-16T18:20:37+00:00",
+   "eerst_gezien": "2026-12-16T18:35:09.314771+00:00",
+   "bron": "Gemeente Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 19:20"
+  },
+  "https://www.someren.nl/nieuws/artikel/extra-parkeermogelijkheid-tijdens-die-somerensche-weihnachten": {
+   "titel": "Extra mogelijkheid om te parkeren tijdens Die Somerensche Weihnachten",
+   "link": "https://www.someren.nl/nieuws/artikel/extra-parkeermogelijkheid-tijdens-die-somerensche-weihnachten",
+   "tekst": "",
+   "datum": "2026-12-16T18:16:57+00:00",
+   "eerst_gezien": "2026-12-16T18:35:09.314771+00:00",
+   "bron": "Gemeente Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 19:16"
+  },
+  "https://www.someren.nl/nieuws/artikel/weekmarkt-someren-dit-verandert-er": {
+   "titel": "Weekmarkt Someren: dit verandert er!",
+   "link": "https://www.someren.nl/nieuws/artikel/weekmarkt-someren-dit-verandert-er",
+   "tekst": "",
+   "datum": "2026-12-16T18:11:05+00:00",
+   "eerst_gezien": "2026-12-16T18:35:09.314771+00:00",
+   "bron": "Gemeente Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 19:11"
+  },
+  "https://www.someren.nl/nieuws/artikel/wijziging-inzameldag-oud-papier-gedeelte-van-someren-heide": {
+   "titel": "Wijziging inzameldag oud papier gedeelte van Someren-Heide",
+   "link": "https://www.someren.nl/nieuws/artikel/wijziging-inzameldag-oud-papier-gedeelte-van-someren-heide",
+   "tekst": "",
+   "datum": "2026-12-16T18:04:49+00:00",
+   "eerst_gezien": "2026-12-16T18:35:09.314771+00:00",
+   "bron": "Gemeente Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 19:04"
+  },
+  "https://www.someren.nl/nieuws/artikel/hoge-energierekening-het-noodfonds-energie-kan-helpen": {
+   "titel": "Hoge energierekening? Het Noodfonds Energie kan helpen!",
+   "link": "https://www.someren.nl/nieuws/artikel/hoge-energierekening-het-noodfonds-energie-kan-helpen",
+   "tekst": "Heeft u moeite om uw energierekening te betalen? Dan kunt u misschien hulp krijgen van het Noodfonds Energie. Dit fonds is bedoeld voor huishoudens met een laag inkomen en hoge energiekosten.",
+   "datum": "2026-12-16T18:00:01+00:00",
+   "eerst_gezien": "2026-12-16T18:35:09.314771+00:00",
+   "bron": "Gemeente Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 19:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108952075/deurne-kiest-voor-duurdere-vuilnisrekening-ondanks-verzet-van-de-vvd.html": {
+   "titel": "Deurne kiest voor duurdere vuilnisrekening, ondanks verzet van de VVD",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108952075/deurne-kiest-voor-duurdere-vuilnisrekening-ondanks-verzet-van-de-vvd.html",
+   "tekst": "",
+   "datum": "2026-12-18T15:01:05+00:00",
+   "eerst_gezien": "2026-12-18T15:05:56.179736+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108951999/helmond-verliest-grip-op-varenschut-grondeigenaren-mogen-nu-ook-aan-speculanten-verkopen.html": {
+   "titel": "Helmond verliest grip op Varenschut, grondeigenaren mogen nu ook aan speculanten verkopen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951999/helmond-verliest-grip-op-varenschut-grondeigenaren-mogen-nu-ook-aan-speculanten-verkopen.html",
+   "tekst": "",
+   "datum": "2026-12-18T14:49:08+00:00",
+   "eerst_gezien": "2026-12-18T15:05:56.179736+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108951997/psv-trainer-bosz-over-kerstgedachte-kerstborrel-en-een-kerstspeech-van-marcel-brands-niet-alles-was-goed.html": {
+   "titel": "PSV-trainer Bosz over kerstgedachte, kerstborrel én een kerstspeech van Marcel Brands: `Niet alles was goed`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951997/psv-trainer-bosz-over-kerstgedachte-kerstborrel-en-een-kerstspeech-van-marcel-brands-niet-alles-was-goed.html",
+   "tekst": "",
+   "datum": "2026-12-18T14:49:07+00:00",
+   "eerst_gezien": "2026-12-18T15:05:56.179736+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 15:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108951875/helmond-verliest-grip-op-varenschut-grondeigenaren-mogen-nu-ook-aan-speculanten-verkopen.html": {
+   "titel": "Helmond verliest grip op Varenschut, grondeigenaren mogen nu ook aan speculanten verkopen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951875/helmond-verliest-grip-op-varenschut-grondeigenaren-mogen-nu-ook-aan-speculanten-verkopen.html",
+   "tekst": "",
+   "datum": "2026-12-18T14:34:05+00:00",
+   "eerst_gezien": "2026-12-18T14:46:27.150384+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108951407/potentieel-pfas-verdachte-locaties-helmond.html": {
+   "titel": "Potentieel PFAS-verdachte locaties Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951407/potentieel-pfas-verdachte-locaties-helmond.html",
+   "tekst": "PFAS komt op veel plekken in Nederland voor. Daarom houdt de gemeente Helmond goed in de gaten waar PFAS mogelijk aanwezig is. Dit doen...",
+   "datum": "2026-12-18T13:51:02+00:00",
+   "eerst_gezien": "2026-12-18T14:06:02.343062+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108939540/honderden-gestolen-boodschappen-gevonden-in-vakantiehuisje.html": {
+   "titel": "Honderden gestolen boodschappen gevonden in vakantiehuisje",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108939540/honderden-gestolen-boodschappen-gevonden-in-vakantiehuisje.html",
+   "tekst": "In Noord-Brabant zijn de afgelopen tijd in vakantiehuisjes in drie verschillende dorpen heel veel gestolen boodschappen gevonden. Ook gisteren...",
+   "datum": "2026-12-17T13:28:09+00:00",
+   "eerst_gezien": "2026-12-17T13:46:01.735152+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 14:28"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108937525/angela-groothuizen-brengt-theatershow-sexy-sixty-naar-cultuurcentrum-deurne.html": {
+   "titel": "Angela Groothuizen brengt theatershow Sexy Sixty naar Cultuurcentrum Deurne",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108937525/angela-groothuizen-brengt-theatershow-sexy-sixty-naar-cultuurcentrum-deurne.html",
+   "tekst": "",
+   "datum": "2026-12-17T09:31:03+00:00",
+   "eerst_gezien": "2026-12-17T09:38:00.953832+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.ed.nl/deurne/angela-groothuizen-brengt-theatershow-sexy-sixty-naar-cultuurcentrum-deurne~a0ca22c5/": {
    "titel": "Angela Groothuizen brengt theatershow Sexy Sixty naar Cultuurcentrum Deurne",
@@ -10590,23 +10721,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 16:58"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6037427/gestolen-boodschappen-in-vakantiehuis-het-gebeurt-vaker-en-zo-werkt-het": {
-   "titel": "Gestolen boodschappen in vakantiehuis: het gebeurt vaker en zo werkt het",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037427/gestolen-boodschappen-in-vakantiehuis-het-gebeurt-vaker-en-zo-werkt-het",
-   "tekst": "4 december 2026 Donderdag vond de politie in een vakantiehuis in Someren tientallen repen chocolade, enorm veel blikken vis en bussen wasmiddel. Een week eerder was het ook al raak in Loon op Zand: daar werden in een vakantiehuis …",
-   "datum": "2026-12-11T17:06:17.936759+00:00",
-   "eerst_gezien": "2026-12-11T17:06:17.936759+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 18:06"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108937424/modexpress-breidt-uit-met-nieuw-warehouse-in-venlo.html": {
    "titel": "Modexpress breidt uit met nieuw warehouse in Venlo",
@@ -20065,7 +20179,7 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 10,
+   "aantal": 9,
    "fout": ""
   },
   "ED Deurne": {
@@ -20119,14 +20233,14 @@
    "fout": ""
   },
   "Gemeente Asten": {
-   "ok": true,
-   "aantal": 3,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   "Gemeente Someren": {
-   "ok": true,
-   "aantal": 9,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   "Bekendmakingen Helmond": {
    "ok": true,
@@ -20150,12 +20264,12 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 15,
+   "aantal": 18,
    "fout": ""
   },
   "Drimble Deurne": {
    "ok": true,
-   "aantal": 8,
+   "aantal": 6,
    "fout": ""
   },
   "Drimble Asten": {
@@ -23514,11 +23628,11 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6357": {
+  "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6322": {
+  "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -23886,13 +24000,33 @@
    "gem": [],
    "datum": "2026-09-30"
   },
+  "ECLI:NL:RVS:2026:5787": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
   "ECLI:NL:RVS:2026:5793": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5788": {
    "gem": [],
    "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2020:3159": {
    "gem": [],
    "datum": "2020-01-07"
+  },
+  "ECLI:NL:RVS:2026:2145": {
+   "gem": [],
+   "datum": "2026-04-22"
+  },
+  "ECLI:NL:RVS:2026:6094": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5776": {
+   "gem": [],
+   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2026:6134": {
    "gem": [],
@@ -23901,6 +24035,186 @@
   "ECLI:NL:RVS:2026:5857": {
    "gem": [],
    "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5865": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5889": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5861": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5876": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5878": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5880": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5885": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5981": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5953": {
+   "gem": [],
+   "datum": "2026-10-09"
+  },
+  "ECLI:NL:RVS:2026:5971": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:6002": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:5955": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5962": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5963": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5965": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6075": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6082": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6084": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6096": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6098": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:3962": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3963": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3970": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:745": {
+   "gem": [],
+   "datum": "2026-02-11"
+  },
+  "ECLI:NL:RVS:2026:1814": {
+   "gem": [],
+   "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:629": {
+   "gem": [],
+   "datum": "2026-02-04"
+  },
+  "ECLI:NL:RVS:2026:2964": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:2971": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:3004": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:2723": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2789": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2793": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2806": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2810": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2811": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2812": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2875": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2876": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2843": {
+   "gem": [],
+   "datum": "2026-05-21"
+  },
+  "ECLI:NL:RVS:2026:2944": {
+   "gem": [],
+   "datum": "2026-05-21"
+  },
+  "ECLI:NL:RVS:2026:2858": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2866": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2879": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2933": {
+   "gem": [],
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:2947": {
+   "gem": [],
+   "datum": "2026-05-27"
   }
  }
 }
