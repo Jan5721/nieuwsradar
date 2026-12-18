@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "18-12-2026 13:32",
+ "bijgewerkt": "18-12-2026 13:52",
  "items": {
   "https://ditishelmond.nl/herinrichting-lieshoutseweg-en-omliggende-straten-bijna-afgerond/": {
    "titel": "Herinrichting Lieshoutseweg en omliggende straten bijna afgerond",
@@ -439,7 +439,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 13:18"
@@ -2562,7 +2562,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 13:29"
@@ -5384,7 +5384,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 13:25"
@@ -5401,7 +5401,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 13:25"
@@ -5418,7 +5418,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -6035,6 +6035,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108950618/man-meldt-zichzelf-bij-politie-na-schieten-op-70-jarige-brommobielbestuurder.html": {
+   "titel": "Man meldt zichzelf bij politie na schieten op 70-jarige brommobielbestuurder",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108950618/man-meldt-zichzelf-bij-politie-na-schieten-op-70-jarige-brommobielbestuurder.html",
+   "tekst": "Een 28-jarige man uit Eindhoven heeft zich bij de politie gemeld in verband met het beschieten van een 70-jarige brommobielbestuurder...",
+   "datum": "2026-12-18T12:30:06+00:00",
+   "eerst_gezien": "2026-12-18T12:48:44.174596+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 13:30"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108947261/70-jarige-man-meerdere-keren-beschoten-in-brommobiel-in-nuenen-verdachte-aangehouden.html": {
    "titel": "70-jarige man meerdere keren beschoten in brommobiel in Nuenen, verdachte aangehouden",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108947261/70-jarige-man-meerdere-keren-beschoten-in-brommobiel-in-nuenen-verdachte-aangehouden.html",
@@ -6608,6 +6625,23 @@
    "prio": false,
    "tijd": "17-12 18:45"
   },
+  "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/": {
+   "titel": "Papiercontainer vliegt in brand bij XXL Nutrition",
+   "link": "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/",
+   "tekst": "DEURNE – Bij het bedrijf XXL Nutrition in Deurne brak vrijdag brand uit in een papiercontainer. De container stond op een vrachtwagen en zou worden afgevoerd toen de brand werd ontdekt.",
+   "datum": "2026-12-18T10:48:02+00:00",
+   "eerst_gezien": "2026-12-18T10:53:12.995049+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 11:48"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#171226173222a1helmondrit150723": {
    "titel": "A1 Helmond Rit: 150723",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#171226173222a1helmondrit150723",
@@ -6675,23 +6709,6 @@
    "dagen": 2,
    "prio": true,
    "tijd": "17-12 17:14"
-  },
-  "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/": {
-   "titel": "Papiercontainer vliegt in brand bij XXL Nutrition",
-   "link": "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/",
-   "tekst": "DEURNE – Bij het bedrijf XXL Nutrition in Deurne brak vrijdag brand uit in een papiercontainer. De container stond op een vrachtwagen en zou worden afgevoerd toen de brand werd ontdekt.",
-   "datum": "2026-12-18T10:48:02+00:00",
-   "eerst_gezien": "2026-12-18T10:53:12.995049+00:00",
-   "bron": "112Brabant",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112-nieuws",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 11:48"
   },
   "https://dmgdeurne.nl/vocaal-ensemble-orpheus-uit-oekraine-treedt-op-in-cultuurcentrum-deurne-van-het-allerhoogste-niveau/": {
    "titel": "Vocaal ensemble Orpheus uit Oekraïne treedt op in Cultuurcentrum Deurne; ‘Van het allerhoogste niveau’",
@@ -19172,23 +19189,6 @@
    "prio": false,
    "tijd": "11-12 21:36"
   },
-  "https://112brabant.nl/2026/12/11/video/peperdure-ferrari-raakt-van-de-weg-en-belandt-in-greppel/": {
-   "titel": "Peperdure Ferrari raakt van de weg en belandt in greppel",
-   "link": "https://112brabant.nl/2026/12/11/video/peperdure-ferrari-raakt-van-de-weg-en-belandt-in-greppel/",
-   "tekst": "HELMOND - Op de Europaweg (N270) in Helmond is een Ferrari van de weg geraakt en in een naastgelegen sloot terechtgekomen. Hoe het ongeval heeft kunnen gebeuren, is nog niet bekend.",
-   "datum": "2026-12-11T12:32:48+00:00",
-   "eerst_gezien": "2026-12-11T12:36:27.338421+00:00",
-   "bron": "112Brabant",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112-nieuws",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 13:32"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108885529/weer-zit-chinees-restaurant-new-garden-in-de-rechtbank-en-weer-gaat-het-over-etensgeuren-in-helmond.html": {
    "titel": "Weer zit Chinees restaurant New Garden in de rechtbank en weer gaat het over etensgeuren in Helmond",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108885529/weer-zit-chinees-restaurant-new-garden-in-de-rechtbank-en-weer-gaat-het-over-etensgeuren-in-helmond.html",
@@ -19900,23 +19900,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108876688/chinese-sekswerkers-bij-een-munitiefabriek-wat-de-noren-zagen-kan-volgens-deze-expert-ook-in-eindhoven-gebeuren.html": {
-   "titel": "Chinese sekswerkers bij een munitiefabriek: wat de Noren zagen, kan volgens deze expert ook in Eindhoven gebeuren",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108876688/chinese-sekswerkers-bij-een-munitiefabriek-wat-de-noren-zagen-kan-volgens-deze-expert-ook-in-eindhoven-gebeuren.html",
-   "tekst": "",
-   "datum": "2026-12-11T12:31:04+00:00",
-   "eerst_gezien": "2026-12-11T12:36:27.338421+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 13:31"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108877531/vuurwerkoverlast-in-asten-fors-gedaald-dit-jaar-7-meldingen-in-2025-nog-16.html": {
    "titel": "Vuurwerkoverlast in Asten fors gedaald: dit jaar 7 meldingen, in 2025 nog 16",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108877531/vuurwerkoverlast-in-asten-fors-gedaald-dit-jaar-7-meldingen-in-2025-nog-16.html",
@@ -20096,12 +20079,12 @@
   },
   "Drimble Someren": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 13,
    "fout": ""
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 26,
+   "aantal": 22,
    "fout": ""
   },
   "112Brabant": {
@@ -23445,11 +23428,11 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6357": {
+  "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6322": {
+  "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -23785,10 +23768,6 @@
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2024:5478": {
-   "gem": [],
-   "datum": "2024-12-18"
-  },
   "ECLI:NL:RVS:2026:5777": {
    "gem": [],
    "datum": "2026-09-30"
@@ -23796,30 +23775,6 @@
   "ECLI:NL:RVS:2026:6328": {
    "gem": [],
    "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:5784": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5894": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5494": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5481": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5793": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5788": {
-   "gem": [],
-   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2020:3159": {
    "gem": [],
@@ -23829,9 +23784,65 @@
    "gem": [],
    "datum": "2026-04-22"
   },
-  "ECLI:NL:RVS:2026:6094": {
+  "ECLI:NL:RVS:2026:5857": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5889": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5878": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:6074": {
    "gem": [],
    "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6083": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:2964": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:2811": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:3015": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:6017": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6115": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6119": {
+   "gem": [],
+   "datum": "2026-10-19"
+  },
+  "ECLI:NL:RVS:2026:6210": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5798": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5487": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:4483": {
+   "gem": [],
+   "datum": "2026-08-05"
   }
  }
 }
