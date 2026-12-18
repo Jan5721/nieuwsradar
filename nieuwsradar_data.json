@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "18-12-2026 03:10",
+ "bijgewerkt": "18-12-2026 03:30",
  "items": {
   "https://ditishelmond.nl/nieuwe-mfa-rijpelberg-miljoenen-duurder-zorgen-over-hogere-warmterekening/": {
    "titel": "Nieuwe MFA Rijpelberg miljoenen duurder, zorgen over hogere warmterekening",
@@ -5496,7 +5496,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 02:59"
@@ -6014,40 +6014,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://112brabant.nl/2026/12/17/video/28-jarige-man-aangehouden-na-beschieten-brommobiel-met-luchtdrukwapen/": {
-   "titel": "28-jarige man aangehouden na beschieten brommobiel met luchtdrukwapen",
-   "link": "https://112brabant.nl/2026/12/17/video/28-jarige-man-aangehouden-na-beschieten-brommobiel-met-luchtdrukwapen/",
-   "tekst": "NUENEN – Een 28-jarige man uit Eindhoven is aangehouden voor het beschieten van een brommobiel met een luchtdrukwapen bij het spoor in Nuenen. Daarbij raakte dinsdag een 70-jarige man uit Someren gewond. Het slachtoffer reed met zijn brommobiel over het snelfietspad tussen …",
-   "datum": "2026-12-17T16:10:03+00:00",
-   "eerst_gezien": "2026-12-17T16:21:42.630202+00:00",
-   "bron": "112Brabant",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112-nieuws",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 17:10"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108945245/weer-enorme-hoeveelheid-gestolen-spullen-gevonden-in-brabants-vakantiehuisje-dit-keer-in-deurne.html": {
-   "titel": "Weer enorme hoeveelheid gestolen spullen gevonden in Brabants vakantiehuisje, dit keer in Deurne",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108945245/weer-enorme-hoeveelheid-gestolen-spullen-gevonden-in-brabants-vakantiehuisje-dit-keer-in-deurne.html",
-   "tekst": "",
-   "datum": "2026-12-17T22:33:04+00:00",
-   "eerst_gezien": "2026-12-17T22:45:25.944590+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 23:33"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#181226004210a2deurnerit150820": {
    "titel": "A2 Deurne Rit: 150820",
@@ -6592,6 +6558,40 @@
    "dagen": 2,
    "prio": false,
    "tijd": "17-12 10:47"
+  },
+  "https://112brabant.nl/2026/12/17/video/28-jarige-man-aangehouden-na-beschieten-brommobiel-met-luchtdrukwapen/": {
+   "titel": "28-jarige man aangehouden na beschieten brommobiel met luchtdrukwapen",
+   "link": "https://112brabant.nl/2026/12/17/video/28-jarige-man-aangehouden-na-beschieten-brommobiel-met-luchtdrukwapen/",
+   "tekst": "NUENEN – Een 28-jarige man uit Eindhoven is aangehouden voor het beschieten van een brommobiel met een luchtdrukwapen bij het spoor in Nuenen. Daarbij raakte dinsdag een 70-jarige man uit Someren gewond. Het slachtoffer reed met zijn brommobiel over het snelfietspad tussen …",
+   "datum": "2026-12-17T16:10:03+00:00",
+   "eerst_gezien": "2026-12-17T16:21:42.630202+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 17:10"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108945245/weer-enorme-hoeveelheid-gestolen-spullen-gevonden-in-brabants-vakantiehuisje-dit-keer-in-deurne.html": {
+   "titel": "Weer enorme hoeveelheid gestolen spullen gevonden in Brabants vakantiehuisje, dit keer in Deurne",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108945245/weer-enorme-hoeveelheid-gestolen-spullen-gevonden-in-brabants-vakantiehuisje-dit-keer-in-deurne.html",
+   "tekst": "",
+   "datum": "2026-12-17T22:33:04+00:00",
+   "eerst_gezien": "2026-12-17T22:45:25.944590+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 23:33"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108941997/pro-voelt-zich-in-eindhoven-voor-het-blok-gezet-door-d66-en-cda-in-discussie-over-leegstand.html": {
    "titel": "PRO voelt zich in Eindhoven `voor het blok gezet` door D66 en CDA in discussie over leegstand",
@@ -20085,7 +20085,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 32,
    "fout": ""
   },
   "112Brabant": {
@@ -23781,6 +23781,14 @@
    "gem": [],
    "datum": "2026-09-30"
   },
+  "ECLI:NL:RVS:2026:6134": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5857": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
   "ECLI:NL:RVS:2026:5889": {
    "gem": [],
    "datum": "2026-10-07"
@@ -23793,181 +23801,33 @@
    "gem": [],
    "datum": "2026-10-08"
   },
-  "ECLI:NL:RVS:2026:5885": {
+  "ECLI:NL:RVS:2026:5880": {
    "gem": [],
    "datum": "2026-10-08"
   },
-  "ECLI:NL:RVS:2026:5963": {
+  "ECLI:NL:RVS:2026:5981": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5953": {
+   "gem": [],
+   "datum": "2026-10-09"
+  },
+  "ECLI:NL:RVS:2026:5971": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:6002": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:5955": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6065": {
+  "ECLI:NL:RVS:2026:6069": {
    "gem": [],
    "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6068": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6070": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6074": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6076": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6082": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6084": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6096": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6098": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:3962": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3963": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3970": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:745": {
-   "gem": [],
-   "datum": "2026-02-11"
-  },
-  "ECLI:NL:RVS:2026:2964": {
-   "gem": [],
-   "datum": "2026-05-13"
-  },
-  "ECLI:NL:RVS:2026:2971": {
-   "gem": [],
-   "datum": "2026-05-13"
-  },
-  "ECLI:NL:RVS:2026:2721": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2723": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2788": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2793": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2811": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2812": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2823": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2874": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2876": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:2843": {
-   "gem": [],
-   "datum": "2026-05-21"
-  },
-  "ECLI:NL:RVS:2026:2858": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2878": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2879": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2933": {
-   "gem": [],
-   "datum": "2026-05-22"
-  },
-  "ECLI:NL:RVS:2026:2947": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3010": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3011": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3015": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3018": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3023": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3032": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3034": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3039": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3046": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3050": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3056": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:5984": {
-   "gem": [],
-   "datum": "2026-10-13"
   }
  }
 }
