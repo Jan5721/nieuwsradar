@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "18-12-2026 21:20",
+ "bijgewerkt": "18-12-2026 21:39",
  "items": {
   "https://ditishelmond.nl/video-garolus-glazen-huis-haalt-meer-dan-53-000-euro-op/": {
    "titel": "[VIDEO] Garolus Glazen Huis haalt meer dan 53.000 euro op",
@@ -1913,7 +1913,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 21:00"
@@ -1930,7 +1930,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 21:00"
@@ -1947,7 +1947,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 20:57"
@@ -1964,7 +1964,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 19:30"
@@ -5372,6 +5372,39 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108954281/hij-is-58-heeft-parkinson-en-noemt-zichzelf-een-ouwe-lul-maar-marcel-keert-zondag-terug-achter-de-draaitafel-zo-vet.html": {
+   "titel": "Hij is 58, heeft parkinson en noemt zichzelf een ouwe lul, maar Marcel keert zondag terug achter de draaitafel: `Zo vet`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108954281/hij-is-58-heeft-parkinson-en-noemt-zichzelf-een-ouwe-lul-maar-marcel-keert-zondag-terug-achter-de-draaitafel-zo-vet.html",
+   "tekst": "",
+   "datum": "2026-12-18T20:25:12+00:00",
+   "eerst_gezien": "2026-12-18T20:36:25.350765+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 21:25"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108954259/motorzaak-in-helmond-stopt-na-bijna-50-jaar-want-de-drie-drijvende-krachten-gaan-met-pensioen.html": {
+   "titel": "Motorzaak in Helmond stopt na bijna 50 jaar, want de drie drijvende krachten gaan met pensioen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108954259/motorzaak-in-helmond-stopt-na-bijna-50-jaar-want-de-drie-drijvende-krachten-gaan-met-pensioen.html",
+   "tekst": "",
+   "datum": "2026-12-18T20:19:03+00:00",
+   "eerst_gezien": "2026-12-18T20:36:25.350765+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108954231/helmonds-oud-en-nieuwfeest-rond-het-kanaal-gaat-niet-door.html": {
    "titel": "Helmonds oud-en-nieuwfeest rond het kanaal gaat niet door",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108954231/helmonds-oud-en-nieuwfeest-rond-het-kanaal-gaat-niet-door.html",
@@ -5384,7 +5417,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5400,7 +5433,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5416,7 +5449,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5432,7 +5465,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5448,7 +5481,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5464,7 +5497,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5480,7 +5513,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5496,10 +5529,9 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 21:01"
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108954157/helmonds-oud-en-nieuwfeest-rond-het-kanaal-gaat-niet-door.html": {
    "titel": "Helmonds oud-en-nieuwfeest rond het kanaal gaat niet door",
@@ -5513,7 +5545,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5529,7 +5561,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5545,7 +5577,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5561,7 +5593,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5631,23 +5663,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108953691/live-helmond-sport-sluit-jaar-af-tegen-jong-az-geen-verrassingen-in-basisopstelling.html": {
-   "titel": "LIVE | Helmond Sport sluit jaar af tegen Jong AZ: geen verrassingen in basisopstelling",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108953691/live-helmond-sport-sluit-jaar-af-tegen-jong-az-geen-verrassingen-in-basisopstelling.html",
-   "tekst": "",
-   "datum": "2026-12-18T18:36:05+00:00",
-   "eerst_gezien": "2026-12-18T18:38:39.708614+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 19:36"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108953226/aangifte-na-vernieling-van-verlichte-kerstboom-in-deurne-en-afgelasting-dit-heeft-geen-zin-meer-zo.html": {
    "titel": "Aangifte na vernieling van verlichte kerstboom in Deurne en afgelasting: `Dit heeft geen zin meer zo`",
@@ -6205,7 +6220,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "18-12 21:00"
@@ -6222,7 +6237,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "18-12 20:49"
@@ -6550,23 +6565,6 @@
    "prio": false,
    "tijd": "18-12 09:57"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#181226074429a2somerenrit150897": {
-   "titel": "A2 Someren Rit: 150897",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#181226074429a2somerenrit150897",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-18T07:44:29+01:00",
-   "eerst_gezien": "2026-12-18T07:39:38.226807+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "18-12 07:44"
-  },
   "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/": {
    "titel": "Papiercontainer vliegt in brand bij XXL Nutrition",
    "link": "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/",
@@ -6583,6 +6581,40 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 11:48"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108953691/live-helmond-sport-sluit-jaar-af-tegen-jong-az-geen-verrassingen-in-basisopstelling.html": {
+   "titel": "LIVE | Helmond Sport sluit jaar af tegen Jong AZ: geen verrassingen in basisopstelling",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108953691/live-helmond-sport-sluit-jaar-af-tegen-jong-az-geen-verrassingen-in-basisopstelling.html",
+   "tekst": "",
+   "datum": "2026-12-18T18:36:05+00:00",
+   "eerst_gezien": "2026-12-18T18:38:39.708614+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 19:36"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#181226074429a2somerenrit150897": {
+   "titel": "A2 Someren Rit: 150897",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#181226074429a2somerenrit150897",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-18T07:44:29+01:00",
+   "eerst_gezien": "2026-12-18T07:39:38.226807+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "18-12 07:44"
   },
   "https://www.ed.nl/helmond/van-de-pol-motoren-stopt-na-48-jaar-man-van-84-wilde-nieuwe-motor-midden-in-de-kamer-om-naar-te-kijken~a387ae01/": {
    "titel": "Van de Pol Motoren stopt na 48 jaar: ‘Man van 84 wilde nieuwe motor midden in de kamer om naar te kijken’",
@@ -20145,45 +20177,12 @@
    "prio": false,
    "tijd": "11-12 22:36"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108880558/live-van-kwaad-tot-erger-vitesse-vernedert-helmond-sport-en-komt-voor-rust-op-3-0.html": {
-   "titel": "LIVE | Van kwaad tot erger: Vitesse vernedert Helmond Sport en komt voor rust op 3-0 (!)",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108880558/live-van-kwaad-tot-erger-vitesse-vernedert-helmond-sport-en-komt-voor-rust-op-3-0.html",
-   "tekst": "",
-   "datum": "2026-12-11T20:36:07+00:00",
-   "eerst_gezien": "2026-12-11T20:37:46.923072+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 21:36"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108885529/weer-zit-chinees-restaurant-new-garden-in-de-rechtbank-en-weer-gaat-het-over-etensgeuren-in-helmond.html": {
    "titel": "Weer zit Chinees restaurant New Garden in de rechtbank en weer gaat het over etensgeuren in Helmond",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108885529/weer-zit-chinees-restaurant-new-garden-in-de-rechtbank-en-weer-gaat-het-over-etensgeuren-in-helmond.html",
    "tekst": "",
    "datum": "2026-12-12T06:34:06+00:00",
    "eerst_gezien": "2026-12-12T06:37:06.522328+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108880497/zuster-witteveen-krijgt-eindelijk-een-echte-straat-in-helmond-maar-dochter-mariette-is-niet-bij-het-eerste-feestje.html": {
-   "titel": "Zuster Witteveen krijgt eindelijk een echte straat in Helmond, maar dochter Mariëtte is niet bij het eerste feestje",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108880497/zuster-witteveen-krijgt-eindelijk-een-echte-straat-in-helmond-maar-dochter-mariette-is-niet-bij-het-eerste-feestje.html",
-   "tekst": "",
-   "datum": "2026-12-11T20:19:03+00:00",
-   "eerst_gezien": "2026-12-11T20:37:46.923072+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -20375,7 +20374,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 17,
+   "aantal": 18,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -20395,7 +20394,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 22,
+   "aantal": 21,
    "fout": ""
   },
   "112Brabant": {
@@ -24103,19 +24102,7 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5481": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
   "ECLI:NL:RVS:2026:5804": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5787": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5793": {
    "gem": [],
    "datum": "2026-09-30"
   },
@@ -24123,17 +24110,29 @@
    "gem": [],
    "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2020:3159": {
-   "gem": [],
-   "datum": "2020-01-07"
-  },
-  "ECLI:NL:RVS:2026:2145": {
-   "gem": [],
-   "datum": "2026-04-22"
-  },
   "ECLI:NL:RVS:2026:6094": {
    "gem": [],
    "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5776": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:6134": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5857": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5865": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5876": {
+   "gem": [],
+   "datum": "2026-10-08"
   }
  }
 }
