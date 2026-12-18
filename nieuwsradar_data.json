@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "18-12-2026 16:08",
+ "bijgewerkt": "18-12-2026 16:27",
  "items": {
   "https://ditishelmond.nl/ilse-van-kraaij-blijft-ook-volgend-jaar-de-stadskunstenaar-van-helmond-verder-bouwen-aan-mijn-projecten/": {
    "titel": "Ilse van Kraaij blijft ook volgend jaar de stadskunstenaar van Helmond: ‘Verder bouwen aan mijn projecten’",
@@ -13,7 +13,7 @@
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 15:50"
@@ -1846,7 +1846,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 16:00"
@@ -2143,6 +2143,40 @@
    "prio": false,
    "tijd": "17-12 10:00"
   },
+  "https://www.ed.nl/helmond/helmond-droomt-van-een-landelijke-intocht-in-het-bijzondere-jaar-2031~a3e7df38/": {
+   "titel": "Helmond droomt van een landelijke intocht in het bijzondere jaar 2031",
+   "link": "https://www.ed.nl/helmond/helmond-droomt-van-een-landelijke-intocht-in-het-bijzondere-jaar-2031~a3e7df38/",
+   "tekst": "De landelijke intocht van Sinterklaas vindt de komende vier jaar zeer waarschijnlijk niet in Helmond plaats. De stad ziet daarentegen wel kansen voor een feestelijke parade in 2031, wanneer het kasteel zevenhonderd jaar bestaat.",
+   "datum": "2026-12-17T09:00:05+00:00",
+   "eerst_gezien": "2026-12-17T09:00:19.606638+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 10:00"
+  },
+  "https://www.ed.nl/asten/kinderartiest-rolando-brengt-kerstshow-met-goocheltrucs-naar-museum-klok-en-peel-in-asten~a9bd6b9b/": {
+   "titel": "Kinderartiest Rolando brengt kerstshow met goocheltrucs naar Museum Klok & Peel in Asten",
+   "link": "https://www.ed.nl/asten/kinderartiest-rolando-brengt-kerstshow-met-goocheltrucs-naar-museum-klok-en-peel-in-asten~a9bd6b9b/",
+   "tekst": "Kinderartiest Rolando treedt tweede kerstdag op in Museum Klok & Peel in Asten. Zaterdag 26 december begint de eerste show om 12.00 uur in de filmzaal van het museum.",
+   "datum": "2026-12-18T15:15:00+00:00",
+   "eerst_gezien": "2026-12-18T15:24:12.985066+00:00",
+   "bron": "ED Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 16:15"
+  },
   "https://www.ed.nl/asten/gratis-dansmiddag-in-kerstsfeer-met-linedance-en-stijldans-in-asten~a15e9c8e/": {
    "titel": "Gratis dansmiddag in kerstsfeer met linedance en stijldans in Asten",
    "link": "https://www.ed.nl/asten/gratis-dansmiddag-in-kerstsfeer-met-linedance-en-stijldans-in-asten~a15e9c8e/",
@@ -2211,19 +2245,36 @@
    "prio": false,
    "tijd": "18-12 11:04"
   },
-  "https://www.omroepbrabant.nl/nieuws/6039809/kerstboom-en-versiering-vernield-in-park-in-deurne-festiviteiten-afgelast": {
-   "titel": "Kerstboom en versiering vernield in park in Deurne, festiviteiten afgelast",
-   "link": "https://www.omroepbrabant.nl/nieuws/6039809/kerstboom-en-versiering-vernield-in-park-in-deurne-festiviteiten-afgelast",
-   "tekst": "Een grote verlichte kerstboom en spandoeken met nieuwjaarswensen zijn donderdagavond vernield in het Tuinpad Park aan de Hogeweg in Deurne. Het kerstconcert, de kerststal en andere festiviteiten die dit weekend gepland stonden, zijn daarom afgelast. \"Wij betreuren het dat er …",
+  "https://www.ed.nl/someren/stroomnet-in-someren-is-rond-etenstijd-67-procent-drukker-dan-gemiddeld-in-deze-buurt-is-de-piek-het-grootst~a4f2a430/": {
+   "titel": "Stroomnet in Someren is rond etenstijd 67 procent drukker dan gemiddeld: in deze buurt is de piek het grootst",
+   "link": "https://www.ed.nl/someren/stroomnet-in-someren-is-rond-etenstijd-67-procent-drukker-dan-gemiddeld-in-deze-buurt-is-de-piek-het-grootst~a4f2a430/",
+   "tekst": "Inwoners van de gemeente Someren gebruiken tussen 18.00 en 19.00 uur de meeste stroom. Tijdens die avondspits gaat er in een woonbuurt op het drukste moment 67 procent meer stroom door de kabels dan gemiddeld op een dag. Dat blijkt uit cijfers van de netbeheerders over de …",
+   "datum": "2026-12-17T16:34:00+00:00",
+   "eerst_gezien": "2026-12-17T16:40:40.531176+00:00",
+   "bron": "ED Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 17:34"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6039809/vrijwilligers-lassen-festiviteiten-af-na-vernieling-van-kerstboom-in-deurne": {
+   "titel": "Vrijwilligers lassen festiviteiten af na vernieling van kerstboom in Deurne",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039809/vrijwilligers-lassen-festiviteiten-af-na-vernieling-van-kerstboom-in-deurne",
+   "tekst": "Een grote verlichte kerstboom en spandoeken met nieuwjaarswensen in het Tuinpad Park aan de Hogeweg in Deurne zijn donderdagavond vernield. Het kerstconcert, de kerststal en de andere festiviteiten die dit weekend gepland stonden, gaan daarom niet door. \"Wij betreuren het dat er …",
    "datum": "2026-12-18T14:29:45+00:00",
-   "eerst_gezien": "2026-12-18T14:46:27.150384+00:00",
+   "eerst_gezien": "2026-12-18T15:24:12.985066+00:00",
    "bron": "Omroep Brabant",
    "gemeenten": [
     "Deurne"
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 15:29"
@@ -5356,6 +5407,72 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108952269/sanne-van-assouw-over-haar-woonplaats-best-het-combineert-de-rust-van-een-dorp-met-de-nabijheid-van-een-grote-stad.html": {
+   "titel": "Sanne van Assouw over haar woonplaats Best: `Het combineert de rust van een dorp met de nabijheid van een grote stad`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108952269/sanne-van-assouw-over-haar-woonplaats-best-het-combineert-de-rust-van-een-dorp-met-de-nabijheid-van-een-grote-stad.html",
+   "tekst": "",
+   "datum": "2026-12-18T15:19:04+00:00",
+   "eerst_gezien": "2026-12-18T15:24:12.985066+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 16:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108952217/deze-week-in-eindhoven-een-verdwenen-beeld-een-skatebaan-met-uitsluitend-ladies-en-ondernemende-winkeliers-in-woensxl.html": {
+   "titel": "Deze week in Eindhoven: een verdwenen beeld, een skatebaan met uitsluitend ladies en ondernemende winkeliers in WoensXL",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108952217/deze-week-in-eindhoven-een-verdwenen-beeld-een-skatebaan-met-uitsluitend-ladies-en-ondernemende-winkeliers-in-woensxl.html",
+   "tekst": "",
+   "datum": "2026-12-18T15:13:25+00:00",
+   "eerst_gezien": "2026-12-18T15:24:12.985066+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 16:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108952215/deurne-kiest-voor-duurdere-vuilnisrekening-ondanks-verzet-van-de-vvd.html": {
+   "titel": "Deurne kiest voor duurdere vuilnisrekening, ondanks verzet van de VVD",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108952215/deurne-kiest-voor-duurdere-vuilnisrekening-ondanks-verzet-van-de-vvd.html",
+   "tekst": "",
+   "datum": "2026-12-18T15:13:25+00:00",
+   "eerst_gezien": "2026-12-18T15:24:12.985066+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108952214/sanne-van-assouw-over-haar-woonplaats-best-het-combineert-de-rust-van-een-dorp-met-de-nabijheid-van-een-grote-stad.html": {
+   "titel": "Sanne van Assouw over haar woonplaats Best: `Het combineert de rust van een dorp met de nabijheid van een grote stad`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108952214/sanne-van-assouw-over-haar-woonplaats-best-het-combineert-de-rust-van-een-dorp-met-de-nabijheid-van-een-grote-stad.html",
+   "tekst": "",
+   "datum": "2026-12-18T15:13:25+00:00",
+   "eerst_gezien": "2026-12-18T15:24:12.985066+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108952077/deze-week-in-eindhoven-een-verdwenen-beeld-een-skatebaan-met-uitsluitend-ladies-en-ondernemende-winkeliers-in-woensxl.html": {
    "titel": "Deze week in Eindhoven: een verdwenen beeld, een skatebaan met uitsluitend ladies en ondernemende winkeliers in WoensXL",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108952077/deze-week-in-eindhoven-een-verdwenen-beeld-een-skatebaan-met-uitsluitend-ladies-en-ondernemende-winkeliers-in-woensxl.html",
@@ -5368,10 +5485,9 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 16:01"
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108952075/deurne-kiest-voor-duurdere-vuilnisrekening-ondanks-verzet-van-de-vvd.html": {
    "titel": "Deurne kiest voor duurdere vuilnisrekening, ondanks verzet van de VVD",
@@ -5385,7 +5501,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5401,7 +5517,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5417,7 +5533,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 15:49"
@@ -5570,55 +5686,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 14:10"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108950949/zes-dagen-klussen-in-georgie-deze-brabantse-tieners-gaan-er-een-jongerencentrum-opknappen.html": {
-   "titel": "Zes dagen klussen in Georgië: deze Brabantse tieners gaan er een jongerencentrum opknappen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108950949/zes-dagen-klussen-in-georgie-deze-brabantse-tieners-gaan-er-een-jongerencentrum-opknappen.html",
-   "tekst": "",
-   "datum": "2026-12-18T13:04:22+00:00",
-   "eerst_gezien": "2026-12-18T13:08:13.518460+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108950582/eindelijk-vaste-repetitieruimte-voor-showkorps-ov-uit-nuenen-al-blijft-het-deels-een-zwervend-gezelschap.html": {
-   "titel": "Eindelijk vaste repetitieruimte voor showkorps O&V uit Nuenen, al blijft het deels een zwervend gezelschap",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108950582/eindelijk-vaste-repetitieruimte-voor-showkorps-ov-uit-nuenen-al-blijft-het-deels-een-zwervend-gezelschap.html",
-   "tekst": "",
-   "datum": "2026-12-18T12:25:14+00:00",
-   "eerst_gezien": "2026-12-18T12:29:29.487606+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 13:25"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108952119/deurne-kiest-voor-duurdere-vuilnisrekening-ondanks-verzet-van-de-vvd.html": {
-   "titel": "Deurne kiest voor duurdere vuilnisrekening, ondanks verzet van de VVD",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108952119/deurne-kiest-voor-duurdere-vuilnisrekening-ondanks-verzet-van-de-vvd.html",
-   "tekst": "",
-   "datum": "2026-12-18T15:04:21+00:00",
-   "eerst_gezien": "2026-12-18T15:05:56.179736+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": true,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108949817/papiercontainer-vliegt-in-brand-bij-xxl-nutrition.html": {
    "titel": "Papiercontainer vliegt in brand bij XXL Nutrition",
@@ -6161,7 +6228,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "18-12 15:56"
@@ -6523,6 +6590,72 @@
    "prio": false,
    "tijd": "18-12 11:48"
   },
+  "https://www.omroepbrabant.nl/nieuws/6039809/kerstboom-en-versiering-vernield-in-park-in-deurne-festiviteiten-afgelast": {
+   "titel": "Kerstboom en versiering vernield in park in Deurne, festiviteiten afgelast",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039809/kerstboom-en-versiering-vernield-in-park-in-deurne-festiviteiten-afgelast",
+   "tekst": "Een grote verlichte kerstboom en spandoeken met nieuwjaarswensen zijn donderdagavond vernield in het Tuinpad Park aan de Hogeweg in Deurne. Het kerstconcert, de kerststal en andere festiviteiten die dit weekend gepland stonden, zijn daarom afgelast. \"Wij betreuren het dat er …",
+   "datum": "2026-12-18T14:29:45+00:00",
+   "eerst_gezien": "2026-12-18T14:46:27.150384+00:00",
+   "bron": "Omroep Brabant",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 15:29"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108950949/zes-dagen-klussen-in-georgie-deze-brabantse-tieners-gaan-er-een-jongerencentrum-opknappen.html": {
+   "titel": "Zes dagen klussen in Georgië: deze Brabantse tieners gaan er een jongerencentrum opknappen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108950949/zes-dagen-klussen-in-georgie-deze-brabantse-tieners-gaan-er-een-jongerencentrum-opknappen.html",
+   "tekst": "",
+   "datum": "2026-12-18T13:04:22+00:00",
+   "eerst_gezien": "2026-12-18T13:08:13.518460+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108950582/eindelijk-vaste-repetitieruimte-voor-showkorps-ov-uit-nuenen-al-blijft-het-deels-een-zwervend-gezelschap.html": {
+   "titel": "Eindelijk vaste repetitieruimte voor showkorps O&V uit Nuenen, al blijft het deels een zwervend gezelschap",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108950582/eindelijk-vaste-repetitieruimte-voor-showkorps-ov-uit-nuenen-al-blijft-het-deels-een-zwervend-gezelschap.html",
+   "tekst": "",
+   "datum": "2026-12-18T12:25:14+00:00",
+   "eerst_gezien": "2026-12-18T12:29:29.487606+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 13:25"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108952119/deurne-kiest-voor-duurdere-vuilnisrekening-ondanks-verzet-van-de-vvd.html": {
+   "titel": "Deurne kiest voor duurdere vuilnisrekening, ondanks verzet van de VVD",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108952119/deurne-kiest-voor-duurdere-vuilnisrekening-ondanks-verzet-van-de-vvd.html",
+   "tekst": "",
+   "datum": "2026-12-18T15:04:21+00:00",
+   "eerst_gezien": "2026-12-18T15:05:56.179736+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
   "https://ditishelmond.nl/helmondse-agenten-openen-verdacht-pakket-en-stuiten-op-seksspeeltje-niet-verwacht/": {
    "titel": "Helmondse agenten openen verdacht pakket en doen bijzondere ontdekking: ‘Niet verwacht’",
    "link": "https://ditishelmond.nl/helmondse-agenten-openen-verdacht-pakket-en-stuiten-op-seksspeeltje-niet-verwacht/",
@@ -6540,23 +6673,6 @@
    "prio": false,
    "tijd": "14-12 10:56"
   },
-  "https://www.ed.nl/helmond/helmond-droomt-van-een-landelijke-intocht-in-het-bijzondere-jaar-2031~a3e7df38/": {
-   "titel": "Helmond droomt van een landelijke intocht in het bijzondere jaar 2031",
-   "link": "https://www.ed.nl/helmond/helmond-droomt-van-een-landelijke-intocht-in-het-bijzondere-jaar-2031~a3e7df38/",
-   "tekst": "De landelijke intocht van Sinterklaas vindt de komende vier jaar zeer waarschijnlijk niet in Helmond plaats. De stad ziet daarentegen wel kansen voor een feestelijke parade in 2031, wanneer het kasteel zevenhonderd jaar bestaat.",
-   "datum": "2026-12-17T09:00:05+00:00",
-   "eerst_gezien": "2026-12-17T09:00:19.606638+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 10:00"
-  },
   "https://www.ed.nl/asten/ojc-jonosh-houdt-tafelvoetbaltoernooi-tijdens-kerstweek-in-heusden~a20d9b96/": {
    "titel": "OJC Jonosh houdt tafelvoetbaltoernooi tijdens kerstweek in Heusden",
    "link": "https://www.ed.nl/asten/ojc-jonosh-houdt-tafelvoetbaltoernooi-tijdens-kerstweek-in-heusden~a20d9b96/",
@@ -6573,23 +6689,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 13:26"
-  },
-  "https://www.ed.nl/someren/stroomnet-in-someren-is-rond-etenstijd-67-procent-drukker-dan-gemiddeld-in-deze-buurt-is-de-piek-het-grootst~a4f2a430/": {
-   "titel": "Stroomnet in Someren is rond etenstijd 67 procent drukker dan gemiddeld: in deze buurt is de piek het grootst",
-   "link": "https://www.ed.nl/someren/stroomnet-in-someren-is-rond-etenstijd-67-procent-drukker-dan-gemiddeld-in-deze-buurt-is-de-piek-het-grootst~a4f2a430/",
-   "tekst": "Inwoners van de gemeente Someren gebruiken tussen 18.00 en 19.00 uur de meeste stroom. Tijdens die avondspits gaat er in een woonbuurt op het drukste moment 67 procent meer stroom door de kabels dan gemiddeld op een dag. Dat blijkt uit cijfers van de netbeheerders over de …",
-   "datum": "2026-12-17T16:34:00+00:00",
-   "eerst_gezien": "2026-12-17T16:40:40.531176+00:00",
-   "bron": "ED Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 17:34"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108950580/station-eindhoven-centraal-kort-ontruimd-nadat-alarm-afgaat-door-storing.html": {
    "titel": "Station Eindhoven Centraal kort ontruimd nadat alarm afgaat door storing",
@@ -11363,26 +11462,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 21:01"
-  },
-  "https://siris.nl/nieuws/artikel/video-vrouwen-centraal-steunt-gevangen-en-onderdrukte-mensen-met-schrijfactie-write-for-rights": {
-   "titel": "[VIDEO] Vrouwen Centraal steunt gevangen en onderdrukte mensen met schrijfactie Write for Rights",
-   "link": "https://siris.nl/nieuws/artikel/video-vrouwen-centraal-steunt-gevangen-en-onderdrukte-mensen-met-schrijfactie-write-for-rights",
-   "tekst": "",
-   "datum": "2026-12-11T15:21:00+00:00",
-   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
-   "bron": "Siris",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "omroep Siris",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "datum_bron": true,
-   "datum_pogingen": 1,
-   "tijd": "11-12 16:21"
   },
   "https://www.ed.nl/deurne/gratis-kerstconcert-van-slagwerkgroep-khd-in-het-rijtven-in-deurne~a6553434c/": {
    "titel": "Gratis kerstconcert van slagwerkgroep KHD in Het Rijtven in Deurne",
@@ -19753,23 +19832,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108878161/vive-tessa-en-feline-halen-een-nachtje-door-voor-het-goede-doel-gelukkig-krijgen-we-wel-koffie.html": {
-   "titel": "Vive, Tessa en Feline halen een nachtje door voor het goede doel: `Gelukkig krijgen we wel koffie`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108878161/vive-tessa-en-feline-halen-een-nachtje-door-voor-het-goede-doel-gelukkig-krijgen-we-wel-koffie.html",
-   "tekst": "",
-   "datum": "2026-12-11T15:13:25+00:00",
-   "eerst_gezien": "2026-12-11T15:14:35.179338+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 16:13"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108879421/man-uit-weert-reed-motorrijder-omver-maar-nu-hebben-ze-een-warme-en-goede-band.html": {
    "titel": "Man uit Weert reed motorrijder omver, maar nu hebben ze een `warme en goede band`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108879421/man-uit-weert-reed-motorrijder-omver-maar-nu-hebben-ze-een-warme-en-goede-band.html",
@@ -19905,17 +19967,17 @@
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 9,
+   "aantal": 10,
    "fout": ""
   },
   "ED Asten": {
    "ok": true,
-   "aantal": 2,
+   "aantal": 3,
    "fout": ""
   },
   "ED Someren": {
    "ok": true,
-   "aantal": 2,
+   "aantal": 3,
    "fout": ""
   },
   "Omroep Brabant": {
@@ -19985,12 +20047,12 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 15,
+   "aantal": 17,
    "fout": ""
   },
   "Drimble Deurne": {
    "ok": true,
-   "aantal": 8,
+   "aantal": 7,
    "fout": ""
   },
   "Drimble Asten": {
@@ -23349,11 +23411,11 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6357": {
+  "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6322": {
+  "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -23717,19 +23779,7 @@
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5804": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5787": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
   "ECLI:NL:RVS:2026:5793": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5788": {
    "gem": [],
    "datum": "2026-09-30"
   },
@@ -23749,193 +23799,9 @@
    "gem": [],
    "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:6134": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
   "ECLI:NL:RVS:2026:5857": {
    "gem": [],
    "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5865": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5889": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5861": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
-  "ECLI:NL:RVS:2026:5876": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
-  "ECLI:NL:RVS:2026:5878": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
-  "ECLI:NL:RVS:2026:5880": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
-  "ECLI:NL:RVS:2026:5885": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
-  "ECLI:NL:RVS:2026:5981": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
-  "ECLI:NL:RVS:2026:5953": {
-   "gem": [],
-   "datum": "2026-10-09"
-  },
-  "ECLI:NL:RVS:2026:5971": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:6002": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:5955": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:5962": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:5963": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:5965": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6065": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6068": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6069": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6070": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6071": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6072": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6074": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6075": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6076": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6082": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6083": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6084": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6096": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6098": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:3962": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3963": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3964": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3965": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3970": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:745": {
-   "gem": [],
-   "datum": "2026-02-11"
-  },
-  "ECLI:NL:RVS:2026:1814": {
-   "gem": [],
-   "datum": "2026-04-01"
-  },
-  "ECLI:NL:RVS:2026:629": {
-   "gem": [],
-   "datum": "2026-02-04"
-  },
-  "ECLI:NL:RVS:2026:2964": {
-   "gem": [],
-   "datum": "2026-05-13"
-  },
-  "ECLI:NL:RVS:2026:2971": {
-   "gem": [],
-   "datum": "2026-05-13"
-  },
-  "ECLI:NL:RVS:2026:3004": {
-   "gem": [],
-   "datum": "2026-05-13"
-  },
-  "ECLI:NL:RVS:2026:2721": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2722": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2723": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2788": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:2789": {
-   "gem": [],
-   "datum": "2026-05-19"
   }
  }
 }
