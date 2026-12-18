@@ -1,6 +1,23 @@
 {
- "bijgewerkt": "18-12-2026 14:12",
+ "bijgewerkt": "18-12-2026 14:31",
  "items": {
+  "https://ditishelmond.nl/helmond-onderzoekt-mogelijke-pfas-vervuiling-op-meerdere-locaties/": {
+   "titel": "Helmond onderzoekt mogelijke PFAS-vervuiling op meerdere locaties",
+   "link": "https://ditishelmond.nl/helmond-onderzoekt-mogelijke-pfas-vervuiling-op-meerdere-locaties/",
+   "tekst": "De gemeente Helmond heeft eigenaren en gebruikers van terreinen die […]",
+   "datum": "2026-12-18T13:24:46+00:00",
+   "eerst_gezien": "2026-12-18T13:28:29.070870+00:00",
+   "bron": "DitisHelmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "omroep DitisHelmond",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 14:24"
+  },
   "https://ditishelmond.nl/herinrichting-lieshoutseweg-en-omliggende-straten-bijna-afgerond/": {
    "titel": "Herinrichting Lieshoutseweg en omliggende straten bijna afgerond",
    "link": "https://ditishelmond.nl/herinrichting-lieshoutseweg-en-omliggende-straten-bijna-afgerond/",
@@ -409,23 +426,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 10:56"
-  },
-  "https://ditishelmond.nl/sloop-voormalig-postkantoor-start-begin-januari-woningbouwproject-komt-dichterbij/": {
-   "titel": "Sloop voormalig postkantoor start begin januari; woningbouwproject komt dichterbij",
-   "link": "https://ditishelmond.nl/sloop-voormalig-postkantoor-start-begin-januari-woningbouwproject-komt-dichterbij/",
-   "tekst": "De sloop van de panden aan de Marktstraat 3 en […]",
-   "datum": "2026-12-14T07:00:39+00:00",
-   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
-   "bron": "DitisHelmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "omroep DitisHelmond",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 08:00"
   },
   "https://dmgdeurne.nl/deurne-maakt-zich-op-voor-weekend-in-winterse-sferen-van-kerstconcerten-tot-nostalgie-van-hendrik-wiegersma/": {
    "titel": "Deurne maakt zich op voor weekend in winterse sferen: van kerstconcerten tot nostalgie van Hendrik Wiegersma",
@@ -1334,7 +1334,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 13:57"
@@ -1699,23 +1699,6 @@
    "prio": false,
    "tijd": "11-12 15:06"
   },
-  "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65215/together-geeft-kerstconcert-in-de-schans-in-milheeze": {
-   "titel": "Together geeft kerstconcert in De Schans in Milheeze",
-   "link": "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65215/together-geeft-kerstconcert-in-de-schans-in-milheeze",
-   "tekst": "MILHEEZE/DEURNE - Koor Together uit Deurne geeft zondag 13 december een kerstconcert in gemeenschapshuis De Schans in Milheeze. Samen met gastkoor Popkoor Sprightly uit Uden brengen ongeveer honderd zangers en zangeressen een gevarieerd programma met kerstliederen en andere …",
-   "datum": "2026-12-11T14:13:00+01:00",
-   "eerst_gezien": "2026-12-11T13:35:43.894748+00:00",
-   "bron": "Weekblad voor Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "lokale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 14:13"
-  },
   "https://www.peelbelangonline.nl/nieuws/algemeen/65332/kerstconcert-mjna-willen-astenaren-rond-de-feestdagen-samenbr": {
    "titel": "Kerstconcert MJNA: ‘Willen Astenaren rond de feestdagen samenbrengen’",
    "link": "https://www.peelbelangonline.nl/nieuws/algemeen/65332/kerstconcert-mjna-willen-astenaren-rond-de-feestdagen-samenbr",
@@ -1882,7 +1865,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 14:00"
@@ -2296,10 +2279,27 @@
    "prio": false,
    "tijd": "18-12 11:27"
   },
+  "https://www.omroepbrabant.nl/nieuws/6039787/helmond-legt-vast-hoe-inwoners-kunnen-meepraten": {
+   "titel": "Helmond legt vast hoe inwoners kunnen meepraten",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039787/helmond-legt-vast-hoe-inwoners-kunnen-meepraten",
+   "tekst": "",
+   "datum": "2026-12-18T13:28:29.070870+00:00",
+   "eerst_gezien": "2026-12-18T13:28:29.070870+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 14:28"
+  },
   "https://www.omroepbrabant.nl/nieuws/6039675/kinderen-kiezen-geur-voor-narcosekapje-in-elkerliek": {
    "titel": "Kinderen kiezen geur voor narcosekapje in Elkerliek",
    "link": "https://www.omroepbrabant.nl/nieuws/6039675/kinderen-kiezen-geur-voor-narcosekapje-in-elkerliek",
-   "tekst": "",
+   "tekst": "Kinderen in het Elkerliek ziekenhuis kunnen zelf een geur kiezen voor hun narcosekapje. De geurstiften worden gebruikt op de kinderafdeling en de operatiekamers.",
    "datum": "2026-12-18T11:13:22.367978+00:00",
    "eerst_gezien": "2026-12-18T11:13:22.367978+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -2333,7 +2333,7 @@
   "https://www.omroepbrabant.nl/nieuws/6039402/roel-pakt-zijn-huis-in-tegen-kou-en-hitte-net-als-veel-andere-brabanders": {
    "titel": "Roel pakt zijn huis in tegen kou én hitte, net als veel andere Brabanders",
    "link": "https://www.omroepbrabant.nl/nieuws/6039402/roel-pakt-zijn-huis-in-tegen-kou-en-hitte-net-als-veel-andere-brabanders",
-   "tekst": "Brabanders isoleren er op los: sinds 2021 is in onze provincie voor maar liefst 180 miljoen euro aan subsidie voor woningisolatie aangevraagd. In Helmond laat Roel van Moorsel zijn zolder bedekken met een jasje van vlas. \"En je krijgt vijf …",
+   "tekst": "",
    "datum": "2026-12-17T18:16:06.245283+00:00",
    "eerst_gezien": "2026-12-17T18:16:06.245283+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -2346,23 +2346,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 19:16"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6039609/nepagent-20-maakt-ouderen-geld-en-sieraden-afhandig-2-jaar-cel": {
-   "titel": "Nepagent (20) maakt ouderen geld en sieraden afhandig: 2 jaar cel",
-   "link": "https://www.omroepbrabant.nl/nieuws/6039609/nepagent-20-maakt-ouderen-geld-en-sieraden-afhandig-2-jaar-cel",
-   "tekst": "",
-   "datum": "2026-12-17T16:21:42.630202+00:00",
-   "eerst_gezien": "2026-12-17T16:21:42.630202+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 17:21"
   },
   "https://www.omroepbrabant.nl/nieuws/6039506/woning-aan-schutterslaan-in-helmond-mag-worden-uitgebreid": {
    "titel": "Woning aan Schutterslaan in Helmond mag worden uitgebreid helmond",
@@ -2414,6 +2397,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 10:17"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6039609/nepagent-20-maakt-ouderen-geld-en-sieraden-afhandig-2-jaar-cel": {
+   "titel": "Nepagent (20) maakt ouderen geld en sieraden afhandig: 2 jaar cel",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039609/nepagent-20-maakt-ouderen-geld-en-sieraden-afhandig-2-jaar-cel",
+   "tekst": "",
+   "datum": "2026-12-17T16:21:42.630202+00:00",
+   "eerst_gezien": "2026-12-17T16:21:42.630202+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 17:21"
   },
   "https://www.omroepbrabant.nl/nieuws/6039598/elkerliek-zet-schijf-van-vijf-in-voor-zelfredzaamheid": {
    "titel": "Elkerliek zet Schijf van Vijf in voor zelfredzaamheid",
@@ -2789,23 +2789,6 @@
    "prio": false,
    "tijd": "13-12 16:58"
   },
-  "https://www.omroepbrabant.nl/nieuws/6037541/daar-gaan-we-weer-opnieuw-frustratie-over-hulp-aan-zieke-nederlander": {
-   "titel": "'Daar gaan we weer': opnieuw frustratie over hulp aan zieke Nederlander",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037541/daar-gaan-we-weer-opnieuw-frustratie-over-hulp-aan-zieke-nederlander",
-   "tekst": "5 december 2026 \"Daar gaan we weer\", schoot er door het hoofd van Björn van Keppelen na het lezen van de frustrerende ervaringen van Peter van Rijswijck uit Overloon met SOS International. Peter ligt in een Spaans ziekenhuis en mag al …",
-   "datum": "2026-12-12T15:41:51.826663+00:00",
-   "eerst_gezien": "2026-12-12T15:41:51.826663+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "12-12 16:41"
-  },
   "https://www.omroepbrabant.nl/nieuws/6039770/brand-in-container-met-papier-in-deurne": {
    "titel": "Brand in container met papier in Deurne",
    "link": "https://www.omroepbrabant.nl/nieuws/6039770/brand-in-container-met-papier-in-deurne",
@@ -2835,7 +2818,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 14:08"
@@ -3498,7 +3481,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 14:08"
@@ -4319,6 +4302,363 @@
    "prio": false,
    "tijd": "16-12 19:00"
   },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-586804.html": {
+   "titel": "Vertrokken met onbekende bestemming van V. Dincea",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586804.html",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-587111.html": {
+   "titel": "Aanvraag vergunning voor het wijzigen van het dak aan Sojadijk 4 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-587111.html",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-587099.html": {
+   "titel": "Toestemming voor het uitbreiden van de woning en plaatsen van een overkapping aan Schutterslaan 6C te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-587099.html",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-587118.html": {
+   "titel": "Melding in het kader van de Wet bodembescherming (Wbb) van een voornemen de bodem te saneren op de locatie Meester Strikstaat 8 (AA079400707) te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-587118.html",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-586539.html": {
+   "titel": "Verkeersbesluit voor het aanwijzen van een gehandicaptenparkeerplaats op kenteken aan Betuwehof te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586539.html",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-586546.html": {
+   "titel": "Verkeersbesluit voor het aanwijzen van een gehandicaptenparkeerplaats op kenteken aan Ameidepark te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586546.html",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-587100.html": {
+   "titel": "Toestemming voor het plaatsen van een carport aan Hillendonk 3 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-587100.html",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-586806.html": {
+   "titel": "Vertrokken met onbekende bestemming van M. Makhfi",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586806.html",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-587113.html": {
+   "titel": "Aanvraag vergunning voor het plaatsen van balkonbeglazing (wijzigen gevel) aan Jan den Bellemanstraat 20 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-587113.html",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-585448.html": {
+   "titel": "Besluit wijzigen Gemeenschappelijke Regeling GGD Brabant-Zuidoost",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-585448.html",
+   "tekst": "",
+   "datum": "2026-12-16T00:00:00+00:00",
+   "eerst_gezien": "2026-12-16T08:38:14.043078+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-587133.html": {
+   "titel": "Toestemming voor het verbouwen van de woning aan Zwanenbeemd 4 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-587133.html",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-587109.html": {
+   "titel": "Aanvraag vergunning voor het maken van een uitweg aan Penningstraat 1 tot en met 11 oneven te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-587109.html",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-586802.html": {
+   "titel": "Vertrokken met onbekende bestemming van M.J.W. Weber",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586802.html",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-584946.html": {
+   "titel": "Nadere regels subsidie taalondersteuning primair onderwijs Helmond 2027 – 2028",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-584946.html",
+   "tekst": "",
+   "datum": "2026-12-16T00:00:00+00:00",
+   "eerst_gezien": "2026-12-16T08:19:34.774290+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-587122.html": {
+   "titel": "Aanvraag vergunning voor De BeestenBende op 16 december 2026 aan Prins Karelstraat 127 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-587122.html",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-586644.html": {
+   "titel": "Verkeersbesluit voor het aanwijzen van een gehandicaptenparkeerplaats op kenteken aan Cornelis Trooststraat te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586644.html",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-589340.html": {
+   "titel": "Verkeersbesluit voor het intrekken van het aanwijzen van (2) parkeerplaatsen uitsluitend bedoeld voor het opladen van elektrische voertuigen aan Ruisvoornstraat te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-589340.html",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T10:35:15.361458+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-586803.html": {
+   "titel": "Vertrokken met onbekende bestemming van A. Bais",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586803.html",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-587098.html": {
+   "titel": "Toestemming voor het uitbreiden van een bijgebouw, plaatsen van een overkapping en plaatsen van een bijgebouw (technisch) aan Doornweg 2 te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-587098.html",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-586702.html": {
+   "titel": "Verkeersbesluit voor het aanwijzen van een gehandicaptenparkeerplaats op kenteken aan Waterreelaan te Helmond",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586702.html",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-586297.html": {
+   "titel": "Uitvoeringsbesluit aanwijzing toezichthouders Peelland Interventie Team Helmond 2026",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586297.html",
+   "tekst": "",
+   "datum": "2026-12-16T00:00:00+00:00",
+   "eerst_gezien": "2026-12-16T08:38:14.043078+00:00",
+   "bron": "Bekendmakingen Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 01:00"
+  },
   "https://zoek.officielebekendmakingen.nl/gmb-2026-581878.html": {
    "titel": "Kennisgeving besluit verlenging beslistermijn Willige Laagt 20 en 22 5757PZ Liessel",
    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-581878.html",
@@ -5050,12 +5390,29 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108950949/zes-dagen-klussen-in-georgie-deze-brabantse-tieners-gaan-er-een-jongerencentrum-opknappen.html": {
-   "titel": "Zes dagen klussen in Georgië: deze Brabantse tieners gaan er een jongerencentrum opknappen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108950949/zes-dagen-klussen-in-georgie-deze-brabantse-tieners-gaan-er-een-jongerencentrum-opknappen.html",
+  "https://drimble.nl/regio/noord-brabant/helmond/108951072/verwarde-man-drukt-op-alarmknop-en-legt-treinverkeer-plat-station-eindhoven-centraal-kort-ontruimd.html": {
+   "titel": "Verwarde man drukt op alarmknop en legt treinverkeer plat: station Eindhoven Centraal kort ontruimd",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951072/verwarde-man-drukt-op-alarmknop-en-legt-treinverkeer-plat-station-eindhoven-centraal-kort-ontruimd.html",
    "tekst": "",
-   "datum": "2026-12-18T13:04:22+00:00",
-   "eerst_gezien": "2026-12-18T13:08:13.518460+00:00",
+   "datum": "2026-12-18T13:13:25+00:00",
+   "eerst_gezien": "2026-12-18T13:28:29.070870+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 14:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108951070/zes-dagen-klussen-in-georgie-deze-brabantse-tieners-gaan-er-een-jongerencentrum-opknappen.html": {
+   "titel": "Zes dagen klussen in Georgië: deze Brabantse tieners gaan er een jongerencentrum opknappen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951070/zes-dagen-klussen-in-georgie-deze-brabantse-tieners-gaan-er-een-jongerencentrum-opknappen.html",
+   "tekst": "",
+   "datum": "2026-12-18T13:13:25+00:00",
+   "eerst_gezien": "2026-12-18T13:28:29.070870+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Deurne",
@@ -5064,6 +5421,39 @@
    "soort": "verzamelsite",
    "betaald": false,
    "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108951022/politie-haalt-vechtende-groep-scholieren-uit-elkaar-bij-middelbare-school-in-helmond-twee-jongeren-aangehouden.html": {
+   "titel": "Politie haalt vechtende groep scholieren uit elkaar bij middelbare school in Helmond, twee jongeren aangehouden",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951022/politie-haalt-vechtende-groep-scholieren-uit-elkaar-bij-middelbare-school-in-helmond-twee-jongeren-aangehouden.html",
+   "tekst": "",
+   "datum": "2026-12-18T13:10:26+00:00",
+   "eerst_gezien": "2026-12-18T13:28:29.070870+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 14:10"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108950949/zes-dagen-klussen-in-georgie-deze-brabantse-tieners-gaan-er-een-jongerencentrum-opknappen.html": {
+   "titel": "Zes dagen klussen in Georgië: deze Brabantse tieners gaan er een jongerencentrum opknappen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108950949/zes-dagen-klussen-in-georgie-deze-brabantse-tieners-gaan-er-een-jongerencentrum-opknappen.html",
+   "tekst": "",
+   "datum": "2026-12-18T13:04:22+00:00",
+   "eerst_gezien": "2026-12-18T13:08:13.518460+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5298,40 +5688,6 @@
    "prio": false,
    "tijd": "18-12 12:25"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108949741/zlto-voorzitter-mario-berkers-blikt-terug-op-jaren-van-boerenprotest-en-onzekerheid-als-je-iets-wilt-veranderen-moet-je-zelf.html": {
-   "titel": "ZLTO-voorzitter Mario Berkers blikt terug op jaren van boerenprotest en onzekerheid: `Als je iets wilt veranderen, moet je zelf...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108949741/zlto-voorzitter-mario-berkers-blikt-terug-op-jaren-van-boerenprotest-en-onzekerheid-als-je-iets-wilt-veranderen-moet-je-zelf.html",
-   "tekst": "",
-   "datum": "2026-12-18T10:49:08+00:00",
-   "eerst_gezien": "2026-12-18T10:53:12.995049+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Deurne",
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108949739/punch-vestigt-met-adem-aandacht-op-zelfdoding-onder-jongeren.html": {
-   "titel": "Punch vestigt met Adem aandacht op zelfdoding onder jongeren",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108949739/punch-vestigt-met-adem-aandacht-op-zelfdoding-onder-jongeren.html",
-   "tekst": "",
-   "datum": "2026-12-18T10:49:08+00:00",
-   "eerst_gezien": "2026-12-18T10:53:12.995049+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 11:49"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108949817/papiercontainer-vliegt-in-brand-bij-xxl-nutrition.html": {
    "titel": "Papiercontainer vliegt in brand bij XXL Nutrition",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108949817/papiercontainer-vliegt-in-brand-bij-xxl-nutrition.html",
@@ -5348,6 +5704,22 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 11:59"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108949741/zlto-voorzitter-mario-berkers-blikt-terug-op-jaren-van-boerenprotest-en-onzekerheid-als-je-iets-wilt-veranderen-moet-je-zelf.html": {
+   "titel": "ZLTO-voorzitter Mario Berkers blikt terug op jaren van boerenprotest en onzekerheid: `Als je iets wilt veranderen, moet je zelf...",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108949741/zlto-voorzitter-mario-berkers-blikt-terug-op-jaren-van-boerenprotest-en-onzekerheid-als-je-iets-wilt-veranderen-moet-je-zelf.html",
+   "tekst": "",
+   "datum": "2026-12-18T10:49:08+00:00",
+   "eerst_gezien": "2026-12-18T10:53:12.995049+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108947234/weer-enorme-hoeveelheid-gestolen-spullen-gevonden-in-brabants-vakantiehuisje-dit-keer-in-deurne.html": {
    "titel": "Weer enorme hoeveelheid gestolen spullen gevonden in Brabants vakantiehuisje, dit keer in Deurne",
@@ -5466,23 +5838,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108932225/weer-enorme-hoeveelheid-spullen-gevonden-in-vakantiehuisje-deze-keer-in-deurne.html": {
-   "titel": "Weer enorme hoeveelheid spullen gevonden in vakantiehuisje, deze keer in Deurne",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108932225/weer-enorme-hoeveelheid-spullen-gevonden-in-vakantiehuisje-deze-keer-in-deurne.html",
-   "tekst": "",
-   "datum": "2026-12-16T22:12:20+00:00",
-   "eerst_gezien": "2026-12-16T22:30:17.139868+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 23:12"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108950060/europese-blauwe-bessentelers-delen-kennis-in-asten.html": {
    "titel": "Europese blauwe bessentelers delen kennis in Asten",
@@ -5880,6 +6235,40 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#181226142244ongevalwegvervoerletselkranenvenwegommel": {
+   "titel": "Ongeval wegvervoer letsel Kranenvenweg Ommel",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#181226142244ongevalwegvervoerletselkranenvenwegommel",
+   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
+   "datum": "2026-12-18T14:22:44+01:00",
+   "eerst_gezien": "2026-12-18T13:28:29.070870+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 politie",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "18-12 14:22"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#181226142117a2ommelrit151123": {
+   "titel": "A2 Ommel Rit: 151123",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#181226142117a2ommelrit151123",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-18T14:21:17+01:00",
+   "eerst_gezien": "2026-12-18T13:28:29.070870+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "18-12 14:21"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#181226130409a2somerenrit151075": {
    "titel": "A2 Someren Rit: 151075",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#181226130409a2somerenrit151075",
@@ -6203,6 +6592,91 @@
    "prio": true,
    "tijd": "17-12 19:50"
   },
+  "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/": {
+   "titel": "Papiercontainer vliegt in brand bij XXL Nutrition",
+   "link": "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/",
+   "tekst": "DEURNE – Bij het bedrijf XXL Nutrition in Deurne brak vrijdag brand uit in een papiercontainer. De container stond op een vrachtwagen en zou worden afgevoerd toen de brand werd ontdekt.",
+   "datum": "2026-12-18T10:48:02+00:00",
+   "eerst_gezien": "2026-12-18T10:53:12.995049+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 11:48"
+  },
+  "https://ditishelmond.nl/sloop-voormalig-postkantoor-start-begin-januari-woningbouwproject-komt-dichterbij/": {
+   "titel": "Sloop voormalig postkantoor start begin januari; woningbouwproject komt dichterbij",
+   "link": "https://ditishelmond.nl/sloop-voormalig-postkantoor-start-begin-januari-woningbouwproject-komt-dichterbij/",
+   "tekst": "De sloop van de panden aan de Marktstraat 3 en […]",
+   "datum": "2026-12-14T07:00:39+00:00",
+   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
+   "bron": "DitisHelmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "omroep DitisHelmond",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "14-12 08:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6037541/daar-gaan-we-weer-opnieuw-frustratie-over-hulp-aan-zieke-nederlander": {
+   "titel": "'Daar gaan we weer': opnieuw frustratie over hulp aan zieke Nederlander",
+   "link": "https://www.omroepbrabant.nl/nieuws/6037541/daar-gaan-we-weer-opnieuw-frustratie-over-hulp-aan-zieke-nederlander",
+   "tekst": "5 december 2026 \"Daar gaan we weer\", schoot er door het hoofd van Björn van Keppelen na het lezen van de frustrerende ervaringen van Peter van Rijswijck uit Overloon met SOS International. Peter ligt in een Spaans ziekenhuis en mag al …",
+   "datum": "2026-12-12T15:41:51.826663+00:00",
+   "eerst_gezien": "2026-12-12T15:41:51.826663+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "12-12 16:41"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108949739/punch-vestigt-met-adem-aandacht-op-zelfdoding-onder-jongeren.html": {
+   "titel": "Punch vestigt met Adem aandacht op zelfdoding onder jongeren",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108949739/punch-vestigt-met-adem-aandacht-op-zelfdoding-onder-jongeren.html",
+   "tekst": "",
+   "datum": "2026-12-18T10:49:08+00:00",
+   "eerst_gezien": "2026-12-18T10:53:12.995049+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 11:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108932225/weer-enorme-hoeveelheid-spullen-gevonden-in-vakantiehuisje-deze-keer-in-deurne.html": {
+   "titel": "Weer enorme hoeveelheid spullen gevonden in vakantiehuisje, deze keer in Deurne",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108932225/weer-enorme-hoeveelheid-spullen-gevonden-in-vakantiehuisje-deze-keer-in-deurne.html",
+   "tekst": "",
+   "datum": "2026-12-16T22:12:20+00:00",
+   "eerst_gezien": "2026-12-16T22:30:17.139868+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 23:12"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#171226194359a2astenrit150755": {
    "titel": "A2 Asten Rit: 150755",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#171226194359a2astenrit150755",
@@ -6237,23 +6711,6 @@
    "prio": false,
    "tijd": "17-12 19:30"
   },
-  "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/": {
-   "titel": "Papiercontainer vliegt in brand bij XXL Nutrition",
-   "link": "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/",
-   "tekst": "DEURNE – Bij het bedrijf XXL Nutrition in Deurne brak vrijdag brand uit in een papiercontainer. De container stond op een vrachtwagen en zou worden afgevoerd toen de brand werd ontdekt.",
-   "datum": "2026-12-18T10:48:02+00:00",
-   "eerst_gezien": "2026-12-18T10:53:12.995049+00:00",
-   "bron": "112Brabant",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112-nieuws",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 11:48"
-  },
   "https://www.ed.nl/someren/someren-opent-tijdelijke-parkeerplek-voor-die-somerensche-weihnachten~ad78748f/": {
    "titel": "Someren opent tijdelijke parkeerplek voor Die Somerensche Weihnachten",
    "link": "https://www.ed.nl/someren/someren-opent-tijdelijke-parkeerplek-voor-die-somerensche-weihnachten~ad78748f/",
@@ -6287,363 +6744,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 10:17"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-586804.html": {
-   "titel": "Vertrokken met onbekende bestemming van V. Dincea",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586804.html",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-587111.html": {
-   "titel": "Aanvraag vergunning voor het wijzigen van het dak aan Sojadijk 4 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-587111.html",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-587099.html": {
-   "titel": "Toestemming voor het uitbreiden van de woning en plaatsen van een overkapping aan Schutterslaan 6C te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-587099.html",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-587118.html": {
-   "titel": "Melding in het kader van de Wet bodembescherming (Wbb) van een voornemen de bodem te saneren op de locatie Meester Strikstaat 8 (AA079400707) te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-587118.html",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-586539.html": {
-   "titel": "Verkeersbesluit voor het aanwijzen van een gehandicaptenparkeerplaats op kenteken aan Betuwehof te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586539.html",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-586546.html": {
-   "titel": "Verkeersbesluit voor het aanwijzen van een gehandicaptenparkeerplaats op kenteken aan Ameidepark te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586546.html",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-587100.html": {
-   "titel": "Toestemming voor het plaatsen van een carport aan Hillendonk 3 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-587100.html",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-586806.html": {
-   "titel": "Vertrokken met onbekende bestemming van M. Makhfi",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586806.html",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-587113.html": {
-   "titel": "Aanvraag vergunning voor het plaatsen van balkonbeglazing (wijzigen gevel) aan Jan den Bellemanstraat 20 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-587113.html",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-585448.html": {
-   "titel": "Besluit wijzigen Gemeenschappelijke Regeling GGD Brabant-Zuidoost",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-585448.html",
-   "tekst": "",
-   "datum": "2026-12-16T00:00:00+00:00",
-   "eerst_gezien": "2026-12-16T08:38:14.043078+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-587133.html": {
-   "titel": "Toestemming voor het verbouwen van de woning aan Zwanenbeemd 4 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-587133.html",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-587109.html": {
-   "titel": "Aanvraag vergunning voor het maken van een uitweg aan Penningstraat 1 tot en met 11 oneven te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-587109.html",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-586802.html": {
-   "titel": "Vertrokken met onbekende bestemming van M.J.W. Weber",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586802.html",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-584946.html": {
-   "titel": "Nadere regels subsidie taalondersteuning primair onderwijs Helmond 2027 – 2028",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-584946.html",
-   "tekst": "",
-   "datum": "2026-12-16T00:00:00+00:00",
-   "eerst_gezien": "2026-12-16T08:19:34.774290+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-587122.html": {
-   "titel": "Aanvraag vergunning voor De BeestenBende op 16 december 2026 aan Prins Karelstraat 127 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-587122.html",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-586644.html": {
-   "titel": "Verkeersbesluit voor het aanwijzen van een gehandicaptenparkeerplaats op kenteken aan Cornelis Trooststraat te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586644.html",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-589340.html": {
-   "titel": "Verkeersbesluit voor het intrekken van het aanwijzen van (2) parkeerplaatsen uitsluitend bedoeld voor het opladen van elektrische voertuigen aan Ruisvoornstraat te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-589340.html",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T10:35:15.361458+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-586803.html": {
-   "titel": "Vertrokken met onbekende bestemming van A. Bais",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586803.html",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-587098.html": {
-   "titel": "Toestemming voor het uitbreiden van een bijgebouw, plaatsen van een overkapping en plaatsen van een bijgebouw (technisch) aan Doornweg 2 te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-587098.html",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-586702.html": {
-   "titel": "Verkeersbesluit voor het aanwijzen van een gehandicaptenparkeerplaats op kenteken aan Waterreelaan te Helmond",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586702.html",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T10:16:01.944642+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://zoek.officielebekendmakingen.nl/gmb-2026-586297.html": {
-   "titel": "Uitvoeringsbesluit aanwijzing toezichthouders Peelland Interventie Team Helmond 2026",
-   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-586297.html",
-   "tekst": "",
-   "datum": "2026-12-16T00:00:00+00:00",
-   "eerst_gezien": "2026-12-16T08:38:14.043078+00:00",
-   "bron": "Bekendmakingen Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "bekendmaking",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 01:00"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108949738/zlto-voorzitter-mario-berkers-blikt-terug-op-jaren-van-boerenprotest-en-onzekerheid-als-je-iets-wilt-veranderen-moet-je-zelf.html": {
    "titel": "ZLTO-voorzitter Mario Berkers blikt terug op jaren van boerenprotest en onzekerheid: `Als je iets wilt veranderen, moet je zelf...",
@@ -10308,23 +10408,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#161226141359a1helmondrit150187": {
-   "titel": "A1 Helmond Rit: 150187",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226141359a1helmondrit150187",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-16T14:13:59+01:00",
-   "eerst_gezien": "2026-12-16T13:28:27.484532+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "16-12 14:13"
   },
   "https://112brabant.nl/2026/12/15/video/man-zwaargewond-bij-mogelijk-schietincident-forensische-opsporing-doet-onderzoek/": {
    "titel": "Man zwaargewond bij mogelijk schietincident, Forensische Opsporing doet onderzoek",
@@ -19870,89 +19953,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108877116/veldhoven-voert-komende-weken-extra-controles-uit-richting-jaarwisseling.html": {
-   "titel": "Veldhoven voert komende weken extra controles uit richting jaarwisseling",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108877116/veldhoven-voert-komende-weken-extra-controles-uit-richting-jaarwisseling.html",
-   "tekst": "",
-   "datum": "2026-12-11T13:25:12+00:00",
-   "eerst_gezien": "2026-12-11T13:35:43.894748+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 14:25"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108877034/blessure-houdt-ivan-perisic-een-tijdje-aan-de-kant-bij-psv-wordt-in-januari-op-het-veld-verwacht.html": {
-   "titel": "Blessure houdt Ivan Perisic een tijdje aan de kant bij PSV: `Wordt in januari op het veld verwacht`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108877034/blessure-houdt-ivan-perisic-een-tijdje-aan-de-kant-bij-psv-wordt-in-januari-op-het-veld-verwacht.html",
-   "tekst": "",
-   "datum": "2026-12-11T13:19:03+00:00",
-   "eerst_gezien": "2026-12-11T13:35:43.894748+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 14:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108877031/veldhoven-voert-komende-weken-extra-controles-uit-richting-jaarwisseling.html": {
-   "titel": "Veldhoven voert komende weken extra controles uit richting jaarwisseling",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108877031/veldhoven-voert-komende-weken-extra-controles-uit-richting-jaarwisseling.html",
-   "tekst": "",
-   "datum": "2026-12-11T13:19:03+00:00",
-   "eerst_gezien": "2026-12-11T13:35:43.894748+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108876975/eindhovense-buurt-blij-met-actieplan-om-blaarthem-leefbaar-te-houden.html": {
-   "titel": "Eindhovense buurt blij met actieplan om Blaarthem leefbaar te houden",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108876975/eindhovense-buurt-blij-met-actieplan-om-blaarthem-leefbaar-te-houden.html",
-   "tekst": "",
-   "datum": "2026-12-11T13:13:24+00:00",
-   "eerst_gezien": "2026-12-11T13:35:43.894748+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 14:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108876972/blessure-houdt-ivan-perisic-een-tijdje-aan-de-kant-bij-psv-wordt-in-januari-op-het-veld-verwacht.html": {
-   "titel": "Blessure houdt Ivan Perisic een tijdje aan de kant bij PSV: `Wordt in januari op het veld verwacht`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108876972/blessure-houdt-ivan-perisic-een-tijdje-aan-de-kant-bij-psv-wordt-in-januari-op-het-veld-verwacht.html",
-   "tekst": "",
-   "datum": "2026-12-11T13:13:23+00:00",
-   "eerst_gezien": "2026-12-11T13:35:43.894748+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108877531/vuurwerkoverlast-in-asten-fors-gedaald-dit-jaar-7-meldingen-in-2025-nog-16.html": {
    "titel": "Vuurwerkoverlast in Asten fors gedaald: dit jaar 7 meldingen, in 2025 nog 16",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108877531/vuurwerkoverlast-in-asten-fors-gedaald-dit-jaar-7-meldingen-in-2025-nog-16.html",
@@ -20022,7 +20022,7 @@
   },
   "Weekblad voor Deurne": {
    "ok": true,
-   "aantal": 23,
+   "aantal": 22,
    "fout": ""
   },
   "Peelbelang": {
@@ -20096,9 +20096,9 @@
    "fout": ""
   },
   "Bekendmakingen Helmond": {
-   "ok": false,
-   "aantal": 0,
-   "fout": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "aantal": 21,
+   "fout": ""
   },
   "Bekendmakingen Deurne": {
    "ok": true,
@@ -20117,7 +20117,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 17,
+   "aantal": 18,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -23837,7 +23837,15 @@
    "gem": [],
    "datum": "2026-09-30"
   },
+  "ECLI:NL:RVS:2026:5894": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
   "ECLI:NL:RVS:2026:5494": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5481": {
    "gem": [],
    "datum": "2026-09-16"
   },
@@ -23845,13 +23853,29 @@
    "gem": [],
    "datum": "2026-09-30"
   },
+  "ECLI:NL:RVS:2026:5787": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5793": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
   "ECLI:NL:RVS:2026:5788": {
    "gem": [],
    "datum": "2026-09-30"
   },
+  "ECLI:NL:RVS:2020:3159": {
+   "gem": [],
+   "datum": "2020-01-07"
+  },
   "ECLI:NL:RVS:2026:2145": {
    "gem": [],
    "datum": "2026-04-22"
+  },
+  "ECLI:NL:RVS:2026:6094": {
+   "gem": [],
+   "datum": "2026-10-14"
   },
   "ECLI:NL:RVS:2026:5776": {
    "gem": [],
@@ -23861,9 +23885,189 @@
    "gem": [],
    "datum": "2026-10-21"
   },
+  "ECLI:NL:RVS:2026:5857": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5865": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5889": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5861": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5876": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
   "ECLI:NL:RVS:2026:5878": {
    "gem": [],
    "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5880": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5885": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5981": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5953": {
+   "gem": [],
+   "datum": "2026-10-09"
+  },
+  "ECLI:NL:RVS:2026:5971": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:6002": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:5955": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5962": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5963": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5965": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6065": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6068": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6069": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6070": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6071": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6072": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6074": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6075": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6076": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6082": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6083": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6084": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6096": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6098": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:3962": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3963": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3964": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3965": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3970": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:745": {
+   "gem": [],
+   "datum": "2026-02-11"
+  },
+  "ECLI:NL:RVS:2026:1814": {
+   "gem": [],
+   "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:629": {
+   "gem": [],
+   "datum": "2026-02-04"
+  },
+  "ECLI:NL:RVS:2026:2964": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:2971": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:3004": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:2721": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2722": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2723": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2788": {
+   "gem": [],
+   "datum": "2026-05-19"
+  },
+  "ECLI:NL:RVS:2026:2789": {
+   "gem": [],
+   "datum": "2026-05-19"
   }
  }
 }
