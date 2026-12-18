@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "18-12-2026 16:47",
+ "bijgewerkt": "18-12-2026 17:06",
  "items": {
   "https://ditishelmond.nl/video-garolus-glazen-huis-haalt-meer-dan-53-000-euro-op/": {
    "titel": "[VIDEO] Garolus Glazen Huis haalt meer dan 53.000 euro op",
@@ -13,7 +13,7 @@
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 16:42"
@@ -853,6 +853,25 @@
    "prio": false,
    "tijd": "14-12 12:43"
   },
+  "https://siris.nl/nieuws/artikel/gemeente-someren-deelt-schaatsen-uit-en-andere-activiteiten-in-het-centrum-van-someren": {
+   "titel": "Gemeente Someren deelt schaatsen uit en andere activiteiten in het centrum van Someren",
+   "link": "https://siris.nl/nieuws/artikel/gemeente-someren-deelt-schaatsen-uit-en-andere-activiteiten-in-het-centrum-van-someren",
+   "tekst": "",
+   "datum": "2026-12-18T16:00:00+00:00",
+   "eerst_gezien": "2026-12-18T16:03:06.064406+00:00",
+   "bron": "Siris",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "omroep Siris",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "datum_bron": true,
+   "datum_pogingen": 1,
+   "tijd": "18-12 17:00"
+  },
   "https://siris.nl/nieuws/artikel/muziekvereniging-someren-heide-houdt-eindejaarsconcert-veel-maar-niet-alles-in-het-teken-van-kerst": {
    "titel": "Muziekvereniging Someren-Heide houdt eindejaarsconcert: veel, maar niet alles in het teken van kerst",
    "link": "https://siris.nl/nieuws/artikel/muziekvereniging-someren-heide-houdt-eindejaarsconcert-veel-maar-niet-alles-in-het-teken-van-kerst",
@@ -1301,26 +1320,6 @@
    "datum_pogingen": 1,
    "tijd": "14-12 11:22"
   },
-  "https://siris.nl/nieuws/artikel/fotos-vrienden-van-de-koepelkerk-ontfermen-zich-over-kerk-wilde-bijzonder-uitpakken": {
-   "titel": "[FOTO'S] Vrienden van de Koepelkerk ontfermen zich over kerk: 'Wilde bijzonder uitpakken'",
-   "link": "https://siris.nl/nieuws/artikel/fotos-vrienden-van-de-koepelkerk-ontfermen-zich-over-kerk-wilde-bijzonder-uitpakken",
-   "tekst": "",
-   "datum": "2026-12-14T09:10:00+00:00",
-   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
-   "bron": "Siris",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "omroep Siris",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "datum_bron": true,
-   "datum_pogingen": 1,
-   "tijd": "14-12 10:10"
-  },
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65357/advents-en-kerstconcert-in-de-willibrorduskerk": {
    "titel": "Advents- en Kerstconcert in de Willibrorduskerk",
    "link": "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65357/advents-en-kerstconcert-in-de-willibrorduskerk",
@@ -1333,7 +1332,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 16:25"
@@ -1367,7 +1366,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 14:30"
@@ -5407,6 +5406,40 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108952548/vlak-voor-de-jaarafsluiting-blikt-psv-trainer-bosz-terug-op-de-eerste-seizoenshelft-trots-want-dit-is-niet-vanzelfsprekend.html": {
+   "titel": "Vlak voor de `jaarafsluiting` blikt PSV-trainer Bosz terug op de eerste seizoenshelft: `Trots, want dit is niet vanzelfsprekend`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108952548/vlak-voor-de-jaarafsluiting-blikt-psv-trainer-bosz-terug-op-de-eerste-seizoenshelft-trots-want-dit-is-niet-vanzelfsprekend.html",
+   "tekst": "",
+   "datum": "2026-12-18T15:49:08+00:00",
+   "eerst_gezien": "2026-12-18T16:03:06.064406+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 16:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108952545/eindhoven-hoefde-niet-meteen-in-te-grijpen-bij-104-onveilige-huurhuizen-in-stratum-zegt-rechter.html": {
+   "titel": "Eindhoven hoefde niet meteen in te grijpen bij 104 `onveilige` huurhuizen in Stratum, zegt rechter",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108952545/eindhoven-hoefde-niet-meteen-in-te-grijpen-bij-104-onveilige-huurhuizen-in-stratum-zegt-rechter.html",
+   "tekst": "",
+   "datum": "2026-12-18T15:49:08+00:00",
+   "eerst_gezien": "2026-12-18T16:03:06.064406+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 16:49"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108952392/vlak-voor-de-jaarafsluiting-blikt-psv-trainer-bosz-terug-op-de-eerste-seizoenshelft-trots-want-dit-is-niet-vanzelfsprekend.html": {
    "titel": "Vlak voor de `jaarafsluiting` blikt PSV-trainer Bosz terug op de eerste seizoenshelft: `Trots, want dit is niet vanzelfsprekend`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108952392/vlak-voor-de-jaarafsluiting-blikt-psv-trainer-bosz-terug-op-de-eerste-seizoenshelft-trots-want-dit-is-niet-vanzelfsprekend.html",
@@ -5419,10 +5452,9 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 16:31"
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108952389/eindhoven-hoefde-niet-meteen-in-te-grijpen-bij-104-onveilige-huurhuizen-in-stratum-zegt-rechter.html": {
    "titel": "Eindhoven hoefde niet meteen in te grijpen bij 104 `onveilige` huurhuizen in Stratum, zegt rechter",
@@ -5436,10 +5468,9 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 16:31"
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108952269/sanne-van-assouw-over-haar-woonplaats-best-het-combineert-de-rust-van-een-dorp-met-de-nabijheid-van-een-grote-stad.html": {
    "titel": "Sanne van Assouw over haar woonplaats Best: `Het combineert de rust van een dorp met de nabijheid van een grote stad`",
@@ -5653,39 +5684,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108951379/psv-mist-geblesseerde-verdediger-yarek-gasiorowski-tegen-pec-zwolle.html": {
-   "titel": "PSV mist geblesseerde verdediger Yarek Gasiorowski tegen PEC Zwolle",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951379/psv-mist-geblesseerde-verdediger-yarek-gasiorowski-tegen-pec-zwolle.html",
-   "tekst": "",
-   "datum": "2026-12-18T13:49:06+00:00",
-   "eerst_gezien": "2026-12-18T14:06:02.343062+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108951072/verwarde-man-drukt-op-alarmknop-en-legt-treinverkeer-plat-station-eindhoven-centraal-kort-ontruimd.html": {
-   "titel": "Verwarde man drukt op alarmknop en legt treinverkeer plat: station Eindhoven Centraal kort ontruimd",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951072/verwarde-man-drukt-op-alarmknop-en-legt-treinverkeer-plat-station-eindhoven-centraal-kort-ontruimd.html",
-   "tekst": "",
-   "datum": "2026-12-18T13:13:25+00:00",
-   "eerst_gezien": "2026-12-18T13:28:29.070870+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 14:13"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108951070/zes-dagen-klussen-in-georgie-deze-brabantse-tieners-gaan-er-een-jongerencentrum-opknappen.html": {
    "titel": "Zes dagen klussen in Georgië: deze Brabantse tieners gaan er een jongerencentrum opknappen",
@@ -6244,7 +6242,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "18-12 16:41"
@@ -6261,7 +6259,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "18-12 16:39"
@@ -6278,7 +6276,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "18-12 16:38"
@@ -6295,7 +6293,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "18-12 16:32"
@@ -6673,6 +6671,59 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 11:48"
+  },
+  "https://siris.nl/nieuws/artikel/fotos-vrienden-van-de-koepelkerk-ontfermen-zich-over-kerk-wilde-bijzonder-uitpakken": {
+   "titel": "[FOTO'S] Vrienden van de Koepelkerk ontfermen zich over kerk: 'Wilde bijzonder uitpakken'",
+   "link": "https://siris.nl/nieuws/artikel/fotos-vrienden-van-de-koepelkerk-ontfermen-zich-over-kerk-wilde-bijzonder-uitpakken",
+   "tekst": "",
+   "datum": "2026-12-14T09:10:00+00:00",
+   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
+   "bron": "Siris",
+   "gemeenten": [
+    "Asten",
+    "Someren"
+   ],
+   "soort": "omroep Siris",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "datum_bron": true,
+   "datum_pogingen": 1,
+   "tijd": "14-12 10:10"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108951379/psv-mist-geblesseerde-verdediger-yarek-gasiorowski-tegen-pec-zwolle.html": {
+   "titel": "PSV mist geblesseerde verdediger Yarek Gasiorowski tegen PEC Zwolle",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951379/psv-mist-geblesseerde-verdediger-yarek-gasiorowski-tegen-pec-zwolle.html",
+   "tekst": "",
+   "datum": "2026-12-18T13:49:06+00:00",
+   "eerst_gezien": "2026-12-18T14:06:02.343062+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108951072/verwarde-man-drukt-op-alarmknop-en-legt-treinverkeer-plat-station-eindhoven-centraal-kort-ontruimd.html": {
+   "titel": "Verwarde man drukt op alarmknop en legt treinverkeer plat: station Eindhoven Centraal kort ontruimd",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951072/verwarde-man-drukt-op-alarmknop-en-legt-treinverkeer-plat-station-eindhoven-centraal-kort-ontruimd.html",
+   "tekst": "",
+   "datum": "2026-12-18T13:13:25+00:00",
+   "eerst_gezien": "2026-12-18T13:28:29.070870+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 14:13"
   },
   "https://ditishelmond.nl/zes-nederlandse-titels-voor-twirlvereniging-imagination-uit-helmond/": {
    "titel": "Zes Nederlandse titels voor Twirlvereniging Imagination uit Helmond",
@@ -10590,23 +10641,6 @@
    "prio": false,
    "tijd": "16-12 17:19"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#161226170203a1helmondrit150270": {
-   "titel": "A1 Helmond Rit: 150270",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#161226170203a1helmondrit150270",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-16T17:02:03+01:00",
-   "eerst_gezien": "2026-12-16T16:21:51.571716+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "16-12 17:02"
-  },
   "https://ditishelmond.nl/trust-advocaten-en-aben-slag-advocaten-bundelen-hun-krachten-in-helmond/": {
    "titel": "Trust Advocaten en Aben & Slag Advocaten bundelen hun krachten in Helmond",
    "link": "https://ditishelmond.nl/trust-advocaten-en-aben-slag-advocaten-bundelen-hun-krachten-in-helmond/",
@@ -13588,23 +13622,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 19:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108878537/video-vrouwen-centraal-someren-steunt-gevangen-en-onderdrukte-mensen-met-schrijfactie-write-for-rights.html": {
-   "titel": "[VIDEO] Vrouwen Centraal Someren steunt gevangen en onderdrukte mensen met schrijfactie Write for Rights",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108878537/video-vrouwen-centraal-someren-steunt-gevangen-en-onderdrukte-mensen-met-schrijfactie-write-for-rights.html",
-   "tekst": "In actie komen voor mensen die gevangen zitten of onderdrukt worden vanwege hun werk, mening of om wie ze zijn: dat doet Amnesty International...",
-   "datum": "2026-12-11T15:53:03+00:00",
-   "eerst_gezien": "2026-12-11T16:11:15.597467+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 16:53"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108918163/vrouwejaars-laat-zien-dat-de-oudejaarsconference-ook-anders-kan-sinds-wim-kan-doen-mannen-dit-al-70-jaar.html": {
    "titel": "Vrouwejaars laat zien dat de oudejaarsconference ook anders kan: `Sinds Wim Kan doen mannen dit al 70 jaar`",
@@ -19918,40 +19935,6 @@
    "prio": false,
    "tijd": "11-12 17:13"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108878511/voormalig-topman-van-asml-laat-alle-alarmbellen-afgaan-het-is-30-seconden-voor-twaalf-we-moeten-nu-bewegen.html": {
-   "titel": "Voormalig topman van ASML laat alle alarmbellen afgaan: `Het is 30 seconden voor twaalf, we moeten nú bewegen`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108878511/voormalig-topman-van-asml-laat-alle-alarmbellen-afgaan-het-is-30-seconden-voor-twaalf-we-moeten-nu-bewegen.html",
-   "tekst": "",
-   "datum": "2026-12-11T15:49:15+00:00",
-   "eerst_gezien": "2026-12-11T15:52:29.827104+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 16:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108878510/poker-tussen-bernhoven-en-verzekeraars-dreigt-de-patient-de-dupe-te-worden.html": {
-   "titel": "Poker tussen Bernhoven en verzekeraars: dreigt de patiënt de dupe te worden'",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108878510/poker-tussen-bernhoven-en-verzekeraars-dreigt-de-patient-de-dupe-te-worden.html",
-   "tekst": "",
-   "datum": "2026-12-11T15:49:14+00:00",
-   "eerst_gezien": "2026-12-11T15:52:29.827104+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 16:49"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108879421/man-uit-weert-reed-motorrijder-omver-maar-nu-hebben-ze-een-warme-en-goede-band.html": {
    "titel": "Man uit Weert reed motorrijder omver, maar nu hebben ze een `warme en goede band`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108879421/man-uit-weert-reed-motorrijder-omver-maar-nu-hebben-ze-een-warme-en-goede-band.html",
@@ -19985,23 +19968,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "11-12 17:25"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108878601/hoe-verhoog-je-de-weerbaarheid-van-een-stad-als-het-fout-gaat-weet-wie-je-buren-zijn.html": {
-   "titel": "Hoe verhoog je de weerbaarheid van een stad als het fout gaat' `Weet wie je buren zijn`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108878601/hoe-verhoog-je-de-weerbaarheid-van-een-stad-als-het-fout-gaat-weet-wie-je-buren-zijn.html",
-   "tekst": "",
-   "datum": "2026-12-11T16:01:05+00:00",
-   "eerst_gezien": "2026-12-11T16:11:15.597467+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "11-12 17:01"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108878698/samenscholingsverbod-voor-jongeren-in-wijk-deurne-na-hardnekkige-overlast.html": {
    "titel": "Samenscholingsverbod voor jongeren in wijk Deurne na hardnekkige overlast",
@@ -23531,11 +23497,11 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6322": {
+  "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6357": {
+  "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -23903,6 +23869,10 @@
    "gem": [],
    "datum": "2026-09-30"
   },
+  "ECLI:NL:RVS:2026:5787": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
   "ECLI:NL:RVS:2026:5788": {
    "gem": [],
    "datum": "2026-09-30"
@@ -23911,61 +23881,13 @@
    "gem": [],
    "datum": "2026-04-22"
   },
-  "ECLI:NL:RVS:2026:6094": {
+  "ECLI:NL:RVS:2026:5776": {
    "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6134": {
-   "gem": [],
-   "datum": "2026-10-21"
+   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2026:5857": {
    "gem": [],
    "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5889": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5878": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
-  "ECLI:NL:RVS:2026:6002": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:5955": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:5962": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6070": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6074": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6084": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6096": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:3965": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:2964": {
-   "gem": [],
-   "datum": "2026-05-13"
   }
  }
 }
