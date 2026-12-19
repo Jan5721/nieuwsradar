@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "19-12-2026 01:53",
+ "bijgewerkt": "19-12-2026 02:12",
  "items": {
   "https://ditishelmond.nl/anonieme-melding-leidt-tot-aanpak-illegaal-vuurwerk-in-helmond/": {
    "titel": "Anonieme melding leidt tot aanpak illegaal vuurwerk in Helmond",
@@ -13,7 +13,7 @@
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 01:45"
@@ -6726,23 +6726,6 @@
    "prio": true,
    "tijd": "18-12 12:39"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#181226111742a2somerenrit151012": {
-   "titel": "A2 Someren Rit: 151012",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#181226111742a2somerenrit151012",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-18T11:17:42+01:00",
-   "eerst_gezien": "2026-12-18T10:33:02.460237+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "18-12 11:17"
-  },
   "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/": {
    "titel": "Papiercontainer vliegt in brand bij XXL Nutrition",
    "link": "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/",
@@ -6759,6 +6742,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 11:48"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#181226111742a2somerenrit151012": {
+   "titel": "A2 Someren Rit: 151012",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#181226111742a2somerenrit151012",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-18T11:17:42+01:00",
+   "eerst_gezien": "2026-12-18T10:33:02.460237+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "18-12 11:17"
   },
   "https://ditishelmond.nl/glazen-huis-van-carolus-borromeus-college-in-helmond-weer-van-start/": {
    "titel": "Glazen Huis van Carolus Borromeus College in Helmond weer van start",
@@ -20694,7 +20694,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 27,
+   "aantal": 26,
    "fout": ""
   },
   "112Brabant": {
@@ -24358,19 +24358,11 @@
    "gem": [],
    "datum": "2026-10-08"
   },
-  "ECLI:NL:RVS:2026:5981": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
   "ECLI:NL:RVS:2026:5953": {
    "gem": [],
    "datum": "2026-10-09"
   },
   "ECLI:NL:RVS:2026:5971": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:6002": {
    "gem": [],
    "datum": "2026-10-12"
   },
@@ -24382,27 +24374,7 @@
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:5963": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:5965": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6065": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6068": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
   "ECLI:NL:RVS:2026:6069": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6070": {
    "gem": [],
    "datum": "2026-10-14"
   },
@@ -24413,6 +24385,34 @@
   "ECLI:NL:RVS:2026:6072": {
    "gem": [],
    "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6076": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6083": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:3962": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3965": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:2971": {
+   "gem": [],
+   "datum": "2026-05-13"
+  },
+  "ECLI:NL:RVS:2026:2872": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:3011": {
+   "gem": [],
+   "datum": "2026-05-27"
   }
  }
 }
