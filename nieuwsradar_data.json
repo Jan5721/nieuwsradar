@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "19-12-2026 15:42",
+ "bijgewerkt": "19-12-2026 16:01",
  "items": {
   "https://ditishelmond.nl/helmondse-rapper-kempi-opnieuw-veroordeeld-deze-keer-voor-smaad-en-belaging/": {
    "titel": "Helmondse rapper Kempi opnieuw veroordeeld, deze keer voor smaad en belaging",
@@ -1350,7 +1350,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 15:30"
@@ -5769,6 +5769,22 @@
    "prio": false,
    "tijd": "18-12 11:59"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108961450/ivn-asten-someren-trekt-de-natuur-in-op-tweede-kerstdag.html": {
+   "titel": "IVN Asten-Someren trekt de natuur in op tweede kerstdag",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108961450/ivn-asten-someren-trekt-de-natuur-in-op-tweede-kerstdag.html",
+   "tekst": "IVN Asten-Someren houdt een kerstwandeling door de Dennendijkse bossen in Asten op tweede kerstdag (zaterdag 26 december). Het is een mooie...",
+   "datum": "2026-12-19T14:53:02+00:00",
+   "eerst_gezien": "2026-12-19T14:58:24.923656+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108950060/europese-blauwe-bessentelers-delen-kennis-in-asten.html": {
    "titel": "Europese blauwe bessentelers delen kennis in Asten",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108950060/europese-blauwe-bessentelers-delen-kennis-in-asten.html",
@@ -5932,22 +5948,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "14-12 14:53"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108904209/kerstmarkt-voor-het-goede-doel.html": {
-   "titel": "Kerstmarkt voor het goede doel",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108904209/kerstmarkt-voor-het-goede-doel.html",
-   "tekst": "",
-   "datum": "2026-12-14T13:13:25+00:00",
-   "eerst_gezien": "2026-12-14T13:18:48.391619+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108960944/fotos-opening-schaatsbaan-in-het-hartje-van-someren-levert-veel-bezoekers-op.html": {
    "titel": "[FOTO´S] Opening schaatsbaan in het hartje van Someren levert veel bezoekers op",
@@ -6196,22 +6196,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 09:53"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108936403/nwc-gaat-langer-door-met-hoofdtrainer-peter-verstappen-zijn-op-de-goede-weg.html": {
-   "titel": "NWC gaat langer door met hoofdtrainer Peter Verstappen: ‘Zijn op de goede weg’",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108936403/nwc-gaat-langer-door-met-hoofdtrainer-peter-verstappen-zijn-op-de-goede-weg.html",
-   "tekst": "NWC en hoofdtrainer Peter Verstappen hebben het vertrouwen in elkaar uitgesproken. De Somerenaar staat sinds de zomer van 2025 als eindverantwoordelij",
-   "datum": "2026-12-17T06:53:03+00:00",
-   "eerst_gezien": "2026-12-17T06:58:56.945185+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#191226151105a2astenrit151599": {
    "titel": "A2 Asten Rit: 151599",
@@ -6705,6 +6689,38 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 11:48"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108904209/kerstmarkt-voor-het-goede-doel.html": {
+   "titel": "Kerstmarkt voor het goede doel",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108904209/kerstmarkt-voor-het-goede-doel.html",
+   "tekst": "",
+   "datum": "2026-12-14T13:13:25+00:00",
+   "eerst_gezien": "2026-12-14T13:18:48.391619+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108936403/nwc-gaat-langer-door-met-hoofdtrainer-peter-verstappen-zijn-op-de-goede-weg.html": {
+   "titel": "NWC gaat langer door met hoofdtrainer Peter Verstappen: ‘Zijn op de goede weg’",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108936403/nwc-gaat-langer-door-met-hoofdtrainer-peter-verstappen-zijn-op-de-goede-weg.html",
+   "tekst": "NWC en hoofdtrainer Peter Verstappen hebben het vertrouwen in elkaar uitgesproken. De Somerenaar staat sinds de zomer van 2025 als eindverantwoordelij",
+   "datum": "2026-12-17T06:53:03+00:00",
+   "eerst_gezien": "2026-12-17T06:58:56.945185+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#181226171124a2helmondrit151198": {
    "titel": "A2 Helmond Rit: 151198",
@@ -10087,57 +10103,6 @@
    "prio": false,
    "tijd": "17-12 16:03"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#171226155627a1helmondrit150680": {
-   "titel": "A1 Helmond Rit: 150680",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#171226155627a1helmondrit150680",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-17T15:56:27+01:00",
-   "eerst_gezien": "2026-12-17T15:03:31.507523+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "17-12 15:56"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#171226154633a2somerenrit150678": {
-   "titel": "A2 Someren Rit: 150678",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#171226154633a2somerenrit150678",
-   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-17T15:46:33+01:00",
-   "eerst_gezien": "2026-12-17T15:03:31.507523+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "17-12 15:46"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#171226154431a1helmondrit150676": {
-   "titel": "A1 Helmond Rit: 150676",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#171226154431a1helmondrit150676",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-17T15:44:31+01:00",
-   "eerst_gezien": "2026-12-17T14:44:50.300597+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "17-12 15:44"
-  },
   "https://siris.nl/nieuws/artikel/dit-dorp-werd-nooit-afgebouwd-en-verdween-bijna-spoorloos": {
    "titel": "Dit dorp werd nooit afgebouwd en verdween (bijna) spoorloos",
    "link": "https://siris.nl/nieuws/artikel/dit-dorp-werd-nooit-afgebouwd-en-verdween-bijna-spoorloos",
@@ -11725,26 +11690,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://siris.nl/nieuws/artikel/video-iedere-maand-samen-zingen-in-de-ruchte-weten-hoe-belangrijk-het-is-voor-de-mens": {
-   "titel": "[VIDEO] Iedere maand samen zingen in De Ruchte: ‘Weten hoe belangrijk het is voor de mens’",
-   "link": "https://siris.nl/nieuws/artikel/video-iedere-maand-samen-zingen-in-de-ruchte-weten-hoe-belangrijk-het-is-voor-de-mens",
-   "tekst": "",
-   "datum": "2026-12-12T14:40:00+00:00",
-   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
-   "bron": "Siris",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "omroep Siris",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "datum_bron": true,
-   "datum_pogingen": 1,
-   "tijd": "12-12 15:40"
   },
   "https://www.ed.nl/nuenen-gerwen-en-nederwetten/slachtoffer-beschieting-op-snelfietspad-in-nuenen-is-70-jarige-man-uit-someren-dit-is-wat-we-tot-nu-toe-weten~a6c1bbe1/": {
    "titel": "Slachtoffer beschieting op snelfietspad in Nuenen is 70-jarige man uit Someren: dit is wat we tot nu toe weten",
@@ -13874,7 +13819,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "13-12 00:42"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108890879/motorrijder-en-auto-botsen-bij-inhaalactie-motorrijder-zwaargewond.html": {
    "titel": "Motorrijder en auto botsen bij inhaalactie, motorrijder zwaargewond",
@@ -18544,24 +18490,6 @@
    "prio": false,
    "tijd": "12-12 16:00"
   },
-  "https://www.ed.nl/someren/vier-vriendinnen-brengen-met-muziek-de-hartslag-van-december-tot-leven~a5d96d0e/": {
-   "titel": "Vier vriendinnen brengen met muziek de hartslag van december tot leven",
-   "link": "https://www.ed.nl/someren/vier-vriendinnen-brengen-met-muziek-de-hartslag-van-december-tot-leven~a5d96d0e/",
-   "tekst": "Vier vriendinnen, een gedeelde passie en een flinke dosis liefde voor muziek en Kerstmis. Met hun theatershow De hartslag van december namen de dames van zangkwartet Wine o’clock and friends uit Someren het publiek vrijdagavond mee in de aanloop naar Kerstmis.",
-   "datum": "2026-12-12T14:44:00+00:00",
-   "eerst_gezien": "2026-12-12T15:00:45.808120+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond",
-    "Someren"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "12-12 15:44"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108901303/agenten-kelly-nl-en-john-b-zoeken-samen-middagje-vuurwerk-in-grensstreek-tijdens-internationale-politiedate.html": {
    "titel": "Agenten Kelly (NL) en John (B) zoeken samen middagje vuurwerk in grensstreek tijdens internationale politiedate",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108901303/agenten-kelly-nl-en-john-b-zoeken-samen-middagje-vuurwerk-in-grensstreek-tijdens-internationale-politiedate.html",
@@ -19826,71 +19754,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108888063/enorm-veel-politie-aanwezig-bij-inval-op-woonwagenkamp-in-eindhoven.html": {
-   "titel": "Enorm veel politie aanwezig bij inval op woonwagenkamp in Eindhoven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108888063/enorm-veel-politie-aanwezig-bij-inval-op-woonwagenkamp-in-eindhoven.html",
-   "tekst": "",
-   "datum": "2026-12-12T14:49:07+00:00",
-   "eerst_gezien": "2026-12-12T15:00:45.808120+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "12-12 15:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108888061/vier-vriendinnen-brengen-met-muziek-de-hartslag-van-december-tot-leven.html": {
-   "titel": "Vier vriendinnen brengen met muziek de hartslag van december tot leven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108888061/vier-vriendinnen-brengen-met-muziek-de-hartslag-van-december-tot-leven.html",
-   "tekst": "",
-   "datum": "2026-12-12T14:49:07+00:00",
-   "eerst_gezien": "2026-12-12T15:00:45.808120+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108888060/enorm-veel-politie-aanwezig-bij-inval-op-woonwagenkamp-in-eindhoven.html": {
-   "titel": "Enorm veel politie aanwezig bij inval op woonwagenkamp in Eindhoven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108888060/enorm-veel-politie-aanwezig-bij-inval-op-woonwagenkamp-in-eindhoven.html",
-   "tekst": "",
-   "datum": "2026-12-12T14:49:07+00:00",
-   "eerst_gezien": "2026-12-12T15:00:45.808120+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108888058/vier-vriendinnen-brengen-met-muziek-de-hartslag-van-december-tot-leven.html": {
-   "titel": "Vier vriendinnen brengen met muziek de hartslag van december tot leven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108888058/vier-vriendinnen-brengen-met-muziek-de-hartslag-van-december-tot-leven.html",
-   "tekst": "",
-   "datum": "2026-12-12T14:49:06+00:00",
-   "eerst_gezien": "2026-12-12T15:00:45.808120+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108888620/kerk-in-stiphout-verandert-in-escaperoom-kinderen-rennen-achter-lux-en-lumen-aan.html": {
    "titel": "Kerk in Stiphout verandert in escaperoom: kinderen rennen achter Lux en Lumen aan",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108888620/kerk-in-stiphout-verandert-in-escaperoom-kinderen-rennen-achter-lux-en-lumen-aan.html",
@@ -20070,7 +19933,7 @@
   },
   "Drimble Someren": {
    "ok": true,
-   "aantal": 16,
+   "aantal": 15,
    "fout": ""
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
@@ -23551,19 +23414,39 @@
    "gem": [],
    "datum": "2026-03-11"
   },
+  "ECLI:NL:RVS:2026:2576": {
+   "gem": [],
+   "datum": "2026-05-06"
+  },
   "ECLI:NL:RVS:2025:508": {
    "gem": [],
    "datum": "2025-02-12"
+  },
+  "ECLI:NL:RVS:2025:4133": {
+   "gem": [],
+   "datum": "2025-08-27"
   },
   "ECLI:NL:RVS:2025:2207": {
    "gem": [],
    "datum": "2025-05-14"
   },
+  "ECLI:NL:RVS:2026:3946": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
   "ECLI:NL:RVS:2026:3947": {
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:3948": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
   "ECLI:NL:RVS:2026:3949": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3953": {
    "gem": [],
    "datum": "2026-07-08"
   },
@@ -23575,25 +23458,9 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:2090": {
+  "ECLI:NL:RVS:2026:3961": {
    "gem": [],
-   "datum": "2026-04-15"
-  },
-  "ECLI:NL:RVS:2026:5234": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2024:5478": {
-   "gem": [],
-   "datum": "2024-12-18"
-  },
-  "ECLI:NL:RVS:2026:5481": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5788": {
-   "gem": [],
-   "datum": "2026-09-30"
+   "datum": "2026-07-08"
   }
  }
 }
