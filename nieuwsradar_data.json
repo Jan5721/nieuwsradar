@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "19-12-2026 22:17",
+ "bijgewerkt": "19-12-2026 22:37",
  "items": {
   "https://ditishelmond.nl/taarten-in-brand-bij-banketbakker-in-helmond/": {
    "titel": "Taarten in brand bij banketbakker in Helmond",
@@ -865,7 +865,7 @@
    ],
    "soort": "omroep Siris",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "datum_bron": true,
@@ -6194,6 +6194,40 @@
    "prio": false,
    "tijd": "17-12 09:53"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#191226223132a2helmondrit151777": {
+   "titel": "A2 Helmond Rit: 151777",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226223132a2helmondrit151777",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-19T22:31:32+01:00",
+   "eerst_gezien": "2026-12-19T21:33:33.445322+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "19-12 22:31"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#191226222137a2deurnerit151772": {
+   "titel": "A2 Deurne Rit: 151772",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226222137a2deurnerit151772",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-19T22:21:37+01:00",
+   "eerst_gezien": "2026-12-19T21:33:33.445322+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "19-12 22:21"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#191226205917a2helmondrit151746": {
    "titel": "A2 Helmond Rit: 151746",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226205917a2helmondrit151746",
@@ -6788,23 +6822,6 @@
    "prio": false,
    "tijd": "19-12 00:36"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#191226002708a2helmondrit151352": {
-   "titel": "A2 Helmond Rit: 151352",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226002708a2helmondrit151352",
-   "tekst": "Ambulance 22-105 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-19T00:27:08+01:00",
-   "eerst_gezien": "2026-12-18T23:51:25.741500+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "19-12 00:27"
-  },
   "https://112brabant.nl/2026/12/19/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij/": {
    "titel": "Twee taarten in oven veroorzaken brand in banketbakkerij",
    "link": "https://112brabant.nl/2026/12/19/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij/",
@@ -6821,6 +6838,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 21:02"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#191226002708a2helmondrit151352": {
+   "titel": "A2 Helmond Rit: 151352",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226002708a2helmondrit151352",
+   "tekst": "Ambulance 22-105 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-19T00:27:08+01:00",
+   "eerst_gezien": "2026-12-18T23:51:25.741500+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "19-12 00:27"
   },
   "https://siris.nl/nieuws/artikel/historicus-sander-spreekt-over-de-beeldenstorm-en-alvas-raad-van-beroerten-in-museum": {
    "titel": "Historicus Sander spreekt over de Beeldenstorm en Alva’s Raad van Beroerten in museum",
@@ -19891,7 +19925,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 36,
+   "aantal": 37,
    "fout": ""
   },
   "112Brabant": {
@@ -23023,11 +23057,11 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6357": {
+  "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6322": {
+  "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -23403,29 +23437,29 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3957": {
+  "ECLI:NL:RVS:2026:3961": {
    "gem": [],
    "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3958": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:4448": {
-   "gem": [],
-   "datum": "2026-07-29"
   },
   "ECLI:NL:RVS:2026:6095": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:2090": {
-   "gem": [],
-   "datum": "2026-04-15"
-  },
   "ECLI:NL:RVS:2026:2095": {
    "gem": [],
    "datum": "2026-04-15"
+  },
+  "ECLI:NL:RVS:2026:1607": {
+   "gem": [],
+   "datum": "2026-03-25"
+  },
+  "ECLI:NL:RVS:2026:1781": {
+   "gem": [],
+   "datum": "2026-03-26"
+  },
+  "ECLI:NL:RVS:2026:5234": {
+   "gem": [],
+   "datum": "2026-09-09"
   }
  }
 }
