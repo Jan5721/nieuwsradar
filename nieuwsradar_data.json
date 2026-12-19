@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "19-12-2026 21:58",
+ "bijgewerkt": "19-12-2026 22:17",
  "items": {
   "https://ditishelmond.nl/taarten-in-brand-bij-banketbakker-in-helmond/": {
    "titel": "Taarten in brand bij banketbakker in Helmond",
@@ -852,6 +852,26 @@
    "prio": false,
    "tijd": "15-12 10:49"
   },
+  "https://siris.nl/nieuws/artikel/zanggroep-inbetween-pakt-uit-met-eigen-kerstviering-genaamd-the-sound-of-christmas": {
+   "titel": "Zanggroep InBetween pakt uit met eigen kerstviering genaamd The Sound of Christmas",
+   "link": "https://siris.nl/nieuws/artikel/zanggroep-inbetween-pakt-uit-met-eigen-kerstviering-genaamd-the-sound-of-christmas",
+   "tekst": "",
+   "datum": "2026-12-19T21:00:00+00:00",
+   "eerst_gezien": "2026-12-19T21:13:53.110061+00:00",
+   "bron": "Siris",
+   "gemeenten": [
+    "Asten",
+    "Someren"
+   ],
+   "soort": "omroep Siris",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "datum_bron": true,
+   "datum_pogingen": 1,
+   "tijd": "19-12 22:00"
+  },
   "https://siris.nl/nieuws/artikel/rouwtherapeut-karin-van-tilburg-wil-rouw-en-verlies-toegankelijk-en-in-openheid-bespreken": {
    "titel": "Rouwtherapeut Karin van Tilburg wil rouw en verlies toegankelijk en in openheid bespreken",
    "link": "https://siris.nl/nieuws/artikel/rouwtherapeut-karin-van-tilburg-wil-rouw-en-verlies-toegankelijk-en-in-openheid-bespreken",
@@ -1298,26 +1318,6 @@
    "datum_bron": true,
    "datum_pogingen": 1,
    "tijd": "15-12 12:23"
-  },
-  "https://siris.nl/nieuws/artikel/historicus-sander-spreekt-over-de-beeldenstorm-en-alvas-raad-van-beroerten-in-museum": {
-   "titel": "Historicus Sander spreekt over de Beeldenstorm en Alva’s Raad van Beroerten in museum",
-   "link": "https://siris.nl/nieuws/artikel/historicus-sander-spreekt-over-de-beeldenstorm-en-alvas-raad-van-beroerten-in-museum",
-   "tekst": "",
-   "datum": "2026-12-15T08:22:00+00:00",
-   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
-   "bron": "Siris",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "omroep Siris",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "datum_bron": true,
-   "datum_pogingen": 1,
-   "tijd": "15-12 09:22"
   },
   "https://siris.nl/nieuws/artikel/sv-ondo-zet-zegereeks-voort-en-klimt-omhoog-sv-someren-profiteert-van-misstap-concurrent": {
    "titel": "SV ONDO zet zegereeks voort en klimt omhoog, SV Someren profiteert van misstap concurrent",
@@ -6821,6 +6821,26 @@
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 21:02"
+  },
+  "https://siris.nl/nieuws/artikel/historicus-sander-spreekt-over-de-beeldenstorm-en-alvas-raad-van-beroerten-in-museum": {
+   "titel": "Historicus Sander spreekt over de Beeldenstorm en Alva’s Raad van Beroerten in museum",
+   "link": "https://siris.nl/nieuws/artikel/historicus-sander-spreekt-over-de-beeldenstorm-en-alvas-raad-van-beroerten-in-museum",
+   "tekst": "",
+   "datum": "2026-12-15T08:22:00+00:00",
+   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
+   "bron": "Siris",
+   "gemeenten": [
+    "Asten",
+    "Someren"
+   ],
+   "soort": "omroep Siris",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "datum_bron": true,
+   "datum_pogingen": 1,
+   "tijd": "15-12 09:22"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#191226000643a2helmondrit151345": {
    "titel": "A2 Helmond Rit: 151345",
@@ -23367,7 +23387,19 @@
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:3947": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
   "ECLI:NL:RVS:2026:3948": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3949": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3953": {
    "gem": [],
    "datum": "2026-07-08"
   },
@@ -23394,14 +23426,6 @@
   "ECLI:NL:RVS:2026:2095": {
    "gem": [],
    "datum": "2026-04-15"
-  },
-  "ECLI:NL:RVS:2026:6324": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6227": {
-   "gem": [],
-   "datum": "2026-10-21"
   }
  }
 }
