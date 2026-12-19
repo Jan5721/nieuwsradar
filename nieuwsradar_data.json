@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "19-12-2026 22:37",
+ "bijgewerkt": "19-12-2026 22:57",
  "items": {
   "https://ditishelmond.nl/taarten-in-brand-bij-banketbakker-in-helmond/": {
    "titel": "Taarten in brand bij banketbakker in Helmond",
@@ -6206,7 +6206,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "19-12 22:31"
@@ -6223,7 +6223,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "19-12 22:21"
@@ -6754,6 +6754,23 @@
    "prio": false,
    "tijd": "19-12 02:49"
   },
+  "https://112brabant.nl/2026/12/19/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij/": {
+   "titel": "Twee taarten in oven veroorzaken brand in banketbakkerij",
+   "link": "https://112brabant.nl/2026/12/19/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij/",
+   "tekst": "HELMOND – De brandweer is uitgerukt voor een brand in een banketbakkerij aan de Markt in Helmond. De brand ontstond doordat twee taarten in een oven stonden.",
+   "datum": "2026-12-19T20:02:02+00:00",
+   "eerst_gezien": "2026-12-19T20:17:41.568482+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "19-12 21:02"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#191226005122a2helmondrit151362": {
    "titel": "A2 Helmond Rit: 151362",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226005122a2helmondrit151362",
@@ -6821,23 +6838,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "19-12 00:36"
-  },
-  "https://112brabant.nl/2026/12/19/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij/": {
-   "titel": "Twee taarten in oven veroorzaken brand in banketbakkerij",
-   "link": "https://112brabant.nl/2026/12/19/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij/",
-   "tekst": "HELMOND – De brandweer is uitgerukt voor een brand in een banketbakkerij aan de Markt in Helmond. De brand ontstond doordat twee taarten in een oven stonden.",
-   "datum": "2026-12-19T20:02:02+00:00",
-   "eerst_gezien": "2026-12-19T20:17:41.568482+00:00",
-   "bron": "112Brabant",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112-nieuws",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "19-12 21:02"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#191226002708a2helmondrit151352": {
    "titel": "A2 Helmond Rit: 151352",
@@ -19925,7 +19925,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 37,
+   "aantal": 33,
    "fout": ""
   },
   "112Brabant": {
@@ -23409,23 +23409,7 @@
    "gem": [],
    "datum": "2025-02-12"
   },
-  "ECLI:NL:RVS:2025:4133": {
-   "gem": [],
-   "datum": "2025-08-27"
-  },
-  "ECLI:NL:RVS:2025:2207": {
-   "gem": [],
-   "datum": "2025-05-14"
-  },
-  "ECLI:NL:RVS:2026:3946": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
   "ECLI:NL:RVS:2026:3947": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3948": {
    "gem": [],
    "datum": "2026-07-08"
   },
@@ -23433,7 +23417,7 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3953": {
+  "ECLI:NL:RVS:2026:3958": {
    "gem": [],
    "datum": "2026-07-08"
   },
@@ -23441,25 +23425,65 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:6095": {
+  "ECLI:NL:RVS:2026:4448": {
    "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-07-29"
   },
-  "ECLI:NL:RVS:2026:2095": {
+  "ECLI:NL:RVS:2026:2090": {
    "gem": [],
    "datum": "2026-04-15"
   },
-  "ECLI:NL:RVS:2026:1607": {
+  "ECLI:NL:RVS:2026:5777": {
    "gem": [],
-   "datum": "2026-03-25"
+   "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:1781": {
+  "ECLI:NL:RVS:2026:5894": {
    "gem": [],
-   "datum": "2026-03-26"
+   "datum": "2026-10-07"
   },
-  "ECLI:NL:RVS:2026:5234": {
+  "ECLI:NL:RVS:2026:5494": {
    "gem": [],
-   "datum": "2026-09-09"
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5857": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5885": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:6065": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6096": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:3964": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3965": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:5805": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5809": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5816": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:1840": {
+   "gem": [],
+   "datum": "2026-04-01"
   }
  }
 }
