@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "19-12-2026 14:05",
+ "bijgewerkt": "19-12-2026 14:26",
  "items": {
   "https://ditishelmond.nl/helmondse-rapper-kempi-opnieuw-veroordeeld-deze-keer-voor-smaad-en-belaging/": {
    "titel": "Helmondse rapper Kempi opnieuw veroordeeld, deze keer voor smaad en belaging",
@@ -6198,6 +6198,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#191226141727a2lieroprit151574": {
+   "titel": "A2 Lierop Rit: 151574",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226141727a2lieroprit151574",
+   "tekst": "Ambulance 22-122 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-19T14:17:27+01:00",
+   "eerst_gezien": "2026-12-19T13:21:24.856855+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "19-12 14:17"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#191226134446a2lieroprit151561": {
    "titel": "A2 Lierop Rit: 151561",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226134446a2lieroprit151561",
@@ -6210,7 +6227,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "19-12 13:44"
@@ -10341,40 +10358,6 @@
    "prio": false,
    "tijd": "17-12 14:37"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#171226141228a2helmondrit150643": {
-   "titel": "A2 Helmond Rit: 150643",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#171226141228a2helmondrit150643",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-17T14:12:28+01:00",
-   "eerst_gezien": "2026-12-17T13:26:26.993382+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "17-12 14:12"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#171226140726a2helmondrit150641": {
-   "titel": "A2 Helmond Rit: 150641",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#171226140726a2helmondrit150641",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-17T14:07:26+01:00",
-   "eerst_gezien": "2026-12-17T13:07:38.458445+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "17-12 14:07"
-  },
   "https://dmgdeurne.nl/kerstwandeling-door-kasteelpark-deurne-viert-jubileum-met-vijfde-editie-van-winters-evenement/": {
    "titel": "Kerstwandeling door Kasteelpark Deurne viert jubileum met vijfde editie van winters evenement",
    "link": "https://dmgdeurne.nl/kerstwandeling-door-kasteelpark-deurne-viert-jubileum-met-vijfde-editie-van-winters-evenement/",
@@ -12213,25 +12196,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 09:00"
-  },
-  "https://siris.nl/nieuws/artikel/botsing-in-someren-heide-motorrijder-raakt-ernstig-gewond-na-botsing-met-auto": {
-   "titel": "Ongeluk in Someren-Heide: motorrijder raakt gewond na botsing met auto",
-   "link": "https://siris.nl/nieuws/artikel/botsing-in-someren-heide-motorrijder-raakt-ernstig-gewond-na-botsing-met-auto",
-   "tekst": "",
-   "datum": "2026-12-12T13:21:00+00:00",
-   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
-   "bron": "Siris",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "omroep Siris",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "datum_bron": true,
-   "datum_pogingen": 1,
-   "tijd": "12-12 14:21"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108937299/helmond-droomt-van-een-landelijke-intocht-in-het-bijzondere-jaar-2031.html": {
    "titel": "Helmond droomt van een landelijke intocht in het bijzondere jaar 2031",
@@ -20242,7 +20206,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 33,
+   "aantal": 34,
    "fout": ""
   },
   "112Brabant": {
@@ -23714,10 +23678,6 @@
    "gem": [],
    "datum": "2026-04-08"
   },
-  "ECLI:NL:RVS:2026:1377": {
-   "gem": [],
-   "datum": "2026-03-11"
-  },
   "ECLI:NL:RVS:2026:2576": {
    "gem": [],
    "datum": "2026-05-06"
@@ -23734,23 +23694,7 @@
    "gem": [],
    "datum": "2025-05-14"
   },
-  "ECLI:NL:RVS:2026:3946": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3947": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
   "ECLI:NL:RVS:2026:3948": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3949": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3953": {
    "gem": [],
    "datum": "2026-07-08"
   },
@@ -23758,97 +23702,45 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3958": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3961": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
   "ECLI:NL:RVS:2026:4448": {
    "gem": [],
    "datum": "2026-07-29"
-  },
-  "ECLI:NL:RVS:2026:2095": {
-   "gem": [],
-   "datum": "2026-04-15"
   },
   "ECLI:NL:RVS:2026:1607": {
    "gem": [],
    "datum": "2026-03-25"
   },
-  "ECLI:NL:RVS:2026:5777": {
+  "ECLI:NL:RVS:2026:6324": {
    "gem": [],
-   "datum": "2026-09-30"
+   "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:5784": {
+  "ECLI:NL:RVS:2026:6326": {
    "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5894": {
-   "gem": [],
-   "datum": "2026-10-07"
+   "datum": "2026-10-28"
   },
   "ECLI:NL:RVS:2026:5494": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5865": {
+  "ECLI:NL:RVS:2026:5793": {
    "gem": [],
-   "datum": "2026-10-07"
+   "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:5880": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
-  "ECLI:NL:RVS:2026:5962": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6072": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6084": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:2793": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:3011": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3056": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:5993": {
-   "gem": [],
-   "datum": "2026-10-13"
-  },
-  "ECLI:NL:RVS:2026:6037": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:6109": {
-   "gem": [],
-   "datum": "2026-10-16"
-  },
-  "ECLI:NL:RVS:2026:6119": {
-   "gem": [],
-   "datum": "2026-10-19"
-  },
-  "ECLI:NL:RVS:2026:6202": {
+  "ECLI:NL:RVS:2026:6134": {
    "gem": [],
    "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:5109": {
+  "ECLI:NL:RVS:2026:5861": {
    "gem": [],
-   "datum": "2026-09-09"
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5965": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:3013": {
+   "gem": [],
+   "datum": "2026-05-27"
   }
  }
 }
