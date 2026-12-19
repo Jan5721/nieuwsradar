@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "19-12-2026 05:12",
+ "bijgewerkt": "19-12-2026 05:32",
  "items": {
   "https://ditishelmond.nl/anonieme-melding-leidt-tot-aanpak-illegaal-vuurwerk-in-helmond/": {
    "titel": "Anonieme melding leidt tot aanpak illegaal vuurwerk in Helmond",
@@ -6284,6 +6284,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/": {
+   "titel": "Papiercontainer vliegt in brand bij XXL Nutrition",
+   "link": "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/",
+   "tekst": "DEURNE – Bij het bedrijf XXL Nutrition in Deurne brak vrijdag brand uit in een papiercontainer. De container stond op een vrachtwagen en zou worden afgevoerd toen de brand werd ontdekt.",
+   "datum": "2026-12-18T10:48:02+00:00",
+   "eerst_gezien": "2026-12-18T10:53:12.995049+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 11:48"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#191226045525a2deurnerit151406": {
    "titel": "A2 Deurne Rit: 151406",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226045525a2deurnerit151406",
@@ -6296,7 +6313,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "19-12 04:55"
@@ -6759,23 +6776,6 @@
    "dagen": 2,
    "prio": true,
    "tijd": "18-12 12:39"
-  },
-  "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/": {
-   "titel": "Papiercontainer vliegt in brand bij XXL Nutrition",
-   "link": "https://112brabant.nl/2026/12/18/papiercontainer-vliegt-in-brand-bij-xxl-nutrition/",
-   "tekst": "DEURNE – Bij het bedrijf XXL Nutrition in Deurne brak vrijdag brand uit in een papiercontainer. De container stond op een vrachtwagen en zou worden afgevoerd toen de brand werd ontdekt.",
-   "datum": "2026-12-18T10:48:02+00:00",
-   "eerst_gezien": "2026-12-18T10:53:12.995049+00:00",
-   "bron": "112Brabant",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112-nieuws",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 11:48"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#181226111742a2somerenrit151012": {
    "titel": "A2 Someren Rit: 151012",
@@ -20660,7 +20660,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 0,
    "fout": ""
   },
   "112Brabant": {
@@ -23792,11 +23792,11 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6357": {
+  "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6322": {
+  "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -24120,6 +24120,14 @@
    "gem": [],
    "datum": "2026-03-18"
   },
+  "ECLI:NL:RVS:2026:78": {
+   "gem": [],
+   "datum": "2026-01-07"
+  },
+  "ECLI:NL:RVS:2025:4529": {
+   "gem": [],
+   "datum": "2025-09-24"
+  },
   "ECLI:NL:RVS:2026:1949": {
    "gem": [],
    "datum": "2026-04-08"
@@ -24140,7 +24148,31 @@
    "gem": [],
    "datum": "2025-08-27"
   },
+  "ECLI:NL:RVS:2025:2207": {
+   "gem": [],
+   "datum": "2025-05-14"
+  },
+  "ECLI:NL:RVS:2026:3946": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3947": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3948": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
   "ECLI:NL:RVS:2026:3949": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3953": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3957": {
    "gem": [],
    "datum": "2026-07-08"
   },
@@ -24155,50 +24187,6 @@
   "ECLI:NL:RVS:2026:4448": {
    "gem": [],
    "datum": "2026-07-29"
-  },
-  "ECLI:NL:RVS:2026:2090": {
-   "gem": [],
-   "datum": "2026-04-15"
-  },
-  "ECLI:NL:RVS:2026:6324": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2024:5478": {
-   "gem": [],
-   "datum": "2024-12-18"
-  },
-  "ECLI:NL:RVS:2026:5481": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5788": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5885": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
-  "ECLI:NL:RVS:2026:6002": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:5962": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:3963": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:2812": {
-   "gem": [],
-   "datum": "2026-05-19"
-  },
-  "ECLI:NL:RVS:2026:3015": {
-   "gem": [],
-   "datum": "2026-05-27"
   }
  }
 }
