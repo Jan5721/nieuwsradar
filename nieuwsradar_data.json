@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "19-12-2026 21:02",
+ "bijgewerkt": "19-12-2026 21:20",
  "items": {
   "https://ditishelmond.nl/taarten-in-brand-bij-banketbakker-in-helmond/": {
    "titel": "Taarten in brand bij banketbakker in Helmond",
@@ -13,7 +13,7 @@
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 20:35"
@@ -865,7 +865,7 @@
    ],
    "soort": "omroep Siris",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "datum_bron": true,
@@ -2232,7 +2232,7 @@
   "https://www.omroepbrabant.nl/nieuws/6039898/lekkage-veroorzaakt-waterstoring-rond-brandevoort-in-helmond": {
    "titel": "Lekkage veroorzaakt waterstoring rond Brandevoort in Helmond",
    "link": "https://www.omroepbrabant.nl/nieuws/6039898/lekkage-veroorzaakt-waterstoring-rond-brandevoort-in-helmond",
-   "tekst": "Een lekkage heeft zaterdagavond een waterstoring veroorzaakt rond Brandevoort in Helmond. Je kunt last hebben van geen water, bruin water of een lagere waterdruk. Brabant Water werkt aan de storing en verwacht dat die rond half tien is …",
+   "tekst": "Een lekkage heeft zaterdagavond een waterstoring veroorzaakt in Helmond. Sinds half acht wordt eraan gewerkt. Je kunt last hebben van geen water, bruin water of een lagere waterdruk.",
    "datum": "2026-12-19T18:58:46.144892+00:00",
    "eerst_gezien": "2026-12-19T18:58:46.144892+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -2555,7 +2555,7 @@
   "https://www.omroepbrabant.nl/nieuws/6038635/agenten-openen-verdacht-pakket-en-stuiten-op-seksspeeltje-niet-verwacht": {
    "titel": "Agenten openen verdacht pakket en stuiten op seksspeeltje: 'Niet verwacht'",
    "link": "https://www.omroepbrabant.nl/nieuws/6038635/agenten-openen-verdacht-pakket-en-stuiten-op-seksspeeltje-niet-verwacht",
-   "tekst": "zondag Agenten in Helmond knipperden zaterdag even met hun ogen toen zij een verdacht pakketje openden van iemand die de boel niet vertrouwde. Op de doos stond een ander bezorgadres en de tekst 'dangerous'. In het pakketje bleek een …",
+   "tekst": "13 december 2026 Agenten in Helmond knipperden zaterdag even met hun ogen toen zij een verdacht pakketje openden van iemand die de boel niet vertrouwde. Op de doos stond een ander bezorgadres en de tekst 'dangerous'. In het pakketje bleek …",
    "datum": "2026-12-13T16:37:30.356772+00:00",
    "eerst_gezien": "2026-12-13T16:37:30.356772+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -3745,7 +3745,7 @@
   "https://www.omroepbrabant.nl/nieuws/6038638/buslijn-320-mogelijk-vanaf-2029-minder-vaak-in-someren-en-lierop": {
    "titel": "Buslijn 320 mogelijk vanaf 2029 minder vaak in Someren en Lierop",
    "link": "https://www.omroepbrabant.nl/nieuws/6038638/buslijn-320-mogelijk-vanaf-2029-minder-vaak-in-someren-en-lierop",
-   "tekst": "zondag De provincie Noord-Brabant overweegt buslijn 320 vanaf 2029 minder vaak te laten rijden. In Someren en Lierop zou de bus richting station Eindhoven nog maar half zo vaak rijden. ’s Avonds en in het weekend rijdt er mogelijk helemaal …",
+   "tekst": "13 december 2026 De provincie Noord-Brabant overweegt buslijn 320 vanaf 2029 minder vaak te laten rijden. In Someren en Lierop zou de bus richting station Eindhoven nog maar half zo vaak rijden. ’s Avonds en in het weekend rijdt er …",
    "datum": "2026-12-14T09:46:49.279889+00:00",
    "eerst_gezien": "2026-12-14T09:46:49.279889+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -5762,7 +5762,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -6177,6 +6177,23 @@
    "prio": false,
    "tijd": "17-12 09:53"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#191226205917a2helmondrit151746": {
+   "titel": "A2 Helmond Rit: 151746",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226205917a2helmondrit151746",
+   "tekst": "Ambulance 22-114 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-19T20:59:17+01:00",
+   "eerst_gezien": "2026-12-19T20:17:41.568482+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "19-12 20:59"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#191226204103a2helmondrit151735": {
    "titel": "A2 Helmond Rit: 151735",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226204103a2helmondrit151735",
@@ -6189,7 +6206,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "19-12 20:41"
@@ -6206,7 +6223,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "19-12 20:38"
@@ -6223,7 +6240,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "19-12 20:19"
@@ -6240,7 +6257,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "19-12 20:16"
@@ -6257,7 +6274,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true
   },
@@ -6273,7 +6290,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "19-12 20:14"
@@ -6290,7 +6307,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "19-12 20:09"
@@ -6307,7 +6324,7 @@
    ],
    "soort": "112 brandweer",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "19-12 19:29"
@@ -6804,6 +6821,23 @@
    "dagen": 2,
    "prio": false,
    "tijd": "19-12 00:01"
+  },
+  "https://112brabant.nl/2026/12/19/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij/": {
+   "titel": "Twee taarten in oven veroorzaken brand in banketbakkerij",
+   "link": "https://112brabant.nl/2026/12/19/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij/",
+   "tekst": "HELMOND – De brandweer is uitgerukt voor een brand in een banketbakkerij aan de Markt in Helmond. De brand ontstond doordat twee taarten in een oven stonden.",
+   "datum": "2026-12-19T20:02:02+00:00",
+   "eerst_gezien": "2026-12-19T20:17:41.568482+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "19-12 21:02"
   },
   "https://siris.nl/nieuws/artikel/geen-geknal-tijdens-jaarwisseling-in-asten-en-someren-ook-geen-aanvragen-gedaan": {
    "titel": "Geen geknal tijdens jaarwisseling in Asten en Someren: ‘Ook geen aanvragen gedaan’",
@@ -10002,23 +10036,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#171226210628a2astenrit150779": {
-   "titel": "A2 Asten Rit: 150779",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#171226210628a2astenrit150779",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-17T21:06:28+01:00",
-   "eerst_gezien": "2026-12-17T20:11:56.359700+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "17-12 21:06"
   },
   "https://siris.nl/nieuws/artikel/aannemer-gaat-asfalt-herstellen-op-lavallestraat-en-vlasstraat": {
    "titel": "Aannemer gaat asfalt herstellen op Lavallestraat en Vlasstraat",
@@ -19837,12 +19854,12 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 37,
+   "aantal": 38,
    "fout": ""
   },
   "112Brabant": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 1,
    "fout": ""
   },
   "Raad van State": {
@@ -23305,14 +23322,6 @@
    "gem": [],
    "datum": "2025-09-24"
   },
-  "ECLI:NL:RVS:2026:1949": {
-   "gem": [],
-   "datum": "2026-04-08"
-  },
-  "ECLI:NL:RVS:2026:1377": {
-   "gem": [],
-   "datum": "2026-03-11"
-  },
   "ECLI:NL:RVS:2026:2576": {
    "gem": [],
    "datum": "2026-05-06"
@@ -23325,31 +23334,7 @@
    "gem": [],
    "datum": "2025-08-27"
   },
-  "ECLI:NL:RVS:2025:2207": {
-   "gem": [],
-   "datum": "2025-05-14"
-  },
-  "ECLI:NL:RVS:2026:3946": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3947": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3948": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3949": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
   "ECLI:NL:RVS:2026:3953": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3957": {
    "gem": [],
    "datum": "2026-07-08"
   },
@@ -23357,9 +23342,37 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3961": {
+  "ECLI:NL:RVS:2026:2095": {
    "gem": [],
-   "datum": "2026-07-08"
+   "datum": "2026-04-15"
+  },
+  "ECLI:NL:RVS:2026:1607": {
+   "gem": [],
+   "datum": "2026-03-25"
+  },
+  "ECLI:NL:RVS:2026:1781": {
+   "gem": [],
+   "datum": "2026-03-26"
+  },
+  "ECLI:NL:RVS:2026:6227": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6326": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6328": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:5804": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5787": {
+   "gem": [],
+   "datum": "2026-09-30"
   }
  }
 }
