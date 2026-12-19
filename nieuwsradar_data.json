@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "19-12-2026 07:53",
+ "bijgewerkt": "19-12-2026 08:11",
  "items": {
   "https://ditishelmond.nl/anonieme-melding-leidt-tot-aanpak-illegaal-vuurwerk-in-helmond/": {
    "titel": "Anonieme melding leidt tot aanpak illegaal vuurwerk in Helmond",
@@ -2091,23 +2091,6 @@
    "prio": false,
    "tijd": "18-12 11:30"
   },
-  "https://www.ed.nl/helmond/winterkasteel-helmond-2026-dit-is-er-allemaal-te-beleven~a51de1e7/": {
-   "titel": "Winterkasteel Helmond 2026: dit is er allemaal te beleven",
-   "link": "https://www.ed.nl/helmond/winterkasteel-helmond-2026-dit-is-er-allemaal-te-beleven~a51de1e7/",
-   "tekst": "Na het verblijf van Sinterklaas maakt Kasteel Helmond zich op voor een nieuwe bijzondere logé: Koning Winter. Tijdens de kerstvakantie verandert het kasteel in een Winterkasteel en is er van alles te beleven voor jong en oud.",
-   "datum": "2026-12-18T09:00:53+00:00",
-   "eerst_gezien": "2026-12-18T09:16:40.102093+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 10:00"
-  },
   "https://www.ed.nl/deurne/kunstenaar-stefan-bleekrode-ontmoet-bezoekers-tijdens-meet-and-greet-in-deurne~a20d9404/": {
    "titel": "Kunstenaar Stefan Bleekrode ontmoet bezoekers tijdens meet-and-greet in Deurne",
    "link": "https://www.ed.nl/deurne/kunstenaar-stefan-bleekrode-ontmoet-bezoekers-tijdens-meet-and-greet-in-deurne~a20d9404/",
@@ -2141,6 +2124,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 11:29"
+  },
+  "https://www.ed.nl/helmond/winterkasteel-helmond-2026-dit-is-er-allemaal-te-beleven~a51de1e7/": {
+   "titel": "Winterkasteel Helmond 2026: dit is er allemaal te beleven",
+   "link": "https://www.ed.nl/helmond/winterkasteel-helmond-2026-dit-is-er-allemaal-te-beleven~a51de1e7/",
+   "tekst": "Na het verblijf van Sinterklaas maakt Kasteel Helmond zich op voor een nieuwe bijzondere logé: Koning Winter. Tijdens de kerstvakantie verandert het kasteel in een Winterkasteel en is er van alles te beleven voor jong en oud.",
+   "datum": "2026-12-18T09:00:53+00:00",
+   "eerst_gezien": "2026-12-18T09:16:40.102093+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 10:00"
   },
   "https://www.ed.nl/asten/kinderartiest-rolando-brengt-kerstshow-met-goocheltrucs-naar-museum-klok-en-peel-in-asten~a9bd6b9b/": {
    "titel": "Kinderartiest Rolando brengt kerstshow met goocheltrucs naar Museum Klok & Peel in Asten",
@@ -5350,7 +5350,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 07:37"
@@ -20473,12 +20473,12 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 11,
    "fout": ""
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 2,
+   "aantal": 3,
    "fout": ""
   },
   "ED Asten": {
@@ -24058,11 +24058,35 @@
    "gem": [],
    "datum": "2026-05-06"
   },
+  "ECLI:NL:RVS:2025:508": {
+   "gem": [],
+   "datum": "2025-02-12"
+  },
   "ECLI:NL:RVS:2025:4133": {
    "gem": [],
    "datum": "2025-08-27"
   },
+  "ECLI:NL:RVS:2025:2207": {
+   "gem": [],
+   "datum": "2025-05-14"
+  },
+  "ECLI:NL:RVS:2026:3946": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3947": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3948": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
   "ECLI:NL:RVS:2026:3949": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3953": {
    "gem": [],
    "datum": "2026-07-08"
   },
@@ -24074,6 +24098,14 @@
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:3961": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:4448": {
+   "gem": [],
+   "datum": "2026-07-29"
+  },
   "ECLI:NL:RVS:2026:6095": {
    "gem": [],
    "datum": "2026-10-14"
@@ -24082,31 +24114,187 @@
    "gem": [],
    "datum": "2026-04-15"
   },
+  "ECLI:NL:RVS:2026:2095": {
+   "gem": [],
+   "datum": "2026-04-15"
+  },
+  "ECLI:NL:RVS:2026:1607": {
+   "gem": [],
+   "datum": "2026-03-25"
+  },
   "ECLI:NL:RVS:2026:1781": {
    "gem": [],
    "datum": "2026-03-26"
+  },
+  "ECLI:NL:RVS:2026:6324": {
+   "gem": [],
+   "datum": "2026-10-28"
   },
   "ECLI:NL:RVS:2026:5234": {
    "gem": [],
    "datum": "2026-09-09"
   },
+  "ECLI:NL:RVS:2026:6227": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6326": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6079": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2024:5478": {
+   "gem": [],
+   "datum": "2024-12-18"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
   "ECLI:NL:RVS:2026:6328": {
    "gem": [],
    "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:5784": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5894": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5494": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5481": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5804": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5787": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5793": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5788": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2020:3159": {
+   "gem": [],
+   "datum": "2020-01-07"
   },
   "ECLI:NL:RVS:2026:2145": {
    "gem": [],
    "datum": "2026-04-22"
   },
+  "ECLI:NL:RVS:2026:6094": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5776": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
   "ECLI:NL:RVS:2026:6134": {
    "gem": [],
    "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5857": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5865": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5889": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5861": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5876": {
+   "gem": [],
+   "datum": "2026-10-08"
   },
   "ECLI:NL:RVS:2026:5878": {
    "gem": [],
    "datum": "2026-10-08"
   },
-  "ECLI:NL:RVS:2026:6083": {
+  "ECLI:NL:RVS:2026:5880": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5885": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5981": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5953": {
+   "gem": [],
+   "datum": "2026-10-09"
+  },
+  "ECLI:NL:RVS:2026:5971": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:6002": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:5955": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5962": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5963": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5965": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6065": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6068": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6069": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6070": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6071": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6072": {
    "gem": [],
    "datum": "2026-10-14"
   }
