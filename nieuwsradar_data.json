@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "19-12-2026 09:10",
+ "bijgewerkt": "19-12-2026 09:29",
  "items": {
   "https://ditishelmond.nl/anonieme-melding-leidt-tot-aanpak-illegaal-vuurwerk-in-helmond/": {
    "titel": "Anonieme melding leidt tot aanpak illegaal vuurwerk in Helmond",
@@ -439,7 +439,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 08:58"
@@ -5350,7 +5350,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 09:01"
@@ -20230,22 +20230,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108886011/het-moet-eens-klaar-zijn-voormalig-eigenaar-van-chinees-restaurant-in-helmond-zit-weer-in-de-rechtbank-en-het-gaat-weer.html": {
-   "titel": "`Het moet eens klaar zijn`: voormalig eigenaar van Chinees restaurant in Helmond zit weer in de rechtbank en het gaat weer...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108886011/het-moet-eens-klaar-zijn-voormalig-eigenaar-van-chinees-restaurant-in-helmond-zit-weer-in-de-rechtbank-en-het-gaat-weer.html",
-   "tekst": "",
-   "datum": "2026-12-12T08:11:34+00:00",
-   "eerst_gezien": "2026-12-12T08:14:41.264443+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten": {
    "titel": "Zitting: Dwangsom vanwege zwembad zonder vergunning in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten",
@@ -23866,21 +23850,37 @@
    "gem": [],
    "datum": "2026-06-24"
   },
+  "ECLI:NL:RVS:2026:1048": {
+   "gem": [],
+   "datum": "2026-02-25"
+  },
   "ECLI:NL:RVS:2026:1510": {
    "gem": [],
    "datum": "2026-03-18"
+  },
+  "ECLI:NL:RVS:2026:78": {
+   "gem": [],
+   "datum": "2026-01-07"
+  },
+  "ECLI:NL:RVS:2025:4529": {
+   "gem": [],
+   "datum": "2025-09-24"
+  },
+  "ECLI:NL:RVS:2026:1949": {
+   "gem": [],
+   "datum": "2026-04-08"
   },
   "ECLI:NL:RVS:2026:1377": {
    "gem": [],
    "datum": "2026-03-11"
   },
-  "ECLI:NL:RVS:2025:508": {
+  "ECLI:NL:RVS:2026:2576": {
    "gem": [],
-   "datum": "2025-02-12"
+   "datum": "2026-05-06"
   },
-  "ECLI:NL:RVS:2025:2207": {
+  "ECLI:NL:RVS:2025:4133": {
    "gem": [],
-   "datum": "2025-05-14"
+   "datum": "2025-08-27"
   },
   "ECLI:NL:RVS:2026:3946": {
    "gem": [],
@@ -23898,21 +23898,25 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:4448": {
+  "ECLI:NL:RVS:2026:3961": {
    "gem": [],
-   "datum": "2026-07-29"
+   "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:2090": {
+  "ECLI:NL:RVS:2026:6095": {
    "gem": [],
-   "datum": "2026-04-15"
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:1781": {
+   "gem": [],
+   "datum": "2026-03-26"
   },
   "ECLI:NL:RVS:2026:6324": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:5234": {
+  "ECLI:NL:RVS:2026:6227": {
    "gem": [],
-   "datum": "2026-09-09"
+   "datum": "2026-10-21"
   },
   "ECLI:NL:RVS:2026:6079": {
    "gem": [],
@@ -23922,19 +23926,7 @@
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:5784": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5776": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:6134": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:5889": {
+  "ECLI:NL:RVS:2026:5894": {
    "gem": [],
    "datum": "2026-10-07"
   }
