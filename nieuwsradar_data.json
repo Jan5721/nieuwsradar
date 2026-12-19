@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "19-12-2026 01:14",
+ "bijgewerkt": "19-12-2026 01:35",
  "items": {
   "https://ditishelmond.nl/centraal-oud-en-nieuw-feest-helmond-countdown-gaat-niet-door/": {
    "titel": "Centraal oud-en-nieuw-feest Helmond Countdown gaat niet door",
@@ -13,7 +13,7 @@
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 00:54"
@@ -5384,7 +5384,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5400,7 +5400,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 00:59"
@@ -5691,7 +5691,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -6036,6 +6036,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108958520/boodschappendieven-krijgen-vijf-maanden-cel-na-vondst-gestolen-waar-in-vakantiehuis.html": {
+   "titel": "Boodschappendieven krijgen vijf maanden cel na vondst gestolen waar in vakantiehuis",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108958520/boodschappendieven-krijgen-vijf-maanden-cel-na-vondst-gestolen-waar-in-vakantiehuis.html",
+   "tekst": "Twee mannen zijn door de rechtbank in Den Bosch veroordeeld tot vijf maanden gevangenisstraf voor het stelen van boodschappen. In een vakantiehuisje...",
+   "datum": "2026-12-19T00:30:06+00:00",
+   "eerst_gezien": "2026-12-19T00:30:37.347002+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "19-12 01:30"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108953059/gemeente-someren-deelt-schaatsen-uit-en-andere-activiteiten-in-het-centrum-van-someren.html": {
    "titel": "Gemeente Someren deelt schaatsen uit en andere activiteiten in het centrum van Someren",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108953059/gemeente-someren-deelt-schaatsen-uit-en-andere-activiteiten-in-het-centrum-van-someren.html",
@@ -6266,23 +6283,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108932513/brabantse-kampioenen-vallen-in-de-prijzen-tijdens-nocnsf-sportgala.html": {
-   "titel": "Brabantse kampioenen vallen in de prijzen tijdens NOC*NSF Sportgala",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108932513/brabantse-kampioenen-vallen-in-de-prijzen-tijdens-nocnsf-sportgala.html",
-   "tekst": "De mannelijke aflossingsploeg is woensdagavond tijdens het NOC*NSF Sportgala op Sportcentrum Papendal uitgeroepen tot Sportploeg van het Jaar...",
-   "datum": "2026-12-16T22:17:04+00:00",
-   "eerst_gezien": "2026-12-16T22:30:17.139868+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 23:17"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#191226005122a2helmondrit151362": {
    "titel": "A2 Helmond Rit: 151362",
@@ -6759,6 +6759,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 11:48"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108932513/brabantse-kampioenen-vallen-in-de-prijzen-tijdens-nocnsf-sportgala.html": {
+   "titel": "Brabantse kampioenen vallen in de prijzen tijdens NOC*NSF Sportgala",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108932513/brabantse-kampioenen-vallen-in-de-prijzen-tijdens-nocnsf-sportgala.html",
+   "tekst": "De mannelijke aflossingsploeg is woensdagavond tijdens het NOC*NSF Sportgala op Sportcentrum Papendal uitgeroepen tot Sportploeg van het Jaar...",
+   "datum": "2026-12-16T22:17:04+00:00",
+   "eerst_gezien": "2026-12-16T22:30:17.139868+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 23:17"
   },
   "https://ditishelmond.nl/35-kilo-illegaal-vuurwerk-harddrugs-en-namaakartikelen-gevonden-bij-controles-in-helmond/": {
    "titel": "35 kilo illegaal vuurwerk, harddrugs en namaakartikelen gevonden bij controles in Helmond",
@@ -23792,11 +23809,11 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6357": {
+  "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6322": {
+  "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -24184,6 +24201,10 @@
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:4448": {
+   "gem": [],
+   "datum": "2026-07-29"
+  },
   "ECLI:NL:RVS:2026:6095": {
    "gem": [],
    "datum": "2026-10-14"
@@ -24195,6 +24216,122 @@
   "ECLI:NL:RVS:2026:2095": {
    "gem": [],
    "datum": "2026-04-15"
+  },
+  "ECLI:NL:RVS:2026:1607": {
+   "gem": [],
+   "datum": "2026-03-25"
+  },
+  "ECLI:NL:RVS:2026:1781": {
+   "gem": [],
+   "datum": "2026-03-26"
+  },
+  "ECLI:NL:RVS:2026:6227": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:6328": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:5784": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5894": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5481": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5804": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5793": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5857": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5865": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5889": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5981": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5962": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:5965": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6065": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6071": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:3964": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3970": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:2876": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2843": {
+   "gem": [],
+   "datum": "2026-05-21"
+  },
+  "ECLI:NL:RVS:2026:3013": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3035": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3049": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:5993": {
+   "gem": [],
+   "datum": "2026-10-13"
+  },
+  "ECLI:NL:RVS:2026:6010": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6107": {
+   "gem": [],
+   "datum": "2026-10-16"
+  },
+  "ECLI:NL:RVS:2026:5834": {
+   "gem": [],
+   "datum": "2026-10-01"
   }
  }
 }
