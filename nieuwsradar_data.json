@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "19-12-2026 10:30",
+ "bijgewerkt": "19-12-2026 10:49",
  "items": {
   "https://ditishelmond.nl/bijzonder-gedenkplekje-zorgt-ervoor-dat-boom-aan-burgemeester-van-houtlaan-blijft-staan/": {
    "titel": "Bijzonder gedenkplekje zorgt ervoor dat boom aan Burgemeester van Houtlaan blijft staan",
@@ -13,7 +13,7 @@
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 09:30"
@@ -5333,7 +5333,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 10:19"
@@ -6217,7 +6217,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "19-12 10:18"
@@ -6234,7 +6234,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "19-12 10:11"
@@ -20229,23 +20229,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108886409/vrijwilligerswerk-in-helmond-doen-rond-de-feestdagen-hier-kun-je-terecht.html": {
-   "titel": "Vrijwilligerswerk in Helmond doen rond de feestdagen: hier kun je terecht",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108886409/vrijwilligerswerk-in-helmond-doen-rond-de-feestdagen-hier-kun-je-terecht.html",
-   "tekst": "",
-   "datum": "2026-12-12T09:31:03+00:00",
-   "eerst_gezien": "2026-12-12T09:32:30.511822+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "12-12 10:31"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten": {
    "titel": "Zitting: Dwangsom vanwege zwembad zonder vergunning in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten",
@@ -23902,10 +23885,6 @@
    "gem": [],
    "datum": "2025-08-27"
   },
-  "ECLI:NL:RVS:2025:2207": {
-   "gem": [],
-   "datum": "2025-05-14"
-  },
   "ECLI:NL:RVS:2026:3946": {
    "gem": [],
    "datum": "2026-07-08"
@@ -23914,29 +23893,33 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3948": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
   "ECLI:NL:RVS:2026:3949": {
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:3953": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3957": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3958": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:4448": {
+   "gem": [],
+   "datum": "2026-07-29"
+  },
+  "ECLI:NL:RVS:2026:2090": {
+   "gem": [],
+   "datum": "2026-04-15"
+  },
   "ECLI:NL:RVS:2026:1607": {
    "gem": [],
    "datum": "2026-03-25"
-  },
-  "ECLI:NL:RVS:2026:1781": {
-   "gem": [],
-   "datum": "2026-03-26"
-  },
-  "ECLI:NL:RVS:2026:6227": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:6326": {
-   "gem": [],
-   "datum": "2026-10-28"
   }
  }
 }
