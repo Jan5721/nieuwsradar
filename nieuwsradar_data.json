@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "19-12-2026 13:04",
+ "bijgewerkt": "19-12-2026 13:25",
  "items": {
   "https://ditishelmond.nl/helmondse-rapper-kempi-opnieuw-veroordeeld-deze-keer-voor-smaad-en-belaging/": {
    "titel": "Helmondse rapper Kempi opnieuw veroordeeld, deze keer voor smaad en belaging",
@@ -866,7 +866,7 @@
    ],
    "soort": "omroep Siris",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "datum_bron": true,
@@ -2160,23 +2160,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 16:15"
-  },
-  "https://www.ed.nl/helmond/winterkasteel-helmond-2026-dit-is-er-allemaal-te-beleven~a51de1e7/": {
-   "titel": "Winterkasteel Helmond 2026: dit is er allemaal te beleven",
-   "link": "https://www.ed.nl/helmond/winterkasteel-helmond-2026-dit-is-er-allemaal-te-beleven~a51de1e7/",
-   "tekst": "Na het verblijf van Sinterklaas maakt Kasteel Helmond zich op voor een nieuwe bijzondere logé: Koning Winter. Tijdens de kerstvakantie verandert het kasteel in een Winterkasteel en is er van alles te beleven voor jong en oud.",
-   "datum": "2026-12-18T09:00:53+00:00",
-   "eerst_gezien": "2026-12-18T09:16:40.102093+00:00",
-   "bron": "ED Asten",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 10:00"
   },
   "https://www.ed.nl/someren/gemeente-someren-houdt-nieuwjaarsreceptie-in-gemeentehuis~aab309c5/": {
    "titel": "Gemeente Someren houdt nieuwjaarsreceptie in gemeentehuis",
@@ -5340,6 +5323,23 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108960821/elektrische-auto-opladen-kan-in-eindhoven-nu-zonder-laadpas-of-app.html": {
+   "titel": "Elektrische auto opladen kan in Eindhoven nu zonder laadpas of app",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108960821/elektrische-auto-opladen-kan-in-eindhoven-nu-zonder-laadpas-of-app.html",
+   "tekst": "",
+   "datum": "2026-12-19T12:19:03+00:00",
+   "eerst_gezien": "2026-12-19T12:20:37.991447+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "19-12 13:19"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108960549/tien-stoplichten-nooit-tegelijk-groen-waarom-eindhoven-vastloopt-in-zijn-eigen-bouwambities.html": {
    "titel": "Tien stoplichten, nooit tegelijk groen: waarom Eindhoven vastloopt in zijn eigen bouwambities",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108960549/tien-stoplichten-nooit-tegelijk-groen-waarom-eindhoven-vastloopt-in-zijn-eigen-bouwambities.html",
@@ -5541,38 +5541,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 00:59"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108958137/zwaar-illegaal-vuurwerk-gevonden-op-zolder-in-helmond-na-anonieme-tip.html": {
-   "titel": "Zwaar illegaal vuurwerk gevonden op zolder in Helmond na anonieme tip",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108958137/zwaar-illegaal-vuurwerk-gevonden-op-zolder-in-helmond-na-anonieme-tip.html",
-   "tekst": "",
-   "datum": "2026-12-18T23:12:21+00:00",
-   "eerst_gezien": "2026-12-18T23:13:02.982140+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108958036/motorzaak-in-helmond-stopt-na-bijna-50-jaar-want-de-drie-drijvende-krachten-gaan-met-pensioen.html": {
-   "titel": "Motorzaak in Helmond stopt na bijna 50 jaar, want de drie drijvende krachten gaan met pensioen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108958036/motorzaak-in-helmond-stopt-na-bijna-50-jaar-want-de-drie-drijvende-krachten-gaan-met-pensioen.html",
-   "tekst": "",
-   "datum": "2026-12-18T22:59:13+00:00",
-   "eerst_gezien": "2026-12-18T23:13:02.982140+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108958426/aangifte-na-vernieling-van-verlichte-kerstboom-in-deurne-en-afgelasting-dit-heeft-geen-zin-meer-zo.html": {
    "titel": "Aangifte na vernieling van verlichte kerstboom in Deurne en afgelasting: `Dit heeft geen zin meer zo`",
@@ -6195,6 +6163,91 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#191226131817a1somerenrit151545": {
+   "titel": "A1 Someren Rit: 151545",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226131817a1somerenrit151545",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-19T13:18:17+01:00",
+   "eerst_gezien": "2026-12-19T12:20:37.991447+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "19-12 13:18"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#191226131710a2helmondrit151544": {
+   "titel": "A2 Helmond Rit: 151544",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226131710a2helmondrit151544",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-19T13:17:10+01:00",
+   "eerst_gezien": "2026-12-19T12:20:37.991447+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "19-12 13:17"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#191226131640a1helmondrit151543": {
+   "titel": "A1 Helmond Rit: 151543",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226131640a1helmondrit151543",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-19T13:16:40+01:00",
+   "eerst_gezien": "2026-12-19T12:20:37.991447+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "19-12 13:16"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#191226131130a2helmondrit151542": {
+   "titel": "A2 Helmond Rit: 151542",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226131130a2helmondrit151542",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-19T13:11:30+01:00",
+   "eerst_gezien": "2026-12-19T12:20:37.991447+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "19-12 13:11"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#191226130734a2helmondrit151539": {
+   "titel": "A2 Helmond Rit: 151539",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226130734a2helmondrit151539",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-19T13:07:34+01:00",
+   "eerst_gezien": "2026-12-19T12:20:37.991447+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "19-12 13:07"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#191226113936a2vlierdenrit151495": {
    "titel": "A2 Vlierden Rit: 151495",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226113936a2vlierdenrit151495",
@@ -6670,6 +6723,55 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 11:48"
+  },
+  "https://www.ed.nl/helmond/winterkasteel-helmond-2026-dit-is-er-allemaal-te-beleven~a51de1e7/": {
+   "titel": "Winterkasteel Helmond 2026: dit is er allemaal te beleven",
+   "link": "https://www.ed.nl/helmond/winterkasteel-helmond-2026-dit-is-er-allemaal-te-beleven~a51de1e7/",
+   "tekst": "Na het verblijf van Sinterklaas maakt Kasteel Helmond zich op voor een nieuwe bijzondere logé: Koning Winter. Tijdens de kerstvakantie verandert het kasteel in een Winterkasteel en is er van alles te beleven voor jong en oud.",
+   "datum": "2026-12-18T09:00:53+00:00",
+   "eerst_gezien": "2026-12-18T09:16:40.102093+00:00",
+   "bron": "ED Asten",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 10:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108958137/zwaar-illegaal-vuurwerk-gevonden-op-zolder-in-helmond-na-anonieme-tip.html": {
+   "titel": "Zwaar illegaal vuurwerk gevonden op zolder in Helmond na anonieme tip",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108958137/zwaar-illegaal-vuurwerk-gevonden-op-zolder-in-helmond-na-anonieme-tip.html",
+   "tekst": "",
+   "datum": "2026-12-18T23:12:21+00:00",
+   "eerst_gezien": "2026-12-18T23:13:02.982140+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108958036/motorzaak-in-helmond-stopt-na-bijna-50-jaar-want-de-drie-drijvende-krachten-gaan-met-pensioen.html": {
+   "titel": "Motorzaak in Helmond stopt na bijna 50 jaar, want de drie drijvende krachten gaan met pensioen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108958036/motorzaak-in-helmond-stopt-na-bijna-50-jaar-want-de-drie-drijvende-krachten-gaan-met-pensioen.html",
+   "tekst": "",
+   "datum": "2026-12-18T22:59:13+00:00",
+   "eerst_gezien": "2026-12-18T23:13:02.982140+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#181226145556a2deurnerit151132": {
    "titel": "A2 Deurne Rit: 151132",
@@ -17876,22 +17978,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108887422/buren-met-elkaar-overhoop-om-zwembad-in-tuin-dit-komt-nooit-meer-goed.html": {
-   "titel": "Buren met elkaar overhoop om zwembad in tuin: `Dit komt nooit meer goed`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108887422/buren-met-elkaar-overhoop-om-zwembad-in-tuin-dit-komt-nooit-meer-goed.html",
-   "tekst": "",
-   "datum": "2026-12-12T12:19:03+00:00",
-   "eerst_gezien": "2026-12-12T12:25:24.488259+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108905279/rutger-van-barneveld-staat-erin-frans-bauer-al-15-jaar-niet-en-nog-meer-brabantse-top-2000-feitjes.html": {
    "titel": "Rutger van Barneveld staat erin, Frans Bauer al 15 jaar niet (en nog meer Brabantse Top 2000-feitjes)",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108905279/rutger-van-barneveld-staat-erin-frans-bauer-al-15-jaar-niet-en-nog-meer-brabantse-top-2000-feitjes.html",
@@ -18638,23 +18724,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "13-12 19:49"
-  },
-  "https://www.ed.nl/asten/buren-met-elkaar-overhoop-om-zwembad-in-tuin-dit-komt-nooit-meer-goed~a091d3a3/": {
-   "titel": "Buren met elkaar overhoop om zwembad in tuin: ‘Dit komt nooit meer goed’",
-   "link": "https://www.ed.nl/asten/buren-met-elkaar-overhoop-om-zwembad-in-tuin-dit-komt-nooit-meer-goed~a091d3a3/",
-   "tekst": "Een burenconflict over een zwembad in de tuin van een woning aan de Benoni in Asten is zo hoog opgelopen dat de Raad van State er een uitspraak over moet doen. Bij de behandeling gingen de buren zo ver mogelijk bij elkaar vandaan zitten.",
-   "datum": "2026-12-12T12:00:00+00:00",
-   "eerst_gezien": "2026-12-12T12:06:42.273739+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "12-12 13:00"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108901435/politie-rukt-uit-voor-verdacht-pakketje-in-helmond-inhoud-blijkt-pikante-verrassing.html": {
    "titel": "Politie rukt uit voor verdacht pakketje in Helmond, inhoud blijkt pikante verrassing",
@@ -19933,22 +20002,6 @@
    "prio": false,
    "tijd": "12-12 13:39"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108887353/buren-met-elkaar-overhoop-om-zwembad-in-tuin-dit-komt-nooit-meer-goed.html": {
-   "titel": "Buren met elkaar overhoop om zwembad in tuin: `Dit komt nooit meer goed`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108887353/buren-met-elkaar-overhoop-om-zwembad-in-tuin-dit-komt-nooit-meer-goed.html",
-   "tekst": "",
-   "datum": "2026-12-12T12:05:08+00:00",
-   "eerst_gezien": "2026-12-12T12:06:42.273739+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten": {
    "titel": "Zitting: Dwangsom vanwege zwembad zonder vergunning in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten",
@@ -20022,7 +20075,7 @@
   },
   "ED Asten": {
    "ok": true,
-   "aantal": 2,
+   "aantal": 1,
    "fout": ""
   },
   "ED Someren": {
@@ -20097,7 +20150,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 13,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -20117,7 +20170,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 27,
+   "aantal": 32,
    "fout": ""
   },
   "112Brabant": {
@@ -23617,15 +23670,7 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3948": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3949": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3953": {
+  "ECLI:NL:RVS:2026:3958": {
    "gem": [],
    "datum": "2026-07-08"
   },
@@ -23637,53 +23682,89 @@
    "gem": [],
    "datum": "2026-03-26"
   },
-  "ECLI:NL:RVS:2026:5234": {
+  "ECLI:NL:RVS:2026:6324": {
    "gem": [],
-   "datum": "2026-09-09"
+   "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2024:5478": {
+  "ECLI:NL:RVS:2026:6326": {
    "gem": [],
-   "datum": "2024-12-18"
+   "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:5481": {
+  "ECLI:NL:RVS:2026:5494": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5787": {
+  "ECLI:NL:RVS:2026:5861": {
    "gem": [],
-   "datum": "2026-09-30"
+   "datum": "2026-10-08"
   },
-  "ECLI:NL:RVS:2026:5788": {
+  "ECLI:NL:RVS:2026:5878": {
    "gem": [],
-   "datum": "2026-09-30"
+   "datum": "2026-10-08"
   },
-  "ECLI:NL:RVS:2026:2145": {
+  "ECLI:NL:RVS:2026:5880": {
    "gem": [],
-   "datum": "2026-04-22"
+   "datum": "2026-10-08"
   },
-  "ECLI:NL:RVS:2026:5971": {
+  "ECLI:NL:RVS:2026:5885": {
    "gem": [],
-   "datum": "2026-10-12"
+   "datum": "2026-10-08"
   },
-  "ECLI:NL:RVS:2026:6002": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:6098": {
+  "ECLI:NL:RVS:2026:5962": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:2811": {
+  "ECLI:NL:RVS:2026:5963": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:3963": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3970": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:2789": {
    "gem": [],
    "datum": "2026-05-19"
   },
-  "ECLI:NL:RVS:2026:5480": {
+  "ECLI:NL:RVS:2026:3010": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3022": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:6006": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6010": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6036": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:6044": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:5814": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:5501": {
    "gem": [],
    "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2026:5233": {
+  "ECLI:NL:RVS:2026:4563": {
    "gem": [],
-   "datum": "2026-09-09"
+   "datum": "2026-08-05"
   }
  }
 }
