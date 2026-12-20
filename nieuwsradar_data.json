@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "20-12-2026 15:12",
+ "bijgewerkt": "20-12-2026 15:31",
  "items": {
   "https://ditishelmond.nl/video-post-5700-wil-uitgroeien-tot-creatieve-ontmoetingsplek-voor-de-regio-ruimte-allerbelangrijkste/": {
    "titel": "[VIDEO] Post #5700 wil uitgroeien tot creatieve ontmoetingsplek voor de regio: ‘Ruimte allerbelangrijkste’",
@@ -1352,7 +1352,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "20-12 15:00"
@@ -3238,8 +3238,7 @@
    "eerst_gezien": "2026-12-20T07:52:02.424148+00:00",
    "bron": "Omroep Brabant lokaal Asten",
    "gemeenten": [
-    "Asten",
-    "Someren"
+    "Asten"
    ],
    "soort": "regionale omroep",
    "betaald": false,
@@ -5283,7 +5282,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "20-12 14:49"
@@ -6156,6 +6155,23 @@
    "prio": false,
    "tijd": "17-12 09:53"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#201226152833a2astenrit152021": {
+   "titel": "A2 Asten Rit: 152021",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226152833a2astenrit152021",
+   "tekst": "Ambulance 22-111 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-20T15:28:33+01:00",
+   "eerst_gezien": "2026-12-20T14:28:14.766875+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "20-12 15:28"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#201226150334a2deurnerit152014": {
    "titel": "A2 Deurne Rit: 152014",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226150334a2deurnerit152014",
@@ -6168,7 +6184,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "20-12 15:03"
@@ -6185,7 +6201,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "20-12 15:03"
@@ -6202,7 +6218,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "20-12 14:26"
@@ -6219,7 +6235,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "20-12 14:19"
@@ -6236,7 +6252,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "20-12 14:03"
@@ -6852,23 +6868,6 @@
    "prio": false,
    "tijd": "19-12 19:05"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#191226182817a2helmondrit151692": {
-   "titel": "A2 Helmond Rit: 151692",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226182817a2helmondrit151692",
-   "tekst": "Ambulance 22-114 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-19T18:28:17+01:00",
-   "eerst_gezien": "2026-12-19T17:58:41.705454+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "19-12 18:28"
-  },
   "https://112brabant.nl/2026/12/19/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij/": {
    "titel": "Twee taarten in oven veroorzaken brand in banketbakkerij",
    "link": "https://112brabant.nl/2026/12/19/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij/",
@@ -6885,6 +6884,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 21:02"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#191226182817a2helmondrit151692": {
+   "titel": "A2 Helmond Rit: 151692",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226182817a2helmondrit151692",
+   "tekst": "Ambulance 22-114 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-19T18:28:17+01:00",
+   "eerst_gezien": "2026-12-19T17:58:41.705454+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "19-12 18:28"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108968140/laarbeekse-nep-handhaver-63-zet-online-aan-tot-vuurwerk-afsteken-en-wordt-opgepakt.html": {
    "titel": "Laarbeekse nep-handhaver (63) zet online aan tot vuurwerk afsteken en wordt opgepakt",
@@ -11647,26 +11663,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 09:25"
-  },
-  "https://siris.nl/nieuws/artikel/dit-dorp-werd-nooit-afgebouwd-en-verdween-bijna-spoorloos": {
-   "titel": "Dit dorp werd nooit afgebouwd en verdween (bijna) spoorloos",
-   "link": "https://siris.nl/nieuws/artikel/dit-dorp-werd-nooit-afgebouwd-en-verdween-bijna-spoorloos",
-   "tekst": "",
-   "datum": "2026-12-13T14:10:00+00:00",
-   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
-   "bron": "Siris",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "omroep Siris",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "datum_bron": true,
-   "datum_pogingen": 1,
-   "tijd": "13-12 15:10"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108948416/celstraf-voor-dumpen-drugsafval-in-bossen-bij-overloon-groot-maatschappelijk-probleem.html": {
    "titel": "Celstraf voor dumpen drugsafval in bossen bij Overloon: `Groot maatschappelijk probleem`",
@@ -19883,23 +19879,6 @@
    "prio": false,
    "tijd": "13-12 18:13"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108895312/schuiven-en-schateren-op-ijsbaan-in-gemert.html": {
-   "titel": "Schuiven en schateren op ijsbaan in Gemert",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108895312/schuiven-en-schateren-op-ijsbaan-in-gemert.html",
-   "tekst": "",
-   "datum": "2026-12-13T14:13:25+00:00",
-   "eerst_gezien": "2026-12-13T14:23:34.709156+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "13-12 15:13"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten": {
    "titel": "Zitting: Dwangsom vanwege zwembad zonder vergunning in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten",
@@ -23144,11 +23123,11 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6322": {
+  "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6357": {
+  "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -23508,15 +23487,7 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3947": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
   "ECLI:NL:RVS:2026:3948": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3949": {
    "gem": [],
    "datum": "2026-07-08"
   },
@@ -23524,17 +23495,25 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3957": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
   "ECLI:NL:RVS:2026:3958": {
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:4448": {
+  "ECLI:NL:RVS:2026:6095": {
    "gem": [],
-   "datum": "2026-07-29"
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:2095": {
+   "gem": [],
+   "datum": "2026-04-15"
+  },
+  "ECLI:NL:RVS:2026:1781": {
+   "gem": [],
+   "datum": "2026-03-26"
+  },
+  "ECLI:NL:RVS:2026:6324": {
+   "gem": [],
+   "datum": "2026-10-28"
   }
  }
 }
