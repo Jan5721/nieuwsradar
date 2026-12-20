@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "20-12-2026 03:12",
+ "bijgewerkt": "20-12-2026 03:31",
  "items": {
   "https://ditishelmond.nl/taarten-in-brand-bij-banketbakker-in-helmond/": {
    "titel": "Taarten in brand bij banketbakker in Helmond",
@@ -6207,6 +6207,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 09:53"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#201226031909a2helmondrit151837": {
+   "titel": "A2 Helmond Rit: 151837",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226031909a2helmondrit151837",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-20T03:19:09+01:00",
+   "eerst_gezien": "2026-12-20T02:27:57.598874+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "20-12 03:19"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#201226011022a2deurnerit151823": {
    "titel": "A2 Deurne Rit: 151823",
@@ -19810,7 +19827,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 36,
+   "aantal": 37,
    "fout": ""
   },
   "112Brabant": {
@@ -22886,11 +22903,11 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6322": {
+  "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6357": {
+  "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -23234,6 +23251,10 @@
    "gem": [],
    "datum": "2026-05-06"
   },
+  "ECLI:NL:RVS:2025:508": {
+   "gem": [],
+   "datum": "2025-02-12"
+  },
   "ECLI:NL:RVS:2025:4133": {
    "gem": [],
    "datum": "2025-08-27"
@@ -23250,13 +23271,37 @@
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:3948": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3949": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
   "ECLI:NL:RVS:2026:3953": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3957": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3958": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3961": {
    "gem": [],
    "datum": "2026-07-08"
   },
   "ECLI:NL:RVS:2026:4448": {
    "gem": [],
    "datum": "2026-07-29"
+  },
+  "ECLI:NL:RVS:2026:6095": {
+   "gem": [],
+   "datum": "2026-10-14"
   },
   "ECLI:NL:RVS:2026:2090": {
    "gem": [],
@@ -23265,38 +23310,6 @@
   "ECLI:NL:RVS:2026:2095": {
    "gem": [],
    "datum": "2026-04-15"
-  },
-  "ECLI:NL:RVS:2026:1607": {
-   "gem": [],
-   "datum": "2026-03-25"
-  },
-  "ECLI:NL:RVS:2026:1781": {
-   "gem": [],
-   "datum": "2026-03-26"
-  },
-  "ECLI:NL:RVS:2026:6324": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2024:5478": {
-   "gem": [],
-   "datum": "2024-12-18"
-  },
-  "ECLI:NL:RVS:2026:5894": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5481": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5804": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5793": {
-   "gem": [],
-   "datum": "2026-09-30"
   }
  }
 }
