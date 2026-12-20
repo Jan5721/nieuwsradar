@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "20-12-2026 19:56",
+ "bijgewerkt": "20-12-2026 20:15",
  "items": {
   "https://dmgdeurne.nl/video-toos-zamelt-al-twaalf-jaar-levensmiddelen-in-voor-voedselbank-deurne-asten-someren/": {
    "titel": "[VIDEO] Toos zamelt al twaalf jaar levensmiddelen in voor Voedselbank Deurne Asten Someren",
@@ -2133,7 +2133,7 @@
   "https://www.omroepbrabant.nl/nieuws/6036366/dit-oude-fietspad-is-prachtig-maar-is-toe-aan-een-opknapbeurt-onveilig": {
    "titel": "Dit oude fietspad is prachtig maar is toe aan een opknapbeurt: 'Onveilig'",
    "link": "https://www.omroepbrabant.nl/nieuws/6036366/dit-oude-fietspad-is-prachtig-maar-is-toe-aan-een-opknapbeurt-onveilig",
-   "tekst": "maandag Tien miljoen euro kostte het nieuwe snelfietspad tussen Eindhoven en Helmond. De bedoeling is dat er dagelijks tweeduizend fietsers over de F270 gaan zoeven. Maar betekent dit het einde van het oude fietspad tussen Eindhoven en …",
+   "tekst": "14 december 2026 Tien miljoen euro kostte het nieuwe snelfietspad tussen Eindhoven en Helmond. De bedoeling is dat er dagelijks tweeduizend fietsers over de F270 gaan zoeven. Maar betekent dit het einde van het oude fietspad tussen …",
    "datum": "2026-12-14T15:12:04.952265+00:00",
    "eerst_gezien": "2026-12-14T15:12:04.952265+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -4724,7 +4724,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "20-12 19:49"
@@ -5544,6 +5544,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://112brabant.nl/2026/12/19/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij/": {
+   "titel": "Twee taarten in oven veroorzaken brand in banketbakkerij",
+   "link": "https://112brabant.nl/2026/12/19/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij/",
+   "tekst": "HELMOND – De brandweer is uitgerukt voor een brand in een banketbakkerij aan de Markt in Helmond. De brand ontstond doordat twee taarten in een oven stonden.",
+   "datum": "2026-12-19T20:02:02+00:00",
+   "eerst_gezien": "2026-12-19T20:17:41.568482+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "19-12 21:02"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#201226193556a2helmondrit152110": {
    "titel": "A2 Helmond Rit: 152110",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226193556a2helmondrit152110",
@@ -5556,7 +5573,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "20-12 19:35"
@@ -6223,23 +6240,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "19-12 23:05"
-  },
-  "https://112brabant.nl/2026/12/19/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij/": {
-   "titel": "Twee taarten in oven veroorzaken brand in banketbakkerij",
-   "link": "https://112brabant.nl/2026/12/19/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij/",
-   "tekst": "HELMOND – De brandweer is uitgerukt voor een brand in een banketbakkerij aan de Markt in Helmond. De brand ontstond doordat twee taarten in een oven stonden.",
-   "datum": "2026-12-19T20:02:02+00:00",
-   "eerst_gezien": "2026-12-19T20:17:41.568482+00:00",
-   "bron": "112Brabant",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112-nieuws",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "19-12 21:02"
   },
   "https://ditishelmond.nl/video-post-5700-wil-uitgroeien-tot-creatieve-ontmoetingsplek-voor-de-regio-ruimte-allerbelangrijkste/": {
    "titel": "[VIDEO] Post #5700 wil uitgroeien tot creatieve ontmoetingsplek voor de regio: ‘Ruimte allerbelangrijkste’",
@@ -20148,7 +20148,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 40,
+   "aantal": 0,
    "fout": ""
   },
   "112Brabant": {
