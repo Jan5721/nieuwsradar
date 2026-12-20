@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "20-12-2026 18:25",
+ "bijgewerkt": "20-12-2026 18:59",
  "items": {
   "https://ditishelmond.nl/video-post-5700-wil-uitgroeien-tot-creatieve-ontmoetingsplek-voor-de-regio-ruimte-allerbelangrijkste/": {
    "titel": "[VIDEO] Post #5700 wil uitgroeien tot creatieve ontmoetingsplek voor de regio: ‘Ruimte allerbelangrijkste’",
@@ -867,7 +867,7 @@
    ],
    "soort": "omroep Siris",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "datum_bron": true,
@@ -5352,7 +5352,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "20-12 18:19"
@@ -5976,6 +5976,22 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108969618/maanden-cel-voor-boodschappenbende-na-vondst-gestolen-waar-in-vakantiehuis.html": {
+   "titel": "Maanden cel voor boodschappenbende na vondst gestolen waar in vakantiehuis",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108969618/maanden-cel-voor-boodschappenbende-na-vondst-gestolen-waar-in-vakantiehuis.html",
+   "tekst": "De twee mannen die begin december werden aangehouden bij een vakantiehuisje in Someren, zijn woensdag door de rechtbank in Den Bosch...",
+   "datum": "2026-12-20T17:53:03+00:00",
+   "eerst_gezien": "2026-12-20T17:55:19.840563+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108969342/bibliotheek-someren-presenteert-volle-en-diverse-planning.html": {
    "titel": "Bibliotheek Someren presenteert volle en diverse planning",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108969342/bibliotheek-someren-presenteert-volle-en-diverse-planning.html",
@@ -6155,6 +6171,91 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#201226184425a2helmondrit152086": {
+   "titel": "A2 Helmond Rit: 152086",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226184425a2helmondrit152086",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-20T18:44:25+01:00",
+   "eerst_gezien": "2026-12-20T17:55:19.840563+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "20-12 18:44"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#201226184302a0helmondrit152085": {
+   "titel": "A0 Helmond Rit: 152085",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226184302a0helmondrit152085",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-20T18:43:02+01:00",
+   "eerst_gezien": "2026-12-20T17:55:19.840563+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "20-12 18:43"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#201226184253p1bob01reanimatiejudithleysterpleinhelmond223231": {
+   "titel": "P 1 BOB-01 Reanimatie Judith Leysterplein Helmond 223231",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226184253p1bob01reanimatiejudithleysterpleinhelmond223231",
+   "tekst": "Centrum monitorcode Brandweer Helmond BrabantZuidOost",
+   "datum": "2026-12-20T18:42:53+01:00",
+   "eerst_gezien": "2026-12-20T17:55:19.840563+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 brandweer",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "20-12 18:42"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#201226184121a2helmondrit152084": {
+   "titel": "A2 Helmond Rit: 152084",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226184121a2helmondrit152084",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-20T18:41:21+01:00",
+   "eerst_gezien": "2026-12-20T17:55:19.840563+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "20-12 18:41"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#201226183515a2helmondrit152083": {
+   "titel": "A2 Helmond Rit: 152083",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226183515a2helmondrit152083",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-20T18:35:15+01:00",
+   "eerst_gezien": "2026-12-20T17:55:19.840563+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "20-12 18:35"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#201226172308a2deurnerit152063": {
    "titel": "A2 Deurne Rit: 152063",
@@ -20123,12 +20224,12 @@
   },
   "Drimble Someren": {
    "ok": true,
-   "aantal": 11,
+   "aantal": 12,
    "fout": ""
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 36,
+   "aantal": 41,
    "fout": ""
   },
   "112Brabant": {
@@ -23592,13 +23693,13 @@
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:3961": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
   "ECLI:NL:RVS:2026:4448": {
    "gem": [],
    "datum": "2026-07-29"
-  },
-  "ECLI:NL:RVS:2026:6095": {
-   "gem": [],
-   "datum": "2026-10-14"
   },
   "ECLI:NL:RVS:2026:2090": {
    "gem": [],
