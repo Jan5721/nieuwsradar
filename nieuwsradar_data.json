@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "20-12-2026 01:35",
+ "bijgewerkt": "20-12-2026 01:54",
  "items": {
   "https://ditishelmond.nl/taarten-in-brand-bij-banketbakker-in-helmond/": {
    "titel": "Taarten in brand bij banketbakker in Helmond",
@@ -3912,40 +3912,6 @@
    "prio": false,
    "tijd": "16-12 17:40"
   },
-  "https://www.helmond.nl/1/nieuws/2026/december/helmondse-participatieverordening-van-kracht-zo-werkt-participatie-in-helmond": {
-   "titel": "Helmondse participatieverordening van kracht - Zo werkt participatie in Helmond",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/helmondse-participatieverordening-van-kracht-zo-werkt-participatie-in-helmond",
-   "tekst": "Hoe zorgt de gemeente ervoor dat jouw ideeën worden meewogen in de plannen voor jouw buurt? Hoe kun je meepraten en invloed hebben op keuzes die de gemeente maakt? En hoe kun je samen met buurtgenoten taken van de gemeente overnemen? In de Helmondse participatieverordening staat …",
-   "datum": "2026-12-18T11:51:40+00:00",
-   "eerst_gezien": "2026-12-18T11:13:22.367978+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 12:51"
-  },
-  "https://www.helmond.nl/1/nieuws/2026/december/potentieel-pfas-verdachte-locaties-helmond": {
-   "titel": "Potentieel PFAS-verdachte locaties Helmond",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/potentieel-pfas-verdachte-locaties-helmond",
-   "tekst": "PFAS komt op veel plekken in Nederland voor. Daarom houdt de gemeente Helmond goed in de gaten waar PFAS mogelijk aanwezig is. Dit doen we door onderzoek uit te voeren, vergunningen te verlenen, toezicht te houden en regels voor de bodem toe te passen. Zo houden we mogelijke …",
-   "datum": "2026-12-16T16:52:30+00:00",
-   "eerst_gezien": "2026-12-17T16:02:36.933842+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 17:52"
-  },
   "https://www.deurne.nl/nieuws/deurne-vernieuwt-accommodatiebeleid": {
    "titel": "Deurne vernieuwt accommodatiebeleid",
    "link": "https://www.deurne.nl/nieuws/deurne-vernieuwt-accommodatiebeleid",
@@ -6852,6 +6818,40 @@
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 21:02"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/helmondse-participatieverordening-van-kracht-zo-werkt-participatie-in-helmond": {
+   "titel": "Helmondse participatieverordening van kracht - Zo werkt participatie in Helmond",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/helmondse-participatieverordening-van-kracht-zo-werkt-participatie-in-helmond",
+   "tekst": "Hoe zorgt de gemeente ervoor dat jouw ideeën worden meewogen in de plannen voor jouw buurt? Hoe kun je meepraten en invloed hebben op keuzes die de gemeente maakt? En hoe kun je samen met buurtgenoten taken van de gemeente overnemen? In de Helmondse participatieverordening staat …",
+   "datum": "2026-12-18T11:51:40+00:00",
+   "eerst_gezien": "2026-12-18T11:13:22.367978+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 12:51"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/potentieel-pfas-verdachte-locaties-helmond": {
+   "titel": "Potentieel PFAS-verdachte locaties Helmond",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/potentieel-pfas-verdachte-locaties-helmond",
+   "tekst": "PFAS komt op veel plekken in Nederland voor. Daarom houdt de gemeente Helmond goed in de gaten waar PFAS mogelijk aanwezig is. Dit doen we door onderzoek uit te voeren, vergunningen te verlenen, toezicht te houden en regels voor de bodem toe te passen. Zo houden we mogelijke …",
+   "datum": "2026-12-16T16:52:30+00:00",
+   "eerst_gezien": "2026-12-17T16:02:36.933842+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 17:52"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108961023/voormalig-jong-oranje-doelman-hugo-wentges-24-zet-per-direct-punt-achter-carriere.html": {
    "titel": "Voormalig Jong Oranje-doelman Hugo Wentges (24) zet per direct punt achter carrière",
@@ -19749,9 +19749,9 @@
    "fout": ""
   },
   "Gemeente Helmond": {
-   "ok": true,
-   "aantal": 2,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "HTTPError: HTTP Error 500: Internal server error"
   },
   "Gemeente Deurne": {
    "ok": true,
@@ -22886,11 +22886,11 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6357": {
+  "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6322": {
+  "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -23262,6 +23262,14 @@
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:3953": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3957": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
   "ECLI:NL:RVS:2026:3958": {
    "gem": [],
    "datum": "2026-07-08"
@@ -23270,6 +23278,10 @@
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:4448": {
+   "gem": [],
+   "datum": "2026-07-29"
+  },
   "ECLI:NL:RVS:2026:6095": {
    "gem": [],
    "datum": "2026-10-14"
@@ -23277,6 +23289,10 @@
   "ECLI:NL:RVS:2026:2090": {
    "gem": [],
    "datum": "2026-04-15"
+  },
+  "ECLI:NL:RVS:2026:1781": {
+   "gem": [],
+   "datum": "2026-03-26"
   }
  }
 }
