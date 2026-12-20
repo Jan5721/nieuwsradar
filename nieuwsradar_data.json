@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "20-12-2026 05:44",
+ "bijgewerkt": "20-12-2026 06:03",
  "items": {
   "https://ditishelmond.nl/taarten-in-brand-bij-banketbakker-in-helmond/": {
    "titel": "Taarten in brand bij banketbakker in Helmond",
@@ -6208,6 +6208,40 @@
    "prio": false,
    "tijd": "17-12 09:53"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#201226055838a2astenrit151860": {
+   "titel": "A2 Asten Rit: 151860",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226055838a2astenrit151860",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-20T05:58:38+01:00",
+   "eerst_gezien": "2026-12-20T05:00:10.807578+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "20-12 05:58"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#201226055123a2helmondrit151858": {
+   "titel": "A2 Helmond Rit: 151858",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226055123a2helmondrit151858",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-20T05:51:23+01:00",
+   "eerst_gezien": "2026-12-20T05:00:10.807578+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "20-12 05:51"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#201226031909a2helmondrit151837": {
    "titel": "A2 Helmond Rit: 151837",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226031909a2helmondrit151837",
@@ -9320,23 +9354,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 16:13"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#181226055449a2deurnerit150878": {
-   "titel": "A2 Deurne Rit: 150878",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#181226055449a2deurnerit150878",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-18T05:54:49+01:00",
-   "eerst_gezien": "2026-12-18T05:04:34.795941+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "18-12 05:54"
   },
   "https://www.omroepbrabant.nl/nieuws/6038094/kerststal-opgebouwd-op-het-einderplein": {
    "titel": "Kerststal opgebouwd op het Einderplein",
@@ -13670,7 +13687,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "13-12 06:17"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108930401/studenten-gaan-betalen-voor-parkeren-op-fontys-campus-rachelsmolen-in-eindhoven.html": {
    "titel": "Studenten gaan betalen voor parkeren op Fontys-campus Rachelsmolen in Eindhoven",
@@ -19557,23 +19575,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.omroepbrabant.nl/nieuws/6038606/man-gewond-nadat-hij-in-someren-met-zijn-auto-in-een-sloot-belandt": {
-   "titel": "Man gewond nadat hij in Someren met zijn auto in een sloot belandt",
-   "link": "https://www.omroepbrabant.nl/nieuws/6038606/man-gewond-nadat-hij-in-someren-met-zijn-auto-in-een-sloot-belandt",
-   "tekst": "Een automobilist is zaterdagnacht in het buitengebied van Someren met zijn auto van de weg geraakt en in een vrijwel droge sloot beland. De brandweer moest eraan te pas komen om de man uit zijn auto te halen. Het ongeluk gebeurde iets na half drie aan de Stalmansweg. Toen de …",
-   "datum": "2026-12-13T04:56:24+00:00",
-   "eerst_gezien": "2026-12-13T05:20:47.750219+00:00",
-   "bron": "Omroep Brabant",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "13-12 05:56"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten": {
    "titel": "Zitting: Dwangsom vanwege zwembad zonder vergunning in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten",
@@ -19742,7 +19743,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 37,
+   "aantal": 39,
    "fout": ""
   },
   "112Brabant": {
@@ -23202,6 +23203,14 @@
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:3958": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3961": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
   "ECLI:NL:RVS:2026:4448": {
    "gem": [],
    "datum": "2026-07-29"
@@ -23213,14 +23222,6 @@
   "ECLI:NL:RVS:2026:2090": {
    "gem": [],
    "datum": "2026-04-15"
-  },
-  "ECLI:NL:RVS:2026:2095": {
-   "gem": [],
-   "datum": "2026-04-15"
-  },
-  "ECLI:NL:RVS:2026:1607": {
-   "gem": [],
-   "datum": "2026-03-25"
   }
  }
 }
