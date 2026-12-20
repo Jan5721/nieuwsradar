@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "20-12-2026 01:16",
+ "bijgewerkt": "20-12-2026 01:35",
  "items": {
   "https://ditishelmond.nl/taarten-in-brand-bij-banketbakker-in-helmond/": {
    "titel": "Taarten in brand bij banketbakker in Helmond",
@@ -6220,7 +6220,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "20-12 01:10"
@@ -6237,7 +6237,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "20-12 01:07"
@@ -23258,29 +23258,25 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3953": {
+  "ECLI:NL:RVS:2026:3949": {
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3957": {
+  "ECLI:NL:RVS:2026:3958": {
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:4448": {
+  "ECLI:NL:RVS:2026:3961": {
    "gem": [],
-   "datum": "2026-07-29"
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:6095": {
+   "gem": [],
+   "datum": "2026-10-14"
   },
   "ECLI:NL:RVS:2026:2090": {
    "gem": [],
    "datum": "2026-04-15"
-  },
-  "ECLI:NL:RVS:2026:1607": {
-   "gem": [],
-   "datum": "2026-03-25"
-  },
-  "ECLI:NL:RVS:2026:1781": {
-   "gem": [],
-   "datum": "2026-03-26"
   }
  }
 }
