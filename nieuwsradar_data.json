@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "20-12-2026 09:34",
+ "bijgewerkt": "20-12-2026 09:53",
  "items": {
   "https://ditishelmond.nl/gemeente-past-tijden-voor-afvalinzameling-aan-tijdens-de-feestdagen/": {
    "titel": "Gemeente past tijden voor afvalinzameling aan tijdens de feestdagen",
@@ -13,7 +13,7 @@
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "20-12 09:00"
@@ -439,7 +439,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "20-12 09:30"
@@ -1954,6 +1954,23 @@
    "prio": false,
    "tijd": "14-12 09:12"
   },
+  "https://www.ed.nl/helmond/helmond-850-hoe-komt-hezelo-genoemd-in-1108-dan-aan-de-achternaam-van-helmond~a238d2b9/": {
+   "titel": "Helmond 850? Hoe komt Hezelo, genoemd in 1108, dan aan de achternaam Van Helmond?",
+   "link": "https://www.ed.nl/helmond/helmond-850-hoe-komt-hezelo-genoemd-in-1108-dan-aan-de-achternaam-van-helmond~a238d2b9/",
+   "tekst": "Het is in 2028 feest in Helmond. Dan wordt het 850-jarig bestaan gevierd. Maar klopt dat wel? Is Helmond niet al veel ouder? Hoe kan het dat al in 1108 een zekere Hezelo van Helmond wordt genoemd in een officieel stuk?",
+   "datum": "2026-12-20T08:41:38+00:00",
+   "eerst_gezien": "2026-12-20T08:50:11.625522+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "20-12 09:41"
+  },
   "https://www.ed.nl/helmond/in-twee-jaar-tijd-200-minder-leegstaande-woningen-in-helmond~a717f0cb/": {
    "titel": "In twee jaar tijd 200 minder leegstaande woningen in Helmond",
    "link": "https://www.ed.nl/helmond/in-twee-jaar-tijd-200-minder-leegstaande-woningen-in-helmond~a717f0cb/",
@@ -2107,23 +2124,6 @@
    "prio": false,
    "tijd": "18-12 17:05"
   },
-  "https://www.ed.nl/deurne/deurne-kiest-voor-duurdere-vuilnisrekening-ondanks-verzet-van-de-vvd~ab5dbeb11/": {
-   "titel": "Deurne kiest voor duurdere vuilnisrekening, ondanks verzet van de VVD",
-   "link": "https://www.ed.nl/deurne/deurne-kiest-voor-duurdere-vuilnisrekening-ondanks-verzet-van-de-vvd~ab5dbeb11/",
-   "tekst": "Deurnese huishoudens betalen komend jaar minstens 23 euro meer voor het laten ophalen van afval. Een plan van de VVD om de afvalstofheffing minder en in stappen te verhogen, sneuvelde in de gemeenteraad.",
-   "datum": "2026-12-18T15:00:56+00:00",
-   "eerst_gezien": "2026-12-18T15:05:56.179736+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 16:00"
-  },
   "https://www.ed.nl/deurne/aantal-leegstaande-woningen-in-deurne-neemt-iets-toe~a8d4f769/": {
    "titel": "Aantal leegstaande woningen in Deurne neemt iets toe",
    "link": "https://www.ed.nl/deurne/aantal-leegstaande-woningen-in-deurne-neemt-iets-toe~a8d4f769/",
@@ -2140,6 +2140,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "20-12 08:30"
+  },
+  "https://www.ed.nl/deurne/deurne-kiest-voor-duurdere-vuilnisrekening-ondanks-verzet-van-de-vvd~ab5dbeb11/": {
+   "titel": "Deurne kiest voor duurdere vuilnisrekening, ondanks verzet van de VVD",
+   "link": "https://www.ed.nl/deurne/deurne-kiest-voor-duurdere-vuilnisrekening-ondanks-verzet-van-de-vvd~ab5dbeb11/",
+   "tekst": "Deurnese huishoudens betalen komend jaar minstens 23 euro meer voor het laten ophalen van afval. Een plan van de VVD om de afvalstofheffing minder en in stappen te verhogen, sneuvelde in de gemeenteraad.",
+   "datum": "2026-12-18T15:00:56+00:00",
+   "eerst_gezien": "2026-12-18T15:05:56.179736+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 16:00"
   },
   "https://www.ed.nl/helmond/helmond-verliest-grip-op-varenschut-grondeigenaren-mogen-nu-ook-aan-speculanten-verkopen~a2c70ef8/": {
    "titel": "Helmond verliest grip op Varenschut, grondeigenaren mogen nu ook aan speculanten verkopen",
@@ -2175,24 +2192,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 14:48"
-  },
-  "https://www.ed.nl/helmond/zes-dagen-klussen-in-georgie-deze-brabantse-tieners-gaan-er-een-jongerencentrum-opknappen~a1e07c66/": {
-   "titel": "Zes dagen klussen in Georgië: deze Brabantse tieners gaan er een jongerencentrum opknappen",
-   "link": "https://www.ed.nl/helmond/zes-dagen-klussen-in-georgie-deze-brabantse-tieners-gaan-er-een-jongerencentrum-opknappen~a1e07c66/",
-   "tekst": "Klussen, samenwerken, leren van elkaar, kennismaken met een andere cultuur en vooral ook: samen plezier maken. Zestien jongeren uit Helmond, Deurne, Nuenen en Mierlo gaan in Georgië een jongerencentrum opknappen.",
-   "datum": "2026-12-18T13:00:36+00:00",
-   "eerst_gezien": "2026-12-18T13:08:13.518460+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Deurne",
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 14:00"
   },
   "https://www.ed.nl/asten/kinderartiest-rolando-brengt-kerstshow-met-goocheltrucs-naar-museum-klok-en-peel-in-asten~a9bd6b9b/": {
    "titel": "Kinderartiest Rolando brengt kerstshow met goocheltrucs naar Museum Klok & Peel in Asten",
@@ -2231,7 +2230,7 @@
   "https://www.omroepbrabant.nl/nieuws/6039900/brandweer-rukt-uit-voor-twee-taarten-in-oven-bij-bakker-in-helmond": {
    "titel": "Brandweer rukt uit voor twee taarten in oven bij bakker in Helmond",
    "link": "https://www.omroepbrabant.nl/nieuws/6039900/brandweer-rukt-uit-voor-twee-taarten-in-oven-bij-bakker-in-helmond",
-   "tekst": "De brandweer moest zaterdagavond uitrukken voor een brand bij een bakker aan de Markt in Helmond. De oorzaak van de brand waren twee taarten die nog in de oven stonden. Niemand raakte gewond. De eigenaar zou niet meer in de zaak zijn toen de brand uitbrak. Het is niet duidelijk …",
+   "tekst": "De brandweer moest zaterdagavond uitrukken vanwege een brand bij een bakker aan de Markt in Helmond. Er bleken nog twee taarten in de oven te staan. Niemand raakte gewond. De eigenaar zou niet meer in de zaak zijn geweest toen de brand uitbrak. Het is niet duidelijk hoe groot de …",
    "datum": "2026-12-19T18:43:16+00:00",
    "eerst_gezien": "2026-12-19T19:18:10.128255+00:00",
    "bron": "Omroep Brabant",
@@ -3928,40 +3927,6 @@
    "prio": false,
    "tijd": "16-12 17:40"
   },
-  "https://www.helmond.nl/1/nieuws/2026/december/helmondse-participatieverordening-van-kracht-zo-werkt-participatie-in-helmond": {
-   "titel": "Helmondse participatieverordening van kracht - Zo werkt participatie in Helmond",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/helmondse-participatieverordening-van-kracht-zo-werkt-participatie-in-helmond",
-   "tekst": "Hoe zorgt de gemeente ervoor dat jouw ideeën worden meewogen in de plannen voor jouw buurt? Hoe kun je meepraten en invloed hebben op keuzes die de gemeente maakt? En hoe kun je samen met buurtgenoten taken van de gemeente overnemen? In de Helmondse participatieverordening staat …",
-   "datum": "2026-12-18T11:51:40+00:00",
-   "eerst_gezien": "2026-12-18T11:13:22.367978+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 12:51"
-  },
-  "https://www.helmond.nl/1/nieuws/2026/december/potentieel-pfas-verdachte-locaties-helmond": {
-   "titel": "Potentieel PFAS-verdachte locaties Helmond",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/potentieel-pfas-verdachte-locaties-helmond",
-   "tekst": "PFAS komt op veel plekken in Nederland voor. Daarom houdt de gemeente Helmond goed in de gaten waar PFAS mogelijk aanwezig is. Dit doen we door onderzoek uit te voeren, vergunningen te verlenen, toezicht te houden en regels voor de bodem toe te passen. Zo houden we mogelijke …",
-   "datum": "2026-12-16T16:52:30+00:00",
-   "eerst_gezien": "2026-12-17T16:02:36.933842+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 17:52"
-  },
   "https://www.deurne.nl/nieuws/deurne-vernieuwt-accommodatiebeleid": {
    "titel": "Deurne vernieuwt accommodatiebeleid",
    "link": "https://www.deurne.nl/nieuws/deurne-vernieuwt-accommodatiebeleid",
@@ -5356,6 +5321,104 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108966821/is-de-nachttrein-van-breda-naar-milaan-een-goed-alternatief-voor-het-vliegtuig-verslaggever-inge-zocht-het-uit.html": {
+   "titel": "Is de nachttrein van Breda naar Milaan een goed alternatief voor het vliegtuig' Verslaggever Inge zocht het uit",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108966821/is-de-nachttrein-van-breda-naar-milaan-een-goed-alternatief-voor-het-vliegtuig-verslaggever-inge-zocht-het-uit.html",
+   "tekst": "",
+   "datum": "2026-12-20T08:49:08+00:00",
+   "eerst_gezien": "2026-12-20T08:50:11.625522+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "20-12 09:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108966819/peter-iv-is-de-nieuwe-carnavalsprins-van-de-spekzullekes-jubileumprins-van-44-jarige-vereniging.html": {
+   "titel": "Peter IV is de nieuwe carnavalsprins van De Spekzullekes: jubileumprins van 44-jarige vereniging",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108966819/peter-iv-is-de-nieuwe-carnavalsprins-van-de-spekzullekes-jubileumprins-van-44-jarige-vereniging.html",
+   "tekst": "",
+   "datum": "2026-12-20T08:49:08+00:00",
+   "eerst_gezien": "2026-12-20T08:50:11.625522+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "20-12 09:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108966818/helmond-850-hoe-komt-hezelo-genoemd-in-1108-dan-aan-de-achternaam-van-helmond.html": {
+   "titel": "Helmond 850' Hoe komt Hezelo, genoemd in 1108, dan aan de achternaam Van Helmond'",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108966818/helmond-850-hoe-komt-hezelo-genoemd-in-1108-dan-aan-de-achternaam-van-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-20T08:49:08+00:00",
+   "eerst_gezien": "2026-12-20T08:50:11.625522+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108966817/peter-iv-is-de-nieuwe-carnavalsprins-van-de-spekzullekes-jubileumprins-van-44-jarige-vereniging.html": {
+   "titel": "Peter IV is de nieuwe carnavalsprins van De Spekzullekes: jubileumprins van 44-jarige vereniging",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108966817/peter-iv-is-de-nieuwe-carnavalsprins-van-de-spekzullekes-jubileumprins-van-44-jarige-vereniging.html",
+   "tekst": "",
+   "datum": "2026-12-20T08:49:06+00:00",
+   "eerst_gezien": "2026-12-20T08:50:11.625522+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108966816/helmond-850-hoe-komt-hezelo-genoemd-in-1108-dan-aan-de-achternaam-van-helmond.html": {
+   "titel": "Helmond 850' Hoe komt Hezelo, genoemd in 1108, dan aan de achternaam Van Helmond'",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108966816/helmond-850-hoe-komt-hezelo-genoemd-in-1108-dan-aan-de-achternaam-van-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-20T08:49:06+00:00",
+   "eerst_gezien": "2026-12-20T08:50:11.625522+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108966741/is-de-nachttrein-van-breda-naar-milaan-een-goed-alternatief-voor-het-vliegtuig-verslaggever-inge-zocht-het-uit.html": {
+   "titel": "Is de nachttrein van Breda naar Milaan een goed alternatief voor het vliegtuig' Verslaggever Inge zocht het uit",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108966741/is-de-nachttrein-van-breda-naar-milaan-een-goed-alternatief-voor-het-vliegtuig-verslaggever-inge-zocht-het-uit.html",
+   "tekst": "",
+   "datum": "2026-12-20T08:31:03+00:00",
+   "eerst_gezien": "2026-12-20T08:50:11.625522+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108966563/schrik-om-verdwenen-buste-van-karel-vermeeren-in-eindhoven-we-vreesden-het-ergste.html": {
    "titel": "Schrik om verdwenen buste van Karel Vermeeren in Eindhoven: `We vreesden het ergste`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108966563/schrik-om-verdwenen-buste-van-karel-vermeeren-in-eindhoven-we-vreesden-het-ergste.html",
@@ -5558,73 +5621,6 @@
    "tekst": "De brandweer moest zaterdagavond uitrukken voor een brand bij een bakker aan de Markt in Helmond. De oorzaak van de brand waren twee...",
    "datum": "2026-12-19T22:17:05+00:00",
    "eerst_gezien": "2026-12-19T22:33:12.748763+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108963032/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij.html": {
-   "titel": "Twee taarten in oven veroorzaken brand in banketbakkerij",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108963032/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij.html",
-   "tekst": "De brandweer is uitgerukt voor een brand in een banketbakkerij aan de Markt in Helmond. De brand ontstond doordat twee taarten in een oven...",
-   "datum": "2026-12-19T20:29:03+00:00",
-   "eerst_gezien": "2026-12-19T20:36:21.561047+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "19-12 21:29"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108962734/lichtvervuiling-in-veghel-en-uden-is-er-juist-veel-te-weinig-licht.html": {
-   "titel": "Lichtvervuiling' In Veghel en Uden is er juist veel te weinig licht",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108962734/lichtvervuiling-in-veghel-en-uden-is-er-juist-veel-te-weinig-licht.html",
-   "tekst": "",
-   "datum": "2026-12-19T19:19:04+00:00",
-   "eerst_gezien": "2026-12-19T19:37:19.944268+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "19-12 20:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108962568/de-statiegeldtas-van-raaf-20-en-jorris-19-ligt-nu-al-in-acht-supermarkten.html": {
-   "titel": "De statiegeldtas van Raaf (20) en Jorris (19) ligt nu al in acht supermarkten",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108962568/de-statiegeldtas-van-raaf-20-en-jorris-19-ligt-nu-al-in-acht-supermarkten.html",
-   "tekst": "",
-   "datum": "2026-12-19T18:49:08+00:00",
-   "eerst_gezien": "2026-12-19T18:58:46.144892+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "19-12 19:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108962567/zwartgeblakerde-taarten-in-oven-veroorzaken-brand-bij-banketbakkerij-in-centrum-helmond.html": {
-   "titel": "Zwartgeblakerde taarten in oven veroorzaken brand bij banketbakkerij in centrum Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108962567/zwartgeblakerde-taarten-in-oven-veroorzaken-brand-bij-banketbakkerij-in-centrum-helmond.html",
-   "tekst": "",
-   "datum": "2026-12-19T18:49:06+00:00",
-   "eerst_gezien": "2026-12-19T18:58:46.144892+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -6267,7 +6263,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "20-12 09:18"
@@ -6950,6 +6946,125 @@
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 21:02"
+  },
+  "https://www.ed.nl/helmond/zes-dagen-klussen-in-georgie-deze-brabantse-tieners-gaan-er-een-jongerencentrum-opknappen~a1e07c66/": {
+   "titel": "Zes dagen klussen in Georgië: deze Brabantse tieners gaan er een jongerencentrum opknappen",
+   "link": "https://www.ed.nl/helmond/zes-dagen-klussen-in-georgie-deze-brabantse-tieners-gaan-er-een-jongerencentrum-opknappen~a1e07c66/",
+   "tekst": "Klussen, samenwerken, leren van elkaar, kennismaken met een andere cultuur en vooral ook: samen plezier maken. Zestien jongeren uit Helmond, Deurne, Nuenen en Mierlo gaan in Georgië een jongerencentrum opknappen.",
+   "datum": "2026-12-18T13:00:36+00:00",
+   "eerst_gezien": "2026-12-18T13:08:13.518460+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Deurne",
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 14:00"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/helmondse-participatieverordening-van-kracht-zo-werkt-participatie-in-helmond": {
+   "titel": "Helmondse participatieverordening van kracht - Zo werkt participatie in Helmond",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/helmondse-participatieverordening-van-kracht-zo-werkt-participatie-in-helmond",
+   "tekst": "Hoe zorgt de gemeente ervoor dat jouw ideeën worden meewogen in de plannen voor jouw buurt? Hoe kun je meepraten en invloed hebben op keuzes die de gemeente maakt? En hoe kun je samen met buurtgenoten taken van de gemeente overnemen? In de Helmondse participatieverordening staat …",
+   "datum": "2026-12-18T11:51:40+00:00",
+   "eerst_gezien": "2026-12-18T11:13:22.367978+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 12:51"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/potentieel-pfas-verdachte-locaties-helmond": {
+   "titel": "Potentieel PFAS-verdachte locaties Helmond",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/potentieel-pfas-verdachte-locaties-helmond",
+   "tekst": "PFAS komt op veel plekken in Nederland voor. Daarom houdt de gemeente Helmond goed in de gaten waar PFAS mogelijk aanwezig is. Dit doen we door onderzoek uit te voeren, vergunningen te verlenen, toezicht te houden en regels voor de bodem toe te passen. Zo houden we mogelijke …",
+   "datum": "2026-12-16T16:52:30+00:00",
+   "eerst_gezien": "2026-12-17T16:02:36.933842+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "16-12 17:52"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108963032/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij.html": {
+   "titel": "Twee taarten in oven veroorzaken brand in banketbakkerij",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108963032/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij.html",
+   "tekst": "De brandweer is uitgerukt voor een brand in een banketbakkerij aan de Markt in Helmond. De brand ontstond doordat twee taarten in een oven...",
+   "datum": "2026-12-19T20:29:03+00:00",
+   "eerst_gezien": "2026-12-19T20:36:21.561047+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "19-12 21:29"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108962734/lichtvervuiling-in-veghel-en-uden-is-er-juist-veel-te-weinig-licht.html": {
+   "titel": "Lichtvervuiling' In Veghel en Uden is er juist veel te weinig licht",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108962734/lichtvervuiling-in-veghel-en-uden-is-er-juist-veel-te-weinig-licht.html",
+   "tekst": "",
+   "datum": "2026-12-19T19:19:04+00:00",
+   "eerst_gezien": "2026-12-19T19:37:19.944268+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "19-12 20:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108962568/de-statiegeldtas-van-raaf-20-en-jorris-19-ligt-nu-al-in-acht-supermarkten.html": {
+   "titel": "De statiegeldtas van Raaf (20) en Jorris (19) ligt nu al in acht supermarkten",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108962568/de-statiegeldtas-van-raaf-20-en-jorris-19-ligt-nu-al-in-acht-supermarkten.html",
+   "tekst": "",
+   "datum": "2026-12-19T18:49:08+00:00",
+   "eerst_gezien": "2026-12-19T18:58:46.144892+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "19-12 19:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108962567/zwartgeblakerde-taarten-in-oven-veroorzaken-brand-bij-banketbakkerij-in-centrum-helmond.html": {
+   "titel": "Zwartgeblakerde taarten in oven veroorzaken brand bij banketbakkerij in centrum Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108962567/zwartgeblakerde-taarten-in-oven-veroorzaken-brand-bij-banketbakkerij-in-centrum-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-19T18:49:06+00:00",
+   "eerst_gezien": "2026-12-19T18:58:46.144892+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://ditishelmond.nl/dit-oude-fietspad-in-helmond-is-prachtig-maar-is-toe-aan-een-opknapbeurt-onveilig/": {
    "titel": "Dit oude fietspad in Helmond is prachtig maar is toe aan een opknapbeurt: ‘Onveilig’",
@@ -18642,23 +18757,6 @@
    "prio": false,
    "tijd": "14-12 15:52"
   },
-  "https://112brabant.nl/2026/12/13/video/automobilist-gewond-na-crash-in-sloot/": {
-   "titel": "Automobilist gewond na crash in sloot",
-   "link": "https://112brabant.nl/2026/12/13/video/automobilist-gewond-na-crash-in-sloot/",
-   "tekst": "SOMEREN – In de nacht van zaterdag op zondag is een automobilist gewond geraakt bij een eenzijdig ongeval op de Stalmansweg in het buitengebied van Someren. De man belandde met zijn auto in een sloot.",
-   "datum": "2026-12-13T08:45:11+00:00",
-   "eerst_gezien": "2026-12-13T08:55:48.987830+00:00",
-   "bron": "112Brabant",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112-nieuws",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "13-12 09:45"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108903079/ho-ho-ho-sta-jij-op-de-foto-nagenieten-van-de-kerstmarkten-bij-het-wasven-en-in-acht.html": {
    "titel": "Ho ho ho, sta jij op de foto' Nagenieten van de kerstmarkten bij het Wasven en in Acht",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108903079/ho-ho-ho-sta-jij-op-de-foto-nagenieten-van-de-kerstmarkten-bij-het-wasven-en-in-acht.html",
@@ -19747,9 +19845,9 @@
    "fout": ""
   },
   "Gemeente Helmond": {
-   "ok": true,
-   "aantal": 2,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "ParseError: no element found: line 2, column 0"
   },
   "Gemeente Deurne": {
    "ok": true,
@@ -19788,7 +19886,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 17,
+   "aantal": 19,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -22884,11 +22982,11 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6322": {
+  "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6357": {
+  "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -23228,14 +23326,6 @@
    "gem": [],
    "datum": "2026-03-11"
   },
-  "ECLI:NL:RVS:2026:2576": {
-   "gem": [],
-   "datum": "2026-05-06"
-  },
-  "ECLI:NL:RVS:2025:508": {
-   "gem": [],
-   "datum": "2025-02-12"
-  },
   "ECLI:NL:RVS:2025:4133": {
    "gem": [],
    "datum": "2025-08-27"
@@ -23248,33 +23338,41 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3947": {
+  "ECLI:NL:RVS:2026:3948": {
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3953": {
+  "ECLI:NL:RVS:2026:3949": {
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:4448": {
+  "ECLI:NL:RVS:2026:3958": {
    "gem": [],
-   "datum": "2026-07-29"
+   "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:6095": {
+  "ECLI:NL:RVS:2026:6324": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6326": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6079": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:2090": {
+  "ECLI:NL:RVS:2024:5478": {
    "gem": [],
-   "datum": "2026-04-15"
+   "datum": "2024-12-18"
   },
-  "ECLI:NL:RVS:2026:1781": {
+  "ECLI:NL:RVS:2026:6328": {
    "gem": [],
-   "datum": "2026-03-26"
+   "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6227": {
+  "ECLI:NL:RVS:2026:5481": {
    "gem": [],
-   "datum": "2026-10-21"
+   "datum": "2026-09-16"
   }
  }
 }
