@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "21-12-2026 02:50",
+ "bijgewerkt": "21-12-2026 03:10",
  "items": {
   "https://ditishelmond.nl/video-post-5700-wil-uitgroeien-tot-creatieve-ontmoetingsplek-voor-de-regio-ruimte-allerbelangrijkste/": {
    "titel": "[VIDEO] Post #5700 wil uitgroeien tot creatieve ontmoetingsplek voor de regio: ‘Ruimte allerbelangrijkste’",
@@ -6066,7 +6066,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "21-12 02:37"
@@ -6083,7 +6083,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "21-12 02:26"
@@ -9024,23 +9024,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 12:19"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#191226024907a2helmondrit151396": {
-   "titel": "A2 Helmond Rit: 151396",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226024907a2helmondrit151396",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-19T02:49:07+01:00",
-   "eerst_gezien": "2026-12-19T02:07:53.989643+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "19-12 02:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108960370/beekdalproject-de-run-stuit-op-verzet-maar-we-kunnen-niet-alles-compenseren.html": {
    "titel": "Beekdalproject De Run stuit op verzet: `Maar we kunnen niet alles compenseren`",
@@ -23162,11 +23145,11 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6357": {
+  "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6322": {
+  "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -23557,70 +23540,6 @@
   "ECLI:NL:RVS:2026:6458": {
    "gem": [],
    "datum": "2026-11-06"
-  },
-  "ECLI:NL:RVS:2026:6465": {
-   "gem": [],
-   "datum": "2026-11-06"
-  },
-  "ECLI:NL:RVS:2026:4448": {
-   "gem": [],
-   "datum": "2026-07-29"
-  },
-  "ECLI:NL:RVS:2026:6095": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:2090": {
-   "gem": [],
-   "datum": "2026-04-15"
-  },
-  "ECLI:NL:RVS:2026:1607": {
-   "gem": [],
-   "datum": "2026-03-25"
-  },
-  "ECLI:NL:RVS:2026:6227": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
-  "ECLI:NL:RVS:2026:5777": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5784": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5494": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5788": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5857": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:6074": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:4444": {
-   "gem": [],
-   "datum": "2026-07-29"
-  },
-  "ECLI:NL:RVS:2026:5489": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5516": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5528": {
-   "gem": [],
-   "datum": "2026-09-16"
   }
  }
 }
