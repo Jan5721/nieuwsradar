@@ -1,6 +1,23 @@
 {
- "bijgewerkt": "21-12-2026 17:59",
+ "bijgewerkt": "21-12-2026 18:19",
  "items": {
+  "https://ditishelmond.nl/helmondse-vrouwen-bevielen-in-2026-minder-van-een-baby-dan-in-het-vorige-jaar/": {
+   "titel": "Helmondse vrouwen bevielen in 2026 minder van een baby dan in het vorige jaar",
+   "link": "https://ditishelmond.nl/helmondse-vrouwen-bevielen-in-2026-minder-van-een-baby-dan-in-het-vorige-jaar/",
+   "tekst": "Minder vrouwen bevielen van een kind in de gemeente Helmond […]",
+   "datum": "2026-12-21T16:59:50+00:00",
+   "eerst_gezien": "2026-12-21T17:15:30.227145+00:00",
+   "bron": "DitisHelmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "omroep DitisHelmond",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "21-12 17:59"
+  },
   "https://ditishelmond.nl/video-helmondse-evi-17-maakt-podcast-over-de-tweede-wereldoorlog-mag-meer-over-gepraat-worden/": {
    "titel": "[VIDEO] Helmondse Evi (17) maakt podcast over de Tweede Wereldoorlog: ‘Mag meer over gepraat worden’",
    "link": "https://ditishelmond.nl/video-helmondse-evi-17-maakt-podcast-over-de-tweede-wereldoorlog-mag-meer-over-gepraat-worden/",
@@ -409,23 +426,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 10:42"
-  },
-  "https://ditishelmond.nl/dier-van-de-week-maika/": {
-   "titel": "Dier van de Week: Maika",
-   "link": "https://ditishelmond.nl/dier-van-de-week-maika/",
-   "tekst": "Elke week stellen Stichting Dierenasiel en Dierenambulance Helmond het Dier […]",
-   "datum": "2026-12-17T07:30:26+00:00",
-   "eerst_gezien": "2026-12-17T07:58:41.545538+00:00",
-   "bron": "DitisHelmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "omroep DitisHelmond",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 08:30"
   },
   "https://dmgdeurne.nl/nepagent-gaat-er-bij-68-jarige-vrouw-in-deurne-vandoor-met-geld-en-sieraden-waaronder-gouden-trouwringen/": {
    "titel": "Nepagent gaat er bij 68-jarige vrouw in Deurne vandoor met geld en sieraden, waaronder gouden trouwringen",
@@ -853,6 +853,26 @@
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 12:46"
+  },
+  "https://siris.nl/nieuws/artikel/asten-en-someren-behoren-tot-vruchtbaarste-brabantse-gemeenten-van-2026": {
+   "titel": "Asten en Someren behoren tot vruchtbaarste Brabantse gemeenten van 2026",
+   "link": "https://siris.nl/nieuws/artikel/asten-en-someren-behoren-tot-vruchtbaarste-brabantse-gemeenten-van-2026",
+   "tekst": "",
+   "datum": "2026-12-21T17:02:00+00:00",
+   "eerst_gezien": "2026-12-21T17:15:30.227145+00:00",
+   "bron": "Siris",
+   "gemeenten": [
+    "Asten",
+    "Someren"
+   ],
+   "soort": "omroep Siris",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "datum_bron": true,
+   "datum_pogingen": 1,
+   "tijd": "21-12 18:02"
   },
   "https://siris.nl/nieuws/artikel/ojc-jonosh-overweegt-extra-beveiliging-na-nieuwe-inbraak": {
    "titel": "OJC Jonosh overweegt extra beveiliging na nieuwe inbraak",
@@ -1305,7 +1325,7 @@
   "https://siris.nl/nieuws/artikel/nwc-gaat-langer-door-met-hoofdtrainer-peter-verstappen-zijn-op-de-goede-weg": {
    "titel": "NWC gaat langer door met hoofdtrainer Peter Verstappen: ‘Zijn op de goede weg’",
    "link": "https://siris.nl/nieuws/artikel/nwc-gaat-langer-door-met-hoofdtrainer-peter-verstappen-zijn-op-de-goede-weg",
-   "tekst": "",
+   "tekst": "17/12",
    "datum": "2026-12-17T06:00:00+00:00",
    "eerst_gezien": "2026-12-17T06:18:54.965511+00:00",
    "bron": "Siris",
@@ -4215,7 +4235,7 @@
    ],
    "soort": "gemeente",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "21-12 16:55"
@@ -7021,6 +7041,23 @@
    "dagen": 2,
    "prio": false,
    "tijd": "20-12 22:54"
+  },
+  "https://ditishelmond.nl/dier-van-de-week-maika/": {
+   "titel": "Dier van de Week: Maika",
+   "link": "https://ditishelmond.nl/dier-van-de-week-maika/",
+   "tekst": "Elke week stellen Stichting Dierenasiel en Dierenambulance Helmond het Dier […]",
+   "datum": "2026-12-17T07:30:26+00:00",
+   "eerst_gezien": "2026-12-17T07:58:41.545538+00:00",
+   "bron": "DitisHelmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "omroep DitisHelmond",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 08:30"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#201226223959a2helmondrit152157": {
    "titel": "A2 Helmond Rit: 152157",
@@ -10243,23 +10280,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#191226181140a2helmondrit151663": {
-   "titel": "A2 Helmond Rit: 151663",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#191226181140a2helmondrit151663",
-   "tekst": "Ambulance 22-114 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-19T18:11:40+01:00",
-   "eerst_gezien": "2026-12-19T17:15:15.250880+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "19-12 18:11"
-  },
   "https://www.ed.nl/helmond/zwaar-illegaal-vuurwerk-gevonden-op-zolder-in-helmond-na-anonieme-tip~a7216457/": {
    "titel": "Zwaar illegaal vuurwerk gevonden op zolder in Helmond na anonieme tip",
    "link": "https://www.ed.nl/helmond/zwaar-illegaal-vuurwerk-gevonden-op-zolder-in-helmond-na-anonieme-tip~a7216457/",
@@ -11983,23 +12003,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 06:00"
-  },
-  "https://ditishelmond.nl/glazen-huis-van-carolus-borromeus-college-in-helmond-weer-van-start/": {
-   "titel": "Glazen Huis van Carolus Borromeus College in Helmond weer van start",
-   "link": "https://ditishelmond.nl/glazen-huis-van-carolus-borromeus-college-in-helmond-weer-van-start/",
-   "tekst": "Het Glazen Huis van het Carolus Borromeus College aan de […]",
-   "datum": "2026-12-14T17:01:47+00:00",
-   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
-   "bron": "DitisHelmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "omroep DitisHelmond",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 18:01"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108932513/brabantse-kampioenen-vallen-in-de-prijzen-tijdens-nocnsf-sportgala.html": {
    "titel": "Brabantse kampioenen vallen in de prijzen tijdens NOC*NSF Sportgala",
@@ -20507,7 +20510,7 @@
   },
   "Siris": {
    "ok": true,
-   "aantal": 26,
+   "aantal": 27,
    "fout": ""
   },
   "Weekblad voor Deurne": {
@@ -20627,7 +20630,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 26,
+   "aantal": 25,
    "fout": ""
   },
   "112Brabant": {
@@ -24015,11 +24018,19 @@
    "gem": [],
    "datum": "2025-08-27"
   },
-  "ECLI:NL:RVS:2025:2207": {
+  "ECLI:NL:RVS:2026:3949": {
    "gem": [],
-   "datum": "2025-05-14"
+   "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3947": {
+  "ECLI:NL:RVS:2026:3953": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3957": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3958": {
    "gem": [],
    "datum": "2026-07-08"
   },
@@ -24031,25 +24042,21 @@
    "gem": [],
    "datum": "2026-11-06"
   },
-  "ECLI:NL:RVS:2026:6465": {
-   "gem": [],
-   "datum": "2026-11-06"
-  },
   "ECLI:NL:RVS:2026:4448": {
    "gem": [],
    "datum": "2026-07-29"
   },
-  "ECLI:NL:RVS:2026:6095": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:2090": {
-   "gem": [],
-   "datum": "2026-04-15"
-  },
   "ECLI:NL:RVS:2026:2095": {
    "gem": [],
    "datum": "2026-04-15"
+  },
+  "ECLI:NL:RVS:2026:1607": {
+   "gem": [],
+   "datum": "2026-03-25"
+  },
+  "ECLI:NL:RVS:2024:5478": {
+   "gem": [],
+   "datum": "2024-12-18"
   }
  }
 }
