@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "21-12-2026 12:20",
+ "bijgewerkt": "21-12-2026 12:40",
  "items": {
   "https://ditishelmond.nl/video-post-5700-wil-uitgroeien-tot-creatieve-ontmoetingsplek-voor-de-regio-ruimte-allerbelangrijkste/": {
    "titel": "[VIDEO] Post #5700 wil uitgroeien tot creatieve ontmoetingsplek voor de regio: ‘Ruimte allerbelangrijkste’",
@@ -1850,7 +1850,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "21-12 12:13"
@@ -2005,7 +2005,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "21-12 12:01"
@@ -3500,7 +3500,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "21-12 12:14"
@@ -3568,7 +3568,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "21-12 12:14"
@@ -5714,12 +5714,12 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108975833/carolus-glazen-huis-actie-in-helmond-haalt-ruim-vijftigduizend-euro-op.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/108975875/carolus-glazen-huis-actie-in-helmond-haalt-ruim-vijftigduizend-euro-op.html": {
    "titel": "Carolus Glazen Huis-actie in Helmond haalt ruim vijftigduizend euro op",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108975833/carolus-glazen-huis-actie-in-helmond-haalt-ruim-vijftigduizend-euro-op.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108975875/carolus-glazen-huis-actie-in-helmond-haalt-ruim-vijftigduizend-euro-op.html",
    "tekst": "",
-   "datum": "2026-12-21T11:13:26+00:00",
-   "eerst_gezien": "2026-12-21T11:14:44.297384+00:00",
+   "datum": "2026-12-21T11:19:04+00:00",
+   "eerst_gezien": "2026-12-21T11:35:50.621174+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -5742,7 +5742,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "21-12 12:01"
@@ -5945,23 +5945,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "21-12 08:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108974037/psv-trainer-bosz-genoot-niet-van-pec-zwolle-maar-wel-van-obispo-werkelijk-fantastisch-onze-beste-man.html": {
-   "titel": "PSV-trainer Bosz genoot niet van PEC Zwolle, maar wel van Obispo: `Werkelijk fantastisch, onze beste man`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108974037/psv-trainer-bosz-genoot-niet-van-pec-zwolle-maar-wel-van-obispo-werkelijk-fantastisch-onze-beste-man.html",
-   "tekst": "",
-   "datum": "2026-12-21T06:49:08+00:00",
-   "eerst_gezien": "2026-12-21T06:55:53.893931+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "21-12 07:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108972830/video-toos-zamelt-al-twaalf-jaar-levensmiddelen-in-voor-voedselbank-deurne-asten-someren.html": {
    "titel": "[VIDEO] Toos zamelt al twaalf jaar levensmiddelen in voor Voedselbank Deurne Asten Someren",
@@ -7192,6 +7175,39 @@
    "dagen": 2,
    "prio": false,
    "tijd": "20-12 15:03"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108975833/carolus-glazen-huis-actie-in-helmond-haalt-ruim-vijftigduizend-euro-op.html": {
+   "titel": "Carolus Glazen Huis-actie in Helmond haalt ruim vijftigduizend euro op",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108975833/carolus-glazen-huis-actie-in-helmond-haalt-ruim-vijftigduizend-euro-op.html",
+   "tekst": "",
+   "datum": "2026-12-21T11:13:26+00:00",
+   "eerst_gezien": "2026-12-21T11:14:44.297384+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108974037/psv-trainer-bosz-genoot-niet-van-pec-zwolle-maar-wel-van-obispo-werkelijk-fantastisch-onze-beste-man.html": {
+   "titel": "PSV-trainer Bosz genoot niet van PEC Zwolle, maar wel van Obispo: `Werkelijk fantastisch, onze beste man`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108974037/psv-trainer-bosz-genoot-niet-van-pec-zwolle-maar-wel-van-obispo-werkelijk-fantastisch-onze-beste-man.html",
+   "tekst": "",
+   "datum": "2026-12-21T06:49:08+00:00",
+   "eerst_gezien": "2026-12-21T06:55:53.893931+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "21-12 07:49"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#201226150309a1helmondrit152015": {
    "titel": "A1 Helmond Rit: 152015",
@@ -20444,23 +20460,6 @@
    "prio": false,
    "tijd": "14-12 12:36"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108903382/oprichter-van-cafe-altstadt-bart-van-heck-81-hield-van-muziek-en-het-goede-leven-hij-kon-niet-zonder-alja.html": {
-   "titel": "Oprichter van Café Altstadt Bart van Heck (81) hield van muziek en het goede leven: `Hij kon niet zonder Alja`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108903382/oprichter-van-cafe-altstadt-bart-van-heck-81-hield-van-muziek-en-het-goede-leven-hij-kon-niet-zonder-alja.html",
-   "tekst": "",
-   "datum": "2026-12-14T11:19:03+00:00",
-   "eerst_gezien": "2026-12-14T11:22:01.261765+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "14-12 12:19"
-  },
   "https://www.omroepbrabant.nl/nieuws/6036366/nieuw-snelfietspad-geopend-maar-gebruikers-houden-van-dit-pad": {
    "titel": "Nieuw snelfietspad geopend, maar gebruikers houden van dit pad",
    "link": "https://www.omroepbrabant.nl/nieuws/6036366/nieuw-snelfietspad-geopend-maar-gebruikers-houden-van-dit-pad",
@@ -20643,7 +20642,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 15,
+   "aantal": 14,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -20663,7 +20662,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 37,
+   "aantal": 36,
    "fout": ""
   },
   "112Brabant": {
@@ -24035,14 +24034,6 @@
    "gem": [],
    "datum": "2026-04-08"
   },
-  "ECLI:NL:RVS:2026:1377": {
-   "gem": [],
-   "datum": "2026-03-11"
-  },
-  "ECLI:NL:RVS:2026:2576": {
-   "gem": [],
-   "datum": "2026-05-06"
-  },
   "ECLI:NL:RVS:2025:508": {
    "gem": [],
    "datum": "2025-02-12"
@@ -24050,10 +24041,6 @@
   "ECLI:NL:RVS:2025:4133": {
    "gem": [],
    "datum": "2025-08-27"
-  },
-  "ECLI:NL:RVS:2025:2207": {
-   "gem": [],
-   "datum": "2025-05-14"
   },
   "ECLI:NL:RVS:2026:3946": {
    "gem": [],
@@ -24063,161 +24050,45 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3948": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3949": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3953": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3957": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3958": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3961": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:6458": {
-   "gem": [],
-   "datum": "2026-11-06"
-  },
-  "ECLI:NL:RVS:2026:6465": {
-   "gem": [],
-   "datum": "2026-11-06"
-  },
-  "ECLI:NL:RVS:2026:4448": {
-   "gem": [],
-   "datum": "2026-07-29"
-  },
   "ECLI:NL:RVS:2026:6095": {
    "gem": [],
    "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:2090": {
-   "gem": [],
-   "datum": "2026-04-15"
-  },
-  "ECLI:NL:RVS:2026:2095": {
-   "gem": [],
-   "datum": "2026-04-15"
-  },
-  "ECLI:NL:RVS:2026:1607": {
-   "gem": [],
-   "datum": "2026-03-25"
-  },
-  "ECLI:NL:RVS:2026:1781": {
-   "gem": [],
-   "datum": "2026-03-26"
   },
   "ECLI:NL:RVS:2026:6324": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:5234": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:6326": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2024:5478": {
+  "ECLI:NL:RVS:2026:5857": {
    "gem": [],
-   "datum": "2024-12-18"
-  },
-  "ECLI:NL:RVS:2026:5784": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5494": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5481": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5804": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5793": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:6094": {
-   "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-10-07"
   },
   "ECLI:NL:RVS:2026:5865": {
    "gem": [],
    "datum": "2026-10-07"
   },
-  "ECLI:NL:RVS:2026:5889": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5880": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
-  "ECLI:NL:RVS:2026:5981": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
-  "ECLI:NL:RVS:2026:5965": {
+  "ECLI:NL:RVS:2026:6071": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6065": {
+  "ECLI:NL:RVS:2026:6075": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6068": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6069": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6098": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:3963": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3964": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:2793": {
+  "ECLI:NL:RVS:2026:2788": {
    "gem": [],
    "datum": "2026-05-19"
   },
-  "ECLI:NL:RVS:2026:2931": {
+  "ECLI:NL:RVS:2026:3018": {
    "gem": [],
-   "datum": "2026-05-22"
+   "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:5361": {
+  "ECLI:NL:RVS:2026:5854": {
    "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:5373": {
-   "gem": [],
-   "datum": "2026-09-11"
+   "datum": "2026-10-06"
   }
  }
 }
