@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "21-12-2026 04:07",
+ "bijgewerkt": "21-12-2026 04:26",
  "items": {
   "https://ditishelmond.nl/video-post-5700-wil-uitgroeien-tot-creatieve-ontmoetingsplek-voor-de-regio-ruimte-allerbelangrijkste/": {
    "titel": "[VIDEO] Post #5700 wil uitgroeien tot creatieve ontmoetingsplek voor de regio: ‘Ruimte allerbelangrijkste’",
@@ -6066,7 +6066,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "21-12 03:36"
@@ -6785,23 +6785,6 @@
    "prio": false,
    "tijd": "20-12 08:56"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#201226082819a2astenrit151879": {
-   "titel": "A2 Asten Rit: 151879",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226082819a2astenrit151879",
-   "tekst": "Ambulance 22-120 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-20T08:28:19+01:00",
-   "eerst_gezien": "2026-12-20T07:32:58.669283+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "20-12 08:28"
-  },
   "https://112brabant.nl/2026/12/19/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij/": {
    "titel": "Twee taarten in oven veroorzaken brand in banketbakkerij",
    "link": "https://112brabant.nl/2026/12/19/twee-taarten-in-oven-veroorzaken-brand-in-banketbakkerij/",
@@ -6818,6 +6801,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 21:02"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#201226082819a2astenrit151879": {
+   "titel": "A2 Asten Rit: 151879",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226082819a2astenrit151879",
+   "tekst": "Ambulance 22-120 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-20T08:28:19+01:00",
+   "eerst_gezien": "2026-12-20T07:32:58.669283+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "20-12 08:28"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#201226072057a2helmondrit151868": {
    "titel": "A2 Helmond Rit: 151868",
@@ -20147,7 +20147,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 44,
+   "aantal": 43,
    "fout": ""
   },
   "112Brabant": {
@@ -23179,11 +23179,11 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6357": {
+  "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6322": {
+  "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -23503,13 +23503,25 @@
    "gem": [],
    "datum": "2026-02-25"
   },
+  "ECLI:NL:RVS:2026:1510": {
+   "gem": [],
+   "datum": "2026-03-18"
+  },
   "ECLI:NL:RVS:2026:78": {
    "gem": [],
    "datum": "2026-01-07"
   },
+  "ECLI:NL:RVS:2025:4529": {
+   "gem": [],
+   "datum": "2025-09-24"
+  },
   "ECLI:NL:RVS:2026:1949": {
    "gem": [],
    "datum": "2026-04-08"
+  },
+  "ECLI:NL:RVS:2026:1377": {
+   "gem": [],
+   "datum": "2026-03-11"
   },
   "ECLI:NL:RVS:2026:2576": {
    "gem": [],
@@ -23531,11 +23543,19 @@
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:3947": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3948": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
   "ECLI:NL:RVS:2026:3949": {
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3957": {
+  "ECLI:NL:RVS:2026:3953": {
    "gem": [],
    "datum": "2026-07-08"
   },
@@ -23543,9 +23563,17 @@
    "gem": [],
    "datum": "2026-07-08"
   },
+  "ECLI:NL:RVS:2026:4448": {
+   "gem": [],
+   "datum": "2026-07-29"
+  },
   "ECLI:NL:RVS:2026:2090": {
    "gem": [],
    "datum": "2026-04-15"
+  },
+  "ECLI:NL:RVS:2026:1607": {
+   "gem": [],
+   "datum": "2026-03-25"
   },
   "ECLI:NL:RVS:2026:5234": {
    "gem": [],
@@ -23554,22 +23582,6 @@
   "ECLI:NL:RVS:2026:6326": {
    "gem": [],
    "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6079": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2024:5478": {
-   "gem": [],
-   "datum": "2024-12-18"
-  },
-  "ECLI:NL:RVS:2026:5494": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:5481": {
-   "gem": [],
-   "datum": "2026-09-16"
   }
  }
 }
