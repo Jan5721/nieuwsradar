@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "22-12-2026 02:49",
+ "bijgewerkt": "22-12-2026 03:08",
  "items": {
   "https://ditishelmond.nl/helmondse-vrouwen-bevielen-in-2026-minder-van-een-baby-dan-in-het-vorige-jaar/": {
    "titel": "Helmondse vrouwen bevielen in 2026 minder van een baby dan in het vorige jaar",
@@ -6584,6 +6584,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 13:30"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#221226025702a1helmondrit152677": {
+   "titel": "A1 Helmond Rit: 152677",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#221226025702a1helmondrit152677",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-22T02:57:02+01:00",
+   "eerst_gezien": "2026-12-22T02:05:11.420403+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "22-12 02:57"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#221226010145a1helmondrit152659": {
    "titel": "A1 Helmond Rit: 152659",
@@ -20006,7 +20023,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 23,
+   "aantal": 24,
    "fout": ""
   },
   "112Brabant": {
@@ -23038,11 +23055,11 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6322": {
+  "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6357": {
+  "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -23402,10 +23419,6 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3947": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
   "ECLI:NL:RVS:2026:3948": {
    "gem": [],
    "datum": "2026-07-08"
@@ -23418,25 +23431,33 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:3957": {
+  "ECLI:NL:RVS:2026:3958": {
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:6465": {
+  "ECLI:NL:RVS:2026:6458": {
    "gem": [],
    "datum": "2026-11-06"
-  },
-  "ECLI:NL:RVS:2026:4448": {
-   "gem": [],
-   "datum": "2026-07-29"
-  },
-  "ECLI:NL:RVS:2026:6095": {
-   "gem": [],
-   "datum": "2026-10-14"
   },
   "ECLI:NL:RVS:2026:2095": {
    "gem": [],
    "datum": "2026-04-15"
+  },
+  "ECLI:NL:RVS:2026:6227": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6079": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2024:5478": {
+   "gem": [],
+   "datum": "2024-12-18"
+  },
+  "ECLI:NL:RVS:2026:5777": {
+   "gem": [],
+   "datum": "2026-09-30"
   }
  }
 }
