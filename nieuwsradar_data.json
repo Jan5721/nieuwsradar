@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "22-12-2026 14:41",
+ "bijgewerkt": "22-12-2026 15:02",
  "items": {
   "https://ditishelmond.nl/bloembakken-in-brouwhuis-dreigen-te-verdwijnen-wijkraad-zoekt-vrijwilligers/": {
    "titel": "Bloembakken in Brouwhuis dreigen te verdwijnen: wijkraad zoekt vrijwilligers",
@@ -1927,7 +1927,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "22-12 14:28"
@@ -2267,7 +2267,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "22-12 14:24"
@@ -5807,12 +5807,12 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108986567/jeugdtheaterschool-annatheater-houdt-proeflessen-in-helmond.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/108986718/jeugdtheaterschool-annatheater-houdt-proeflessen-in-helmond.html": {
    "titel": "Jeugdtheaterschool Annatheater houdt proeflessen in Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108986567/jeugdtheaterschool-annatheater-houdt-proeflessen-in-helmond.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108986718/jeugdtheaterschool-annatheater-houdt-proeflessen-in-helmond.html",
    "tekst": "",
-   "datum": "2026-12-22T13:31:04+00:00",
-   "eerst_gezien": "2026-12-22T13:37:35.295706+00:00",
+   "datum": "2026-12-22T13:49:08+00:00",
+   "eerst_gezien": "2026-12-22T13:56:49.874410+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -6072,23 +6072,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108985006/40-katten-weggehaald-uit-ernstig-vervuilde-woning-in-eindhoven.html": {
-   "titel": "40 katten weggehaald uit ernstig vervuilde woning in Eindhoven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108985006/40-katten-weggehaald-uit-ernstig-vervuilde-woning-in-eindhoven.html",
-   "tekst": "",
-   "datum": "2026-12-22T09:55:07+00:00",
-   "eerst_gezien": "2026-12-22T09:59:23.388638+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "22-12 10:55"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108982178/vrouw-68-opgelicht-door-deze-nepagent-politie-deelt-beelden.html": {
    "titel": "Vrouw (68) opgelicht door deze nepagent: politie deelt beelden",
@@ -6674,6 +6657,23 @@
    "prio": false,
    "tijd": "18-12 13:30"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#221226144926a2helmondrit152934": {
+   "titel": "A2 Helmond Rit: 152934",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#221226144926a2helmondrit152934",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-22T14:49:26+01:00",
+   "eerst_gezien": "2026-12-22T13:56:49.874410+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "22-12 14:49"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#221226132426ongevalwegvervoerletselwethouderebbenlaan5702agh": {
    "titel": "Ongeval wegvervoer letsel Wethouder Ebbenlaan 5702AG Helmond",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#221226132426ongevalwegvervoerletselwethouderebbenlaan5702agh",
@@ -7081,6 +7081,39 @@
    "dagen": 2,
    "prio": false,
    "tijd": "21-12 18:18"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108986567/jeugdtheaterschool-annatheater-houdt-proeflessen-in-helmond.html": {
+   "titel": "Jeugdtheaterschool Annatheater houdt proeflessen in Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108986567/jeugdtheaterschool-annatheater-houdt-proeflessen-in-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-22T13:31:04+00:00",
+   "eerst_gezien": "2026-12-22T13:37:35.295706+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108985006/40-katten-weggehaald-uit-ernstig-vervuilde-woning-in-eindhoven.html": {
+   "titel": "40 katten weggehaald uit ernstig vervuilde woning in Eindhoven",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108985006/40-katten-weggehaald-uit-ernstig-vervuilde-woning-in-eindhoven.html",
+   "tekst": "",
+   "datum": "2026-12-22T09:55:07+00:00",
+   "eerst_gezien": "2026-12-22T09:59:23.388638+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "22-12 10:55"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#211226172800p2bob01stormschadezuidendekluisstraathelmond2232": {
    "titel": "P 2 BOB-01 Stormschade Zuidende Kluisstraat Helmond 223251",
@@ -19255,23 +19288,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108916023/wat-is-het-mooiste-kersthuis-van-brabant-breng-nu-je-stem-uit.html": {
-   "titel": "Wat is het mooiste kersthuis van Brabant' Breng nu je stem uit!",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108916023/wat-is-het-mooiste-kersthuis-van-brabant-breng-nu-je-stem-uit.html",
-   "tekst": "",
-   "datum": "2026-12-15T13:49:08+00:00",
-   "eerst_gezien": "2026-12-15T13:53:02.826321+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 14:49"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108916644/twee-weken-vrij-dit-kun-je-doen-in-de-kerstvakantie-in-helmond.html": {
    "titel": "Twee weken vrij! Dit kun je doen in de kerstvakantie in Helmond",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108916644/twee-weken-vrij-dit-kun-je-doen-in-de-kerstvakantie-in-helmond.html",
@@ -19452,7 +19468,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 17,
+   "aantal": 16,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -22492,6 +22508,54 @@
    "gem": [],
    "datum": "2026-12-16"
   },
+  "ECLI:NL:RVS:2020:738": {
+   "gem": [],
+   "datum": "2020-03-11"
+  },
+  "ECLI:NL:RVS:2021:1468": {
+   "gem": [],
+   "datum": "2021-07-07"
+  },
+  "ECLI:NL:RVS:2022:1109": {
+   "gem": [],
+   "datum": "2022-04-14"
+  },
+  "ECLI:NL:RVS:2022:1440": {
+   "gem": [],
+   "datum": "2022-05-18"
+  },
+  "ECLI:NL:RVS:2023:579": {
+   "gem": [],
+   "datum": "2023-02-15"
+  },
+  "ECLI:NL:RVS:2023:1367": {
+   "gem": [],
+   "datum": "2023-04-05"
+  },
+  "ECLI:NL:RVS:2023:2590": {
+   "gem": [],
+   "datum": "2023-07-05"
+  },
+  "ECLI:NL:RVS:2024:3420": {
+   "gem": [],
+   "datum": "2024-08-21"
+  },
+  "ECLI:NL:RVS:2025:764": {
+   "gem": [],
+   "datum": "2025-02-26"
+  },
+  "ECLI:NL:RVS:2025:3096": {
+   "gem": [],
+   "datum": "2025-07-09"
+  },
+  "ECLI:NL:RVS:2026:4434": {
+   "gem": [],
+   "datum": "2026-07-29"
+  },
+  "ECLI:NL:RVS:2023:981": {
+   "gem": [],
+   "datum": "2023-03-13"
+  },
   "ECLI:NL:RVS:2026:855": {
    "gem": [],
    "datum": "2026-02-16"
@@ -22836,10 +22900,6 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6357": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
   "ECLI:NL:RVS:2026:2910": {
    "gem": [],
    "datum": "2026-05-20"
@@ -22856,22 +22916,6 @@
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:2570": {
-   "gem": [],
-   "datum": "2026-05-06"
-  },
-  "ECLI:NL:RVS:2026:1077": {
-   "gem": [],
-   "datum": "2026-02-25"
-  },
-  "ECLI:NL:RVS:2026:3270": {
-   "gem": [],
-   "datum": "2026-06-02"
-  },
-  "ECLI:NL:RVS:2026:193": {
-   "gem": [],
-   "datum": "2026-01-14"
-  },
   "ECLI:NL:RVS:2026:6451": {
    "gem": [],
    "datum": "2026-10-26"
@@ -22884,21 +22928,109 @@
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6306": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
   "ECLI:NL:RVS:2026:6307": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6308": {
    "gem": [],
    "datum": "2026-10-28"
   },
   "ECLI:NL:RVS:2026:6452": {
    "gem": [],
    "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6242": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6270": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6298": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6363": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6479": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:6490": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:6325": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:3497": {
+   "gem": [],
+   "datum": "2026-06-17"
+  },
+  "ECLI:NL:RVS:2026:3946": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:5234": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:3020": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:6050": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:5839": {
+   "gem": [],
+   "datum": "2026-10-02"
+  },
+  "ECLI:NL:RVS:2026:5363": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5278": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5500": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5285": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5506": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5507": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5373": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5376": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5378": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5389": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5419": {
+   "gem": [],
+   "datum": "2026-09-11"
   }
  }
 }
