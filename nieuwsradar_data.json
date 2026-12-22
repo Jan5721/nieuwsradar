@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "22-12-2026 01:29",
+ "bijgewerkt": "22-12-2026 01:50",
  "items": {
   "https://ditishelmond.nl/helmondse-vrouwen-bevielen-in-2026-minder-van-een-baby-dan-in-het-vorige-jaar/": {
    "titel": "Helmondse vrouwen bevielen in 2026 minder van een baby dan in het vorige jaar",
@@ -6597,7 +6597,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "22-12 01:01"
@@ -23038,11 +23038,11 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6322": {
+  "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6357": {
+  "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -23394,15 +23394,15 @@
    "gem": [],
    "datum": "2025-08-27"
   },
+  "ECLI:NL:RVS:2025:2207": {
+   "gem": [],
+   "datum": "2025-05-14"
+  },
+  "ECLI:NL:RVS:2026:3946": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
   "ECLI:NL:RVS:2026:3947": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3949": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3953": {
    "gem": [],
    "datum": "2026-07-08"
   },
@@ -23414,61 +23414,53 @@
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:6458": {
-   "gem": [],
-   "datum": "2026-11-06"
-  },
   "ECLI:NL:RVS:2026:2090": {
    "gem": [],
    "datum": "2026-04-15"
-  },
-  "ECLI:NL:RVS:2026:1781": {
-   "gem": [],
-   "datum": "2026-03-26"
   },
   "ECLI:NL:RVS:2026:6079": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:2145": {
+  "ECLI:NL:RVS:2026:5777": {
    "gem": [],
-   "datum": "2026-04-22"
+   "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:6094": {
+  "ECLI:NL:RVS:2026:5865": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:6070": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6065": {
+  "ECLI:NL:RVS:2026:3970": {
    "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:2872": {
+   "gem": [],
+   "datum": "2026-05-20"
   },
   "ECLI:NL:RVS:2026:3035": {
    "gem": [],
    "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:3040": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3046": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:6003": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6004": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6208": {
-   "gem": [],
-   "datum": "2026-10-21"
-  },
   "ECLI:NL:RVS:2026:6210": {
    "gem": [],
    "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6211": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5286": {
+   "gem": [],
+   "datum": "2026-09-11"
+  },
+  "ECLI:NL:RVS:2026:5294": {
+   "gem": [],
+   "datum": "2026-09-11"
   }
  }
 }
