@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "22-12-2026 17:02",
+ "bijgewerkt": "22-12-2026 17:21",
  "items": {
   "https://ditishelmond.nl/dit-zijn-de-meest-gelezen-artikelen-bij-dit-is-helmond-van-afgelopen-jaar-de-nieuws-top-10-van-2026/": {
    "titel": "Dit zijn de meest gelezen artikelen bij Dit is Helmond van afgelopen jaar: de nieuws top 10 van 2026",
@@ -13,7 +13,7 @@
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "22-12 16:54"
@@ -1759,23 +1759,6 @@
    "prio": false,
    "tijd": "15-12 20:47"
   },
-  "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65306/sjvv-in-knotsgek-duel-voorbij-belfeldia": {
-   "titel": "SJVV in knotsgek duel voorbij Belfeldia",
-   "link": "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65306/sjvv-in-knotsgek-duel-voorbij-belfeldia",
-   "tekst": "SINT JOZEFPAROCHIE - Een hele slechte wedstrijd van SJVV-kant om het kalenderjaar 2026 af te sluiten. Zo sterk als het optreden vorige week tegen MVC'19 was, zo slap was het dit weekend. Het was passief, passes kwamen niet aan en het leek wel of de wil om te winnen in de eerste …",
-   "datum": "2026-12-15T17:06:00+01:00",
-   "eerst_gezien": "2026-12-15T16:27:13.628936+00:00",
-   "bron": "Weekblad voor Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "lokale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 17:06"
-  },
   "https://www.peelbelangonline.nl/nieuws/algemeen/65463/in-beeld-muziekvereniging-jong-nederland-asten-geeft-kerstconcert": {
    "titel": "In beeld: Muziekvereniging Jong Nederland Asten geeft kerstconcert",
    "link": "https://www.peelbelangonline.nl/nieuws/algemeen/65463/in-beeld-muziekvereniging-jong-nederland-asten-geeft-kerstconcert",
@@ -1896,6 +1879,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 12:00"
+  },
+  "https://www.ed.nl/helmond/een-stad-als-helmond-laat-de-cacaofabriek-niet-failliet-gaan-al-vindt-forum-voor-democratie-dat-onzin~a9192ef1/": {
+   "titel": "Een stad als Helmond laat de Cacaofabriek niet failliet gaan, al vindt Forum voor Democratie dat onzin",
+   "link": "https://www.ed.nl/helmond/een-stad-als-helmond-laat-de-cacaofabriek-niet-failliet-gaan-al-vindt-forum-voor-democratie-dat-onzin~a9192ef1/",
+   "tekst": "De Cacaofabriek in Helmond was alleen te redden met een forse financiële bijdrage van de gemeente. Een ruime meerderheid in de lokale politiek stemde recent in het geheim voor, alleen Forum voor Democratie blijkt een uitgesproken tegenstander.",
+   "datum": "2026-12-22T16:00:49+00:00",
+   "eerst_gezien": "2026-12-22T16:18:01.894557+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "22-12 17:00"
   },
   "https://www.ed.nl/helmond/och-toch-deze-lieverds-willen-niets-liever-dan-samen-met-jou-kerst-vieren~aafabca5/": {
    "titel": "Och toch: deze lieverds willen niets liever dan samen met jou kerst vieren",
@@ -2152,23 +2152,6 @@
    "prio": false,
    "tijd": "21-12 11:49"
   },
-  "https://www.ed.nl/helmond/het-grijs-in-de-badkuip-verdwijnt-na-37-jaar-onder-een-meterslange-muurschildering~a429f552/": {
-   "titel": "Het grijs in De Badkuip verdwijnt na 37 jaar onder een meterslange muurschildering",
-   "link": "https://www.ed.nl/helmond/het-grijs-in-de-badkuip-verdwijnt-na-37-jaar-onder-een-meterslange-muurschildering~a429f552/",
-   "tekst": "Voor automobilisten die zich ergeren aan de vuile muren van de Henri Dunant-tunnel in Helmond is er goed nieuws: in het voorjaar van 2027 verdwijnt het grijs onder een meterslange muurschildering met de titel Makers van de Toekomst.",
-   "datum": "2026-12-21T10:30:23+00:00",
-   "eerst_gezien": "2026-12-21T10:34:14.106918+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "21-12 11:30"
-  },
   "https://www.ed.nl/asten/ojc-jonosh-in-heusden-sluit-kerstweek-af-met-feestelijke-jaarwisseling~a09fd38b/": {
    "titel": "OJC Jonosh in Heusden sluit kerstweek af met feestelijke jaarwisseling",
    "link": "https://www.ed.nl/asten/ojc-jonosh-in-heusden-sluit-kerstweek-af-met-feestelijke-jaarwisseling~a09fd38b/",
@@ -2253,6 +2236,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "21-12 14:59"
+  },
+  "https://www.ed.nl/helmond/het-grijs-in-de-badkuip-verdwijnt-na-37-jaar-onder-een-meterslange-muurschildering~a429f552/": {
+   "titel": "Het grijs in De Badkuip verdwijnt na 37 jaar onder een meterslange muurschildering",
+   "link": "https://www.ed.nl/helmond/het-grijs-in-de-badkuip-verdwijnt-na-37-jaar-onder-een-meterslange-muurschildering~a429f552/",
+   "tekst": "Voor automobilisten die zich ergeren aan de vuile muren van de Henri Dunant-tunnel in Helmond is er goed nieuws: in het voorjaar van 2027 verdwijnt het grijs onder een meterslange muurschildering met de titel Makers van de Toekomst.",
+   "datum": "2026-12-21T10:30:23+00:00",
+   "eerst_gezien": "2026-12-21T10:34:14.106918+00:00",
+   "bron": "ED Someren",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "21-12 11:30"
   },
   "https://www.omroepbrabant.nl/nieuws/6040237/motorrijder-vlucht-voor-handhavers-en-blijkt-flink-onder-invloed": {
    "titel": "Motorrijder vlucht voor handhavers en blijkt flink onder invloed",
@@ -5755,6 +5755,22 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108987824/een-stad-als-helmond-laat-de-cacaofabriek-niet-failliet-gaan-al-vindt-forum-voor-democratie-dat-onzin.html": {
+   "titel": "Een stad als Helmond laat de Cacaofabriek niet failliet gaan, al vindt Forum voor Democratie dat onzin",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108987824/een-stad-als-helmond-laat-de-cacaofabriek-niet-failliet-gaan-al-vindt-forum-voor-democratie-dat-onzin.html",
+   "tekst": "",
+   "datum": "2026-12-22T16:13:24+00:00",
+   "eerst_gezien": "2026-12-22T16:18:01.894557+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108987640/vier-vaste-maten-uit-eindhoven-pakken-de-nationale-titel-rikken-we-verzaken-nooit.html": {
    "titel": "Vier vaste maten uit Eindhoven pakken de nationale titel rikken: `We verzaken nooit`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108987640/vier-vaste-maten-uit-eindhoven-pakken-de-nationale-titel-rikken-we-verzaken-nooit.html",
@@ -5767,7 +5783,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "22-12 16:49"
@@ -5784,7 +5800,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "22-12 16:49"
@@ -5801,7 +5817,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -6019,40 +6035,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "22-12 13:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108985991/a58-dicht-en-ook-geen-treinen-tussen-eindhoven-en-tilburg-veel-hinder-verwacht-voor-verkeer-in-meivakantie.html": {
-   "titel": "A58 dicht en ook geen treinen tussen Eindhoven en Tilburg: veel hinder verwacht voor verkeer in meivakantie",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108985991/a58-dicht-en-ook-geen-treinen-tussen-eindhoven-en-tilburg-veel-hinder-verwacht-voor-verkeer-in-meivakantie.html",
-   "tekst": "",
-   "datum": "2026-12-22T11:49:10+00:00",
-   "eerst_gezien": "2026-12-22T11:57:59.384197+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "22-12 12:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108985710/eindhoven-geeft-ondernemers-persoonlijke-hulp-om-winkelcentra-aantrekkelijk-te-houden-al-dat-geklaag-lost-niks-op.html": {
-   "titel": "Eindhoven geeft ondernemers persoonlijke hulp om winkelcentra aantrekkelijk te houden: `Al dat geklaag lost niks op`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108985710/eindhoven-geeft-ondernemers-persoonlijke-hulp-om-winkelcentra-aantrekkelijk-te-houden-al-dat-geklaag-lost-niks-op.html",
-   "tekst": "",
-   "datum": "2026-12-22T11:13:24+00:00",
-   "eerst_gezien": "2026-12-22T11:18:28.723990+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "22-12 12:13"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108982178/vrouw-68-opgelicht-door-deze-nepagent-politie-deelt-beelden.html": {
    "titel": "Vrouw (68) opgelicht door deze nepagent: politie deelt beelden",
@@ -6294,7 +6276,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -7028,6 +7010,40 @@
    "dagen": 2,
    "prio": false,
    "tijd": "21-12 22:01"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108985991/a58-dicht-en-ook-geen-treinen-tussen-eindhoven-en-tilburg-veel-hinder-verwacht-voor-verkeer-in-meivakantie.html": {
+   "titel": "A58 dicht en ook geen treinen tussen Eindhoven en Tilburg: veel hinder verwacht voor verkeer in meivakantie",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108985991/a58-dicht-en-ook-geen-treinen-tussen-eindhoven-en-tilburg-veel-hinder-verwacht-voor-verkeer-in-meivakantie.html",
+   "tekst": "",
+   "datum": "2026-12-22T11:49:10+00:00",
+   "eerst_gezien": "2026-12-22T11:57:59.384197+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "22-12 12:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108985710/eindhoven-geeft-ondernemers-persoonlijke-hulp-om-winkelcentra-aantrekkelijk-te-houden-al-dat-geklaag-lost-niks-op.html": {
+   "titel": "Eindhoven geeft ondernemers persoonlijke hulp om winkelcentra aantrekkelijk te houden: `Al dat geklaag lost niks op`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108985710/eindhoven-geeft-ondernemers-persoonlijke-hulp-om-winkelcentra-aantrekkelijk-te-houden-al-dat-geklaag-lost-niks-op.html",
+   "tekst": "",
+   "datum": "2026-12-22T11:13:24+00:00",
+   "eerst_gezien": "2026-12-22T11:18:28.723990+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "22-12 12:13"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#211226210150a2somerenrit152598": {
    "titel": "A2 Someren Rit: 152598",
@@ -9856,23 +9872,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 00:00"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#201226170001a1astenrit152054": {
-   "titel": "A1 Asten Rit: 152054",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226170001a1astenrit152054",
-   "tekst": "Ambulance 22-111 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-20T17:00:01+01:00",
-   "eerst_gezien": "2026-12-20T16:24:36.153125+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "20-12 17:00"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108976640/lusty-blows-klimt-nog-een-keer-op-het-rockpodium-het-kwam-helemaal-uit-onszelf.html": {
    "titel": "Lusty Blows klimt nog één keer op het rockpodium; `Het kwam helemaal uit onszelf`",
@@ -18976,62 +18975,12 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108917408/op-historische-plek-in-aarle-rixtel-begint-de-bouw-van-een-moderne-woongemeenschap-voor-ouderen.html": {
-   "titel": "Op historische plek in Aarle-Rixtel begint de bouw van een moderne woongemeenschap voor ouderen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108917408/op-historische-plek-in-aarle-rixtel-begint-de-bouw-van-een-moderne-woongemeenschap-voor-ouderen.html",
-   "tekst": "",
-   "datum": "2026-12-15T16:13:25+00:00",
-   "eerst_gezien": "2026-12-15T16:27:13.628936+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 17:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108917392/live-zwaargewonde-man-aangetroffen-op-snelfietspad-tussen-eindhoven-en-nuenen-kogels-gevonden.html": {
-   "titel": "LIVE | Zwaargewonde man aangetroffen op snelfietspad tussen Eindhoven en Nuenen, kogels gevonden",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108917392/live-zwaargewonde-man-aangetroffen-op-snelfietspad-tussen-eindhoven-en-nuenen-kogels-gevonden.html",
-   "tekst": "",
-   "datum": "2026-12-15T16:11:20+00:00",
-   "eerst_gezien": "2026-12-15T16:27:13.628936+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 17:11"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108918526/eindhovense-ereburger-hugo-van-rooij-geemotioneerd-bij-eerste-helmondse-diner-alles-is-top-top-top.html": {
    "titel": "Eindhovense ereburger Hugo van Rooij geëmotioneerd bij eerste Helmondse diner: `Alles is top, top, top`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108918526/eindhovense-ereburger-hugo-van-rooij-geemotioneerd-bij-eerste-helmondse-diner-alles-is-top-top-top.html",
    "tekst": "",
    "datum": "2026-12-15T18:41:11+00:00",
    "eerst_gezien": "2026-12-15T18:42:21.360195+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108917238/op-historische-plek-in-aarle-rixtel-begint-de-bouw-van-een-moderne-woongemeenschap-voor-ouderen.html": {
-   "titel": "Op historische plek in Aarle-Rixtel begint de bouw van een moderne woongemeenschap voor ouderen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108917238/op-historische-plek-in-aarle-rixtel-begint-de-bouw-van-een-moderne-woongemeenschap-voor-ouderen.html",
-   "tekst": "",
-   "datum": "2026-12-15T16:01:05+00:00",
-   "eerst_gezien": "2026-12-15T16:06:47.167954+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -19078,7 +19027,7 @@
   },
   "Weekblad voor Deurne": {
    "ok": true,
-   "aantal": 23,
+   "aantal": 22,
    "fout": ""
   },
   "Peelbelang": {
@@ -19088,12 +19037,12 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 10,
+   "aantal": 11,
    "fout": ""
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 6,
+   "aantal": 5,
    "fout": ""
   },
   "ED Asten": {
@@ -19103,7 +19052,7 @@
   },
   "ED Someren": {
    "ok": true,
-   "aantal": 2,
+   "aantal": 3,
    "fout": ""
   },
   "Omroep Brabant": {
@@ -19173,7 +19122,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 18,
+   "aantal": 17,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -19193,7 +19142,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 24,
+   "aantal": 23,
    "fout": ""
   },
   "112Brabant": {
@@ -22357,13 +22306,13 @@
    "gem": [],
    "datum": "2005-09-21"
   },
-  "ECLI:NL:RVS:2005:AU7970": {
-   "gem": [],
-   "datum": "2005-12-14"
-  },
   "ECLI:NL:RVS:2005:AU1790": {
    "gem": [],
    "datum": "2005-08-31"
+  },
+  "ECLI:NL:RVS:2005:AU7970": {
+   "gem": [],
+   "datum": "2005-12-14"
   },
   "ECLI:NL:RVS:2005:AU5861": {
    "gem": [],
@@ -22385,13 +22334,13 @@
    "gem": [],
    "datum": "2005-06-22"
   },
-  "ECLI:NL:RVS:2005:AS3179": {
-   "gem": [],
-   "datum": "2005-01-19"
-  },
   "ECLI:NL:RVS:2005:AS3899": {
    "gem": [],
    "datum": "2005-01-26"
+  },
+  "ECLI:NL:RVS:2005:AS3179": {
+   "gem": [],
+   "datum": "2005-01-19"
   },
   "ECLI:NL:RVS:2005:AT7993": {
    "gem": [],
@@ -22505,6 +22454,10 @@
    "gem": [],
    "datum": "2007-02-28"
   },
+  "ECLI:NL:RVS:2007:BB9936": {
+   "gem": [],
+   "datum": "2007-12-12"
+  },
   "ECLI:NL:RVS:2007:BB9494": {
    "gem": [],
    "datum": "2007-12-05"
@@ -22512,10 +22465,6 @@
   "ECLI:NL:RVS:2007:BB6339": {
    "gem": [],
    "datum": "2007-10-24"
-  },
-  "ECLI:NL:RVS:2007:BB9936": {
-   "gem": [],
-   "datum": "2007-12-12"
   },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
@@ -22557,6 +22506,10 @@
    "gem": [],
    "datum": "2008-03-26"
   },
+  "ECLI:NL:RVS:2009:BI4545": {
+   "gem": [],
+   "datum": "2009-05-20"
+  },
   "ECLI:NL:RVS:2009:BJ6636": {
    "gem": [],
    "datum": "2009-09-02"
@@ -22573,6 +22526,22 @@
    "gem": [],
    "datum": "2021-05-26"
   },
+  "ECLI:NL:RVS:2009:BH3954": {
+   "gem": [],
+   "datum": "2009-02-25"
+  },
+  "ECLI:NL:RVS:2017:2271": {
+   "gem": [],
+   "datum": "2017-08-23"
+  },
+  "ECLI:NL:RVS:2017:464": {
+   "gem": [],
+   "datum": "2017-02-22"
+  },
+  "ECLI:NL:RVS:2002:AF2122": {
+   "gem": [],
+   "datum": "2002-12-18"
+  },
   "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
@@ -22580,6 +22549,10 @@
   "ECLI:NL:RVS:2026:3798": {
    "gem": [],
    "datum": "2026-07-01"
+  },
+  "ECLI:NL:RVS:2026:5732": {
+   "gem": [],
+   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -22589,33 +22562,21 @@
    "gem": [],
    "datum": "2026-10-28"
   },
+  "ECLI:NL:RVS:2026:2910": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
   "ECLI:NL:RVS:2026:602": {
    "gem": [],
    "datum": "2026-02-04"
   },
-  "ECLI:NL:RVS:2026:193": {
+  "ECLI:NL:RVS:2026:2570": {
    "gem": [],
-   "datum": "2026-01-14"
+   "datum": "2026-05-06"
   },
-  "ECLI:NL:RVS:2026:6307": {
+  "ECLI:NL:RVS:2026:1077": {
    "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6289": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6486": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6504": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:5962": {
-   "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-02-25"
   }
  }
 }
