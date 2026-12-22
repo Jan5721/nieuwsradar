@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "22-12-2026 10:05",
+ "bijgewerkt": "22-12-2026 10:25",
  "items": {
   "https://ditishelmond.nl/helmondse-vrouwen-bevielen-in-2026-minder-van-een-baby-dan-in-het-vorige-jaar/": {
    "titel": "Helmondse vrouwen bevielen in 2026 minder van een baby dan in het vorige jaar",
@@ -2147,7 +2147,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "22-12 09:53"
@@ -2878,7 +2878,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "22-12 10:01"
@@ -2895,7 +2895,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "22-12 10:01"
@@ -3529,10 +3529,27 @@
    "prio": false,
    "tijd": "16-12 12:33"
   },
+  "https://www.omroepbrabant.nl/nieuws/6040327/someren-heeft-op-twee-na-hoogste-geboortecijfer-van-brabant": {
+   "titel": "Someren heeft op twee na hoogste geboortecijfer van Brabant",
+   "link": "https://www.omroepbrabant.nl/nieuws/6040327/someren-heeft-op-twee-na-hoogste-geboortecijfer-van-brabant",
+   "tekst": "",
+   "datum": "2026-12-22T09:20:52.827226+00:00",
+   "eerst_gezien": "2026-12-22T09:20:52.827226+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "22-12 10:20"
+  },
   "https://www.omroepbrabant.nl/nieuws/6040027/jan-van-eijk-krijgt-koninklijke-onderscheiding": {
    "titel": "Jan van Eijk krijgt koninklijke onderscheiding",
    "link": "https://www.omroepbrabant.nl/nieuws/6040027/jan-van-eijk-krijgt-koninklijke-onderscheiding",
-   "tekst": "",
+   "tekst": "Jan van Eijk heeft zondag 20 december een koninklijke onderscheiding ontvangen. Hij kreeg de onderscheiding in het gemeentehuis van Someren.",
    "datum": "2026-12-21T11:14:44.297384+00:00",
    "eerst_gezien": "2026-12-21T11:14:44.297384+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -3566,7 +3583,7 @@
   "https://www.omroepbrabant.nl/nieuws/6039810/geen-knakworstjes-in-bladerdeeg-maar-met-je-hele-klas-naar-een-restaurant": {
    "titel": "Geen knakworstjes in bladerdeeg, maar met je hele klas naar een restaurant",
    "link": "https://www.omroepbrabant.nl/nieuws/6039810/geen-knakworstjes-in-bladerdeeg-maar-met-je-hele-klas-naar-een-restaurant",
-   "tekst": "Iedere ouder kent het: het kerstetentje van de basisschool. Sta je bovenop je bomvolle agenda nog knakworstjes in bladerdeeg te wikkelen of sneeuwpopjes te knutselen van marshmallows. In Lierop pakten ze het dit jaar anders aan: kinderen …",
+   "tekst": "BRABANT",
    "datum": "2026-12-18T18:19:03.955635+00:00",
    "eerst_gezien": "2026-12-18T18:19:03.955635+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -3579,23 +3596,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 19:19"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6039778/someren-houdt-nieuwjaarsreceptie-op-5-januari": {
-   "titel": "Someren houdt nieuwjaarsreceptie op 5 januari",
-   "link": "https://www.omroepbrabant.nl/nieuws/6039778/someren-houdt-nieuwjaarsreceptie-op-5-januari",
-   "tekst": "vrijdag De gemeente Someren houdt op dinsdag 5 januari 2027 een nieuwjaarsreceptie in het gemeentehuis. De bijeenkomst duurt van zeven tot negen uur ’s avonds.",
-   "datum": "2026-12-18T13:08:13.518460+00:00",
-   "eerst_gezien": "2026-12-18T13:08:13.518460+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 14:08"
   },
   "https://www.omroepbrabant.nl/nieuws/6040045/someren-stelt-hondenbelasting-voor-2027-vast": {
    "titel": "Someren stelt hondenbelasting voor 2027 vast someren",
@@ -3647,6 +3647,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "21-12 10:16"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6039778/someren-houdt-nieuwjaarsreceptie-op-5-januari": {
+   "titel": "Someren houdt nieuwjaarsreceptie op 5 januari",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039778/someren-houdt-nieuwjaarsreceptie-op-5-januari",
+   "tekst": "vrijdag De gemeente Someren houdt op dinsdag 5 januari 2027 een nieuwjaarsreceptie in het gemeentehuis. De bijeenkomst duurt van zeven tot negen uur ’s avonds.",
+   "datum": "2026-12-18T13:08:13.518460+00:00",
+   "eerst_gezien": "2026-12-18T13:08:13.518460+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 14:08"
   },
   "https://www.omroepbrabant.nl/nieuws/6039769/maanden-cel-voor-boodschappenbende-na-vondst-gestolen-waar-in-vakantiehuis": {
    "titel": "Maanden cel voor boodschappenbende na vondst gestolen waar in vakantiehuis",
@@ -3854,7 +3871,7 @@
   "https://www.omroepbrabant.nl/nieuws/6039111/alzheimer-cafe-bespreekt-hoe-mantelzorgers-overeind-blijven": {
    "titel": "Alzheimer Café bespreekt hoe mantelzorgers overeind blijven",
    "link": "https://www.omroepbrabant.nl/nieuws/6039111/alzheimer-cafe-bespreekt-hoe-mantelzorgers-overeind-blijven",
-   "tekst": "dinsdag In het Alzheimer Café stond dinsdag 1 december de vraag centraal hoe mantelzorgers de zorg voor iemand met dementie kunnen volhouden. Casemanager dementie Nicole Helling gaf in Asten advies aan ruim vijftig aanwezigen.",
+   "tekst": "15 december 2026 In het Alzheimer Café stond dinsdag 1 december de vraag centraal hoe mantelzorgers de zorg voor iemand met dementie kunnen volhouden. Casemanager dementie Nicole Helling gaf in Asten advies aan ruim vijftig aanwezigen.",
    "datum": "2026-12-16T08:19:34.774290+00:00",
    "eerst_gezien": "2026-12-16T08:19:34.774290+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -4021,23 +4038,6 @@
    "prio": false,
    "tijd": "18-12 15:46"
   },
-  "https://www.omroepbrabant.nl/nieuws/6038475/asfalt-in-lavallestraat-en-vlasstraat-wordt-hersteld": {
-   "titel": "Asfalt in Lavallestraat en Vlasstraat wordt hersteld",
-   "link": "https://www.omroepbrabant.nl/nieuws/6038475/asfalt-in-lavallestraat-en-vlasstraat-wordt-hersteld",
-   "tekst": "11 december 2026 Het asfalt in de Lavallestraat en een deel van de Vlasstraat in Someren wordt dinsdag 15 december plaatselijk hersteld. Op enkele plekken zijn gaten ontstaan door vorst.",
-   "datum": "2026-12-18T14:06:02.343062+00:00",
-   "eerst_gezien": "2026-12-18T14:06:02.343062+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 15:06"
-  },
   "https://www.helmond.nl/1/nieuws/2026/december/ingrijpende-veranderingen-nodig-om-culturele-functie-cacaofabriek-te-behouden": {
    "titel": "Ingrijpende veranderingen nodig om culturele functie Cacaofabriek te behouden",
    "link": "https://www.helmond.nl/1/nieuws/2026/december/ingrijpende-veranderingen-nodig-om-culturele-functie-cacaofabriek-te-behouden",
@@ -4088,91 +4088,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 17:52"
-  },
-  "https://www.deurne.nl/nieuws/uitnodiging-afscheid-burgemeester-greet-buter": {
-   "titel": "Uitnodiging afscheid burgemeester Greet Buter",
-   "link": "https://www.deurne.nl/nieuws/uitnodiging-afscheid-burgemeester-greet-buter",
-   "tekst": "",
-   "datum": "2026-12-21T00:00:00+00:00",
-   "eerst_gezien": "2026-12-21T14:54:16.997915+00:00",
-   "bron": "Gemeente Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "21-12 01:00"
-  },
-  "https://www.deurne.nl/nieuws/deurne-vernieuwt-accommodatiebeleid": {
-   "titel": "Deurne vernieuwt accommodatiebeleid",
-   "link": "https://www.deurne.nl/nieuws/deurne-vernieuwt-accommodatiebeleid",
-   "tekst": "",
-   "datum": "2026-12-18T00:00:00+00:00",
-   "eerst_gezien": "2026-12-18T08:17:27.698049+00:00",
-   "bron": "Gemeente Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 01:00"
-  },
-  "https://www.deurne.nl/nieuws/gemeente-deurne-wil-betere-busverbindingen": {
-   "titel": "Gemeente Deurne wil betere busverbindingen voor alle dorpen",
-   "link": "https://www.deurne.nl/nieuws/gemeente-deurne-wil-betere-busverbindingen",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T15:03:31.507523+00:00",
-   "bron": "Gemeente Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://www.deurne.nl/nieuws/nieuwjaarsmoment": {
-   "titel": "Nieuwjaarsmoment gemeente Deurne bij het IJsfestijn",
-   "link": "https://www.deurne.nl/nieuws/nieuwjaarsmoment",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T13:26:26.993382+00:00",
-   "bron": "Gemeente Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
-  },
-  "https://www.deurne.nl/nieuws/onderhoud-aan-monumentale-gebouwen-op-de-markt": {
-   "titel": "Onderhoud aan monumentale gebouwen op de Markt",
-   "link": "https://www.deurne.nl/nieuws/onderhoud-aan-monumentale-gebouwen-op-de-markt",
-   "tekst": "",
-   "datum": "2026-12-17T00:00:00+00:00",
-   "eerst_gezien": "2026-12-17T13:46:01.735152+00:00",
-   "bron": "Gemeente Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 01:00"
   },
   "https://www.asten.nl/nieuws/artikel/een-inkijkje-in-het-werkleven-van-de-burgemeester-2": {
    "titel": "Blog 41: Een inkijkje in het werkleven van de burgemeester",
@@ -5789,6 +5704,23 @@
    "prio": false,
    "tijd": "16-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108984715/nieuwtje-dit-komt-in-het-voormalige-pand-van-ijssalon-nemanja.html": {
+   "titel": "Nieuwtje! Dit komt in het voormalige pand van ijssalon Nemanja.",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108984715/nieuwtje-dit-komt-in-het-voormalige-pand-van-ijssalon-nemanja.html",
+   "tekst": "",
+   "datum": "2026-12-22T09:19:04+00:00",
+   "eerst_gezien": "2026-12-22T09:20:52.827226+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "22-12 10:19"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108984580/asml-reageert-op-amerikaanse-anti-asml-wet-aandeel-ruim-2-procent-gedaald.html": {
    "titel": "ASML reageert op Amerikaanse `anti-ASML-wet`, aandeel ruim 2 procent gedaald",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108984580/asml-reageert-op-amerikaanse-anti-asml-wet-aandeel-ruim-2-procent-gedaald.html",
@@ -5801,7 +5733,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "22-12 10:01"
@@ -5818,7 +5750,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "22-12 09:49"
@@ -6043,38 +5975,6 @@
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108981459/motorrijder-gaat-ervandoor-als-handhavers-hem-stopteken-geven-in-helmond-andere-weggebruikers-in-gevaar.html",
    "tekst": "",
    "datum": "2026-12-21T22:29:05+00:00",
-   "eerst_gezien": "2026-12-21T22:29:49.073324+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108980766/cacaofabriek-kan-zo-niet-verder-gemeente-trekt-13-miljoen-euro-uit.html": {
-   "titel": "Cacaofabriek kan zo niet verder: gemeente trekt 1,3 miljoen euro uit",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108980766/cacaofabriek-kan-zo-niet-verder-gemeente-trekt-13-miljoen-euro-uit.html",
-   "tekst": "De gemeente Helmond trekt de portemonnee om de Cacaofabriek overeind te houden. Er wordt maximaal 1,3 miljoen euro uitgetrokken om de financiële...",
-   "datum": "2026-12-21T22:17:07+00:00",
-   "eerst_gezien": "2026-12-21T22:29:49.073324+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108980726/motorrijder-vlucht-voor-politie-en-blijkt-flink-onder-invloed.html": {
-   "titel": "Motorrijder vlucht voor politie en blijkt flink onder invloed",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108980726/motorrijder-vlucht-voor-politie-en-blijkt-flink-onder-invloed.html",
-   "tekst": "Een motorrijder is zondag zijn rijbewijs kwijtgeraakt in Helmond nadat hij ervandoor ging toen de politie hem wilde controleren. Tijdens...",
-   "datum": "2026-12-21T22:17:04+00:00",
    "eerst_gezien": "2026-12-21T22:29:49.073324+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
@@ -6666,7 +6566,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "22-12 09:53"
@@ -7044,6 +6944,140 @@
    "dagen": 2,
    "prio": false,
    "tijd": "21-12 13:17"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6038475/asfalt-in-lavallestraat-en-vlasstraat-wordt-hersteld": {
+   "titel": "Asfalt in Lavallestraat en Vlasstraat wordt hersteld",
+   "link": "https://www.omroepbrabant.nl/nieuws/6038475/asfalt-in-lavallestraat-en-vlasstraat-wordt-hersteld",
+   "tekst": "11 december 2026 Het asfalt in de Lavallestraat en een deel van de Vlasstraat in Someren wordt dinsdag 15 december plaatselijk hersteld. Op enkele plekken zijn gaten ontstaan door vorst.",
+   "datum": "2026-12-18T14:06:02.343062+00:00",
+   "eerst_gezien": "2026-12-18T14:06:02.343062+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 15:06"
+  },
+  "https://www.deurne.nl/nieuws/uitnodiging-afscheid-burgemeester-greet-buter": {
+   "titel": "Uitnodiging afscheid burgemeester Greet Buter",
+   "link": "https://www.deurne.nl/nieuws/uitnodiging-afscheid-burgemeester-greet-buter",
+   "tekst": "",
+   "datum": "2026-12-21T00:00:00+00:00",
+   "eerst_gezien": "2026-12-21T14:54:16.997915+00:00",
+   "bron": "Gemeente Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "21-12 01:00"
+  },
+  "https://www.deurne.nl/nieuws/deurne-vernieuwt-accommodatiebeleid": {
+   "titel": "Deurne vernieuwt accommodatiebeleid",
+   "link": "https://www.deurne.nl/nieuws/deurne-vernieuwt-accommodatiebeleid",
+   "tekst": "",
+   "datum": "2026-12-18T00:00:00+00:00",
+   "eerst_gezien": "2026-12-18T08:17:27.698049+00:00",
+   "bron": "Gemeente Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "18-12 01:00"
+  },
+  "https://www.deurne.nl/nieuws/gemeente-deurne-wil-betere-busverbindingen": {
+   "titel": "Gemeente Deurne wil betere busverbindingen voor alle dorpen",
+   "link": "https://www.deurne.nl/nieuws/gemeente-deurne-wil-betere-busverbindingen",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T15:03:31.507523+00:00",
+   "bron": "Gemeente Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://www.deurne.nl/nieuws/nieuwjaarsmoment": {
+   "titel": "Nieuwjaarsmoment gemeente Deurne bij het IJsfestijn",
+   "link": "https://www.deurne.nl/nieuws/nieuwjaarsmoment",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T13:26:26.993382+00:00",
+   "bron": "Gemeente Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://www.deurne.nl/nieuws/onderhoud-aan-monumentale-gebouwen-op-de-markt": {
+   "titel": "Onderhoud aan monumentale gebouwen op de Markt",
+   "link": "https://www.deurne.nl/nieuws/onderhoud-aan-monumentale-gebouwen-op-de-markt",
+   "tekst": "",
+   "datum": "2026-12-17T00:00:00+00:00",
+   "eerst_gezien": "2026-12-17T13:46:01.735152+00:00",
+   "bron": "Gemeente Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "17-12 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108980766/cacaofabriek-kan-zo-niet-verder-gemeente-trekt-13-miljoen-euro-uit.html": {
+   "titel": "Cacaofabriek kan zo niet verder: gemeente trekt 1,3 miljoen euro uit",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108980766/cacaofabriek-kan-zo-niet-verder-gemeente-trekt-13-miljoen-euro-uit.html",
+   "tekst": "De gemeente Helmond trekt de portemonnee om de Cacaofabriek overeind te houden. Er wordt maximaal 1,3 miljoen euro uitgetrokken om de financiële...",
+   "datum": "2026-12-21T22:17:07+00:00",
+   "eerst_gezien": "2026-12-21T22:29:49.073324+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108980726/motorrijder-vlucht-voor-politie-en-blijkt-flink-onder-invloed.html": {
+   "titel": "Motorrijder vlucht voor politie en blijkt flink onder invloed",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108980726/motorrijder-vlucht-voor-politie-en-blijkt-flink-onder-invloed.html",
+   "tekst": "Een motorrijder is zondag zijn rijbewijs kwijtgeraakt in Helmond nadat hij ervandoor ging toen de politie hem wilde controleren. Tijdens...",
+   "datum": "2026-12-21T22:17:04+00:00",
+   "eerst_gezien": "2026-12-21T22:29:49.073324+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#211226131340ongevalwegvervoerletsela50rehelmond7972tsonenbre": {
    "titel": "Ongeval wegvervoer letsel A50 Re - Helmond 7 97,2 t Son en Breugel",
@@ -9984,57 +10018,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#201226101327a2astenrit151925": {
-   "titel": "A2 Asten Rit: 151925",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226101327a2astenrit151925",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-20T10:13:27+01:00",
-   "eerst_gezien": "2026-12-20T09:29:33.743734+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "20-12 10:13"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#201226101231a2helmondrit151923": {
-   "titel": "A2 Helmond Rit: 151923",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226101231a2helmondrit151923",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-20T10:12:31+01:00",
-   "eerst_gezien": "2026-12-20T09:29:33.743734+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "20-12 10:12"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#201226100210a2helmondrit151919": {
-   "titel": "A2 Helmond Rit: 151919",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226100210a2helmondrit151919",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-20T10:02:10+01:00",
-   "eerst_gezien": "2026-12-20T09:09:02.601756+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "20-12 10:02"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108968235/laarbeekse-nep-handhaver-63-zet-online-aan-tot-vuurwerk-afsteken-en-wordt-opgepakt.html": {
    "titel": "Laarbeekse nep-handhaver (63) zet online aan tot vuurwerk afsteken en wordt opgepakt",
@@ -19738,23 +19721,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108913520/turkse-arbeidsmigratie-krijgt-een-warm-podium-in-eindhoven-verhalen-over-familie-en-gastvrijheid-in-hosgeldin.html": {
-   "titel": "Turkse arbeidsmigratie krijgt een warm podium in Eindhoven: verhalen over familie en gastvrijheid in Hoşgeldin",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108913520/turkse-arbeidsmigratie-krijgt-een-warm-podium-in-eindhoven-verhalen-over-familie-en-gastvrijheid-in-hosgeldin.html",
-   "tekst": "",
-   "datum": "2026-12-15T09:13:26+00:00",
-   "eerst_gezien": "2026-12-15T09:19:45.323047+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 10:13"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108914151/nieuw-soort-gesprekken-moet-wachtlijsten-in-de-ggz-helpen-verkleinen-maar-ook-schulden-en-eenzaamheid-aanpakken.html": {
    "titel": "Nieuw soort gesprekken moet wachtlijsten in de ggz helpen verkleinen, maar ook schulden en eenzaamheid aanpakken",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108914151/nieuw-soort-gesprekken-moet-wachtlijsten-in-de-ggz-helpen-verkleinen-maar-ook-schulden-en-eenzaamheid-aanpakken.html",
@@ -19867,9 +19833,9 @@
    "fout": ""
   },
   "Gemeente Deurne": {
-   "ok": true,
-   "aantal": 5,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   "Gemeente Asten": {
    "ok": true,
@@ -19903,7 +19869,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 18,
+   "aantal": 17,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -19923,7 +19889,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 24,
+   "aantal": 23,
    "fout": ""
   },
   "112Brabant": {
@@ -22943,6 +22909,18 @@
    "gem": [],
    "datum": "2026-12-16"
   },
+  "ECLI:NL:RVS:2017:2271": {
+   "gem": [],
+   "datum": "2017-08-23"
+  },
+  "ECLI:NL:RVS:2017:464": {
+   "gem": [],
+   "datum": "2017-02-22"
+  },
+  "ECLI:NL:RVS:2002:AF2122": {
+   "gem": [],
+   "datum": "2002-12-18"
+  },
   "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
@@ -23307,45 +23285,25 @@
    "gem": [],
    "datum": "2025-02-12"
   },
-  "ECLI:NL:RVS:2025:4133": {
+  "ECLI:NL:RVS:2025:2207": {
    "gem": [],
-   "datum": "2025-08-27"
+   "datum": "2025-05-14"
+  },
+  "ECLI:NL:RVS:2026:3946": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3948": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:3953": {
+   "gem": [],
+   "datum": "2026-07-08"
   },
   "ECLI:NL:RVS:2026:3957": {
    "gem": [],
    "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3958": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:6458": {
-   "gem": [],
-   "datum": "2026-11-06"
-  },
-  "ECLI:NL:RVS:2026:4448": {
-   "gem": [],
-   "datum": "2026-07-29"
-  },
-  "ECLI:NL:RVS:2026:1781": {
-   "gem": [],
-   "datum": "2026-03-26"
-  },
-  "ECLI:NL:RVS:2026:5494": {
-   "gem": [],
-   "datum": "2026-09-16"
-  },
-  "ECLI:NL:RVS:2026:3962": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:3011": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:6025": {
-   "gem": [],
-   "datum": "2026-10-15"
   }
  }
 }
