@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "22-12-2026 21:39",
+ "bijgewerkt": "22-12-2026 21:59",
  "items": {
   "https://ditishelmond.nl/ongeluk-met-drie-autos-op-de-deurneseweg-in-helmond/": {
    "titel": "Ongeluk met drie auto’s op de Deurneseweg in Helmond",
@@ -6515,7 +6515,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "22-12 21:29"
@@ -6532,7 +6532,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "22-12 21:26"
@@ -22644,6 +22644,10 @@
    "gem": [],
    "datum": "2017-08-23"
   },
+  "ECLI:NL:RVS:2017:464": {
+   "gem": [],
+   "datum": "2017-02-22"
+  },
   "ECLI:NL:RVS:2002:AF2122": {
    "gem": [],
    "datum": "2002-12-18"
@@ -22655,6 +22659,10 @@
   "ECLI:NL:RVS:2026:3798": {
    "gem": [],
    "datum": "2026-07-01"
+  },
+  "ECLI:NL:RVS:2026:5732": {
+   "gem": [],
+   "datum": "2026-09-30"
   },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
@@ -22672,17 +22680,29 @@
    "gem": [],
    "datum": "2026-07-22"
   },
+  "ECLI:NL:RVS:2026:602": {
+   "gem": [],
+   "datum": "2026-02-04"
+  },
   "ECLI:NL:RVS:2026:3055": {
    "gem": [],
    "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:2570": {
+   "gem": [],
+   "datum": "2026-05-06"
+  },
+  "ECLI:NL:RVS:2026:1077": {
+   "gem": [],
+   "datum": "2026-02-25"
   },
   "ECLI:NL:RVS:2026:3270": {
    "gem": [],
    "datum": "2026-06-02"
   },
-  "ECLI:NL:RVS:2026:6270": {
+  "ECLI:NL:RVS:2026:193": {
    "gem": [],
-   "datum": "2026-10-29"
+   "datum": "2026-01-14"
   }
  }
 }
