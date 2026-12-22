@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "22-12-2026 19:00",
+ "bijgewerkt": "22-12-2026 19:20",
  "items": {
   "https://ditishelmond.nl/ongeluk-met-drie-autos-op-de-deurneseweg-in-helmond/": {
    "titel": "Ongeluk met drie auto’s op de Deurneseweg in Helmond",
@@ -13,7 +13,7 @@
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "22-12 18:20"
@@ -866,7 +866,7 @@
    ],
    "soort": "omroep Siris",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "datum_bron": true,
@@ -2597,7 +2597,7 @@
   "https://www.omroepbrabant.nl/nieuws/6039293/stroomstoring-in-helmond-oorzaak-en-aantal-adressen-onbekend": {
    "titel": "Stroomstoring in Helmond: oorzaak en aantal adressen onbekend",
    "link": "https://www.omroepbrabant.nl/nieuws/6039293/stroomstoring-in-helmond-oorzaak-en-aantal-adressen-onbekend",
-   "tekst": "woensdag Een stroomstoring in Helmond is woensdagmiddag om tien voor half vier opgelost. Minder dan 25 adressen zaten zonder stroom.",
+   "tekst": "16 december 2026 Een stroomstoring in Helmond is woensdagmiddag om tien voor half vier opgelost. Minder dan 25 adressen zaten zonder stroom.",
    "datum": "2026-12-16T13:10:31.913975+00:00",
    "eerst_gezien": "2026-12-16T13:10:31.913975+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -2623,7 +2623,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "22-12 18:57"
@@ -6530,7 +6530,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "22-12 18:05"
@@ -19247,7 +19247,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 27,
+   "aantal": 26,
    "fout": ""
   },
   "112Brabant": {
@@ -22519,10 +22519,6 @@
    "gem": [],
    "datum": "2007-07-25"
   },
-  "ECLI:NL:RVS:2007:BA4192": {
-   "gem": [],
-   "datum": "2007-05-02"
-  },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
    "datum": "2007-03-28"
@@ -22530,6 +22526,10 @@
   "ECLI:NL:RVS:2007:AZ6376": {
    "gem": [],
    "datum": "2007-01-17"
+  },
+  "ECLI:NL:RVS:2007:BA4192": {
+   "gem": [],
+   "datum": "2007-05-02"
   },
   "ECLI:NL:RVS:2007:BA1122": {
    "gem": [],
@@ -22559,10 +22559,6 @@
    "gem": [],
    "datum": "2007-02-28"
   },
-  "ECLI:NL:RVS:2007:BB6339": {
-   "gem": [],
-   "datum": "2007-10-24"
-  },
   "ECLI:NL:RVS:2007:BB9936": {
    "gem": [],
    "datum": "2007-12-12"
@@ -22570,6 +22566,10 @@
   "ECLI:NL:RVS:2007:BB9494": {
    "gem": [],
    "datum": "2007-12-05"
+  },
+  "ECLI:NL:RVS:2007:BB6339": {
+   "gem": [],
+   "datum": "2007-10-24"
   },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
@@ -22639,6 +22639,10 @@
    "gem": [],
    "datum": "2017-08-23"
   },
+  "ECLI:NL:RVS:2017:464": {
+   "gem": [],
+   "datum": "2017-02-22"
+  },
   "ECLI:NL:RVS:2026:5732": {
    "gem": [],
    "datum": "2026-09-30"
@@ -22651,109 +22655,73 @@
    "gem": [],
    "datum": "2026-10-28"
   },
+  "ECLI:NL:RVS:2026:4265": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
   "ECLI:NL:RVS:2026:2570": {
    "gem": [],
    "datum": "2026-05-06"
   },
-  "ECLI:NL:RVS:2026:193": {
+  "ECLI:NL:RVS:2026:1077": {
    "gem": [],
-   "datum": "2026-01-14"
+   "datum": "2026-02-25"
   },
-  "ECLI:NL:RVS:2026:6452": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6453": {
+  "ECLI:NL:RVS:2026:6260": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6270": {
+  "ECLI:NL:RVS:2026:6307": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6308": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6242": {
    "gem": [],
    "datum": "2026-10-29"
   },
-  "ECLI:NL:RVS:2026:6364": {
+  "ECLI:NL:RVS:2026:6300": {
    "gem": [],
    "datum": "2026-10-30"
   },
-  "ECLI:NL:RVS:2026:6398": {
+  "ECLI:NL:RVS:2026:6393": {
    "gem": [],
    "datum": "2026-11-02"
   },
-  "ECLI:NL:RVS:2026:6483": {
+  "ECLI:NL:RVS:2026:6396": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
+  "ECLI:NL:RVS:2026:6405": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
+  "ECLI:NL:RVS:2026:6492": {
    "gem": [],
    "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:6489": {
+  "ECLI:NL:RVS:2026:6500": {
    "gem": [],
    "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:6325": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:5360": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:1844": {
-   "gem": [],
-   "datum": "2026-04-01"
-  },
-  "ECLI:NL:RVS:2026:3497": {
-   "gem": [],
-   "datum": "2026-06-17"
-  },
-  "ECLI:NL:RVS:2025:4529": {
-   "gem": [],
-   "datum": "2025-09-24"
-  },
-  "ECLI:NL:RVS:2026:2576": {
-   "gem": [],
-   "datum": "2026-05-06"
-  },
-  "ECLI:NL:RVS:2026:1781": {
-   "gem": [],
-   "datum": "2026-03-26"
-  },
-  "ECLI:NL:RVS:2026:5889": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5861": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
-  "ECLI:NL:RVS:2026:6096": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:2820": {
+  "ECLI:NL:RVS:2026:2876": {
    "gem": [],
    "datum": "2026-05-20"
   },
-  "ECLI:NL:RVS:2026:2872": {
+  "ECLI:NL:RVS:2026:2944": {
    "gem": [],
-   "datum": "2026-05-20"
+   "datum": "2026-05-21"
   },
-  "ECLI:NL:RVS:2026:3022": {
+  "ECLI:NL:RVS:2026:5500": {
    "gem": [],
-   "datum": "2026-05-27"
+   "datum": "2026-09-16"
   },
-  "ECLI:NL:RVS:2024:5481": {
+  "ECLI:NL:RVS:2026:5506": {
    "gem": [],
-   "datum": "2024-11-20"
-  },
-  "ECLI:NL:RVS:2026:6114": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
-  "ECLI:NL:RVS:2026:5753": {
-   "gem": [],
-   "datum": "2026-10-01"
-  },
-  "ECLI:NL:RVS:2026:5778": {
-   "gem": [],
-   "datum": "2026-09-30"
+   "datum": "2026-09-16"
   }
  }
 }
