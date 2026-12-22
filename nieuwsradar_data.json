@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "22-12-2026 12:23",
+ "bijgewerkt": "22-12-2026 12:42",
  "items": {
   "https://ditishelmond.nl/motorrijder-vlucht-voor-politie-in-helmond-en-blijkt-onder-invloed/": {
    "titel": "Motorrijder vlucht voor politie in Helmond en blijkt onder invloed",
@@ -867,7 +867,7 @@
    ],
    "soort": "omroep Siris",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "datum_bron": true,
@@ -1809,23 +1809,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "15-12 13:48"
-  },
-  "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65255/michel-lintermans-uit-deurne-kandidaat-voor-waterschap-water-": {
-   "titel": "Michel Lintermans uit Deurne kandidaat voor waterschap Water Natuurlijk Aa en Maas",
-   "link": "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65255/michel-lintermans-uit-deurne-kandidaat-voor-waterschap-water-",
-   "tekst": "DEURNE - Michel Lintermans uit Deurne staat op de kandidatenlijst van Water Natuurlijk Aa en Maas voor de waterschapverkiezingen van 2027. Hij bezet de vijftiende plaats op de lijst, die onlangs is vastgesteld.",
-   "datum": "2026-12-15T12:30:00+01:00",
-   "eerst_gezien": "2026-12-15T11:37:44.877842+00:00",
-   "bron": "Weekblad voor Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "lokale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 12:30"
   },
   "https://www.peelbelangonline.nl/nieuws/algemeen/65443/in-beeld-sfeervolle-eerste-editie-van-kerstmarkt-in-asten": {
    "titel": "In beeld: sfeervolle eerste kerstmarkt in Asten",
@@ -5818,7 +5801,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "22-12 12:13"
@@ -10224,23 +10207,6 @@
    "prio": false,
    "tijd": "20-12 12:44"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#201226122535a2astenrit151968": {
-   "titel": "A2 Asten Rit: 151968",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#201226122535a2astenrit151968",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-20T12:25:35+01:00",
-   "eerst_gezien": "2026-12-20T11:44:01.762829+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "20-12 12:25"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108974174/braziliaanse-moara-41-haalde-haar-zoontje-met-een-playstation-en-een-fiets-over-om-naar-eindhoven-te-gaan.html": {
    "titel": "Braziliaanse Moara (41) haalde haar zoontje met een PlayStation en een fiets over om naar Eindhoven te gaan",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108974174/braziliaanse-moara-41-haalde-haar-zoontje-met-een-playstation-en-een-fiets-over-om-naar-eindhoven-te-gaan.html",
@@ -10714,26 +10680,6 @@
    "datum_bron": true,
    "datum_pogingen": 1,
    "tijd": "15-12 14:21"
-  },
-  "https://siris.nl/nieuws/artikel/wethouder-wocom-en-woonbelang-ondertekenen-afspraken-voor-huisvesting-en-woningbouw": {
-   "titel": "Wethouder, woCom en Woonbelang ondertekenen afspraken voor huisvesting en woningbouw",
-   "link": "https://siris.nl/nieuws/artikel/wethouder-wocom-en-woonbelang-ondertekenen-afspraken-voor-huisvesting-en-woningbouw",
-   "tekst": "",
-   "datum": "2026-12-15T11:23:00+00:00",
-   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
-   "bron": "Siris",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "omroep Siris",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "datum_bron": true,
-   "datum_pogingen": 1,
-   "tijd": "15-12 12:23"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108967129/in-de-achtertuin-van-de-slager-in-lieshout-worden-in-2028-huizen-gebouwd.html": {
    "titel": "In de achtertuin van de slager in Lieshout worden in 2028 huizen gebouwd",
@@ -16388,7 +16334,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "15-12 12:53"
   },
   "https://dmgdeurne.nl/deurnese-gemeenteraad-zegt-unaniem-steun-toe-aan-dmg-bij-vorming-van-toekomstige-streekomroep/": {
    "titel": "Deurnese gemeenteraad zegt unaniem steun toe aan DMG bij vorming van toekomstige streekomroep",
@@ -19690,40 +19637,6 @@
    "prio": false,
    "tijd": "15-12 12:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108914889/bekend-lichtstraatsteegje-in-centrum-van-veghel-na-twee-jaar-weer-open-maar-zonder-ledlampen.html": {
-   "titel": "Bekend `lichtstraatsteegje` in centrum van Veghel na twee jaar weer open, maar zonder ledlampen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108914889/bekend-lichtstraatsteegje-in-centrum-van-veghel-na-twee-jaar-weer-open-maar-zonder-ledlampen.html",
-   "tekst": "",
-   "datum": "2026-12-15T11:31:03+00:00",
-   "eerst_gezien": "2026-12-15T11:37:44.877842+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 12:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108914807/zelfredzaamheid-uit-nood-pa-redt-het-nog-toch.html": {
-   "titel": "Zelfredzaamheid uit nood. Pa redt het nog, toch'",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108914807/zelfredzaamheid-uit-nood-pa-redt-het-nog-toch.html",
-   "tekst": "",
-   "datum": "2026-12-15T11:19:04+00:00",
-   "eerst_gezien": "2026-12-15T11:37:44.877842+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "15-12 12:19"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten": {
    "titel": "Zitting: Dwangsom vanwege zwembad zonder vergunning in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten",
@@ -19760,7 +19673,7 @@
   },
   "Weekblad voor Deurne": {
    "ok": true,
-   "aantal": 25,
+   "aantal": 24,
    "fout": ""
   },
   "Peelbelang": {
@@ -23239,6 +23152,10 @@
    "gem": [],
    "datum": "2026-10-28"
   },
+  "ECLI:NL:RVS:2026:2910": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
   "ECLI:NL:RVS:2026:4265": {
    "gem": [],
    "datum": "2026-07-22"
@@ -23247,19 +23164,39 @@
    "gem": [],
    "datum": "2026-02-04"
   },
+  "ECLI:NL:RVS:2026:3055": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:2570": {
+   "gem": [],
+   "datum": "2026-05-06"
+  },
   "ECLI:NL:RVS:2026:1077": {
    "gem": [],
    "datum": "2026-02-25"
+  },
+  "ECLI:NL:RVS:2026:3270": {
+   "gem": [],
+   "datum": "2026-06-02"
   },
   "ECLI:NL:RVS:2026:193": {
    "gem": [],
    "datum": "2026-01-14"
   },
+  "ECLI:NL:RVS:2026:6451": {
+   "gem": [],
+   "datum": "2026-10-26"
+  },
   "ECLI:NL:RVS:2026:6260": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6453": {
+  "ECLI:NL:RVS:2026:6278": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6306": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -23271,41 +23208,17 @@
    "gem": [],
    "datum": "2026-10-29"
   },
-  "ECLI:NL:RVS:2026:6300": {
-   "gem": [],
-   "datum": "2026-10-30"
-  },
   "ECLI:NL:RVS:2026:6363": {
    "gem": [],
    "datum": "2026-10-30"
   },
-  "ECLI:NL:RVS:2026:6405": {
+  "ECLI:NL:RVS:2026:6364": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6372": {
    "gem": [],
    "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6492": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:3666": {
-   "gem": [],
-   "datum": "2026-06-24"
-  },
-  "ECLI:NL:RVS:2026:6511": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:5953": {
-   "gem": [],
-   "datum": "2026-10-09"
-  },
-  "ECLI:NL:RVS:2026:6002": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:3034": {
-   "gem": [],
-   "datum": "2026-05-27"
   }
  }
 }
