@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "23-12-2026 07:05",
+ "bijgewerkt": "23-12-2026 07:25",
  "items": {
   "https://ditishelmond.nl/update-gewonde-man-gevonden-na-ongeluk-op-deurneseweg/": {
    "titel": "[UPDATE] Gewonde man gevonden na ongeluk op Deurneseweg",
@@ -2050,6 +2050,23 @@
    "prio": false,
    "tijd": "21-12 22:28"
   },
+  "https://www.ed.nl/deurne/alzheimer-cafe-peelland-bespreekt-vrijetijdsbesteding-bij-dementie-in-asten~afab1b4d/": {
+   "titel": "Alzheimer Café Peelland bespreekt vrijetijdsbesteding bij dementie in Asten",
+   "link": "https://www.ed.nl/deurne/alzheimer-cafe-peelland-bespreekt-vrijetijdsbesteding-bij-dementie-in-asten~afab1b4d/",
+   "tekst": "Alzheimer Café Peelland houdt in Asten een bijeenkomst over vrije tijd en activiteiten voor mensen met dementie. Dinsdag 5 januari is Marion Staals-Vermeulen te gast in ’t Kwartier aan de Kerkstraat 10.",
+   "datum": "2026-12-23T06:12:00+00:00",
+   "eerst_gezien": "2026-12-23T06:20:42.366405+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "23-12 07:12"
+  },
   "https://www.ed.nl/deurne/verlichte-tractoren-trekken-voor-tweede-keer-door-deurne~a41f8858/": {
    "titel": "Verlichte tractoren trekken voor tweede keer door Deurne",
    "link": "https://www.ed.nl/deurne/verlichte-tractoren-trekken-voor-tweede-keer-door-deurne~a41f8858/",
@@ -3651,7 +3668,7 @@
   "https://www.omroepbrabant.nl/nieuws/6039302/gemeenschapshuis-de-einder-sluit-tijdelijk-de-deuren": {
    "titel": "Gemeenschapshuis De Einder sluit tijdelijk de deuren",
    "link": "https://www.omroepbrabant.nl/nieuws/6039302/gemeenschapshuis-de-einder-sluit-tijdelijk-de-deuren",
-   "tekst": "woensdag Gemeenschapshuis De Einder is gesloten van 21 december tot en met 3 januari. Vanaf 4 januari is het gemeenschapshuis weer open.",
+   "tekst": "16 december 2026 Gemeenschapshuis De Einder is gesloten van 21 december tot en met 3 januari. Vanaf 4 januari is het gemeenschapshuis weer open.",
    "datum": "2026-12-16T13:28:27.484532+00:00",
    "eerst_gezien": "2026-12-16T13:28:27.484532+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -6196,6 +6213,23 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#231226071125a2somerenrit153174": {
+   "titel": "A2 Someren Rit: 153174",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#231226071125a2somerenrit153174",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-23T07:11:25+01:00",
+   "eerst_gezien": "2026-12-23T06:20:42.366405+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "23-12 07:11"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#231226041117a1helmondrit153155": {
    "titel": "A1 Helmond Rit: 153155",
@@ -19038,7 +19072,7 @@
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 3,
+   "aantal": 4,
    "fout": ""
   },
   "ED Asten": {
@@ -19138,7 +19172,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 34,
+   "aantal": 35,
    "fout": ""
   },
   "112Brabant": {
@@ -22302,13 +22336,13 @@
    "gem": [],
    "datum": "2005-09-21"
   },
-  "ECLI:NL:RVS:2005:AU7970": {
-   "gem": [],
-   "datum": "2005-12-14"
-  },
   "ECLI:NL:RVS:2005:AU1790": {
    "gem": [],
    "datum": "2005-08-31"
+  },
+  "ECLI:NL:RVS:2005:AU7970": {
+   "gem": [],
+   "datum": "2005-12-14"
   },
   "ECLI:NL:RVS:2005:AU5861": {
    "gem": [],
@@ -22330,13 +22364,13 @@
    "gem": [],
    "datum": "2005-06-22"
   },
-  "ECLI:NL:RVS:2005:AS3179": {
-   "gem": [],
-   "datum": "2005-01-19"
-  },
   "ECLI:NL:RVS:2005:AS3899": {
    "gem": [],
    "datum": "2005-01-26"
+  },
+  "ECLI:NL:RVS:2005:AS3179": {
+   "gem": [],
+   "datum": "2005-01-19"
   },
   "ECLI:NL:RVS:2005:AT7993": {
    "gem": [],
@@ -22410,6 +22444,10 @@
    "gem": [],
    "datum": "2007-07-25"
   },
+  "ECLI:NL:RVS:2007:BA4192": {
+   "gem": [],
+   "datum": "2007-05-02"
+  },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
    "datum": "2007-03-28"
@@ -22417,10 +22455,6 @@
   "ECLI:NL:RVS:2007:AZ6376": {
    "gem": [],
    "datum": "2007-01-17"
-  },
-  "ECLI:NL:RVS:2007:BA4192": {
-   "gem": [],
-   "datum": "2007-05-02"
   },
   "ECLI:NL:RVS:2007:BA1122": {
    "gem": [],
@@ -22450,10 +22484,6 @@
    "gem": [],
    "datum": "2007-02-28"
   },
-  "ECLI:NL:RVS:2007:BB9494": {
-   "gem": [],
-   "datum": "2007-12-05"
-  },
   "ECLI:NL:RVS:2007:BB6339": {
    "gem": [],
    "datum": "2007-10-24"
@@ -22461,6 +22491,10 @@
   "ECLI:NL:RVS:2007:BB9936": {
    "gem": [],
    "datum": "2007-12-12"
+  },
+  "ECLI:NL:RVS:2007:BB9494": {
+   "gem": [],
+   "datum": "2007-12-05"
   },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
@@ -22530,10 +22564,6 @@
    "gem": [],
    "datum": "2017-08-23"
   },
-  "ECLI:NL:RVS:2017:464": {
-   "gem": [],
-   "datum": "2017-02-22"
-  },
   "ECLI:NL:RVS:2002:AF2122": {
    "gem": [],
    "datum": "2002-12-18"
@@ -22542,59 +22572,27 @@
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:3798": {
-   "gem": [],
-   "datum": "2026-07-01"
-  },
-  "ECLI:NL:RVS:2026:5732": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
    "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:6357": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:2910": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:4265": {
-   "gem": [],
-   "datum": "2026-07-22"
   },
   "ECLI:NL:RVS:2026:602": {
    "gem": [],
    "datum": "2026-02-04"
   },
-  "ECLI:NL:RVS:2026:3055": {
+  "ECLI:NL:RVS:2026:1077": {
    "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:2570": {
-   "gem": [],
-   "datum": "2026-05-06"
+   "datum": "2026-02-25"
   },
   "ECLI:NL:RVS:2026:3270": {
    "gem": [],
    "datum": "2026-06-02"
   },
-  "ECLI:NL:RVS:2026:6260": {
+  "ECLI:NL:RVS:2026:193": {
    "gem": [],
-   "datum": "2026-10-28"
+   "datum": "2026-01-14"
   },
   "ECLI:NL:RVS:2026:6278": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6307": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6308": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -22602,9 +22600,25 @@
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6453": {
+  "ECLI:NL:RVS:2026:6270": {
    "gem": [],
-   "datum": "2026-10-28"
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6289": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6299": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6372": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
+  "ECLI:NL:RVS:2026:6400": {
+   "gem": [],
+   "datum": "2026-11-02"
   }
  }
 }
