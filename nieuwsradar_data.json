@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "23-12-2026 12:03",
+ "bijgewerkt": "23-12-2026 12:23",
  "items": {
   "https://ditishelmond.nl/speeltuin-helmond-west-krijgt-donatie-voor-nieuw-speeltoestel/": {
    "titel": "Speeltuin Helmond-West krijgt donatie voor nieuw speeltoestel",
@@ -440,7 +440,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 11:52"
@@ -1745,22 +1745,22 @@
    "prio": false,
    "tijd": "17-12 14:09"
   },
-  "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65318/vrijwilligers-planten-700-bomen-bij-dn-vurpeelhoeve": {
-   "titel": "Vrijwilligers planten 700 bomen bij D’n Vurpeelhoeve",
-   "link": "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65318/vrijwilligers-planten-700-bomen-bij-dn-vurpeelhoeve",
-   "tekst": "DEURNE - Bij D'n Vurpeelhoeve aan de Voorpeelweg in Deurne worden zaterdag 19 december ongeveer 700 jonge bomen en struiken geplant. De plantdag stond aanvankelijk gepland voor 28 november, maar werd vanwege de bevroren grond uitgesteld. Wethouder Joan van Rixtel is vanaf 11.30 …",
-   "datum": "2026-12-16T12:15:00+01:00",
-   "eerst_gezien": "2026-12-16T11:33:18.897695+00:00",
-   "bron": "Weekblad voor Deurne",
+  "https://www.peelbelangonline.nl/nieuws/algemeen/65471/eerste-alzheimer-cafe-peelland-van-het-nieuwe-jaar": {
+   "titel": "Eerste Alzheimer Café Peelland van het nieuwe jaar",
+   "link": "https://www.peelbelangonline.nl/nieuws/algemeen/65471/eerste-alzheimer-cafe-peelland-van-het-nieuwe-jaar",
+   "tekst": "ASTEN - Het Alzheimer Café Peelland in Asten opent ook in 2027 weer regelmatig de deuren. De eerste editie staat gepland op dinsdag 5 januari met als thema 'Vrije tijd en activiteiten'.",
+   "datum": "2026-12-23T12:11:00+01:00",
+   "eerst_gezien": "2026-12-23T11:19:12.917066+00:00",
+   "bron": "Peelbelang",
    "gemeenten": [
-    "Deurne"
+    "Asten"
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false,
-   "tijd": "16-12 12:15"
+   "tijd": "23-12 12:11"
   },
   "https://www.peelbelangonline.nl/nieuws/algemeen/65470/schuif-aan-bij-het-nieuws-uit-je-buurt": {
    "titel": "Schuif aan bij het nieuws uit je buurt",
@@ -1774,7 +1774,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 11:49"
@@ -1791,7 +1791,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 11:41"
@@ -1960,11 +1960,12 @@
    "eerst_gezien": "2026-12-23T11:00:27.837209+00:00",
    "bron": "ED Helmond",
    "gemeenten": [
-    "Asten"
+    "Asten",
+    "Helmond"
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 11:00"
@@ -2139,6 +2140,23 @@
    "prio": false,
    "tijd": "22-12 11:05"
   },
+  "https://www.ed.nl/deurne/filmvertoning-love-actually-met-lunch-in-cultuurcentrum-deurne~a79e10d2/": {
+   "titel": "Filmvertoning Love Actually met lunch in Cultuurcentrum Deurne",
+   "link": "https://www.ed.nl/deurne/filmvertoning-love-actually-met-lunch-in-cultuurcentrum-deurne~a79e10d2/",
+   "tekst": "In Cultuurcentrum Deurne is op woensdag 30 december een filmvertoning van de film Love Actually, met na afloop een lunch. Iedereen is welkom om het jaar gezellig af te sluiten.",
+   "datum": "2026-12-23T11:18:36+00:00",
+   "eerst_gezien": "2026-12-23T11:19:12.917066+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "23-12 12:18"
+  },
   "https://www.ed.nl/deurne/afgelopen-week-10-meldingen-van-de-gemeente-over-onder-meer-bouw-in-deurne~a9ec48b9/": {
    "titel": "Afgelopen week 10 meldingen van de gemeente over onder meer bouw in Deurne",
    "link": "https://www.ed.nl/deurne/afgelopen-week-10-meldingen-van-de-gemeente-over-onder-meer-bouw-in-deurne~a9ec48b9/",
@@ -2275,22 +2293,22 @@
    "prio": false,
    "tijd": "22-12 14:05"
   },
-  "https://www.ed.nl/asten/olympia-boys-houdt-winterloop-voor-hardlopers-en-wandelaars-in-ommel~ae194f65/": {
-   "titel": "Olympia Boys houdt Winterloop voor hardlopers en wandelaars in Ommel",
-   "link": "https://www.ed.nl/asten/olympia-boys-houdt-winterloop-voor-hardlopers-en-wandelaars-in-ommel~ae194f65/",
-   "tekst": "Voetbalclub Olympia Boys houdt zondag 24 januari de Winterloop voor hardlopers en wandelaars. De start is op het sportpark aan de Kluisstraat 21 in Ommel.",
-   "datum": "2026-12-22T06:37:00+00:00",
-   "eerst_gezien": "2026-12-22T06:40:42.009819+00:00",
-   "bron": "ED Asten",
+  "https://www.ed.nl/someren/wandeltocht-in-someren-eind-voor-stichting-als-nederland~aa02a9e3/": {
+   "titel": "Wandeltocht in Someren-Eind voor Stichting ALS Nederland",
+   "link": "https://www.ed.nl/someren/wandeltocht-in-someren-eind-voor-stichting-als-nederland~aa02a9e3/",
+   "tekst": "Een wandeltocht in Someren-Eind staat in het teken van geld inzamelen voor Stichting ALS Nederland. Zondag 27 december kunnen deelnemers tussen 9.00 en 11.00 uur starten bij gemeenschapshuis De Einder.",
+   "datum": "2026-12-23T11:07:05+00:00",
+   "eerst_gezien": "2026-12-23T11:19:12.917066+00:00",
+   "bron": "ED Someren",
    "gemeenten": [
-    "Asten"
+    "Someren"
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false,
-   "tijd": "22-12 07:37"
+   "tijd": "23-12 12:07"
   },
   "https://www.ed.nl/someren/afgelopen-week-12-meldingen-van-de-gemeente-over-onder-meer-bouw-in-someren~a514de16/": {
    "titel": "Afgelopen week 12 meldingen van de gemeente over onder meer bouw in Someren",
@@ -5998,6 +6016,23 @@
    "prio": false,
    "tijd": "21-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/108994542/zijn-vader-overleed-toen-johan-12-jaar-was-dus-moest-zijn-moeder-het-bedrijf-overeind-houden-dat-is-haar-gelukt-op-pure.html": {
+   "titel": "Zijn vader overleed toen Johan 12 jaar was, dus moest zijn moeder het bedrijf overeind houden: `Dat is haar gelukt, op pure...",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108994542/zijn-vader-overleed-toen-johan-12-jaar-was-dus-moest-zijn-moeder-het-bedrijf-overeind-houden-dat-is-haar-gelukt-op-pure.html",
+   "tekst": "",
+   "datum": "2026-12-23T11:01:07+00:00",
+   "eerst_gezien": "2026-12-23T11:19:12.917066+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Asten",
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/108994479/duo-filmt-verloederd-vakantiepark-prinsenmeer-verlaten-en-vervallen-maar-gras-is-keurig-gemaaid.html": {
    "titel": "Duo filmt verloederd vakantiepark Prinsenmeer: verlaten en vervallen, maar gras is keurig gemaaid",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108994479/duo-filmt-verloederd-vakantiepark-prinsenmeer-verlaten-en-vervallen-maar-gras-is-keurig-gemaaid.html",
@@ -6010,7 +6045,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -6026,7 +6061,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -6420,22 +6455,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108994523/zijn-vader-overleed-toen-johan-12-jaar-was-dus-moest-zijn-moeder-het-bedrijf-overeind-houden-dat-is-haar-gelukt-op-pure.html": {
-   "titel": "Zijn vader overleed toen Johan 12 jaar was, dus moest zijn moeder het bedrijf overeind houden: `Dat is haar gelukt, op pure...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108994523/zijn-vader-overleed-toen-johan-12-jaar-was-dus-moest-zijn-moeder-het-bedrijf-overeind-houden-dat-is-haar-gelukt-op-pure.html",
-   "tekst": "",
-   "datum": "2026-12-23T10:58:08+00:00",
-   "eerst_gezien": "2026-12-23T11:00:27.837209+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": true,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108992135/twee-keer-in-korte-tijd-ingebroken-bij-jeugdsoos-maar-de-kerstweek-gaat-gewoon-door-we-laten-de-pret-niet-drukken.html": {
    "titel": "Twee keer in korte tijd ingebroken bij jeugdsoos, maar de kerstweek gaat gewoon door: `We laten de pret niet drukken`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108992135/twee-keer-in-korte-tijd-ingebroken-bij-jeugdsoos-maar-de-kerstweek-gaat-gewoon-door-we-laten-de-pret-niet-drukken.html",
@@ -6573,22 +6592,6 @@
    "tekst": "Museum Klok & Peel in Asten maakt zich op voor het meest knusse evenement van het jaar: Museum in Wintersfeer. Veel activiteiten die zich...",
    "datum": "2026-12-20T23:53:03+00:00",
    "eerst_gezien": "2026-12-21T00:02:16.801574+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108969341/astens-mannenkoor-zet-kersttraditie-voort-met-spetterend-optreden.html": {
-   "titel": "Astens Mannenkoor zet kersttraditie voort met spetterend optreden",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108969341/astens-mannenkoor-zet-kersttraditie-voort-met-spetterend-optreden.html",
-   "tekst": "Astens Mannenkoor houdt een traditioneel optreden op tweede kerstdag. De muziekgroep zingt onder begeleiding van Oksana Baljva in de Heilige...",
-   "datum": "2026-12-20T16:53:04+00:00",
-   "eerst_gezien": "2026-12-20T17:02:14.246659+00:00",
    "bron": "Drimble Asten",
    "gemeenten": [
     "Asten"
@@ -6792,107 +6795,22 @@
    "dagen": 7,
    "prio": false
   },
-  "https://112brabant.nl/2026/12/23/video/automobilist-verlaat-ongeval-en-wordt-gewond-in-berm-aangetroffen/": {
-   "titel": "Automobilist verlaat ongeval en wordt gewond in berm aangetroffen",
-   "link": "https://112brabant.nl/2026/12/23/video/automobilist-verlaat-ongeval-en-wordt-gewond-in-berm-aangetroffen/",
-   "tekst": "Op de Deurneseweg tussen Helmond en Deurne zijn opnieuw drie voertuigen met elkaar in botsing gekomen. Het ongeval gebeurde enkele meters van de plek waar eerder een aanrijding plaatsvond. Een van de bestuurders liet zijn auto achter en verliet de plaats van het ongeval.",
-   "datum": "2026-12-23T06:48:03+00:00",
-   "eerst_gezien": "2026-12-23T07:00:58.530368+00:00",
-   "bron": "112Brabant",
-   "gemeenten": [
-    "Helmond",
-    "Deurne"
-   ],
-   "soort": "112-nieuws",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-12 07:48"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655": {
-   "titel": "Bij besluit van 10 augustus 2020 heeft het college van gedeputeerde staten van Noord-Brabant een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante], van 26 november …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:7655",
-   "datum": "2026-12-23T00:00:00+00:00",
-   "eerst_gezien": "2026-12-23T10:00:28.345025+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "23-12 01:00"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7677": {
-   "titel": "Bij besluit van 31 oktober 2023 heeft de raad van de gemeente Asten het bestemmingsplan \"Asten, Prins Bernhardstraat 1, 2022\" vastgesteld. Het bestemmingsplan voorziet in de bouw van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7677",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:7677",
-   "datum": "2026-12-23T00:00:00+00:00",
-   "eerst_gezien": "2026-12-23T10:00:28.345025+00:00",
-   "bron": "Raad van State",
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#231226114837a2astenrit153331": {
+   "titel": "A2 Asten Rit: 153331",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#231226114837a2astenrit153331",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-23T11:48:37+01:00",
+   "eerst_gezien": "2026-12-23T11:19:12.917066+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
    "gemeenten": [
     "Asten"
    ],
-   "soort": "Raad van State",
+   "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
+   "nieuw": true,
+   "dagen": 2,
    "prio": false,
-   "tijd": "23-12 01:00"
-  },
-  "https://dmgdeurne.nl/politie-in-deurne-zwaar-teleurgesteld-over-vernielingen-in-tuinpad-park-denk-eens-na-over-de-gevolgen/": {
-   "titel": "Politie in Deurne zwaar teleurgesteld over vernielingen in Tuinpad Park: ‘Denk eens na over de gevolgen’",
-   "link": "https://dmgdeurne.nl/politie-in-deurne-zwaar-teleurgesteld-over-vernielingen-in-tuinpad-park-denk-eens-na-over-de-gevolgen/",
-   "tekst": "De politie heeft naar aanleiding van het nieuws over de vernielingen in het Deurnese Tuinpad Park laten weten zwaar teleurgesteld te zijn in de vandalen die dit op hun geweten hebben. Het vermoeden bestaat bij de politie dat het gaat om jongeren die de vernielingen hebben …",
-   "datum": "2026-12-19T10:46:16+00:00",
-   "eerst_gezien": "2026-12-19T10:41:12.857915+00:00",
-   "bron": "DMG Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "omroep DMG",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "19-12 11:46"
-  },
-  "https://www.ed.nl/regionale-economie/die-trucks-die-wielen-astenaar-johan-was-op-zijn-tiende-al-verkocht~a860b2ac/": {
-   "titel": "Die trucks, die wielen, Astenaar Johan was op zijn tiende al verkocht",
-   "link": "https://www.ed.nl/regionale-economie/die-trucks-die-wielen-astenaar-johan-was-op-zijn-tiende-al-verkocht~a860b2ac/",
-   "tekst": "Voor traditionele vrachtwagens met schuifzeil kun je bij Van Rijssel in Asten allang niet meer terecht. Maar wil je een aluminium laadbak met een hydraulische kraan erbij, of een andere bijzondere opbouw voor je DAF, Volvo of Scania, dan ziet Johan van Rijssel je graag komen.",
-   "datum": "2026-12-23T10:00:00+00:00",
-   "eerst_gezien": "2026-12-23T10:00:28.345025+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-12 11:00"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108962841/rouwtherapeut-karin-van-tilburg-wil-rouw-en-verlies-toegankelijk-en-in-openheid-bespreken.html": {
-   "titel": "Rouwtherapeut Karin van Tilburg wil rouw en verlies toegankelijk en in openheid bespreken",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108962841/rouwtherapeut-karin-van-tilburg-wil-rouw-en-verlies-toegankelijk-en-in-openheid-bespreken.html",
-   "tekst": "Rouwtherapeut Karin van Tilburg, beter bekend als Natuurlijk Karin, hield gisterenmiddag voor het eerst een Troostmoment. Normaal gesproken...",
-   "datum": "2026-12-19T19:53:03+00:00",
-   "eerst_gezien": "2026-12-19T19:58:55.986951+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
+   "tijd": "23-12 11:48"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#231226111146a2helmondrit153305": {
    "titel": "A2 Helmond Rit: 153305",
@@ -7488,6 +7406,157 @@
    "dagen": 2,
    "prio": false,
    "tijd": "22-12 13:21"
+  },
+  "https://112brabant.nl/2026/12/23/video/automobilist-verlaat-ongeval-en-wordt-gewond-in-berm-aangetroffen/": {
+   "titel": "Automobilist verlaat ongeval en wordt gewond in berm aangetroffen",
+   "link": "https://112brabant.nl/2026/12/23/video/automobilist-verlaat-ongeval-en-wordt-gewond-in-berm-aangetroffen/",
+   "tekst": "Op de Deurneseweg tussen Helmond en Deurne zijn opnieuw drie voertuigen met elkaar in botsing gekomen. Het ongeval gebeurde enkele meters van de plek waar eerder een aanrijding plaatsvond. Een van de bestuurders liet zijn auto achter en verliet de plaats van het ongeval.",
+   "datum": "2026-12-23T06:48:03+00:00",
+   "eerst_gezien": "2026-12-23T07:00:58.530368+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Helmond",
+    "Deurne"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "23-12 07:48"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655": {
+   "titel": "Bij besluit van 10 augustus 2020 heeft het college van gedeputeerde staten van Noord-Brabant een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante], van 26 november …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:7655",
+   "datum": "2026-12-23T00:00:00+00:00",
+   "eerst_gezien": "2026-12-23T10:00:28.345025+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "23-12 01:00"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7677": {
+   "titel": "Bij besluit van 31 oktober 2023 heeft de raad van de gemeente Asten het bestemmingsplan \"Asten, Prins Bernhardstraat 1, 2022\" vastgesteld. Het bestemmingsplan voorziet in de bouw van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7677",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:7677",
+   "datum": "2026-12-23T00:00:00+00:00",
+   "eerst_gezien": "2026-12-23T10:00:28.345025+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "23-12 01:00"
+  },
+  "https://www.ed.nl/asten/olympia-boys-houdt-winterloop-voor-hardlopers-en-wandelaars-in-ommel~ae194f65/": {
+   "titel": "Olympia Boys houdt Winterloop voor hardlopers en wandelaars in Ommel",
+   "link": "https://www.ed.nl/asten/olympia-boys-houdt-winterloop-voor-hardlopers-en-wandelaars-in-ommel~ae194f65/",
+   "tekst": "Voetbalclub Olympia Boys houdt zondag 24 januari de Winterloop voor hardlopers en wandelaars. De start is op het sportpark aan de Kluisstraat 21 in Ommel.",
+   "datum": "2026-12-22T06:37:00+00:00",
+   "eerst_gezien": "2026-12-22T06:40:42.009819+00:00",
+   "bron": "ED Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "22-12 07:37"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108994523/zijn-vader-overleed-toen-johan-12-jaar-was-dus-moest-zijn-moeder-het-bedrijf-overeind-houden-dat-is-haar-gelukt-op-pure.html": {
+   "titel": "Zijn vader overleed toen Johan 12 jaar was, dus moest zijn moeder het bedrijf overeind houden: `Dat is haar gelukt, op pure...",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108994523/zijn-vader-overleed-toen-johan-12-jaar-was-dus-moest-zijn-moeder-het-bedrijf-overeind-houden-dat-is-haar-gelukt-op-pure.html",
+   "tekst": "",
+   "datum": "2026-12-23T10:58:08+00:00",
+   "eerst_gezien": "2026-12-23T11:00:27.837209+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108969341/astens-mannenkoor-zet-kersttraditie-voort-met-spetterend-optreden.html": {
+   "titel": "Astens Mannenkoor zet kersttraditie voort met spetterend optreden",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108969341/astens-mannenkoor-zet-kersttraditie-voort-met-spetterend-optreden.html",
+   "tekst": "Astens Mannenkoor houdt een traditioneel optreden op tweede kerstdag. De muziekgroep zingt onder begeleiding van Oksana Baljva in de Heilige...",
+   "datum": "2026-12-20T16:53:04+00:00",
+   "eerst_gezien": "2026-12-20T17:02:14.246659+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://dmgdeurne.nl/politie-in-deurne-zwaar-teleurgesteld-over-vernielingen-in-tuinpad-park-denk-eens-na-over-de-gevolgen/": {
+   "titel": "Politie in Deurne zwaar teleurgesteld over vernielingen in Tuinpad Park: ‘Denk eens na over de gevolgen’",
+   "link": "https://dmgdeurne.nl/politie-in-deurne-zwaar-teleurgesteld-over-vernielingen-in-tuinpad-park-denk-eens-na-over-de-gevolgen/",
+   "tekst": "De politie heeft naar aanleiding van het nieuws over de vernielingen in het Deurnese Tuinpad Park laten weten zwaar teleurgesteld te zijn in de vandalen die dit op hun geweten hebben. Het vermoeden bestaat bij de politie dat het gaat om jongeren die de vernielingen hebben …",
+   "datum": "2026-12-19T10:46:16+00:00",
+   "eerst_gezien": "2026-12-19T10:41:12.857915+00:00",
+   "bron": "DMG Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "omroep DMG",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "19-12 11:46"
+  },
+  "https://www.ed.nl/regionale-economie/die-trucks-die-wielen-astenaar-johan-was-op-zijn-tiende-al-verkocht~a860b2ac/": {
+   "titel": "Die trucks, die wielen, Astenaar Johan was op zijn tiende al verkocht",
+   "link": "https://www.ed.nl/regionale-economie/die-trucks-die-wielen-astenaar-johan-was-op-zijn-tiende-al-verkocht~a860b2ac/",
+   "tekst": "Voor traditionele vrachtwagens met schuifzeil kun je bij Van Rijssel in Asten allang niet meer terecht. Maar wil je een aluminium laadbak met een hydraulische kraan erbij, of een andere bijzondere opbouw voor je DAF, Volvo of Scania, dan ziet Johan van Rijssel je graag komen.",
+   "datum": "2026-12-23T10:00:00+00:00",
+   "eerst_gezien": "2026-12-23T10:00:28.345025+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "23-12 11:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108962841/rouwtherapeut-karin-van-tilburg-wil-rouw-en-verlies-toegankelijk-en-in-openheid-bespreken.html": {
+   "titel": "Rouwtherapeut Karin van Tilburg wil rouw en verlies toegankelijk en in openheid bespreken",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108962841/rouwtherapeut-karin-van-tilburg-wil-rouw-en-verlies-toegankelijk-en-in-openheid-bespreken.html",
+   "tekst": "Rouwtherapeut Karin van Tilburg, beter bekend als Natuurlijk Karin, hield gisterenmiddag voor het eerst een Troostmoment. Normaal gesproken...",
+   "datum": "2026-12-19T19:53:03+00:00",
+   "eerst_gezien": "2026-12-19T19:58:55.986951+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#221226125525a1helmondrit152874": {
    "titel": "A1 Helmond Rit: 152874",
@@ -19300,23 +19369,6 @@
    "prio": false,
    "tijd": "16-12 12:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108926276/lunch-diner-een-dansje-en-een-sjansje-cafe-katrien-opent-de-deuren-aan-de-kerkstraat.html": {
-   "titel": "Lunch, diner, een dansje en een sjansje: café Katrien opent de deuren aan de Kerkstraat",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108926276/lunch-diner-een-dansje-en-een-sjansje-cafe-katrien-opent-de-deuren-aan-de-kerkstraat.html",
-   "tekst": "",
-   "datum": "2026-12-16T11:13:25+00:00",
-   "eerst_gezien": "2026-12-16T11:33:18.897695+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 12:13"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108928379/een-paalwoning-in-je-kerstboom-marc-en-marion-maken-kerstballen-met-een-helmonds-tintje.html": {
    "titel": "Een paalwoning in je kerstboom: Marc en Marion maken kerstballen met een Helmonds tintje",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108928379/een-paalwoning-in-je-kerstboom-marc-en-marion-maken-kerstballen-met-een-helmonds-tintje.html",
@@ -19401,23 +19453,6 @@
    "prio": false,
    "tijd": "16-12 12:31"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108926178/lunch-diner-een-dansje-en-een-sjansje-cafe-katrien-opent-de-deuren-aan-de-kerkstraat.html": {
-   "titel": "Lunch, diner, een dansje en een sjansje: café Katrien opent de deuren aan de Kerkstraat",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108926178/lunch-diner-een-dansje-en-een-sjansje-cafe-katrien-opent-de-deuren-aan-de-kerkstraat.html",
-   "tekst": "",
-   "datum": "2026-12-16T11:01:06+00:00",
-   "eerst_gezien": "2026-12-16T11:11:49.695762+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 12:01"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten": {
    "titel": "Zitting: Dwangsom vanwege zwembad zonder vergunning in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten",
@@ -19454,12 +19489,12 @@
   },
   "Weekblad voor Deurne": {
    "ok": true,
-   "aantal": 22,
+   "aantal": 21,
    "fout": ""
   },
   "Peelbelang": {
    "ok": true,
-   "aantal": 8,
+   "aantal": 9,
    "fout": ""
   },
   "ED Helmond": {
@@ -19469,17 +19504,17 @@
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 4,
+   "aantal": 5,
    "fout": ""
   },
   "ED Asten": {
    "ok": true,
-   "aantal": 5,
+   "aantal": 4,
    "fout": ""
   },
   "ED Someren": {
    "ok": true,
-   "aantal": 2,
+   "aantal": 3,
    "fout": ""
   },
   "Omroep Brabant": {
@@ -19549,7 +19584,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 15,
+   "aantal": 16,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -19559,7 +19594,7 @@
   },
   "Drimble Asten": {
    "ok": true,
-   "aantal": 11,
+   "aantal": 9,
    "fout": ""
   },
   "Drimble Someren": {
@@ -19569,7 +19604,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 36,
    "fout": ""
   },
   "112Brabant": {
@@ -23657,9 +23692,129 @@
    "gem": [],
    "datum": "2021-05-26"
   },
+  "ECLI:NL:RVS:2009:BH3954": {
+   "gem": [],
+   "datum": "2009-02-25"
+  },
   "ECLI:NL:RVS:2017:2271": {
    "gem": [],
    "datum": "2017-08-23"
+  },
+  "ECLI:NL:RVS:2017:464": {
+   "gem": [],
+   "datum": "2017-02-22"
+  },
+  "ECLI:NL:RVS:2002:AF2122": {
+   "gem": [],
+   "datum": "2002-12-18"
+  },
+  "ECLI:NL:RVS:2026:6322": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:4600": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:6357": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:4265": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:2570": {
+   "gem": [],
+   "datum": "2026-05-06"
+  },
+  "ECLI:NL:RVS:2026:3270": {
+   "gem": [],
+   "datum": "2026-06-02"
+  },
+  "ECLI:NL:RVS:2026:193": {
+   "gem": [],
+   "datum": "2026-01-14"
+  },
+  "ECLI:NL:RVS:2026:6451": {
+   "gem": [],
+   "datum": "2026-10-26"
+  },
+  "ECLI:NL:RVS:2026:6298": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6300": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6364": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6418": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6487": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:6490": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:6493": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:4280": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:5216": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:1844": {
+   "gem": [],
+   "datum": "2026-04-01"
+  },
+  "ECLI:NL:RVS:2026:6504": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:5954": {
+   "gem": [],
+   "datum": "2026-10-09"
+  },
+  "ECLI:NL:RVS:2026:1048": {
+   "gem": [],
+   "datum": "2026-02-25"
+  },
+  "ECLI:NL:RVS:2026:1377": {
+   "gem": [],
+   "datum": "2026-03-11"
+  },
+  "ECLI:NL:RVS:2026:1781": {
+   "gem": [],
+   "datum": "2026-03-26"
+  },
+  "ECLI:NL:RVS:2026:5894": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5953": {
+   "gem": [],
+   "datum": "2026-10-09"
+  },
+  "ECLI:NL:RVS:2026:2823": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:3022": {
+   "gem": [],
+   "datum": "2026-05-27"
   }
  }
 }
