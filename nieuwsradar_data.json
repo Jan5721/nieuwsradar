@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "23-12-2026 01:22",
+ "bijgewerkt": "23-12-2026 01:43",
  "items": {
   "https://ditishelmond.nl/update-gewonde-man-gevonden-na-ongeluk-op-deurneseweg/": {
    "titel": "[UPDATE] Gewonde man gevonden na ongeluk op Deurneseweg",
@@ -5428,7 +5428,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -6197,38 +6197,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108992324/een-stad-als-helmond-laat-de-cacaofabriek-niet-failliet-gaan-al-vindt-forum-voor-democratie-dat-onzin.html": {
-   "titel": "Een stad als Helmond laat de Cacaofabriek niet failliet gaan, al vindt Forum voor Democratie dat onzin",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108992324/een-stad-als-helmond-laat-de-cacaofabriek-niet-failliet-gaan-al-vindt-forum-voor-democratie-dat-onzin.html",
-   "tekst": "",
-   "datum": "2026-12-22T23:42:06+00:00",
-   "eerst_gezien": "2026-12-22T23:56:23.592466+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108988669/esther-50-kan-haar-tranen-niet-tonen-maar-glundert-van-trots-tijdens-zware-missie-van-bas.html": {
-   "titel": "Esther (50) kan haar tranen niet tonen, maar glundert van trots tijdens zware missie van Bas",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108988669/esther-50-kan-haar-tranen-niet-tonen-maar-glundert-van-trots-tijdens-zware-missie-van-bas.html",
-   "tekst": "",
-   "datum": "2026-12-22T19:01:06+00:00",
-   "eerst_gezien": "2026-12-22T19:17:49.543363+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#221226231919a2helmondrit153095": {
    "titel": "A2 Helmond Rit: 153095",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#221226231919a2helmondrit153095",
@@ -6806,6 +6774,38 @@
    "dagen": 2,
    "prio": false,
    "tijd": "22-12 08:26"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108992324/een-stad-als-helmond-laat-de-cacaofabriek-niet-failliet-gaan-al-vindt-forum-voor-democratie-dat-onzin.html": {
+   "titel": "Een stad als Helmond laat de Cacaofabriek niet failliet gaan, al vindt Forum voor Democratie dat onzin",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108992324/een-stad-als-helmond-laat-de-cacaofabriek-niet-failliet-gaan-al-vindt-forum-voor-democratie-dat-onzin.html",
+   "tekst": "",
+   "datum": "2026-12-22T23:42:06+00:00",
+   "eerst_gezien": "2026-12-22T23:56:23.592466+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108988669/esther-50-kan-haar-tranen-niet-tonen-maar-glundert-van-trots-tijdens-zware-missie-van-bas.html": {
+   "titel": "Esther (50) kan haar tranen niet tonen, maar glundert van trots tijdens zware missie van Bas",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108988669/esther-50-kan-haar-tranen-niet-tonen-maar-glundert-van-trots-tijdens-zware-missie-van-bas.html",
+   "tekst": "",
+   "datum": "2026-12-22T19:01:06+00:00",
+   "eerst_gezien": "2026-12-22T19:17:49.543363+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108988631/via-de-modewereld-en-de-frikandellenvlaai-naar-een-bakkerij-in-de-tuin-zo-vindt-carmen-41-rust.html": {
    "titel": "Via de modewereld en de frikandellenvlaai naar een bakkerij in de tuin, zo vindt Carmen (41) rust",
@@ -19207,7 +19207,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 0,
+   "aantal": 34,
    "fout": ""
   },
   "112Brabant": {
@@ -22635,35 +22635,15 @@
    "gem": [],
    "datum": "2026-07-22"
   },
-  "ECLI:NL:RVS:2026:602": {
-   "gem": [],
-   "datum": "2026-02-04"
-  },
-  "ECLI:NL:RVS:2026:3055": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
   "ECLI:NL:RVS:2026:2570": {
    "gem": [],
    "datum": "2026-05-06"
   },
-  "ECLI:NL:RVS:2026:1077": {
+  "ECLI:NL:RVS:2026:193": {
    "gem": [],
-   "datum": "2026-02-25"
-  },
-  "ECLI:NL:RVS:2026:3270": {
-   "gem": [],
-   "datum": "2026-06-02"
-  },
-  "ECLI:NL:RVS:2026:6260": {
-   "gem": [],
-   "datum": "2026-10-28"
+   "datum": "2026-01-14"
   },
   "ECLI:NL:RVS:2026:6306": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6308": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -22671,57 +22651,45 @@
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6453": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6242": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6270": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6289": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6299": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6364": {
-   "gem": [],
-   "datum": "2026-10-30"
-  },
   "ECLI:NL:RVS:2026:6393": {
    "gem": [],
    "datum": "2026-11-02"
   },
-  "ECLI:NL:RVS:2026:6398": {
+  "ECLI:NL:RVS:2026:4995": {
    "gem": [],
-   "datum": "2026-11-02"
+   "datum": "2026-08-26"
   },
-  "ECLI:NL:RVS:2026:6483": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6502": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:5234": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:6227": {
+  "ECLI:NL:RVS:2026:6134": {
    "gem": [],
    "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:5865": {
+  "ECLI:NL:RVS:2026:5889": {
    "gem": [],
    "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:5284": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5288": {
+   "gem": [],
+   "datum": "2026-09-10"
+  },
+  "ECLI:NL:RVS:2026:5516": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5522": {
+   "gem": [],
+   "datum": "2026-09-16"
+  },
+  "ECLI:NL:RVS:2026:5406": {
+   "gem": [],
+   "datum": "2026-09-14"
+  },
+  "ECLI:NL:RVS:2026:5410": {
+   "gem": [],
+   "datum": "2026-09-14"
   }
  }
 }
