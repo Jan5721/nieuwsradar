@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "23-12-2026 10:24",
+ "bijgewerkt": "23-12-2026 10:44",
  "items": {
   "https://ditishelmond.nl/van-asten-tot-helmond-bas-loopt-acht-halve-marathons-voor-huntington/": {
    "titel": "Van Asten tot Helmond: Bas loopt acht halve marathons voor Huntington",
@@ -14,7 +14,7 @@
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 10:10"
@@ -439,7 +439,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 10:17"
@@ -1396,7 +1396,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 10:00"
@@ -1911,7 +1911,7 @@
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 10:00"
@@ -2137,6 +2137,23 @@
    "prio": false,
    "tijd": "21-12 22:28"
   },
+  "https://www.ed.nl/asten/markt-in-asten-vindt-vanaf-januari-plaats-in-even-weken~a1807453/": {
+   "titel": "Markt in Asten vindt vanaf januari plaats in even weken",
+   "link": "https://www.ed.nl/asten/markt-in-asten-vindt-vanaf-januari-plaats-in-even-weken~a1807453/",
+   "tekst": "De tweewekelijkse markt in Asten krijgt vanaf januari een ander weekschema. De markt blijft woensdagochtend van 09.00 tot 12.00 uur op het Burgemeester Ruttenplein.",
+   "datum": "2026-12-23T09:36:00+00:00",
+   "eerst_gezien": "2026-12-23T09:39:58.548448+00:00",
+   "bron": "ED Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "23-12 10:36"
+  },
   "https://www.ed.nl/asten/gemeente-asten-houdt-nieuwjaarsreceptie-voor-inwoners-in-heusden~a4300ccf/": {
    "titel": "Gemeente Asten houdt nieuwjaarsreceptie voor inwoners in Heusden",
    "link": "https://www.ed.nl/asten/gemeente-asten-houdt-nieuwjaarsreceptie-voor-inwoners-in-heusden~a4300ccf/",
@@ -2285,7 +2302,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 10:20"
@@ -2302,7 +2319,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 10:20"
@@ -2319,7 +2336,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 10:20"
@@ -2783,56 +2800,56 @@
    "prio": false,
    "tijd": "21-12 09:57"
   },
-  "https://www.omroepbrabant.nl/nieuws/6040466/gemeente-deurne-wil-grond-aan-bakelseweg-verpachten": {
-   "titel": "Gemeente Deurne wil grond aan Bakelseweg verpachten deurne",
-   "link": "https://www.omroepbrabant.nl/nieuws/6040466/gemeente-deurne-wil-grond-aan-bakelseweg-verpachten",
+  "https://www.omroepbrabant.nl/nieuws/6040632/plan-voor-zes-appartementen-aan-pastoriestraat-in-vlierden-vastgesteld": {
+   "titel": "Plan voor zes appartementen aan Pastoriestraat in Vlierden vastgesteld deurne",
+   "link": "https://www.omroepbrabant.nl/nieuws/6040632/plan-voor-zes-appartementen-aan-pastoriestraat-in-vlierden-vastgesteld",
    "tekst": "",
-   "datum": "2026-12-23T08:40:08.115872+00:00",
-   "eerst_gezien": "2026-12-23T08:40:08.115872+00:00",
+   "datum": "2026-12-23T09:39:58.548448+00:00",
+   "eerst_gezien": "2026-12-23T09:39:58.548448+00:00",
    "bron": "Omroep Brabant lokaal Deurne",
    "gemeenten": [
     "Deurne"
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false,
-   "tijd": "23-12 09:40"
+   "tijd": "23-12 10:39"
   },
-  "https://www.omroepbrabant.nl/nieuws/6040340/voorkeursrecht-gevestigd-in-gebied-kleine-bottel-deurne": {
-   "titel": "Voorkeursrecht gevestigd in gebied Kleine Bottel Deurne deurne",
-   "link": "https://www.omroepbrabant.nl/nieuws/6040340/voorkeursrecht-gevestigd-in-gebied-kleine-bottel-deurne",
+  "https://www.omroepbrabant.nl/nieuws/6040631/vergunning-voor-drie-appartementen-aan-hoofdstraat-in-liessel": {
+   "titel": "Vergunning voor drie appartementen aan Hoofdstraat in Liessel deurne",
+   "link": "https://www.omroepbrabant.nl/nieuws/6040631/vergunning-voor-drie-appartementen-aan-hoofdstraat-in-liessel",
    "tekst": "",
-   "datum": "2026-12-22T09:01:49.298758+00:00",
-   "eerst_gezien": "2026-12-22T09:01:49.298758+00:00",
+   "datum": "2026-12-23T09:39:58.548448+00:00",
+   "eerst_gezien": "2026-12-23T09:39:58.548448+00:00",
    "bron": "Omroep Brabant lokaal Deurne",
    "gemeenten": [
     "Deurne"
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false,
-   "tijd": "22-12 10:01"
+   "tijd": "23-12 10:39"
   },
-  "https://www.omroepbrabant.nl/nieuws/6040339/vergunning-voor-ontsluitingsweg-bij-rijntjesdijk-en-n279": {
-   "titel": "Vergunning voor ontsluitingsweg bij Rijntjesdijk en N279 deurne",
-   "link": "https://www.omroepbrabant.nl/nieuws/6040339/vergunning-voor-ontsluitingsweg-bij-rijntjesdijk-en-n279",
+  "https://www.omroepbrabant.nl/nieuws/6040630/vergunning-voor-woningbouw-in-deurne-verleend": {
+   "titel": "Vergunning voor woningbouw in Deurne verleend deurne",
+   "link": "https://www.omroepbrabant.nl/nieuws/6040630/vergunning-voor-woningbouw-in-deurne-verleend",
    "tekst": "",
-   "datum": "2026-12-22T09:01:49.298758+00:00",
-   "eerst_gezien": "2026-12-22T09:01:49.298758+00:00",
+   "datum": "2026-12-23T09:39:58.548448+00:00",
+   "eerst_gezien": "2026-12-23T09:39:58.548448+00:00",
    "bron": "Omroep Brabant lokaal Deurne",
    "gemeenten": [
     "Deurne"
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false,
-   "tijd": "22-12 10:01"
+   "tijd": "23-12 10:39"
   },
   "https://www.omroepbrabant.nl/nieuws/6039809/vrijwilligers-zeggen-festiviteiten-af-na-vernieling-van-kerstboom-in-deurne": {
    "titel": "Vrijwilligers zeggen festiviteiten af na vernieling van kerstboom in Deurne",
@@ -3016,7 +3033,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 10:20"
@@ -3798,7 +3815,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 10:20"
@@ -5906,7 +5923,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5922,7 +5939,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 10:05"
@@ -5939,7 +5956,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -7271,6 +7288,57 @@
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 07:48"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6040466/gemeente-deurne-wil-grond-aan-bakelseweg-verpachten": {
+   "titel": "Gemeente Deurne wil grond aan Bakelseweg verpachten deurne",
+   "link": "https://www.omroepbrabant.nl/nieuws/6040466/gemeente-deurne-wil-grond-aan-bakelseweg-verpachten",
+   "tekst": "",
+   "datum": "2026-12-23T08:40:08.115872+00:00",
+   "eerst_gezien": "2026-12-23T08:40:08.115872+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "23-12 09:40"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6040340/voorkeursrecht-gevestigd-in-gebied-kleine-bottel-deurne": {
+   "titel": "Voorkeursrecht gevestigd in gebied Kleine Bottel Deurne deurne",
+   "link": "https://www.omroepbrabant.nl/nieuws/6040340/voorkeursrecht-gevestigd-in-gebied-kleine-bottel-deurne",
+   "tekst": "",
+   "datum": "2026-12-22T09:01:49.298758+00:00",
+   "eerst_gezien": "2026-12-22T09:01:49.298758+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "22-12 10:01"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6040339/vergunning-voor-ontsluitingsweg-bij-rijntjesdijk-en-n279": {
+   "titel": "Vergunning voor ontsluitingsweg bij Rijntjesdijk en N279 deurne",
+   "link": "https://www.omroepbrabant.nl/nieuws/6040339/vergunning-voor-ontsluitingsweg-bij-rijntjesdijk-en-n279",
+   "tekst": "",
+   "datum": "2026-12-22T09:01:49.298758+00:00",
+   "eerst_gezien": "2026-12-22T09:01:49.298758+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "22-12 10:01"
   },
   "https://ditishelmond.nl/ilse-van-kraaij-blijft-ook-volgend-jaar-de-stadskunstenaar-van-helmond-verder-bouwen-aan-mijn-projecten/": {
    "titel": "Ilse van Kraaij blijft ook volgend jaar de stadskunstenaar van Helmond: ‘Verder bouwen aan mijn projecten’",
@@ -19368,23 +19436,6 @@
    "prio": false,
    "tijd": "16-12 10:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108925284/schaatsen-of-sleeen-in-helmond-dit-is-het-weerbericht-voor-de-kerstvakantie.html": {
-   "titel": "Schaatsen of sleeën in Helmond' Dit is het weerbericht voor de kerstvakantie",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108925284/schaatsen-of-sleeen-in-helmond-dit-is-het-weerbericht-voor-de-kerstvakantie.html",
-   "tekst": "",
-   "datum": "2026-12-16T09:31:04+00:00",
-   "eerst_gezien": "2026-12-16T09:36:38.770411+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 10:31"
-  },
   "https://www.omroepbrabant.nl/nieuws/6039264/peter-gillis-eist-geld-van-chaleteigenaren-voor-jaar-dat-park-dicht-was": {
    "titel": "Peter Gillis eist geld van chaleteigenaren voor jaar dat park dicht was",
    "link": "https://www.omroepbrabant.nl/nieuws/6039264/peter-gillis-eist-geld-van-chaleteigenaren-voor-jaar-dat-park-dicht-was",
@@ -19418,57 +19469,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 12:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108925283/hard-gewerkt-en-vaak-op-vakantie-frans-en-ine-hebben-al-60-jaar-een-bourgondisch-huwelijk.html": {
-   "titel": "Hard gewerkt en vaak op vakantie; Frans en Ine hebben al 60 jaar een bourgondisch huwelijk",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108925283/hard-gewerkt-en-vaak-op-vakantie-frans-en-ine-hebben-al-60-jaar-een-bourgondisch-huwelijk.html",
-   "tekst": "",
-   "datum": "2026-12-16T09:31:03+00:00",
-   "eerst_gezien": "2026-12-16T09:36:38.770411+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 10:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108925281/laatste-wens-van-toos-82-blijft-onbeantwoord-dochter-adrienne-weet-nog-steeds-niet-of-ze-thuis-mag-blijven-wonen.html": {
-   "titel": "Laatste wens van Toos (82) blijft onbeantwoord; dochter Adriënne weet nog steeds niet of ze thuis mag blijven wonen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108925281/laatste-wens-van-toos-82-blijft-onbeantwoord-dochter-adrienne-weet-nog-steeds-niet-of-ze-thuis-mag-blijven-wonen.html",
-   "tekst": "",
-   "datum": "2026-12-16T09:31:03+00:00",
-   "eerst_gezien": "2026-12-16T09:36:38.770411+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 10:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108925280/kim-anne-en-floor-willen-vastgelopen-jongeren-laten-geloven-in-zichzelf-er-zit-zoveel-potentie-in.html": {
-   "titel": "Kim, Anne en Floor willen vastgelopen jongeren laten geloven in zichzelf: `Er zit zoveel potentie in`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108925280/kim-anne-en-floor-willen-vastgelopen-jongeren-laten-geloven-in-zichzelf-er-zit-zoveel-potentie-in.html",
-   "tekst": "",
-   "datum": "2026-12-16T09:31:03+00:00",
-   "eerst_gezien": "2026-12-16T09:36:38.770411+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 10:31"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108926178/lunch-diner-een-dansje-en-een-sjansje-cafe-katrien-opent-de-deuren-aan-de-kerkstraat.html": {
    "titel": "Lunch, diner, een dansje en een sjansje: café Katrien opent de deuren aan de Kerkstraat",
@@ -19543,7 +19543,7 @@
   },
   "ED Asten": {
    "ok": true,
-   "aantal": 3,
+   "aantal": 4,
    "fout": ""
   },
   "ED Someren": {
@@ -22658,417 +22658,545 @@
    "gem": [],
    "datum": "2026-12-16"
   },
-  "ECLI:NL:RVS:2021:953": {
+  "ECLI:NL:RVS:2026:7394": {
    "gem": [],
-   "datum": "2021-05-04"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2021:1468": {
+  "ECLI:NL:RVS:2026:7550": {
    "gem": [],
-   "datum": "2021-07-07"
+   "datum": "2026-12-21"
   },
-  "ECLI:NL:RVS:2026:4744": {
+  "ECLI:NL:RVS:2026:7533": {
    "gem": [],
-   "datum": "2026-08-12"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2020:738": {
+  "ECLI:NL:RVS:2026:7539": {
    "gem": [],
-   "datum": "2020-03-11"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2022:1109": {
+  "ECLI:NL:RVS:2026:7408": {
    "gem": [],
-   "datum": "2022-04-14"
+   "datum": "2026-12-15"
   },
-  "ECLI:NL:RVS:2022:1440": {
+  "ECLI:NL:RVS:2026:7422": {
    "gem": [],
-   "datum": "2022-05-18"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2023:579": {
+  "ECLI:NL:RVS:2026:7506": {
    "gem": [],
-   "datum": "2023-02-15"
+   "datum": "2026-12-21"
   },
-  "ECLI:NL:RVS:2023:1367": {
+  "ECLI:NL:RVS:2026:7517": {
    "gem": [],
-   "datum": "2023-04-05"
+   "datum": "2026-12-16"
   },
-  "ECLI:NL:RVS:2023:2590": {
+  "ECLI:NL:RVS:2026:7381": {
    "gem": [],
-   "datum": "2023-07-05"
+   "datum": "2026-12-16"
   },
-  "ECLI:NL:RVS:2024:3420": {
+  "ECLI:NL:RVS:2026:7513": {
    "gem": [],
-   "datum": "2024-08-21"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2025:764": {
+  "ECLI:NL:RVS:2026:7582": {
    "gem": [],
-   "datum": "2025-02-26"
+   "datum": "2026-12-21"
   },
-  "ECLI:NL:RVS:2025:3096": {
+  "ECLI:NL:RVS:2026:7549": {
    "gem": [],
-   "datum": "2025-07-09"
+   "datum": "2026-12-21"
   },
-  "ECLI:NL:RVS:2026:4434": {
+  "ECLI:NL:RVS:2026:7406": {
    "gem": [],
-   "datum": "2026-07-29"
+   "datum": "2026-12-15"
   },
-  "ECLI:NL:RVS:2023:981": {
+  "ECLI:NL:RVS:2026:7339": {
    "gem": [],
-   "datum": "2023-03-13"
+   "datum": "2026-12-16"
   },
-  "ECLI:NL:RVS:2026:855": {
+  "ECLI:NL:RVS:2026:7380": {
    "gem": [],
-   "datum": "2026-02-16"
+   "datum": "2026-12-16"
   },
-  "ECLI:NL:RVS:2010:BO8251": {
+  "ECLI:NL:RVS:2026:7432": {
    "gem": [],
-   "datum": "2010-12-22"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2006:AY8514": {
+  "ECLI:NL:RVS:2026:7420": {
    "gem": [],
-   "datum": "2006-09-20"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2006:AZ2778": {
+  "ECLI:NL:RVS:2026:7504": {
    "gem": [],
-   "datum": "2006-11-22"
+   "datum": "2026-12-18"
   },
-  "ECLI:NL:RVS:2006:AV2229": {
+  "ECLI:NL:RVS:2026:7557": {
    "gem": [],
-   "datum": "2006-02-22"
+   "datum": "2026-12-21"
   },
-  "ECLI:NL:RVS:2006:AZ2249": {
-   "gem": [
-    "Deurne"
-   ],
-   "titel": "Bij besluit van 14 maart 2006 heeft verweerder aan [vergunninghouder] een vergunning als bedoeld in artikel 8.4, eerste lid, van de Wet milieubeheer verleend voor een nertsenhouderij, gelegen op het …",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
-   "datum": "2006-11-15"
+  "ECLI:NL:RVS:2026:7427": {
+   "gem": [],
+   "datum": "2026-12-18"
+  },
+  "ECLI:NL:RVS:2026:7424": {
+   "gem": [],
+   "datum": "2026-12-17"
+  },
+  "ECLI:NL:RVS:2026:7542": {
+   "gem": [],
+   "datum": "2026-12-17"
+  },
+  "ECLI:NL:RVS:2026:7516": {
+   "gem": [],
+   "datum": "2026-12-18"
+  },
+  "ECLI:NL:RVS:2026:7510": {
+   "gem": [],
+   "datum": "2026-12-18"
+  },
+  "ECLI:NL:RVS:2026:7409": {
+   "gem": [],
+   "datum": "2026-12-17"
+  },
+  "ECLI:NL:RVS:2026:7437": {
+   "gem": [],
+   "datum": "2026-12-18"
+  },
+  "ECLI:NL:RVS:2026:7386": {
+   "gem": [],
+   "datum": "2026-12-16"
+  },
+  "ECLI:NL:RVS:2026:7374": {
+   "gem": [],
+   "datum": "2026-12-16"
+  },
+  "ECLI:NL:RVS:2026:7518": {
+   "gem": [],
+   "datum": "2026-12-21"
+  },
+  "ECLI:NL:RVS:2026:7395": {
+   "gem": [],
+   "datum": "2026-12-15"
+  },
+  "ECLI:NL:RVS:2026:7515": {
+   "gem": [],
+   "datum": "2026-12-18"
+  },
+  "ECLI:NL:RVS:2026:7376": {
+   "gem": [],
+   "datum": "2026-12-16"
+  },
+  "ECLI:NL:RVS:2026:7412": {
+   "gem": [],
+   "datum": "2026-12-17"
+  },
+  "ECLI:NL:RVS:2026:7421": {
+   "gem": [],
+   "datum": "2026-12-17"
+  },
+  "ECLI:NL:RVS:2026:7407": {
+   "gem": [],
+   "datum": "2026-12-17"
+  },
+  "ECLI:NL:RVS:2026:7418": {
+   "gem": [],
+   "datum": "2026-12-17"
+  },
+  "ECLI:NL:RVS:2026:7431": {
+   "gem": [],
+   "datum": "2026-12-17"
+  },
+  "ECLI:NL:RVS:2026:7545": {
+   "gem": [],
+   "datum": "2026-12-21"
+  },
+  "ECLI:NL:RVS:2026:7430": {
+   "gem": [],
+   "datum": "2026-12-17"
+  },
+  "ECLI:NL:RVS:2026:7501": {
+   "gem": [],
+   "datum": "2026-12-18"
+  },
+  "ECLI:NL:RVS:2026:7499": {
+   "gem": [],
+   "datum": "2026-12-18"
+  },
+  "ECLI:NL:RVS:2026:7392": {
+   "gem": [],
+   "datum": "2026-12-17"
+  },
+  "ECLI:NL:RVS:2026:7404": {
+   "gem": [],
+   "datum": "2026-12-18"
+  },
+  "ECLI:NL:RVS:2026:7382": {
+   "gem": [],
+   "datum": "2026-12-16"
+  },
+  "ECLI:NL:RVS:2026:7355": {
+   "gem": [],
+   "datum": "2026-12-16"
+  },
+  "ECLI:NL:RVS:2026:7512": {
+   "gem": [],
+   "datum": "2026-12-18"
+  },
+  "ECLI:NL:RVS:2026:7522": {
+   "gem": [],
+   "datum": "2026-12-18"
+  },
+  "ECLI:NL:RVS:2026:7361": {
+   "gem": [],
+   "datum": "2026-12-17"
+  },
+  "ECLI:NL:RVS:2026:7405": {
+   "gem": [],
+   "datum": "2026-12-18"
+  },
+  "ECLI:NL:RVS:2026:7524": {
+   "gem": [],
+   "datum": "2026-12-18"
+  },
+  "ECLI:NL:RVS:2026:7523": {
+   "gem": [],
+   "datum": "2026-12-18"
   },
-  "ECLI:NL:RVS:2006:AU9815": {
+  "ECLI:NL:RVS:2026:7411": {
    "gem": [],
-   "datum": "2006-01-18"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2006:AW4013": {
+  "ECLI:NL:RVS:2026:7425": {
    "gem": [],
-   "datum": "2006-04-26"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2006:AX9042": {
+  "ECLI:NL:RVS:2026:7415": {
    "gem": [],
-   "datum": "2006-06-21"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2006:AY8928": {
+  "ECLI:NL:RVS:2026:7413": {
    "gem": [],
-   "datum": "2006-09-27"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2006:AZ4270": {
+  "ECLI:NL:RVS:2026:7507": {
    "gem": [],
-   "datum": "2006-12-13"
+   "datum": "2026-12-18"
   },
-  "ECLI:NL:RVS:2006:AZ5176": {
+  "ECLI:NL:RVS:2026:7434": {
    "gem": [],
-   "datum": "2006-12-27"
+   "datum": "2026-12-18"
   },
-  "ECLI:NL:RVS:2006:AY9851": {
+  "ECLI:NL:RVS:2026:7378": {
    "gem": [],
-   "datum": "2006-10-11"
+   "datum": "2026-12-16"
   },
-  "ECLI:NL:RVS:2006:AY8939": {
+  "ECLI:NL:RVS:2026:7617": {
    "gem": [],
-   "datum": "2006-09-27"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2006:AZ2242": {
+  "ECLI:NL:RVS:2026:7651": {
    "gem": [],
-   "datum": "2006-11-07"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2006:AV3846": {
-   "gem": [
-    "Asten"
-   ],
-   "titel": "Bij besluit van 20 december 2004 heeft verweerder aan appellanten een last onder dwangsom opgelegd wegens het in werking hebben van een veehouderij op het perceel [locatie] te [plaats], gemeente …",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AV3846",
-   "datum": "2006-03-08"
+  "ECLI:NL:RVS:2026:7636": {
+   "gem": [],
+   "datum": "2026-12-23"
+  },
+  "ECLI:NL:RVS:2026:7548": {
+   "gem": [],
+   "datum": "2026-12-21"
+  },
+  "ECLI:NL:RVS:2026:7436": {
+   "gem": [],
+   "datum": "2026-12-16"
   },
-  "ECLI:NL:RVS:2006:AZ0352": {
+  "ECLI:NL:RVS:2026:7527": {
    "gem": [],
-   "datum": "2006-10-18"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2006:AZ0816": {
+  "ECLI:NL:RVS:2026:7428": {
    "gem": [],
-   "datum": "2006-10-25"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2005:AT9715": {
+  "ECLI:NL:RVS:2026:7503": {
    "gem": [],
-   "datum": "2005-07-20"
+   "datum": "2026-12-18"
   },
-  "ECLI:NL:RVS:2005:AS5518": {
+  "ECLI:NL:RVS:2026:7528": {
    "gem": [],
-   "datum": "2005-02-09"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2005:AU2970": {
+  "ECLI:NL:RVS:2026:7397": {
    "gem": [],
-   "datum": "2005-09-21"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2005:AU7970": {
+  "ECLI:NL:RVS:2026:7622": {
    "gem": [],
-   "datum": "2005-12-14"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2005:AU1790": {
+  "ECLI:NL:RVS:2026:7371": {
    "gem": [],
-   "datum": "2005-08-31"
+   "datum": "2026-12-15"
   },
-  "ECLI:NL:RVS:2005:AU5861": {
+  "ECLI:NL:RVS:2026:7388": {
    "gem": [],
-   "datum": "2005-11-09"
+   "datum": "2026-12-16"
   },
-  "ECLI:NL:RVS:2005:AU0427": {
+  "ECLI:NL:RVS:2026:7423": {
    "gem": [],
-   "datum": "2005-08-03"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2005:AU0765": {
+  "ECLI:NL:RVS:2026:7649": {
    "gem": [],
-   "datum": "2005-08-10"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2005:AU3369": {
+  "ECLI:NL:RVS:2026:7547": {
    "gem": [],
-   "datum": "2005-09-28"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2005:AT7992": {
+  "ECLI:NL:RVS:2026:7396": {
    "gem": [],
-   "datum": "2005-06-22"
+   "datum": "2026-12-16"
   },
-  "ECLI:NL:RVS:2005:AS3179": {
+  "ECLI:NL:RVS:2026:7669": {
    "gem": [],
-   "datum": "2005-01-19"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2005:AS3899": {
+  "ECLI:NL:RVS:2026:7662": {
    "gem": [],
-   "datum": "2005-01-26"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2005:AT7993": {
+  "ECLI:NL:RVS:2026:7675": {
    "gem": [],
-   "datum": "2005-06-22"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2005:AU7564": {
+  "ECLI:NL:RVS:2026:7429": {
    "gem": [],
-   "datum": "2005-12-07"
+   "datum": "2026-12-18"
   },
-  "ECLI:NL:RVS:2005:AU7190": {
+  "ECLI:NL:RVS:2026:7433": {
    "gem": [],
-   "datum": "2005-11-30"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2005:AT5667": {
+  "ECLI:NL:RVS:2026:7508": {
    "gem": [],
-   "datum": "2005-05-18"
+   "datum": "2026-12-18"
   },
-  "ECLI:NL:RVS:2005:AU0767": {
+  "ECLI:NL:RVS:2026:7366": {
    "gem": [],
-   "datum": "2005-08-10"
+   "datum": "2026-12-15"
   },
-  "ECLI:NL:RVS:2005:AU5830": {
+  "ECLI:NL:RVS:2026:7521": {
    "gem": [],
-   "datum": "2005-11-01"
+   "datum": "2026-12-18"
   },
-  "ECLI:NL:RVS:2005:AT3242": {
+  "ECLI:NL:RVS:2026:7657": {
    "gem": [],
-   "datum": "2005-04-06"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2005:AU0389": {
+  "ECLI:NL:RVS:2026:7621": {
    "gem": [],
-   "datum": "2005-08-03"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2005:AU7960": {
+  "ECLI:NL:RVS:2026:7648": {
    "gem": [],
-   "datum": "2005-12-14"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2005:AT3270": {
+  "ECLI:NL:RVS:2026:7560": {
    "gem": [],
-   "datum": "2005-04-06"
+   "datum": "2026-12-18"
   },
-  "ECLI:NL:RVS:2005:AT8435": {
+  "ECLI:NL:RVS:2026:7634": {
    "gem": [],
-   "datum": "2005-06-29"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2004:AR7982": {
+  "ECLI:NL:RVS:2026:7540": {
    "gem": [],
-   "datum": "2004-12-22"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2005:AT2798": {
+  "ECLI:NL:RVS:2026:7658": {
    "gem": [],
-   "datum": "2005-03-30"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2007:BB2943": {
+  "ECLI:NL:RVS:2026:7659": {
    "gem": [],
-   "datum": "2007-09-05"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2007:AZ5862": {
+  "ECLI:NL:RVS:2026:7642": {
    "gem": [],
-   "datum": "2007-01-10"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2007:BA7615": {
+  "ECLI:NL:RVS:2026:7650": {
    "gem": [],
-   "datum": "2007-06-20"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2007:BC1391": {
+  "ECLI:NL:RVS:2026:7529": {
    "gem": [],
-   "datum": "2007-12-21"
+   "datum": "2026-12-18"
   },
-  "ECLI:NL:RVS:2007:BB0364": {
+  "ECLI:NL:RVS:2026:7639": {
    "gem": [],
-   "datum": "2007-07-25"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2007:BA1675": {
+  "ECLI:NL:RVS:2026:7569": {
    "gem": [],
-   "datum": "2007-03-28"
+   "datum": "2026-12-18"
   },
-  "ECLI:NL:RVS:2007:AZ6376": {
+  "ECLI:NL:RVS:2026:7623": {
    "gem": [],
-   "datum": "2007-01-17"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2007:BA4192": {
+  "ECLI:NL:RVS:2026:7626": {
    "gem": [],
-   "datum": "2007-05-02"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2007:BA1122": {
+  "ECLI:NL:RVS:2026:7399": {
    "gem": [],
-   "datum": "2007-03-21"
+   "datum": "2026-12-17"
   },
-  "ECLI:NL:RVS:2007:BB9960": {
+  "ECLI:NL:RVS:2026:7661": {
    "gem": [],
-   "datum": "2007-12-12"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2007:BA4148": {
+  "ECLI:NL:RVS:2026:7664": {
    "gem": [],
-   "datum": "2007-05-02"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2007:BB4279": {
+  "ECLI:NL:RVS:2026:7684": {
    "gem": [],
-   "datum": "2007-09-26"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2007:AZ6369": {
+  "ECLI:NL:RVS:2026:7665": {
    "gem": [],
-   "datum": "2007-01-17"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2007:BA0065": {
+  "ECLI:NL:RVS:2026:7646": {
    "gem": [],
-   "datum": "2007-03-07"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2007:AZ9485": {
+  "ECLI:NL:RVS:2026:7619": {
    "gem": [],
-   "datum": "2007-02-28"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2007:BB9494": {
+  "ECLI:NL:RVS:2026:7571": {
    "gem": [],
-   "datum": "2007-12-05"
+   "datum": "2026-12-21"
   },
-  "ECLI:NL:RVS:2007:BB6339": {
+  "ECLI:NL:RVS:2026:7572": {
    "gem": [],
-   "datum": "2007-10-24"
+   "datum": "2026-12-18"
   },
-  "ECLI:NL:RVS:2007:BB9936": {
+  "ECLI:NL:RVS:2026:7645": {
    "gem": [],
-   "datum": "2007-12-12"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2007:BB7330": {
+  "ECLI:NL:RVS:2026:7681": {
    "gem": [],
-   "datum": "2007-11-07"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2003:AF4973": {
+  "ECLI:NL:RVS:2026:7676": {
    "gem": [],
-   "datum": "2003-02-26"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2008:BG8267": {
+  "ECLI:NL:RVS:2026:7541": {
    "gem": [],
-   "datum": "2008-12-24"
+   "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2008:BC3587": {
-   "gem": [
-    "Someren"
-   ],
-   "titel": "Bij besluit van 26 augustus 2005 heeft het college van burgemeester en wethouders van Someren (hierna: het college) aan [wederpartij] bouwvergunning verleend voor het oprichten van een milieusluis en …",
-   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2008:BC3587",
-   "datum": "2008-02-06"
+  "ECLI:NL:RVS:2026:7574": {
+   "gem": [],
+   "datum": "2026-12-18"
+  },
+  "ECLI:NL:RVS:2026:7624": {
+   "gem": [],
+   "datum": "2026-12-23"
+  },
+  "ECLI:NL:RVS:2026:7670": {
+   "gem": [],
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2008:BC8493": {
+  "ECLI:NL:RVS:2026:7644": {
    "gem": [],
-   "datum": "2008-04-02"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2008:BC3039": {
+  "ECLI:NL:RVS:2026:7656": {
    "gem": [],
-   "datum": "2008-01-30"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2008:BC5790": {
+  "ECLI:NL:RVS:2026:7652": {
    "gem": [],
-   "datum": "2008-03-05"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2008:BF2145": {
+  "ECLI:NL:RVS:2026:7632": {
    "gem": [],
-   "datum": "2008-09-24"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2008:BC7643": {
+  "ECLI:NL:RVS:2026:7633": {
    "gem": [],
-   "datum": "2008-03-26"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2009:BI4545": {
+  "ECLI:NL:RVS:2026:7435": {
    "gem": [],
-   "datum": "2009-05-20"
+   "datum": "2026-12-16"
   },
-  "ECLI:NL:RVS:2009:BJ6636": {
+  "ECLI:NL:RVS:2026:7627": {
    "gem": [],
-   "datum": "2009-09-02"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2021:1118": {
+  "ECLI:NL:RVS:2026:7631": {
    "gem": [],
-   "datum": "2021-05-26"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2009:BH3954": {
+  "ECLI:NL:RVS:2026:7667": {
    "gem": [],
-   "datum": "2009-02-25"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2017:2271": {
+  "ECLI:NL:RVS:2026:7663": {
    "gem": [],
-   "datum": "2017-08-23"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2017:464": {
+  "ECLI:NL:RVS:2026:7526": {
    "gem": [],
-   "datum": "2017-02-22"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2002:AF2122": {
+  "ECLI:NL:RVS:2026:7630": {
    "gem": [],
-   "datum": "2002-12-18"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2026:5732": {
+  "ECLI:NL:RVS:2026:7618": {
    "gem": [],
-   "datum": "2026-09-30"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2026:4600": {
+  "ECLI:NL:RVS:2026:7643": {
    "gem": [],
-   "datum": "2026-08-05"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2026:6357": {
+  "ECLI:NL:RVS:2026:7384": {
    "gem": [],
-   "datum": "2026-10-28"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2026:4265": {
+  "ECLI:NL:RVS:2026:7525": {
    "gem": [],
-   "datum": "2026-07-22"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2026:3055": {
+  "ECLI:NL:RVS:2026:7647": {
    "gem": [],
-   "datum": "2026-05-27"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2026:1077": {
+  "ECLI:NL:RVS:2026:7671": {
    "gem": [],
-   "datum": "2026-02-25"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2026:6451": {
+  "ECLI:NL:RVS:2026:7673": {
    "gem": [],
-   "datum": "2026-10-26"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2026:6307": {
+  "ECLI:NL:RVS:2026:7682": {
    "gem": [],
-   "datum": "2026-10-28"
+   "datum": "2026-12-23"
   },
-  "ECLI:NL:RVS:2026:6308": {
+  "ECLI:NL:RVS:2026:7683": {
    "gem": [],
-   "datum": "2026-10-28"
+   "datum": "2026-12-23"
   }
  }
 }
