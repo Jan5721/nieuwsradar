@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "23-12-2026 21:00",
+ "bijgewerkt": "23-12-2026 21:19",
  "items": {
   "https://ditishelmond.nl/nieuwe-regels-voor-geitenhouderijen-op-komst-ook-in-helmond-eerder-zorgen/": {
    "titel": "Nieuwe regels voor geitenhouderijen op komst, ook in Helmond eerder zorgen",
@@ -2804,7 +2804,7 @@
   "https://www.omroepbrabant.nl/nieuws/6039609/nepagent-20-maakt-ouderen-geld-en-sieraden-afhandig-2-jaar-cel": {
    "titel": "Nepagent (20) maakt ouderen geld en sieraden afhandig: 2 jaar cel",
    "link": "https://www.omroepbrabant.nl/nieuws/6039609/nepagent-20-maakt-ouderen-geld-en-sieraden-afhandig-2-jaar-cel",
-   "tekst": "donderdag Een 20-jarige nepagent heeft donderdag twee jaar celstraf gekregen voor het oplichten van ouderen. De man deed zich voor als politieagent en lichtte zo tien mensen op in onder meer Helmond en Geldrop. Ook pleegde hij acht …",
+   "tekst": "17 december 2026 Een 20-jarige nepagent heeft donderdag twee jaar celstraf gekregen voor het oplichten van ouderen. De man deed zich voor als politieagent en lichtte zo tien mensen op in onder meer Helmond en Geldrop. Ook pleegde hij acht …",
    "datum": "2026-12-17T16:21:42.630202+00:00",
    "eerst_gezien": "2026-12-17T16:21:42.630202+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -5889,7 +5889,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 20:49"
@@ -5906,7 +5906,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -7355,40 +7355,6 @@
    "prio": false,
    "tijd": "22-12 17:31"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#221226172817a2helmondrit152994": {
-   "titel": "A2 Helmond Rit: 152994",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#221226172817a2helmondrit152994",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-22T17:28:17+01:00",
-   "eerst_gezien": "2026-12-22T16:37:25.794076+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "22-12 17:28"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#221226171932a2astenrit152991": {
-   "titel": "A2 Asten Rit: 152991",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#221226171932a2astenrit152991",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-22T17:19:32+01:00",
-   "eerst_gezien": "2026-12-22T16:37:25.794076+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "22-12 17:19"
-  },
   "https://112brabant.nl/2026/12/23/video/automobilist-verlaat-ongeval-en-wordt-gewond-in-berm-aangetroffen/": {
    "titel": "Automobilist verlaat ongeval en wordt gewond in berm aangetroffen",
    "link": "https://112brabant.nl/2026/12/23/video/automobilist-verlaat-ongeval-en-wordt-gewond-in-berm-aangetroffen/",
@@ -7440,6 +7406,40 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#221226172817a2helmondrit152994": {
+   "titel": "A2 Helmond Rit: 152994",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#221226172817a2helmondrit152994",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-22T17:28:17+01:00",
+   "eerst_gezien": "2026-12-22T16:37:25.794076+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "22-12 17:28"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#221226171932a2astenrit152991": {
+   "titel": "A2 Asten Rit: 152991",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#221226171932a2astenrit152991",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-22T17:19:32+01:00",
+   "eerst_gezien": "2026-12-22T16:37:25.794076+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "22-12 17:19"
   },
   "https://www.omroepbrabant.nl/nieuws/6036891/waar-kun-je-schaatsen-in-deurne-dit-zijn-alle-ijsbanen-op-een-rij": {
    "titel": "Waar kun je schaatsen in Deurne? Dit zijn alle ijsbanen op een rij",
@@ -10561,23 +10561,6 @@
    "prio": false,
    "tijd": "22-12 12:13"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#211226210150a2somerenrit152598": {
-   "titel": "A2 Someren Rit: 152598",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#211226210150a2somerenrit152598",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-21T21:01:50+01:00",
-   "eerst_gezien": "2026-12-21T20:13:05.685422+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "21-12 21:01"
-  },
   "https://ditishelmond.nl/roel-uit-helmond-pakt-zijn-huis-in-tegen-kou-en-hitte-dat-scheelt-gewoon-een-hoop/": {
    "titel": "Roel uit Helmond pakt zijn huis in tegen kou én hitte: ‘Dat scheelt gewoon een hoop’",
    "link": "https://ditishelmond.nl/roel-uit-helmond-pakt-zijn-huis-in-tegen-kou-en-hitte-dat-scheelt-gewoon-een-hoop/",
@@ -12866,23 +12849,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "21-12 10:16"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6037103/waar-kun-je-schaatsen-in-someren-dit-zijn-alle-ijsbanen-op-een-rij": {
-   "titel": "Waar kun je schaatsen in Someren? Dit zijn alle ijsbanen op een rij",
-   "link": "https://www.omroepbrabant.nl/nieuws/6037103/waar-kun-je-schaatsen-in-someren-dit-zijn-alle-ijsbanen-op-een-rij",
-   "tekst": "9 december 2026 Zodra het gaat vriezen, willen veel Brabanders maar één ding: het ijs op. Maar waar kan je schaatsen in Someren? Van kunstijs tot natuurijs: dit zijn alle schaatsmogelijkheden in Someren, Someren-Eind, Someren-Heide en …",
-   "datum": "2026-12-16T20:10:50.829873+00:00",
-   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 21:10"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108973973/nieuwjaarsduiken-in-de-buurt-van-eindhoven-hier-kun-je-plonzen.html": {
    "titel": "Nieuwjaarsduiken in de buurt van Eindhoven: hier kun je plonzen",
@@ -19083,71 +19049,6 @@
    "prio": false,
    "tijd": "16-12 21:31"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108930795/met-de-auto-naar-school-dat-wordt-betalen-bij-fontys-campus-rachelsmolen-in-eindhoven.html": {
-   "titel": "Met de auto naar school' Dat wordt betalen bij Fontys-campus Rachelsmolen in Eindhoven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108930795/met-de-auto-naar-school-dat-wordt-betalen-bij-fontys-campus-rachelsmolen-in-eindhoven.html",
-   "tekst": "",
-   "datum": "2026-12-16T20:13:26+00:00",
-   "eerst_gezien": "2026-12-16T20:30:49.710674+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108930793/eindhovense-raad-wil-hoogspanningslijn-in-tongelre-onder-de-grond.html": {
-   "titel": "Eindhovense raad wil hoogspanningslijn in Tongelre onder de grond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108930793/eindhovense-raad-wil-hoogspanningslijn-in-tongelre-onder-de-grond.html",
-   "tekst": "",
-   "datum": "2026-12-16T20:13:25+00:00",
-   "eerst_gezien": "2026-12-16T20:30:49.710674+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108930695/nieuw-wijkgebouw-in-rijpelberg-gebruikt-warmtenet-alleen-voor-piek-en-douchewater-leidt-dat-tot-hogere-rekening-voor-andere.html": {
-   "titel": "Nieuw wijkgebouw in Rijpelberg gebruikt warmtenet alleen voor piek en douchewater: leidt dat tot hogere rekening voor andere...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108930695/nieuw-wijkgebouw-in-rijpelberg-gebruikt-warmtenet-alleen-voor-piek-en-douchewater-leidt-dat-tot-hogere-rekening-voor-andere.html",
-   "tekst": "",
-   "datum": "2026-12-16T20:01:05+00:00",
-   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108930694/weekendtips-deze-dingen-doe-je-in-eindhoven-18-20-december.html": {
-   "titel": "Weekendtips: deze dingen doe je in Eindhoven (18-20 december)",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108930694/weekendtips-deze-dingen-doe-je-in-eindhoven-18-20-december.html",
-   "tekst": "",
-   "datum": "2026-12-16T20:01:05+00:00",
-   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 21:01"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108936200/operatie-fietstunnel-onderzoek-op-de-boutenslaan-en-officiele-opening-op-de-limburglaan.html": {
    "titel": "Operatie fietstunnel: onderzoek op de Boutenslaan en officiële opening op de Limburglaan",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108936200/operatie-fietstunnel-onderzoek-op-de-boutenslaan-en-officiele-opening-op-de-limburglaan.html",
@@ -19164,39 +19065,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 07:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108930692/bijna-heel-brabant-kiest-voor-bohemian-rhapsody-in-de-top-2000-behalve-in-deze-vier-gemeenten.html": {
-   "titel": "Bijna heel Brabant kiest voor Bohemian Rhapsody in de Top 2000, behalve in deze vier gemeenten",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108930692/bijna-heel-brabant-kiest-voor-bohemian-rhapsody-in-de-top-2000-behalve-in-deze-vier-gemeenten.html",
-   "tekst": "",
-   "datum": "2026-12-16T20:01:05+00:00",
-   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 21:01"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108930691/altijd-als-lesley-18-optreedt-denkt-hij-aan-zijn-overleden-moeder-zij-zou-niet-willen-dat-ik-stil-bleef-zitten.html": {
-   "titel": "Altijd als Lesley (18) optreedt, denkt hij aan zijn overleden moeder: `Zij zou niet willen dat ik stil bleef zitten`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108930691/altijd-als-lesley-18-optreedt-denkt-hij-aan-zijn-overleden-moeder-zij-zou-niet-willen-dat-ik-stil-bleef-zitten.html",
-   "tekst": "",
-   "datum": "2026-12-16T20:01:05+00:00",
-   "eerst_gezien": "2026-12-16T20:10:50.829873+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108930886/soa-test-nodig-brabantse-ggds-kunnen-voorlopig-niet-helpen-na-mogelijke-hack.html": {
    "titel": "Soa-test nodig' Brabantse GGD`s kunnen voorlopig niet helpen na mogelijke hack",
@@ -19366,7 +19234,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 40,
+   "aantal": 38,
    "fout": ""
   },
   "112Brabant": {
@@ -23238,13 +23106,13 @@
    "gem": [],
    "datum": "2005-09-21"
   },
-  "ECLI:NL:RVS:2005:AU1790": {
-   "gem": [],
-   "datum": "2005-08-31"
-  },
   "ECLI:NL:RVS:2005:AU7970": {
    "gem": [],
    "datum": "2005-12-14"
+  },
+  "ECLI:NL:RVS:2005:AU1790": {
+   "gem": [],
+   "datum": "2005-08-31"
   },
   "ECLI:NL:RVS:2005:AU5861": {
    "gem": [],
@@ -23266,17 +23134,17 @@
    "gem": [],
    "datum": "2005-06-22"
   },
-  "ECLI:NL:RVS:2005:AS3899": {
+  "ECLI:NL:RVS:2005:AT7993": {
    "gem": [],
-   "datum": "2005-01-26"
+   "datum": "2005-06-22"
   },
   "ECLI:NL:RVS:2005:AS3179": {
    "gem": [],
    "datum": "2005-01-19"
   },
-  "ECLI:NL:RVS:2005:AT7993": {
+  "ECLI:NL:RVS:2005:AS3899": {
    "gem": [],
-   "datum": "2005-06-22"
+   "datum": "2005-01-26"
   },
   "ECLI:NL:RVS:2005:AU7564": {
    "gem": [],
@@ -23338,13 +23206,13 @@
    "gem": [],
    "datum": "2007-06-20"
   },
-  "ECLI:NL:RVS:2007:BC1391": {
-   "gem": [],
-   "datum": "2007-12-21"
-  },
   "ECLI:NL:RVS:2007:BB0364": {
    "gem": [],
    "datum": "2007-07-25"
+  },
+  "ECLI:NL:RVS:2007:BC1391": {
+   "gem": [],
+   "datum": "2007-12-21"
   },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
@@ -23386,10 +23254,6 @@
    "gem": [],
    "datum": "2007-02-28"
   },
-  "ECLI:NL:RVS:2007:BB9936": {
-   "gem": [],
-   "datum": "2007-12-12"
-  },
   "ECLI:NL:RVS:2007:BB9494": {
    "gem": [],
    "datum": "2007-12-05"
@@ -23397,6 +23261,10 @@
   "ECLI:NL:RVS:2007:BB6339": {
    "gem": [],
    "datum": "2007-10-24"
+  },
+  "ECLI:NL:RVS:2007:BB9936": {
+   "gem": [],
+   "datum": "2007-12-12"
   },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
