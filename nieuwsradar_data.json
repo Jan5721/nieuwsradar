@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "23-12-2026 18:28",
+ "bijgewerkt": "23-12-2026 18:48",
  "items": {
   "https://ditishelmond.nl/nieuwe-regels-voor-geitenhouderijen-op-komst-ook-in-helmond-eerder-zorgen/": {
    "titel": "Nieuwe regels voor geitenhouderijen op komst, ook in Helmond eerder zorgen",
@@ -2867,23 +2867,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "16-12 21:30"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6039351/helmonders-sjoemelden-met-uitkeringen-en-moeten-alles-terugbetalen-aan-uwv": {
-   "titel": "Helmonders sjoemelden met uitkeringen en moeten alles terugbetalen aan UWV",
-   "link": "https://www.omroepbrabant.nl/nieuws/6039351/helmonders-sjoemelden-met-uitkeringen-en-moeten-alles-terugbetalen-aan-uwv",
-   "tekst": "16 december 2026 Twee mannen en vier vrouwen uit Helmond moeten uitkeringen terugbetalen aan het UWV. De mannen namen de vrouwen zogenaamd in dienst, waarna de vrouwen zich al snel ziekmeldden en een uitkering aanvroegen. Die …",
-   "datum": "2026-12-16T17:37:07.924309+00:00",
-   "eerst_gezien": "2026-12-16T17:37:07.924309+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 18:37"
   },
   "https://www.omroepbrabant.nl/nieuws/6039293/stroomstoring-in-helmond-oorzaak-en-aantal-adressen-onbekend": {
    "titel": "Stroomstoring in Helmond: oorzaak en aantal adressen onbekend",
@@ -6058,7 +6041,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 18:19"
@@ -6892,6 +6875,23 @@
    "prio": false,
    "tijd": "19-12 01:30"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#231226183831a2helmondrit153493": {
+   "titel": "A2 Helmond Rit: 153493",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#231226183831a2helmondrit153493",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-23T18:38:31+01:00",
+   "eerst_gezien": "2026-12-23T17:44:33.765617+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "23-12 18:38"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#231226175256a2helmondrit153483": {
    "titel": "A2 Helmond Rit: 153483",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#231226175256a2helmondrit153483",
@@ -7555,23 +7555,6 @@
    "prio": false,
    "tijd": "22-12 17:19"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#221226161749a1astenrit152967": {
-   "titel": "A1 Asten Rit: 152967",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#221226161749a1astenrit152967",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-22T16:17:49+01:00",
-   "eerst_gezien": "2026-12-22T15:38:04.425933+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "22-12 16:17"
-  },
   "https://112brabant.nl/2026/12/23/video/automobilist-verlaat-ongeval-en-wordt-gewond-in-berm-aangetroffen/": {
    "titel": "Automobilist verlaat ongeval en wordt gewond in berm aangetroffen",
    "link": "https://112brabant.nl/2026/12/23/video/automobilist-verlaat-ongeval-en-wordt-gewond-in-berm-aangetroffen/",
@@ -7623,6 +7606,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#221226161749a1astenrit152967": {
+   "titel": "A1 Asten Rit: 152967",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#221226161749a1astenrit152967",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-22T16:17:49+01:00",
+   "eerst_gezien": "2026-12-22T15:38:04.425933+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "22-12 16:17"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108996241/dit-bijzondere-fenomeen-zie-je-voor-het-eerst-sinds-126-jaar-op-kerstavond-boven-helmond.html": {
    "titel": "Dit bijzondere fenomeen zie je voor het eerst sinds 126 jaar op kerstavond boven Helmond",
@@ -19047,7 +19047,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "16-12 23:17"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108932291/nieuw-wijkgebouw-in-rijpelberg-gebruikt-warmtenet-alleen-voor-piek-en-douchewater-leidt-dat-tot-hogere-rekening-voor-andere.html": {
    "titel": "Nieuw wijkgebouw in Rijpelberg gebruikt warmtenet alleen voor piek en douchewater: leidt dat tot hogere rekening voor andere...",
@@ -19497,40 +19498,6 @@
    "prio": false,
    "tijd": "16-12 18:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108929571/vrouw-22-uit-eindhoven-deelt-06-nummer-van-leeftijdsgenoot-uit-valkenswaard-live-op-tiktok-slachtoffer-platgebeld-dit.html": {
-   "titel": "Vrouw (22) uit Eindhoven deelt 06-nummer van leeftijdsgenoot uit Valkenswaard live op TikTok, slachtoffer platgebeld: `Dit...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108929571/vrouw-22-uit-eindhoven-deelt-06-nummer-van-leeftijdsgenoot-uit-valkenswaard-live-op-tiktok-slachtoffer-platgebeld-dit.html",
-   "tekst": "",
-   "datum": "2026-12-16T17:31:04+00:00",
-   "eerst_gezien": "2026-12-16T17:37:07.924309+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 18:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108929568/eindhoven-sluit-akkoord-over-busstation-met-rijk-en-provincie-251-miljoen-euro-voor-meer-zekerheid.html": {
-   "titel": "Eindhoven sluit akkoord over busstation met Rijk en provincie: 251 miljoen euro voor meer zekerheid",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108929568/eindhoven-sluit-akkoord-over-busstation-met-rijk-en-provincie-251-miljoen-euro-voor-meer-zekerheid.html",
-   "tekst": "",
-   "datum": "2026-12-16T17:31:04+00:00",
-   "eerst_gezien": "2026-12-16T17:37:07.924309+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 18:31"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108930108/waarom-asten-en-someren-een-eigen-winkeltje-wifi-en-extra-veiligheid-regelen-voor-de-asielopvang.html": {
    "titel": "Waarom Asten en Someren een eigen winkeltje, wifi en extra veiligheid regelen voor de asielopvang",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108930108/waarom-asten-en-someren-een-eigen-winkeltje-wifi-en-extra-veiligheid-regelen-voor-de-asielopvang.html",
@@ -19619,7 +19586,7 @@
   },
   "Omroep Brabant lokaal Helmond": {
    "ok": true,
-   "aantal": 29,
+   "aantal": 28,
    "fout": ""
   },
   "Omroep Brabant lokaal Deurne": {
@@ -23751,97 +23718,61 @@
    "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2008:BC3587",
    "datum": "2008-02-06"
   },
-  "ECLI:NL:RVS:2008:BC8493": {
-   "gem": [],
-   "datum": "2008-04-02"
-  },
   "ECLI:NL:RVS:2008:BC3039": {
    "gem": [],
    "datum": "2008-01-30"
-  },
-  "ECLI:NL:RVS:2008:BC5790": {
-   "gem": [],
-   "datum": "2008-03-05"
-  },
-  "ECLI:NL:RVS:2008:BF2145": {
-   "gem": [],
-   "datum": "2008-09-24"
-  },
-  "ECLI:NL:RVS:2008:BC7643": {
-   "gem": [],
-   "datum": "2008-03-26"
   },
   "ECLI:NL:RVS:2009:BI4545": {
    "gem": [],
    "datum": "2009-05-20"
   },
-  "ECLI:NL:RVS:2009:BJ6636": {
-   "gem": [],
-   "datum": "2009-09-02"
-  },
   "ECLI:NL:RVS:2021:888": {
    "gem": [],
    "datum": "2021-04-28"
-  },
-  "ECLI:NL:RVS:2021:1118": {
-   "gem": [],
-   "datum": "2021-05-26"
   },
   "ECLI:NL:RVS:2009:BH3954": {
    "gem": [],
    "datum": "2009-02-25"
   },
-  "ECLI:NL:RVS:2017:2271": {
-   "gem": [],
-   "datum": "2017-08-23"
-  },
-  "ECLI:NL:RVS:2017:464": {
-   "gem": [],
-   "datum": "2017-02-22"
-  },
-  "ECLI:NL:RVS:2002:AF2122": {
-   "gem": [],
-   "datum": "2002-12-18"
-  },
   "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:3798": {
-   "gem": [],
-   "datum": "2026-07-01"
-  },
-  "ECLI:NL:RVS:2026:6357": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:2910": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:602": {
-   "gem": [],
-   "datum": "2026-02-04"
-  },
-  "ECLI:NL:RVS:2026:3055": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:2570": {
-   "gem": [],
-   "datum": "2026-05-06"
-  },
-  "ECLI:NL:RVS:2026:1077": {
-   "gem": [],
-   "datum": "2026-02-25"
-  },
-  "ECLI:NL:RVS:2026:3270": {
-   "gem": [],
-   "datum": "2026-06-02"
-  },
   "ECLI:NL:RVS:2026:193": {
    "gem": [],
    "datum": "2026-01-14"
+  },
+  "ECLI:NL:RVS:2026:6452": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6453": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6394": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
+  "ECLI:NL:RVS:2026:6400": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
+  "ECLI:NL:RVS:2026:6325": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:5360": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:78": {
+   "gem": [],
+   "datum": "2026-01-07"
+  },
+  "ECLI:NL:RVS:2026:5889": {
+   "gem": [],
+   "datum": "2026-10-07"
   }
  }
 }
