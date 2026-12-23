@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "23-12-2026 21:38",
+ "bijgewerkt": "23-12-2026 21:57",
  "items": {
   "https://ditishelmond.nl/nieuwe-regels-voor-geitenhouderijen-op-komst-ook-in-helmond-eerder-zorgen/": {
    "titel": "Nieuwe regels voor geitenhouderijen op komst, ook in Helmond eerder zorgen",
@@ -2770,7 +2770,7 @@
   "https://www.omroepbrabant.nl/nieuws/6039662/helmond-houdt-pfas-verdachte-plekken-in-de-gaten": {
    "titel": "Helmond houdt PFAS-verdachte plekken in de gaten",
    "link": "https://www.omroepbrabant.nl/nieuws/6039662/helmond-houdt-pfas-verdachte-plekken-in-de-gaten",
-   "tekst": "donderdag De gemeente Helmond heeft geen aanwijzingen dat bekende plekken waar mogelijk met PFAS is gewerkt risico’s vormen voor mensen, dieren of planten. De gemeente laat onderzoek doen en houdt bij werkzaamheden en vergunningen rekening …",
+   "tekst": "17 december 2026 De gemeente Helmond heeft geen aanwijzingen dat bekende plekken waar mogelijk met PFAS is gewerkt risico’s vormen voor mensen, dieren of planten. De gemeente laat onderzoek doen en houdt bij werkzaamheden en vergunningen …",
    "datum": "2026-12-17T17:57:18.213585+00:00",
    "eerst_gezien": "2026-12-17T17:57:18.213585+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -2834,6 +2834,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 15:26"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6039369/rapper-kempi-opnieuw-veroordeeld-deze-keer-voor-smaad-en-belaging": {
+   "titel": "Rapper Kempi opnieuw veroordeeld, deze keer voor smaad en belaging",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039369/rapper-kempi-opnieuw-veroordeeld-deze-keer-voor-smaad-en-belaging",
+   "tekst": "16 december 2026 De Helmondse rapper Kempi (40) is woensdag door de rechtbank in Amsterdam veroordeeld tot een taakstraf van 180 uur en een voorwaardelijke gevangenisstraf van twee maanden. Ook moet hij een schadevergoeding van 2500 euro …",
+   "datum": "2026-12-23T20:54:28.702449+00:00",
+   "eerst_gezien": "2026-12-23T20:54:28.702449+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "23-12 21:54"
   },
   "https://www.omroepbrabant.nl/nieuws/6039351/helmonders-sjoemelden-met-uitkeringen-en-moeten-alles-terugbetalen-aan-uwv": {
    "titel": "Helmonders sjoemelden met uitkeringen en moeten alles terugbetalen aan UWV",
@@ -6692,6 +6709,23 @@
    "prio": false,
    "tijd": "19-12 01:30"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#231226214402a1helmondrit153538": {
+   "titel": "A1 Helmond Rit: 153538",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#231226214402a1helmondrit153538",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-23T21:44:02+01:00",
+   "eerst_gezien": "2026-12-23T20:54:28.702449+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "23-12 21:44"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#231226212736a1helmondrit153536": {
    "titel": "A1 Helmond Rit: 153536",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#231226212736a1helmondrit153536",
@@ -6704,7 +6738,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "23-12 21:27"
@@ -19069,7 +19103,7 @@
   },
   "Omroep Brabant lokaal Helmond": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 29,
    "fout": ""
   },
   "Omroep Brabant lokaal Deurne": {
@@ -19149,7 +19183,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 39,
+   "aantal": 40,
    "fout": ""
   },
   "112Brabant": {
@@ -23021,13 +23055,13 @@
    "gem": [],
    "datum": "2005-09-21"
   },
-  "ECLI:NL:RVS:2005:AU1790": {
-   "gem": [],
-   "datum": "2005-08-31"
-  },
   "ECLI:NL:RVS:2005:AU7970": {
    "gem": [],
    "datum": "2005-12-14"
+  },
+  "ECLI:NL:RVS:2005:AU1790": {
+   "gem": [],
+   "datum": "2005-08-31"
   },
   "ECLI:NL:RVS:2005:AU5861": {
    "gem": [],
@@ -23049,17 +23083,17 @@
    "gem": [],
    "datum": "2005-06-22"
   },
-  "ECLI:NL:RVS:2005:AS3899": {
+  "ECLI:NL:RVS:2005:AT7993": {
    "gem": [],
-   "datum": "2005-01-26"
+   "datum": "2005-06-22"
   },
   "ECLI:NL:RVS:2005:AS3179": {
    "gem": [],
    "datum": "2005-01-19"
   },
-  "ECLI:NL:RVS:2005:AT7993": {
+  "ECLI:NL:RVS:2005:AS3899": {
    "gem": [],
-   "datum": "2005-06-22"
+   "datum": "2005-01-26"
   },
   "ECLI:NL:RVS:2005:AU7564": {
    "gem": [],
@@ -23121,17 +23155,13 @@
    "gem": [],
    "datum": "2007-06-20"
   },
-  "ECLI:NL:RVS:2007:BC1391": {
-   "gem": [],
-   "datum": "2007-12-21"
-  },
   "ECLI:NL:RVS:2007:BB0364": {
    "gem": [],
    "datum": "2007-07-25"
   },
-  "ECLI:NL:RVS:2007:BA4192": {
+  "ECLI:NL:RVS:2007:BC1391": {
    "gem": [],
-   "datum": "2007-05-02"
+   "datum": "2007-12-21"
   },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
@@ -23140,6 +23170,10 @@
   "ECLI:NL:RVS:2007:AZ6376": {
    "gem": [],
    "datum": "2007-01-17"
+  },
+  "ECLI:NL:RVS:2007:BA4192": {
+   "gem": [],
+   "datum": "2007-05-02"
   },
   "ECLI:NL:RVS:2007:BA1122": {
    "gem": [],
@@ -23169,6 +23203,10 @@
    "gem": [],
    "datum": "2007-02-28"
   },
+  "ECLI:NL:RVS:2007:BB9494": {
+   "gem": [],
+   "datum": "2007-12-05"
+  },
   "ECLI:NL:RVS:2007:BB6339": {
    "gem": [],
    "datum": "2007-10-24"
@@ -23176,10 +23214,6 @@
   "ECLI:NL:RVS:2007:BB9936": {
    "gem": [],
    "datum": "2007-12-12"
-  },
-  "ECLI:NL:RVS:2007:BB9494": {
-   "gem": [],
-   "datum": "2007-12-05"
   },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
@@ -23205,6 +23239,10 @@
    "gem": [],
    "datum": "2008-04-02"
   },
+  "ECLI:NL:RVS:2008:BC3039": {
+   "gem": [],
+   "datum": "2008-01-30"
+  },
   "ECLI:NL:RVS:2008:BC5790": {
    "gem": [],
    "datum": "2008-03-05"
@@ -23221,13 +23259,9 @@
    "gem": [],
    "datum": "2009-05-20"
   },
-  "ECLI:NL:RVS:2009:BJ6636": {
+  "ECLI:NL:RVS:2021:1118": {
    "gem": [],
-   "datum": "2009-09-02"
-  },
-  "ECLI:NL:RVS:2021:888": {
-   "gem": [],
-   "datum": "2021-04-28"
+   "datum": "2021-05-26"
   },
   "ECLI:NL:RVS:2009:BH3954": {
    "gem": [],
@@ -23240,6 +23274,34 @@
   "ECLI:NL:RVS:2017:464": {
    "gem": [],
    "datum": "2017-02-22"
+  },
+  "ECLI:NL:RVS:2002:AF2122": {
+   "gem": [],
+   "datum": "2002-12-18"
+  },
+  "ECLI:NL:RVS:2026:3798": {
+   "gem": [],
+   "datum": "2026-07-01"
+  },
+  "ECLI:NL:RVS:2026:4600": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:2910": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:602": {
+   "gem": [],
+   "datum": "2026-02-04"
+  },
+  "ECLI:NL:RVS:2026:2570": {
+   "gem": [],
+   "datum": "2026-05-06"
+  },
+  "ECLI:NL:RVS:2026:193": {
+   "gem": [],
+   "datum": "2026-01-14"
   }
  }
 }
