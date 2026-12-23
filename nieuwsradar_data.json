@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "23-12-2026 12:43",
+ "bijgewerkt": "23-12-2026 13:02",
  "items": {
   "https://ditishelmond.nl/speeltuin-helmond-west-krijgt-donatie-voor-nieuw-speeltoestel/": {
    "titel": "Speeltuin Helmond-West krijgt donatie voor nieuw speeltoestel",
@@ -439,7 +439,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 12:28"
@@ -1725,6 +1725,23 @@
    "prio": false,
    "tijd": "17-12 14:09"
   },
+  "https://www.peelbelangonline.nl/nieuws/algemeen/65472/groen-licht-voor-nieuwbouw-blokker-pand-in-asten-waar-hema-zi": {
+   "titel": "Groen licht voor nieuwbouw ‘Blokker-pand’ in Asten waar Hema naartoe wil verhuizen",
+   "link": "https://www.peelbelangonline.nl/nieuws/algemeen/65472/groen-licht-voor-nieuwbouw-blokker-pand-in-asten-waar-hema-zi",
+   "tekst": "ASTEN - Al enkele jaren huist de Hema in Asten noodgedwongen in een tent aan het Koningsplein. Maar de winkel kan uitkijken naar diens beoogde verhuizing. De Raad van State gaf eerder vandaag namelijk groen licht voor de nieuwbouwplannen van het 'Blokker-pand' aan de Prins …",
+   "datum": "2026-12-23T12:46:00+01:00",
+   "eerst_gezien": "2026-12-23T11:58:43.089624+00:00",
+   "bron": "Peelbelang",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "lokale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "23-12 12:46"
+  },
   "https://www.peelbelangonline.nl/nieuws/algemeen/65471/eerste-alzheimer-cafe-peelland-van-het-nieuwe-jaar": {
    "titel": "Eerste Alzheimer Café Peelland van het nieuwe jaar",
    "link": "https://www.peelbelangonline.nl/nieuws/algemeen/65471/eerste-alzheimer-cafe-peelland-van-het-nieuwe-jaar",
@@ -1880,6 +1897,23 @@
    "prio": false,
    "tijd": "17-12 10:52"
   },
+  "https://www.ed.nl/helmond/gestripte-auto-gevonden-in-bossen-bij-stiphout-politie-vermoedt-diefstal~af2d8b89/": {
+   "titel": "Gestripte auto gevonden in bossen bij Stiphout, politie vermoedt diefstal",
+   "link": "https://www.ed.nl/helmond/gestripte-auto-gevonden-in-bossen-bij-stiphout-politie-vermoedt-diefstal~af2d8b89/",
+   "tekst": "In de bossen bij Stiphout is onlangs een gestripte auto gevonden. Het voertuig mist onder meer alle portieren, banden en lampen. De politie vermoedt dat het voertuig ergens is gestolen.",
+   "datum": "2026-12-23T11:32:00+00:00",
+   "eerst_gezien": "2026-12-23T11:38:48.458561+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "23-12 12:32"
+  },
   "https://www.ed.nl/helmond/bijeenkomst-cafe-brein-over-hersenletsel-vindt-plaats-in-helmond~ac24c876/": {
    "titel": "Bijeenkomst Café Brein over hersenletsel vindt plaats in Helmond",
    "link": "https://www.ed.nl/helmond/bijeenkomst-cafe-brein-over-hersenletsel-vindt-plaats-in-helmond~ac24c876/",
@@ -1910,7 +1944,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 11:30"
@@ -2119,23 +2153,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "22-12 11:05"
-  },
-  "https://www.ed.nl/helmond/gestripte-auto-gevonden-in-bossen-bij-stiphout-politie-vermoedt-diefstal~af2d8b89/": {
-   "titel": "Gestripte auto gevonden in bossen bij Stiphout, politie vermoedt diefstal",
-   "link": "https://www.ed.nl/helmond/gestripte-auto-gevonden-in-bossen-bij-stiphout-politie-vermoedt-diefstal~af2d8b89/",
-   "tekst": "In de bossen bij Stiphout is onlangs een gestripte auto gevonden. Het voertuig mist onder meer alle portieren, banden en lampen. De politie vermoedt dat het voertuig ergens is gestolen.",
-   "datum": "2026-12-23T11:32:59+00:00",
-   "eerst_gezien": "2026-12-23T11:38:48.458561+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": true,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-12 12:32"
   },
   "https://www.ed.nl/deurne/filmvertoning-love-actually-met-lunch-in-cultuurcentrum-deurne~a79e10d2/": {
    "titel": "Filmvertoning Love Actually met lunch in Cultuurcentrum Deurne",
@@ -6013,12 +6030,12 @@
    "prio": false,
    "tijd": "21-12 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108994869/verlaten-vakantiepark-prinsenmeer-levert-intrigerende-beelden-op-ingestorte-daken-overwoekerde-paden-en-een-open-slagboom.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/108994990/verlaten-vakantiepark-prinsenmeer-levert-intrigerende-beelden-op-ingestorte-daken-overwoekerde-paden-en-een-open-slagboom.html": {
    "titel": "Verlaten vakantiepark Prinsenmeer levert intrigerende beelden op: ingestorte daken, overwoekerde paden en een open slagboom",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108994869/verlaten-vakantiepark-prinsenmeer-levert-intrigerende-beelden-op-ingestorte-daken-overwoekerde-paden-en-een-open-slagboom.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108994990/verlaten-vakantiepark-prinsenmeer-levert-intrigerende-beelden-op-ingestorte-daken-overwoekerde-paden-en-een-open-slagboom.html",
    "tekst": "",
-   "datum": "2026-12-23T11:31:03+00:00",
-   "eerst_gezien": "2026-12-23T11:38:48.458561+00:00",
+   "datum": "2026-12-23T11:49:08+00:00",
+   "eerst_gezien": "2026-12-23T11:58:43.089624+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -6042,7 +6059,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -6058,7 +6075,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 12:25"
@@ -6264,7 +6281,7 @@
    "tekst": "Op de Deurneseweg (N270) in Helmond zijn dinsdagavond twee auto´s en een bestelbusje op elkaar gebotst. De bestuurder van een van de auto´s...",
    "datum": "2026-12-23T05:17:03+00:00",
    "eerst_gezien": "2026-12-23T05:23:10.294943+00:00",
-   "bron": "Drimble Helmond",
+   "bron": "Drimble Deurne",
    "gemeenten": [
     "Helmond"
    ],
@@ -6821,7 +6838,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "23-12 12:32"
@@ -7438,6 +7455,22 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108994869/verlaten-vakantiepark-prinsenmeer-levert-intrigerende-beelden-op-ingestorte-daken-overwoekerde-paden-en-een-open-slagboom.html": {
+   "titel": "Verlaten vakantiepark Prinsenmeer levert intrigerende beelden op: ingestorte daken, overwoekerde paden en een open slagboom",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108994869/verlaten-vakantiepark-prinsenmeer-levert-intrigerende-beelden-op-ingestorte-daken-overwoekerde-paden-en-een-open-slagboom.html",
+   "tekst": "",
+   "datum": "2026-12-23T11:31:03+00:00",
+   "eerst_gezien": "2026-12-23T11:38:48.458561+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://dmgdeurne.nl/natuurpoort-de-peel-in-deurne-opent-veerkrachtpad-een-plek-voor-rust-natuur-en-ontmoeting/": {
    "titel": "Natuurpoort de Peel in Deurne opent ‘Veerkrachtpad’: ‘Een plek voor rust, natuur en ontmoeting’",
@@ -17144,23 +17177,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108926626/slachtoffer-beschieting-op-snelfietspad-in-nuenen-is-70-jarige-man-uit-someren-dit-is-wat-we-tot-nu-toe-weten.html": {
-   "titel": "Slachtoffer beschieting op snelfietspad in Nuenen is 70-jarige man uit Someren: dit is wat we tot nu toe weten",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108926626/slachtoffer-beschieting-op-snelfietspad-in-nuenen-is-70-jarige-man-uit-someren-dit-is-wat-we-tot-nu-toe-weten.html",
-   "tekst": "",
-   "datum": "2026-12-16T11:49:09+00:00",
-   "eerst_gezien": "2026-12-16T12:12:21.024137+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 12:49"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108941883/eric-61-uit-veldhoven-ziet-gouden-envelop-van-gaston-openschuiven-en-kan-het-niet-geloven.html": {
    "titel": "Eric (61) uit Veldhoven ziet gouden envelop van Gaston openschui­ven en kan het niet geloven",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108941883/eric-61-uit-veldhoven-ziet-gouden-envelop-van-gaston-openschuiven-en-kan-het-niet-geloven.html",
@@ -19366,40 +19382,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108926693/voorstellen-haorendamse-kletsavond-rob-scheepers.html": {
-   "titel": "Voorstellen Haorendamse Kletsavond: Rob Scheepers",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108926693/voorstellen-haorendamse-kletsavond-rob-scheepers.html",
-   "tekst": "Op zaterdag 16 januari om 19.41 uur start de Haorendamse Kletsavond. Graag stelt de organisatie de komende weken de kletsers één...",
-   "datum": "2026-12-16T11:57:07+00:00",
-   "eerst_gezien": "2026-12-16T12:12:21.024137+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 12:57"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108926621/nuenen-vangt-jongeren-op-die-nergens-in-passen-van-de-bank-naar-een-stage.html": {
-   "titel": "Nuenen vangt jongeren op die `nergens in passen`: van de bank naar een stage",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108926621/nuenen-vangt-jongeren-op-die-nergens-in-passen-van-de-bank-naar-een-stage.html",
-   "tekst": "",
-   "datum": "2026-12-16T11:49:08+00:00",
-   "eerst_gezien": "2026-12-16T12:12:21.024137+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 12:49"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108928379/een-paalwoning-in-je-kerstboom-marc-en-marion-maken-kerstballen-met-een-helmonds-tintje.html": {
    "titel": "Een paalwoning in je kerstboom: Marc en Marion maken kerstballen met een Helmonds tintje",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108928379/een-paalwoning-in-je-kerstboom-marc-en-marion-maken-kerstballen-met-een-helmonds-tintje.html",
@@ -19491,17 +19473,17 @@
   },
   "Peelbelang": {
    "ok": true,
-   "aantal": 9,
+   "aantal": 10,
    "fout": ""
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 15,
    "fout": ""
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 6,
+   "aantal": 5,
    "fout": ""
   },
   "ED Asten": {
@@ -19581,12 +19563,12 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 16,
+   "aantal": 15,
    "fout": ""
   },
   "Drimble Deurne": {
    "ok": true,
-   "aantal": 13,
+   "aantal": 14,
    "fout": ""
   },
   "Drimble Asten": {
@@ -23657,6 +23639,10 @@
    "gem": [],
    "datum": "2008-04-02"
   },
+  "ECLI:NL:RVS:2008:BC3039": {
+   "gem": [],
+   "datum": "2008-01-30"
+  },
   "ECLI:NL:RVS:2008:BC5790": {
    "gem": [],
    "datum": "2008-03-05"
@@ -23677,13 +23663,33 @@
    "gem": [],
    "datum": "2009-09-02"
   },
+  "ECLI:NL:RVS:2021:888": {
+   "gem": [],
+   "datum": "2021-04-28"
+  },
+  "ECLI:NL:RVS:2021:1118": {
+   "gem": [],
+   "datum": "2021-05-26"
+  },
+  "ECLI:NL:RVS:2009:BH3954": {
+   "gem": [],
+   "datum": "2009-02-25"
+  },
   "ECLI:NL:RVS:2017:2271": {
    "gem": [],
    "datum": "2017-08-23"
   },
+  "ECLI:NL:RVS:2017:464": {
+   "gem": [],
+   "datum": "2017-02-22"
+  },
   "ECLI:NL:RVS:2002:AF2122": {
    "gem": [],
    "datum": "2002-12-18"
+  },
+  "ECLI:NL:RVS:2026:6322": {
+   "gem": [],
+   "datum": "2026-10-28"
   },
   "ECLI:NL:RVS:2026:3798": {
    "gem": [],
@@ -23693,49 +23699,45 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:4265": {
+  "ECLI:NL:RVS:2026:6357": {
    "gem": [],
-   "datum": "2026-07-22"
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:2910": {
+   "gem": [],
+   "datum": "2026-05-20"
   },
   "ECLI:NL:RVS:2026:602": {
    "gem": [],
    "datum": "2026-02-04"
   },
+  "ECLI:NL:RVS:2026:2570": {
+   "gem": [],
+   "datum": "2026-05-06"
+  },
+  "ECLI:NL:RVS:2026:3270": {
+   "gem": [],
+   "datum": "2026-06-02"
+  },
+  "ECLI:NL:RVS:2026:193": {
+   "gem": [],
+   "datum": "2026-01-14"
+  },
   "ECLI:NL:RVS:2026:6451": {
    "gem": [],
    "datum": "2026-10-26"
   },
-  "ECLI:NL:RVS:2026:6278": {
+  "ECLI:NL:RVS:2026:6260": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6453": {
+  "ECLI:NL:RVS:2026:6306": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6242": {
+  "ECLI:NL:RVS:2026:6307": {
    "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6299": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6418": {
-   "gem": [],
-   "datum": "2026-10-30"
-  },
-  "ECLI:NL:RVS:2026:6400": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:3666": {
-   "gem": [],
-   "datum": "2026-06-24"
-  },
-  "ECLI:NL:RVS:2026:6070": {
-   "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-10-28"
   }
  }
 }
