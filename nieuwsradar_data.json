@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "23-12-2026 21:57",
+ "bijgewerkt": "23-12-2026 22:16",
  "items": {
   "https://ditishelmond.nl/nieuwe-regels-voor-geitenhouderijen-op-komst-ook-in-helmond-eerder-zorgen/": {
    "titel": "Nieuwe regels voor geitenhouderijen op komst, ook in Helmond eerder zorgen",
@@ -2847,7 +2847,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 21:54"
@@ -6721,7 +6721,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "23-12 21:44"
@@ -7372,23 +7372,6 @@
    "prio": false,
    "tijd": "22-12 17:43"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#221226173102ongevalwegvervoerletseln270rehelmondsingelhelmon": {
-   "titel": "Ongeval wegvervoer letsel N270 Re - Helmondsingel Helmond",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#221226173102ongevalwegvervoerletseln270rehelmondsingelhelmon",
-   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
-   "datum": "2026-12-22T17:31:02+01:00",
-   "eerst_gezien": "2026-12-22T16:37:25.794076+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 politie",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "22-12 17:31"
-  },
   "https://112brabant.nl/2026/12/23/video/automobilist-verlaat-ongeval-en-wordt-gewond-in-berm-aangetroffen/": {
    "titel": "Automobilist verlaat ongeval en wordt gewond in berm aangetroffen",
    "link": "https://112brabant.nl/2026/12/23/video/automobilist-verlaat-ongeval-en-wordt-gewond-in-berm-aangetroffen/",
@@ -7440,6 +7423,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#221226173102ongevalwegvervoerletseln270rehelmondsingelhelmon": {
+   "titel": "Ongeval wegvervoer letsel N270 Re - Helmondsingel Helmond",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#221226173102ongevalwegvervoerletseln270rehelmondsingelhelmon",
+   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
+   "datum": "2026-12-22T17:31:02+01:00",
+   "eerst_gezien": "2026-12-22T16:37:25.794076+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 politie",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "22-12 17:31"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#221226172817a2helmondrit152994": {
    "titel": "A2 Helmond Rit: 152994",
@@ -7539,23 +7539,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.omroepbrabant.nl/nieuws/6036899/waar-kun-je-schaatsen-in-asten-dit-zijn-alle-ijsbanen-op-een-rij": {
-   "titel": "Waar kun je schaatsen in Asten? Dit zijn alle ijsbanen op een rij",
-   "link": "https://www.omroepbrabant.nl/nieuws/6036899/waar-kun-je-schaatsen-in-asten-dit-zijn-alle-ijsbanen-op-een-rij",
-   "tekst": "9 december 2026 Zodra het gaat vriezen, willen veel Brabanders maar één ding: het ijs op. Er zijn geen schaatsbanen in Asten, maar dat betekent niet dat schaatsen niet mogelijk is! Maar waar moet je dan naartoe? Van kunstijs tot natuurijs: …",
-   "datum": "2026-12-16T21:10:40.784745+00:00",
-   "eerst_gezien": "2026-12-16T21:10:40.784745+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 22:10"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108996618/terwijl-shanesca-op-de-bank-ligt-pakt-haar-echtgenoot-een-hamer-en-slaat-in-op-haar-schedel-celstraf-en-tbs-voor-andres-r.html": {
    "titel": "Terwijl Shanesca op de bank ligt, pakt haar echtgenoot een hamer en slaat in op haar schedel; celstraf en tbs voor Andres R.",
@@ -10543,23 +10526,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "21-12 22:13"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#211226220157a2somerenrit152622": {
-   "titel": "A2 Someren Rit: 152622",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#211226220157a2somerenrit152622",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-21T22:01:57+01:00",
-   "eerst_gezien": "2026-12-21T21:10:12.193823+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "21-12 22:01"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108985991/a58-dicht-en-ook-geen-treinen-tussen-eindhoven-en-tilburg-veel-hinder-verwacht-voor-verkeer-in-meivakantie.html": {
    "titel": "A58 dicht en ook geen treinen tussen Eindhoven en Tilburg: veel hinder verwacht voor verkeer in meivakantie",
@@ -19183,7 +19149,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 40,
+   "aantal": 39,
    "fout": ""
   },
   "112Brabant": {
@@ -23219,14 +23185,6 @@
    "gem": [],
    "datum": "2007-11-07"
   },
-  "ECLI:NL:RVS:2003:AF4973": {
-   "gem": [],
-   "datum": "2003-02-26"
-  },
-  "ECLI:NL:RVS:2008:BG8267": {
-   "gem": [],
-   "datum": "2008-12-24"
-  },
   "ECLI:NL:RVS:2008:BC3587": {
    "gem": [
     "Someren"
@@ -23239,18 +23197,6 @@
    "gem": [],
    "datum": "2008-04-02"
   },
-  "ECLI:NL:RVS:2008:BC3039": {
-   "gem": [],
-   "datum": "2008-01-30"
-  },
-  "ECLI:NL:RVS:2008:BC5790": {
-   "gem": [],
-   "datum": "2008-03-05"
-  },
-  "ECLI:NL:RVS:2008:BF2145": {
-   "gem": [],
-   "datum": "2008-09-24"
-  },
   "ECLI:NL:RVS:2008:BC7643": {
    "gem": [],
    "datum": "2008-03-26"
@@ -23259,17 +23205,17 @@
    "gem": [],
    "datum": "2009-05-20"
   },
-  "ECLI:NL:RVS:2021:1118": {
+  "ECLI:NL:RVS:2009:BJ6636": {
    "gem": [],
-   "datum": "2021-05-26"
+   "datum": "2009-09-02"
+  },
+  "ECLI:NL:RVS:2021:888": {
+   "gem": [],
+   "datum": "2021-04-28"
   },
   "ECLI:NL:RVS:2009:BH3954": {
    "gem": [],
    "datum": "2009-02-25"
-  },
-  "ECLI:NL:RVS:2017:2271": {
-   "gem": [],
-   "datum": "2017-08-23"
   },
   "ECLI:NL:RVS:2017:464": {
    "gem": [],
@@ -23279,25 +23225,25 @@
    "gem": [],
    "datum": "2002-12-18"
   },
-  "ECLI:NL:RVS:2026:3798": {
-   "gem": [],
-   "datum": "2026-07-01"
-  },
   "ECLI:NL:RVS:2026:4600": {
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:2910": {
+  "ECLI:NL:RVS:2026:4265": {
    "gem": [],
-   "datum": "2026-05-20"
+   "datum": "2026-07-22"
   },
-  "ECLI:NL:RVS:2026:602": {
+  "ECLI:NL:RVS:2026:3055": {
    "gem": [],
-   "datum": "2026-02-04"
+   "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:2570": {
+  "ECLI:NL:RVS:2026:1077": {
    "gem": [],
-   "datum": "2026-05-06"
+   "datum": "2026-02-25"
+  },
+  "ECLI:NL:RVS:2026:3270": {
+   "gem": [],
+   "datum": "2026-06-02"
   },
   "ECLI:NL:RVS:2026:193": {
    "gem": [],
