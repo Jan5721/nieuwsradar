@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "23-12-2026 17:11",
+ "bijgewerkt": "23-12-2026 17:29",
  "items": {
   "https://ditishelmond.nl/nieuwe-regels-voor-geitenhouderijen-op-komst-ook-in-helmond-eerder-zorgen/": {
    "titel": "Nieuwe regels voor geitenhouderijen op komst, ook in Helmond eerder zorgen",
@@ -869,7 +869,7 @@
    ],
    "soort": "omroep Siris",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "datum_bron": true,
@@ -1378,7 +1378,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 17:00"
@@ -2000,12 +2000,12 @@
    "prio": false,
    "tijd": "17-12 10:52"
   },
-  "https://www.ed.nl/helmond/topkok-jermain-de-rozario-moet-zijn-huurschuld-nog-betalen-aan-helmond~a8c4962f/": {
-   "titel": "Topkok Jermain De Rozario moet zijn huurschuld nog betalen aan Helmond",
-   "link": "https://www.ed.nl/helmond/topkok-jermain-de-rozario-moet-zijn-huurschuld-nog-betalen-aan-helmond~a8c4962f/",
+  "https://www.ed.nl/helmond/helmond-stapt-naar-rechter-om-huurschuld-failliete-topkok-de-rozario-op-te-eisen~a8c4962f/": {
+   "titel": "Helmond stapt naar rechter om huurschuld failliete topkok De Rozario op te eisen",
+   "link": "https://www.ed.nl/helmond/helmond-stapt-naar-rechter-om-huurschuld-failliete-topkok-de-rozario-op-te-eisen~a8c4962f/",
    "tekst": "Chef-kok Jermain De Rozario wordt nog altijd achtervolgd door het faillissement van zijn voormalige sterrenrestaurant. De gemeente Helmond dringt er bij de rechter op aan dat het tijd wordt dat hij de huurachterstand van het oude pand aan de Markt betaalt.",
-   "datum": "2026-12-23T16:00:47+00:00",
-   "eerst_gezien": "2026-12-23T16:08:03.568143+00:00",
+   "datum": "2026-12-23T16:00:00+00:00",
+   "eerst_gezien": "2026-12-23T16:27:09.419717+00:00",
    "bron": "ED Helmond",
    "gemeenten": [
     "Helmond"
@@ -3220,7 +3220,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 17:08"
@@ -3408,7 +3408,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 17:08"
@@ -3476,7 +3476,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 17:08"
@@ -6030,12 +6030,61 @@
    "prio": false,
    "tijd": "21-12 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108996754/topkok-jermain-de-rozario-moet-zijn-huurschuld-nog-betalen-aan-helmond.html": {
-   "titel": "Topkok Jermain De Rozario moet zijn huurschuld nog betalen aan Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108996754/topkok-jermain-de-rozario-moet-zijn-huurschuld-nog-betalen-aan-helmond.html",
+  "https://drimble.nl/regio/noord-brabant/helmond/108996850/nelly-uit-eindhoven-is-100-en-nog-hartstikke-druk-ik-zou-nog-wel-een-leven-willen.html": {
+   "titel": "Nelly uit Eindhoven is 100 en nog hartstikke druk: `Ik zou nóg wel een leven willen`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108996850/nelly-uit-eindhoven-is-100-en-nog-hartstikke-druk-ik-zou-nog-wel-een-leven-willen.html",
    "tekst": "",
-   "datum": "2026-12-23T16:04:20+00:00",
-   "eerst_gezien": "2026-12-23T16:08:03.568143+00:00",
+   "datum": "2026-12-23T16:19:04+00:00",
+   "eerst_gezien": "2026-12-23T16:27:09.419717+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "23-12 17:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108996848/topkok-jermain-de-rozario-moet-zijn-huurschuld-nog-betalen-aan-helmond.html": {
+   "titel": "Topkok Jermain De Rozario moet zijn huurschuld nog betalen aan Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108996848/topkok-jermain-de-rozario-moet-zijn-huurschuld-nog-betalen-aan-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-23T16:19:04+00:00",
+   "eerst_gezien": "2026-12-23T16:27:09.419717+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108996822/nelly-uit-eindhoven-is-100-en-nog-hartstikke-druk-ik-zou-nog-wel-een-leven-willen.html": {
+   "titel": "Nelly uit Eindhoven is 100 en nog hartstikke druk: `Ik zou nóg wel een leven willen`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108996822/nelly-uit-eindhoven-is-100-en-nog-hartstikke-druk-ik-zou-nog-wel-een-leven-willen.html",
+   "tekst": "",
+   "datum": "2026-12-23T16:13:25+00:00",
+   "eerst_gezien": "2026-12-23T16:27:09.419717+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108996820/topkok-jermain-de-rozario-moet-zijn-huurschuld-nog-betalen-aan-helmond.html": {
+   "titel": "Topkok Jermain De Rozario moet zijn huurschuld nog betalen aan Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108996820/topkok-jermain-de-rozario-moet-zijn-huurschuld-nog-betalen-aan-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-23T16:13:24+00:00",
+   "eerst_gezien": "2026-12-23T16:27:09.419717+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -6058,7 +6107,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 16:49"
@@ -6244,56 +6293,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 14:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108995615/blueskwaliteit-in-het-kwadraat-bij-sunny-blues-in-nuenen.html": {
-   "titel": "Blueskwaliteit in het kwadraat bij Sunny Blues in Nuenen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108995615/blueskwaliteit-in-het-kwadraat-bij-sunny-blues-in-nuenen.html",
-   "tekst": "",
-   "datum": "2026-12-23T13:19:04+00:00",
-   "eerst_gezien": "2026-12-23T13:34:26.073931+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-12 14:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108995572/bibliotoop-gestel-weg-uit-buurthuis-genderdal-we-moeten-elkaar-niet-in-de-weg-gaan-zitten.html": {
-   "titel": "Bibliotoop Gestel weg uit buurthuis Genderdal: `We moeten elkaar niet in de weg gaan zitten`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108995572/bibliotoop-gestel-weg-uit-buurthuis-genderdal-we-moeten-elkaar-niet-in-de-weg-gaan-zitten.html",
-   "tekst": "",
-   "datum": "2026-12-23T13:13:25+00:00",
-   "eerst_gezien": "2026-12-23T13:14:43.159937+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-12 14:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108995571/blueskwaliteit-in-het-kwadraat-bij-sunny-blues-in-nuenen.html": {
-   "titel": "Blueskwaliteit in het kwadraat bij Sunny Blues in Nuenen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108995571/blueskwaliteit-in-het-kwadraat-bij-sunny-blues-in-nuenen.html",
-   "tekst": "",
-   "datum": "2026-12-23T13:13:24+00:00",
-   "eerst_gezien": "2026-12-23T13:14:43.159937+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108993181/automobilist-verlaat-ongeval-en-wordt-gewond-in-berm-aangetroffen.html": {
    "titel": "Automobilist verlaat ongeval en wordt gewond in berm aangetroffen",
@@ -6552,7 +6551,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -6928,6 +6927,23 @@
    "prio": false,
    "tijd": "19-12 01:30"
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#231226172453a2deurnerit153475": {
+   "titel": "A2 Deurne Rit: 153475",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#231226172453a2deurnerit153475",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-23T17:24:53+01:00",
+   "eerst_gezien": "2026-12-23T16:27:09.419717+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "23-12 17:24"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#231226165917a1helmondrit153465": {
    "titel": "A1 Helmond Rit: 153465",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#231226165917a1helmondrit153465",
@@ -6940,7 +6956,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "23-12 16:59"
@@ -7591,23 +7607,6 @@
    "prio": false,
    "tijd": "22-12 16:02"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#221226152518a1helmondrit152942": {
-   "titel": "A1 Helmond Rit: 152942",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#221226152518a1helmondrit152942",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-22T15:25:18+01:00",
-   "eerst_gezien": "2026-12-22T14:37:50.189530+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "22-12 15:25"
-  },
   "https://112brabant.nl/2026/12/23/video/automobilist-verlaat-ongeval-en-wordt-gewond-in-berm-aangetroffen/": {
    "titel": "Automobilist verlaat ongeval en wordt gewond in berm aangetroffen",
    "link": "https://112brabant.nl/2026/12/23/video/automobilist-verlaat-ongeval-en-wordt-gewond-in-berm-aangetroffen/",
@@ -7659,6 +7658,106 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.ed.nl/helmond/topkok-jermain-de-rozario-moet-zijn-huurschuld-nog-betalen-aan-helmond~a8c4962f/": {
+   "titel": "Topkok Jermain De Rozario moet zijn huurschuld nog betalen aan Helmond",
+   "link": "https://www.ed.nl/helmond/topkok-jermain-de-rozario-moet-zijn-huurschuld-nog-betalen-aan-helmond~a8c4962f/",
+   "tekst": "Chef-kok Jermain De Rozario wordt nog altijd achtervolgd door het faillissement van zijn voormalige sterrenrestaurant. De gemeente Helmond dringt er bij de rechter op aan dat het tijd wordt dat hij de huurachterstand van het oude pand aan de Markt betaalt.",
+   "datum": "2026-12-23T16:00:47+00:00",
+   "eerst_gezien": "2026-12-23T16:08:03.568143+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "23-12 17:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108996754/topkok-jermain-de-rozario-moet-zijn-huurschuld-nog-betalen-aan-helmond.html": {
+   "titel": "Topkok Jermain De Rozario moet zijn huurschuld nog betalen aan Helmond",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108996754/topkok-jermain-de-rozario-moet-zijn-huurschuld-nog-betalen-aan-helmond.html",
+   "tekst": "",
+   "datum": "2026-12-23T16:04:20+00:00",
+   "eerst_gezien": "2026-12-23T16:08:03.568143+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108995615/blueskwaliteit-in-het-kwadraat-bij-sunny-blues-in-nuenen.html": {
+   "titel": "Blueskwaliteit in het kwadraat bij Sunny Blues in Nuenen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108995615/blueskwaliteit-in-het-kwadraat-bij-sunny-blues-in-nuenen.html",
+   "tekst": "",
+   "datum": "2026-12-23T13:19:04+00:00",
+   "eerst_gezien": "2026-12-23T13:34:26.073931+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "23-12 14:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108995572/bibliotoop-gestel-weg-uit-buurthuis-genderdal-we-moeten-elkaar-niet-in-de-weg-gaan-zitten.html": {
+   "titel": "Bibliotoop Gestel weg uit buurthuis Genderdal: `We moeten elkaar niet in de weg gaan zitten`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108995572/bibliotoop-gestel-weg-uit-buurthuis-genderdal-we-moeten-elkaar-niet-in-de-weg-gaan-zitten.html",
+   "tekst": "",
+   "datum": "2026-12-23T13:13:25+00:00",
+   "eerst_gezien": "2026-12-23T13:14:43.159937+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "23-12 14:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108995571/blueskwaliteit-in-het-kwadraat-bij-sunny-blues-in-nuenen.html": {
+   "titel": "Blueskwaliteit in het kwadraat bij Sunny Blues in Nuenen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108995571/blueskwaliteit-in-het-kwadraat-bij-sunny-blues-in-nuenen.html",
+   "tekst": "",
+   "datum": "2026-12-23T13:13:24+00:00",
+   "eerst_gezien": "2026-12-23T13:14:43.159937+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#221226152518a1helmondrit152942": {
+   "titel": "A1 Helmond Rit: 152942",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#221226152518a1helmondrit152942",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-22T15:25:18+01:00",
+   "eerst_gezien": "2026-12-22T14:37:50.189530+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "22-12 15:25"
   },
   "https://siris.nl/nieuws/artikel/gemeente-someren-deelt-schaatsen-uit-en-andere-activiteiten-in-het-centrum-van-someren": {
    "titel": "Gemeente Someren deelt schaatsen uit en andere activiteiten in het centrum van Someren",
@@ -19387,73 +19486,6 @@
    "prio": false,
    "tijd": "16-12 18:31"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108929053/vrouw-22-uit-eindhoven-deelt-nummer-van-leeftijdsgenoot-uit-valkenswaard-live-op-tiktok-slachtoffer-platgebeld-dit-had-veel.html": {
-   "titel": "Vrouw (22) uit Eindhoven deelt nummer van leeftijdsgenoot uit Valkenswaard live op TikTok, slachtoffer platgebeld: `Dit had veel...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108929053/vrouw-22-uit-eindhoven-deelt-nummer-van-leeftijdsgenoot-uit-valkenswaard-live-op-tiktok-slachtoffer-platgebeld-dit-had-veel.html",
-   "tekst": "",
-   "datum": "2026-12-16T16:25:16+00:00",
-   "eerst_gezien": "2026-12-16T16:40:32.455035+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 17:25"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108928974/boze-bewoners-van-vakantiepark-prinsenmeer-over-rekening-van-peter-gillis-hij-heeft-zeker-geld-nodig.html": {
-   "titel": "Boze bewoners van vakantiepark Prinsenmeer over rekening van Peter Gillis: `Hij heeft zeker geld nodig`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108928974/boze-bewoners-van-vakantiepark-prinsenmeer-over-rekening-van-peter-gillis-hij-heeft-zeker-geld-nodig.html",
-   "tekst": "",
-   "datum": "2026-12-16T16:13:25+00:00",
-   "eerst_gezien": "2026-12-16T16:21:51.571716+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108928973/twee-brabantse-drone-projecten-krijgen-paar-miljoen-van-provincie.html": {
-   "titel": "Twee Brabantse drone-projecten krijgen paar miljoen van provincie",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108928973/twee-brabantse-drone-projecten-krijgen-paar-miljoen-van-provincie.html",
-   "tekst": "",
-   "datum": "2026-12-16T16:13:24+00:00",
-   "eerst_gezien": "2026-12-16T16:21:51.571716+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 17:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108928972/eindhovense-pvdd-fractievoorzitter-krijgt-volle-laag-na-nee-tegen-psv-plannen.html": {
-   "titel": "Eindhovense PvdD-fractievoorzitter krijgt volle laag na nee tegen PSV-plannen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108928972/eindhovense-pvdd-fractievoorzitter-krijgt-volle-laag-na-nee-tegen-psv-plannen.html",
-   "tekst": "",
-   "datum": "2026-12-16T16:13:24+00:00",
-   "eerst_gezien": "2026-12-16T16:21:51.571716+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "16-12 17:13"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108930108/waarom-asten-en-someren-een-eigen-winkeltje-wifi-en-extra-veiligheid-regelen-voor-de-asielopvang.html": {
    "titel": "Waarom Asten en Someren een eigen winkeltje, wifi en extra veiligheid regelen voor de asielopvang",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108930108/waarom-asten-en-someren-een-eigen-winkeltje-wifi-en-extra-veiligheid-regelen-voor-de-asielopvang.html",
@@ -23511,13 +23543,13 @@
    "gem": [],
    "datum": "2005-09-21"
   },
-  "ECLI:NL:RVS:2005:AU7970": {
-   "gem": [],
-   "datum": "2005-12-14"
-  },
   "ECLI:NL:RVS:2005:AU1790": {
    "gem": [],
    "datum": "2005-08-31"
+  },
+  "ECLI:NL:RVS:2005:AU7970": {
+   "gem": [],
+   "datum": "2005-12-14"
   },
   "ECLI:NL:RVS:2005:AU5861": {
    "gem": [],
@@ -23539,17 +23571,17 @@
    "gem": [],
    "datum": "2005-06-22"
   },
-  "ECLI:NL:RVS:2005:AT7993": {
+  "ECLI:NL:RVS:2005:AS3899": {
    "gem": [],
-   "datum": "2005-06-22"
+   "datum": "2005-01-26"
   },
   "ECLI:NL:RVS:2005:AS3179": {
    "gem": [],
    "datum": "2005-01-19"
   },
-  "ECLI:NL:RVS:2005:AS3899": {
+  "ECLI:NL:RVS:2005:AT7993": {
    "gem": [],
-   "datum": "2005-01-26"
+   "datum": "2005-06-22"
   },
   "ECLI:NL:RVS:2005:AU7564": {
    "gem": [],
@@ -23611,13 +23643,13 @@
    "gem": [],
    "datum": "2007-06-20"
   },
-  "ECLI:NL:RVS:2007:BB0364": {
-   "gem": [],
-   "datum": "2007-07-25"
-  },
   "ECLI:NL:RVS:2007:BC1391": {
    "gem": [],
    "datum": "2007-12-21"
+  },
+  "ECLI:NL:RVS:2007:BB0364": {
+   "gem": [],
+   "datum": "2007-07-25"
   },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
@@ -23659,6 +23691,10 @@
    "gem": [],
    "datum": "2007-02-28"
   },
+  "ECLI:NL:RVS:2007:BB9936": {
+   "gem": [],
+   "datum": "2007-12-12"
+  },
   "ECLI:NL:RVS:2007:BB9494": {
    "gem": [],
    "datum": "2007-12-05"
@@ -23666,10 +23702,6 @@
   "ECLI:NL:RVS:2007:BB6339": {
    "gem": [],
    "datum": "2007-10-24"
-  },
-  "ECLI:NL:RVS:2007:BB9936": {
-   "gem": [],
-   "datum": "2007-12-12"
   },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
@@ -23679,6 +23711,26 @@
    "gem": [],
    "datum": "2003-02-26"
   },
+  "ECLI:NL:RVS:2008:BG8267": {
+   "gem": [],
+   "datum": "2008-12-24"
+  },
+  "ECLI:NL:RVS:2008:BC3587": {
+   "gem": [
+    "Someren"
+   ],
+   "titel": "Bij besluit van 26 augustus 2005 heeft het college van burgemeester en wethouders van Someren (hierna: het college) aan [wederpartij] bouwvergunning verleend voor het oprichten van een milieusluis en …",
+   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2008:BC3587",
+   "datum": "2008-02-06"
+  },
+  "ECLI:NL:RVS:2008:BC8493": {
+   "gem": [],
+   "datum": "2008-04-02"
+  },
+  "ECLI:NL:RVS:2008:BC3039": {
+   "gem": [],
+   "datum": "2008-01-30"
+  },
   "ECLI:NL:RVS:2008:BC5790": {
    "gem": [],
    "datum": "2008-03-05"
@@ -23687,9 +23739,21 @@
    "gem": [],
    "datum": "2008-09-24"
   },
+  "ECLI:NL:RVS:2008:BC7643": {
+   "gem": [],
+   "datum": "2008-03-26"
+  },
   "ECLI:NL:RVS:2009:BI4545": {
    "gem": [],
    "datum": "2009-05-20"
+  },
+  "ECLI:NL:RVS:2009:BJ6636": {
+   "gem": [],
+   "datum": "2009-09-02"
+  },
+  "ECLI:NL:RVS:2021:888": {
+   "gem": [],
+   "datum": "2021-04-28"
   },
   "ECLI:NL:RVS:2021:1118": {
    "gem": [],
@@ -23699,9 +23763,33 @@
    "gem": [],
    "datum": "2009-02-25"
   },
+  "ECLI:NL:RVS:2017:2271": {
+   "gem": [],
+   "datum": "2017-08-23"
+  },
   "ECLI:NL:RVS:2017:464": {
    "gem": [],
    "datum": "2017-02-22"
+  },
+  "ECLI:NL:RVS:2002:AF2122": {
+   "gem": [],
+   "datum": "2002-12-18"
+  },
+  "ECLI:NL:RVS:2026:6322": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:3798": {
+   "gem": [],
+   "datum": "2026-07-01"
+  },
+  "ECLI:NL:RVS:2026:4600": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:6357": {
+   "gem": [],
+   "datum": "2026-10-28"
   },
   "ECLI:NL:RVS:2026:2910": {
    "gem": [],
@@ -23711,6 +23799,10 @@
    "gem": [],
    "datum": "2026-07-22"
   },
+  "ECLI:NL:RVS:2026:602": {
+   "gem": [],
+   "datum": "2026-02-04"
+  },
   "ECLI:NL:RVS:2026:3055": {
    "gem": [],
    "datum": "2026-05-27"
@@ -23719,11 +23811,31 @@
    "gem": [],
    "datum": "2026-05-06"
   },
+  "ECLI:NL:RVS:2026:1077": {
+   "gem": [],
+   "datum": "2026-02-25"
+  },
+  "ECLI:NL:RVS:2026:3270": {
+   "gem": [],
+   "datum": "2026-06-02"
+  },
   "ECLI:NL:RVS:2026:193": {
    "gem": [],
    "datum": "2026-01-14"
   },
+  "ECLI:NL:RVS:2026:6451": {
+   "gem": [],
+   "datum": "2026-10-26"
+  },
   "ECLI:NL:RVS:2026:6260": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6278": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6306": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -23731,13 +23843,53 @@
    "gem": [],
    "datum": "2026-10-28"
   },
+  "ECLI:NL:RVS:2026:6308": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6452": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6453": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6242": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
   "ECLI:NL:RVS:2026:6267": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6270": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6289": {
    "gem": [],
    "datum": "2026-10-29"
   },
   "ECLI:NL:RVS:2026:6297": {
    "gem": [],
    "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6298": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6299": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6300": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6363": {
+   "gem": [],
+   "datum": "2026-10-30"
   },
   "ECLI:NL:RVS:2026:6364": {
    "gem": [],
@@ -23747,7 +23899,23 @@
    "gem": [],
    "datum": "2026-10-30"
   },
+  "ECLI:NL:RVS:2026:6372": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
   "ECLI:NL:RVS:2026:6393": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
+  "ECLI:NL:RVS:2026:6394": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
+  "ECLI:NL:RVS:2026:6396": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
+  "ECLI:NL:RVS:2026:6398": {
    "gem": [],
    "datum": "2026-11-02"
   },
@@ -23755,27 +23923,39 @@
    "gem": [],
    "datum": "2026-11-02"
   },
-  "ECLI:NL:RVS:2026:6492": {
+  "ECLI:NL:RVS:2026:6405": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
+  "ECLI:NL:RVS:2026:6479": {
    "gem": [],
    "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:6493": {
+  "ECLI:NL:RVS:2026:6480": {
    "gem": [],
    "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:4280": {
+  "ECLI:NL:RVS:2026:6481": {
    "gem": [],
-   "datum": "2026-07-22"
+   "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:5360": {
+  "ECLI:NL:RVS:2026:6483": {
    "gem": [],
-   "datum": "2026-09-09"
+   "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2025:5794": {
+  "ECLI:NL:RVS:2026:6484": {
    "gem": [],
-   "datum": "2025-11-28"
+   "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:6500": {
+  "ECLI:NL:RVS:2026:6486": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:6487": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:6489": {
    "gem": [],
    "datum": "2026-11-04"
   }
