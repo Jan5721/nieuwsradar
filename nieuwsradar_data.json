@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "24-12-2026 12:18",
+ "bijgewerkt": "24-12-2026 12:38",
  "items": {
   "https://ditishelmond.nl/helmond-geeft-groen-licht-aan-158-evenementen-voor-2027/": {
    "titel": "Helmond geeft groen licht aan 158 evenementen voor 2027",
@@ -427,6 +427,23 @@
    "prio": false,
    "tijd": "19-12 10:30"
   },
+  "https://dmgdeurne.nl/zeldzame-supermaan-na-126-jaar-terug-met-kerst-maar-is-hij-ook-te-zien-in-gemeente-deurne/": {
+   "titel": "Zeldzame supermaan na 126 jaar terug met kerst, maar is hij ook te zien in gemeente Deurne?",
+   "link": "https://dmgdeurne.nl/zeldzame-supermaan-na-126-jaar-terug-met-kerst-maar-is-hij-ook-te-zien-in-gemeente-deurne/",
+   "tekst": "Het is een natuurverschijnsel dat al sinds 1900 niet meer is voorgekomen tijdens de kerst: een volle supermaan. De eerstvolgende keer dat dit opnieuw gebeurt met Kerstmis is pas in 2061. Genoeg reden dus om ook in gemeente Deurne te proberen een glimp op te vangen van de …",
+   "datum": "2026-12-24T11:31:07+00:00",
+   "eerst_gezien": "2026-12-24T11:34:17.201670+00:00",
+   "bron": "DMG Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "omroep DMG",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "24-12 12:31"
+  },
   "https://dmgdeurne.nl/rokende-accus-van-hoogwerker-in-de-rips-veiliggesteld-door-brandweer/": {
    "titel": "Rokende accu’s van hoogwerker in De Rips veiliggesteld door brandweer",
    "link": "https://dmgdeurne.nl/rokende-accus-van-hoogwerker-in-de-rips-veiliggesteld-door-brandweer/",
@@ -439,7 +456,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "24-12 12:07"
@@ -838,23 +855,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "20-12 13:19"
-  },
-  "https://dmgdeurne.nl/voetbaltrainer-john-elbers-maakt-overstap-van-rksv-liessel-naar-milheezer-boys/": {
-   "titel": "Voetbaltrainer John Elbers maakt overstap van RKSV Liessel naar Milheezer Boys",
-   "link": "https://dmgdeurne.nl/voetbaltrainer-john-elbers-maakt-overstap-van-rksv-liessel-naar-milheezer-boys/",
-   "tekst": "Milheezer Boys heeft John Elbers aangesteld als nieuwe hoofdtrainer voor het seizoen 2027/2028. De ervaren oefenmeester uit de Zeilberg maakt komende zomer de overstap van RKSV Liessel naar de club uit Milheeze. “Met John halen we een ervaren trainer in huis die het regionale …",
-   "datum": "2026-12-20T09:42:57+00:00",
-   "eerst_gezien": "2026-12-20T09:47:44.540987+00:00",
-   "bron": "DMG Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "omroep DMG",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "20-12 10:42"
   },
   "https://siris.nl/nieuws/artikel/video-fotos-toneelvereniging-crescendo-tovert-de-ruchte-om-tot-chocoladefabriek": {
    "titel": "[VIDEO + FOTO'S] Toneelvereniging Crescendo tovert de Ruchte om tot chocoladefabriek",
@@ -2439,10 +2439,27 @@
    "prio": false,
    "tijd": "24-12 06:00"
   },
+  "https://www.omroepbrabant.nl/nieuws/6040863/kantoor-helmond-sport-dicht-tijdens-feestdagen": {
+   "titel": "Kantoor Helmond Sport dicht tijdens feestdagen",
+   "link": "https://www.omroepbrabant.nl/nieuws/6040863/kantoor-helmond-sport-dicht-tijdens-feestdagen",
+   "tekst": "",
+   "datum": "2026-12-24T11:34:17.201670+00:00",
+   "eerst_gezien": "2026-12-24T11:34:17.201670+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "24-12 12:34"
+  },
   "https://www.omroepbrabant.nl/nieuws/6040714/elkerliek-ziekenhuis-past-bezoek-en-openingstijden-aan": {
    "titel": "Elkerliek ziekenhuis past bezoek- en openingstijden aan",
    "link": "https://www.omroepbrabant.nl/nieuws/6040714/elkerliek-ziekenhuis-past-bezoek-en-openingstijden-aan",
-   "tekst": "",
+   "tekst": "Het Elkerliek ziekenhuis in Helmond heeft tijdens de feestdagen aangepaste bezoek- en openingstijden. Op eerste en tweede kerstdag en nieuwjaarsdag kunnen bezoekers een extra uur langsgaan bij hun naasten.",
    "datum": "2026-12-24T08:57:13.526276+00:00",
    "eerst_gezien": "2026-12-24T08:57:13.526276+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -2476,7 +2493,7 @@
   "https://www.omroepbrabant.nl/nieuws/6040451/autos-en-bestelbus-botsen-in-helmond-gewonde-man-vlucht-en-wordt-opgepakt": {
    "titel": "Auto's en bestelbus botsen in Helmond, gewonde man vlucht en wordt opgepakt",
    "link": "https://www.omroepbrabant.nl/nieuws/6040451/autos-en-bestelbus-botsen-in-helmond-gewonde-man-vlucht-en-wordt-opgepakt",
-   "tekst": "Een automobilist is ervandoor gegaan na een botsing tussen twee auto's en een bestelbus in Helmond. Hij werd enkele honderden meters verder gewond gevonden in de berm. Het ongeluk gebeurde dinsdagavond op de Deurneseweg (N270). VIDEO",
+   "tekst": "VIDEO",
    "datum": "2026-12-23T05:03:23.502682+00:00",
    "eerst_gezien": "2026-12-23T05:03:23.502682+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -2489,23 +2506,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 06:03"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6040436/duurzaam-dierdonk-organiseert-bezoek-over-verduurzaming-van-woningen": {
-   "titel": "Duurzaam Dierdonk organiseert bezoek over verduurzaming van woningen",
-   "link": "https://www.omroepbrabant.nl/nieuws/6040436/duurzaam-dierdonk-organiseert-bezoek-over-verduurzaming-van-woningen",
-   "tekst": "dinsdag Duurzaam Dierdonk organiseert zaterdagmiddag 10 oktober opnieuw Gluren bij je Buren. Twee buurtgenoten delen in Dierdonk hun ervaringen met het verduurzamen van hun woning, waaronder het gebruik van een thuisbatterij.",
-   "datum": "2026-12-23T08:19:14.134897+00:00",
-   "eerst_gezien": "2026-12-23T08:19:14.134897+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-12 09:19"
   },
   "https://www.omroepbrabant.nl/nieuws/6040806/vergunning-voor-carnaval-snookertown-in-helmond": {
    "titel": "Vergunning voor Carnaval Snookertown in Helmond helmond",
@@ -2557,6 +2557,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 10:20"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6040436/duurzaam-dierdonk-organiseert-bezoek-over-verduurzaming-van-woningen": {
+   "titel": "Duurzaam Dierdonk organiseert bezoek over verduurzaming van woningen",
+   "link": "https://www.omroepbrabant.nl/nieuws/6040436/duurzaam-dierdonk-organiseert-bezoek-over-verduurzaming-van-woningen",
+   "tekst": "dinsdag Duurzaam Dierdonk organiseert zaterdagmiddag 10 oktober opnieuw Gluren bij je Buren. Twee buurtgenoten delen in Dierdonk hun ervaringen met het verduurzamen van hun woning, waaronder het gebruik van een thuisbatterij.",
+   "datum": "2026-12-23T08:19:14.134897+00:00",
+   "eerst_gezien": "2026-12-23T08:19:14.134897+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "23-12 09:19"
   },
   "https://www.omroepbrabant.nl/nieuws/6040423/drie-autos-botsen-op-n270-in-helmond-rijbaan-afgesloten": {
    "titel": "Drie auto's botsen op N270 in Helmond, rijbaan afgesloten",
@@ -2931,23 +2948,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "21-12 22:29"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6036366/dit-oude-fietspad-is-prachtig-maar-is-toe-aan-een-opknapbeurt-onveilig": {
-   "titel": "Dit oude fietspad is prachtig maar is toe aan een opknapbeurt: 'Onveilig'",
-   "link": "https://www.omroepbrabant.nl/nieuws/6036366/dit-oude-fietspad-is-prachtig-maar-is-toe-aan-een-opknapbeurt-onveilig",
-   "tekst": "14 december 2026 Tien miljoen euro kostte het nieuwe snelfietspad tussen Eindhoven en Helmond. De bedoeling is dat er dagelijks tweeduizend fietsers over de F270 gaan zoeven. Maar betekent dit het einde van het oude fietspad tussen …",
-   "datum": "2026-12-21T15:33:24.069563+00:00",
-   "eerst_gezien": "2026-12-21T15:33:24.069563+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "21-12 16:33"
   },
   "https://www.omroepbrabant.nl/nieuws/6040414/deurne-wijst-op-vuurwerkverbod-rond-jaarwisseling": {
    "titel": "Deurne wijst op vuurwerkverbod rond jaarwisseling",
@@ -3831,23 +3831,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 15:26"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6039539/muziekvereniging-someren-heide-stopt-met-ophalen-oud-papier": {
-   "titel": "Muziekvereniging Someren-Heide stopt met ophalen oud papier",
-   "link": "https://www.omroepbrabant.nl/nieuws/6039539/muziekvereniging-someren-heide-stopt-met-ophalen-oud-papier",
-   "tekst": "17 december 2026 Muziekvereniging Someren-Heide stopt per 1 januari 2027 met het ophalen van oud papier in Someren. Blink neemt die taak over.",
-   "datum": "2026-12-17T11:32:38.116702+00:00",
-   "eerst_gezien": "2026-12-17T11:32:38.116702+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 12:32"
   },
   "https://www.omroepbrabant.nl/nieuws/6039363/oud-papier-in-deel-someren-heide-voortaan-op-vrijdag-opgehaald": {
    "titel": "Oud papier in deel Someren-Heide voortaan op vrijdag opgehaald",
@@ -6495,6 +6478,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/109003746/om-in-beroep-in-zaak-over-moord-in-verzorgingshuis-deurne.html": {
+   "titel": "OM in beroep in zaak over moord in verzorgingshuis Deurne",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109003746/om-in-beroep-in-zaak-over-moord-in-verzorgingshuis-deurne.html",
+   "tekst": "Het Openbaar Ministerie gaat in hoger beroep tegen het vonnis van de rechtbank in Den Bosch in de zaak rond de moord op een 79-jarige...",
+   "datum": "2026-12-24T11:19:03+00:00",
+   "eerst_gezien": "2026-12-24T11:34:17.201670+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "24-12 12:19"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/109003360/om-in-beroep-in-zaak-over-moord-in-verzorgingshuis-deurne.html": {
    "titel": "OM in beroep in zaak over moord in verzorgingshuis Deurne",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109003360/om-in-beroep-in-zaak-over-moord-in-verzorgingshuis-deurne.html",
@@ -6509,8 +6509,7 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false,
-   "tijd": "24-12 11:34"
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109003138/om-in-beroep-in-zaak-over-moord-in-verzorgingshuis-deurne.html": {
    "titel": "OM in beroep in zaak over moord in verzorgingshuis Deurne",
@@ -6699,22 +6698,6 @@
    "tekst": "",
    "datum": "2026-12-18T23:59:09+00:00",
    "eerst_gezien": "2026-12-19T00:11:24.990404+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108957376/zlto-voorzitter-mario-berkers-blikt-terug-op-jaren-van-boerenprotest-en-onzekerheid-als-je-iets-wilt-veranderen-moet-je-zelf.html": {
-   "titel": "ZLTO-voorzitter Mario Berkers blikt terug op jaren van boerenprotest en onzekerheid: `Als je iets wilt veranderen, moet je zelf...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108957376/zlto-voorzitter-mario-berkers-blikt-terug-op-jaren-van-boerenprotest-en-onzekerheid-als-je-iets-wilt-veranderen-moet-je-zelf.html",
-   "tekst": "",
-   "datum": "2026-12-18T22:45:04+00:00",
-   "eerst_gezien": "2026-12-18T22:54:10.963242+00:00",
    "bron": "Drimble Deurne",
    "gemeenten": [
     "Deurne"
@@ -7724,6 +7707,56 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://dmgdeurne.nl/voetbaltrainer-john-elbers-maakt-overstap-van-rksv-liessel-naar-milheezer-boys/": {
+   "titel": "Voetbaltrainer John Elbers maakt overstap van RKSV Liessel naar Milheezer Boys",
+   "link": "https://dmgdeurne.nl/voetbaltrainer-john-elbers-maakt-overstap-van-rksv-liessel-naar-milheezer-boys/",
+   "tekst": "Milheezer Boys heeft John Elbers aangesteld als nieuwe hoofdtrainer voor het seizoen 2027/2028. De ervaren oefenmeester uit de Zeilberg maakt komende zomer de overstap van RKSV Liessel naar de club uit Milheeze. “Met John halen we een ervaren trainer in huis die het regionale …",
+   "datum": "2026-12-20T09:42:57+00:00",
+   "eerst_gezien": "2026-12-20T09:47:44.540987+00:00",
+   "bron": "DMG Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "omroep DMG",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "20-12 10:42"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6036366/dit-oude-fietspad-is-prachtig-maar-is-toe-aan-een-opknapbeurt-onveilig": {
+   "titel": "Dit oude fietspad is prachtig maar is toe aan een opknapbeurt: 'Onveilig'",
+   "link": "https://www.omroepbrabant.nl/nieuws/6036366/dit-oude-fietspad-is-prachtig-maar-is-toe-aan-een-opknapbeurt-onveilig",
+   "tekst": "14 december 2026 Tien miljoen euro kostte het nieuwe snelfietspad tussen Eindhoven en Helmond. De bedoeling is dat er dagelijks tweeduizend fietsers over de F270 gaan zoeven. Maar betekent dit het einde van het oude fietspad tussen …",
+   "datum": "2026-12-21T15:33:24.069563+00:00",
+   "eerst_gezien": "2026-12-21T15:33:24.069563+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "21-12 16:33"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108957376/zlto-voorzitter-mario-berkers-blikt-terug-op-jaren-van-boerenprotest-en-onzekerheid-als-je-iets-wilt-veranderen-moet-je-zelf.html": {
+   "titel": "ZLTO-voorzitter Mario Berkers blikt terug op jaren van boerenprotest en onzekerheid: `Als je iets wilt veranderen, moet je zelf...",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108957376/zlto-voorzitter-mario-berkers-blikt-terug-op-jaren-van-boerenprotest-en-onzekerheid-als-je-iets-wilt-veranderen-moet-je-zelf.html",
+   "tekst": "",
+   "datum": "2026-12-18T22:45:04+00:00",
+   "eerst_gezien": "2026-12-18T22:54:10.963242+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://dmgdeurne.nl/kinderkerstwandeling-door-kasteelpark-in-deurne-opnieuw-groot-succes-met-ruim-600-bezoekers/": {
    "titel": "Kinderkerstwandeling door Kasteelpark in Deurne opnieuw groot succes met ruim 600 bezoekers",
@@ -12249,26 +12282,6 @@
    "prio": false,
    "tijd": "22-12 09:49"
   },
-  "https://siris.nl/nieuws/artikel/video-prins-ron-en-prinses-liesbeth-genieten-van-avontuur-nieuwe-wereld-waar-je-instapt": {
-   "titel": "[VIDEO] Prins Ron en prinses Liesbeth genieten van avontuur: 'Nieuwe wereld waar je instapt'",
-   "link": "https://siris.nl/nieuws/artikel/video-prins-ron-en-prinses-liesbeth-genieten-van-avontuur-nieuwe-wereld-waar-je-instapt",
-   "tekst": "",
-   "datum": "2026-12-17T11:30:00+00:00",
-   "eerst_gezien": "2026-12-17T11:32:38.116702+00:00",
-   "bron": "Siris",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "omroep Siris",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "datum_bron": true,
-   "datum_pogingen": 1,
-   "tijd": "17-12 12:30"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108984312/asml-amerikaans-besluit-over-exportrestricties-naar-china-heeft-nog-geen-gevolgen.html": {
    "titel": "ASML: Amerikaans besluit over exportrestricties naar China heeft nog geen gevolgen",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108984312/asml-amerikaans-besluit-over-exportrestricties-naar-china-heeft-nog-geen-gevolgen.html",
@@ -13198,23 +13211,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "21-12 15:49"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6038258/man-18-aangehouden-na-achtervolging-door-centrum-helmond": {
-   "titel": "Man (18) aangehouden na achtervolging door centrum Helmond",
-   "link": "https://www.omroepbrabant.nl/nieuws/6038258/man-18-aangehouden-na-achtervolging-door-centrum-helmond",
-   "tekst": "10 december 2026 Na een achtervolging door het centrum van Helmond is donderdagochtend op de Deurneseweg een 18-jarige man aangehouden. Hij reed zonder rijbewijs op een motorscooter met een gestolen kentekenplaat.",
-   "datum": "2026-12-17T11:32:38.116702+00:00",
-   "eerst_gezien": "2026-12-17T11:32:38.116702+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 12:32"
   },
   "https://www.ed.nl/deurne/aantal-leegstaande-huizen-in-deurne-neemt-iets-toe~a8d4f769/": {
    "titel": "Aantal leegstaande huizen in Deurne neemt iets toe",
@@ -14854,7 +14850,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "17-12 12:53"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108966821/is-de-nachttrein-van-breda-naar-milaan-een-goed-alternatief-voor-het-vliegtuig-verslaggever-inge-zocht-het-uit.html": {
    "titel": "Is de nachttrein van Breda naar Milaan een goed alternatief voor het vliegtuig' Verslaggever Inge zocht het uit",
@@ -19194,23 +19191,6 @@
    "prio": false,
    "tijd": "17-12 13:01"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108938552/vrouw-wil-brief-posten-maar-vergeet-handrem-komt-klem-te-zitten-tussen-haar-auto-en-ander-voertuig-in-lieshout.html": {
-   "titel": "Vrouw wil brief posten maar vergeet handrem: komt klem te zitten tussen haar auto en ander voertuig in Lieshout",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108938552/vrouw-wil-brief-posten-maar-vergeet-handrem-komt-klem-te-zitten-tussen-haar-auto-en-ander-voertuig-in-lieshout.html",
-   "tekst": "",
-   "datum": "2026-12-17T11:25:15+00:00",
-   "eerst_gezien": "2026-12-17T11:32:38.116702+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 12:25"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108939914/stadteland-initiatievenfonds-moet-volgend-jaar-al-eerste-projecten-opleveren.html": {
    "titel": "Stadteland Initiatievenfonds moet volgend jaar al eerste projecten opleveren",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108939914/stadteland-initiatievenfonds-moet-volgend-jaar-al-eerste-projecten-opleveren.html",
@@ -19314,7 +19294,7 @@
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 30,
+   "aantal": 29,
    "fout": ""
   },
   "Gemeente Helmond": {
@@ -23211,13 +23191,13 @@
    "gem": [],
    "datum": "2005-09-21"
   },
-  "ECLI:NL:RVS:2005:AU1790": {
-   "gem": [],
-   "datum": "2005-08-31"
-  },
   "ECLI:NL:RVS:2005:AU7970": {
    "gem": [],
    "datum": "2005-12-14"
+  },
+  "ECLI:NL:RVS:2005:AU1790": {
+   "gem": [],
+   "datum": "2005-08-31"
   },
   "ECLI:NL:RVS:2005:AU5861": {
    "gem": [],
@@ -23239,17 +23219,17 @@
    "gem": [],
    "datum": "2005-06-22"
   },
-  "ECLI:NL:RVS:2005:AS3899": {
+  "ECLI:NL:RVS:2005:AT7993": {
    "gem": [],
-   "datum": "2005-01-26"
+   "datum": "2005-06-22"
   },
   "ECLI:NL:RVS:2005:AS3179": {
    "gem": [],
    "datum": "2005-01-19"
   },
-  "ECLI:NL:RVS:2005:AT7993": {
+  "ECLI:NL:RVS:2005:AS3899": {
    "gem": [],
-   "datum": "2005-06-22"
+   "datum": "2005-01-26"
   },
   "ECLI:NL:RVS:2005:AU7564": {
    "gem": [],
@@ -23311,13 +23291,13 @@
    "gem": [],
    "datum": "2007-06-20"
   },
-  "ECLI:NL:RVS:2007:BC1391": {
-   "gem": [],
-   "datum": "2007-12-21"
-  },
   "ECLI:NL:RVS:2007:BB0364": {
    "gem": [],
    "datum": "2007-07-25"
+  },
+  "ECLI:NL:RVS:2007:BC1391": {
+   "gem": [],
+   "datum": "2007-12-21"
   },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
@@ -23359,10 +23339,6 @@
    "gem": [],
    "datum": "2007-02-28"
   },
-  "ECLI:NL:RVS:2007:BB9936": {
-   "gem": [],
-   "datum": "2007-12-12"
-  },
   "ECLI:NL:RVS:2007:BB9494": {
    "gem": [],
    "datum": "2007-12-05"
@@ -23371,37 +23347,17 @@
    "gem": [],
    "datum": "2007-10-24"
   },
+  "ECLI:NL:RVS:2007:BB9936": {
+   "gem": [],
+   "datum": "2007-12-12"
+  },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
    "datum": "2007-11-07"
   },
-  "ECLI:NL:RVS:2003:AF4973": {
-   "gem": [],
-   "datum": "2003-02-26"
-  },
   "ECLI:NL:RVS:2008:BG8267": {
    "gem": [],
    "datum": "2008-12-24"
-  },
-  "ECLI:NL:RVS:2008:BC3587": {
-   "gem": [
-    "Someren"
-   ],
-   "titel": "Bij besluit van 26 augustus 2005 heeft het college van burgemeester en wethouders van Someren (hierna: het college) aan [wederpartij] bouwvergunning verleend voor het oprichten van een milieusluis en …",
-   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2008:BC3587",
-   "datum": "2008-02-06"
-  },
-  "ECLI:NL:RVS:2008:BC8493": {
-   "gem": [],
-   "datum": "2008-04-02"
-  },
-  "ECLI:NL:RVS:2008:BC3039": {
-   "gem": [],
-   "datum": "2008-01-30"
-  },
-  "ECLI:NL:RVS:2008:BC5790": {
-   "gem": [],
-   "datum": "2008-03-05"
   },
   "ECLI:NL:RVS:2008:BF2145": {
    "gem": [],
@@ -23415,33 +23371,65 @@
    "gem": [],
    "datum": "2009-05-20"
   },
+  "ECLI:NL:RVS:2009:BJ6636": {
+   "gem": [],
+   "datum": "2009-09-02"
+  },
   "ECLI:NL:RVS:2021:888": {
    "gem": [],
    "datum": "2021-04-28"
   },
-  "ECLI:NL:RVS:2017:464": {
+  "ECLI:NL:RVS:2009:BH3954": {
    "gem": [],
-   "datum": "2017-02-22"
+   "datum": "2009-02-25"
   },
-  "ECLI:NL:RVS:2026:3798": {
+  "ECLI:NL:RVS:2026:6322": {
    "gem": [],
-   "datum": "2026-07-01"
+   "datum": "2026-10-28"
   },
   "ECLI:NL:RVS:2026:2910": {
    "gem": [],
    "datum": "2026-05-20"
   },
-  "ECLI:NL:RVS:2026:602": {
-   "gem": [],
-   "datum": "2026-02-04"
-  },
   "ECLI:NL:RVS:2026:1077": {
    "gem": [],
    "datum": "2026-02-25"
   },
-  "ECLI:NL:RVS:2026:3270": {
+  "ECLI:NL:RVS:2026:193": {
    "gem": [],
-   "datum": "2026-06-02"
+   "datum": "2026-01-14"
+  },
+  "ECLI:NL:RVS:2026:6260": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6452": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6267": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6418": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6393": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
+  "ECLI:NL:RVS:2026:6481": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:4280": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:4995": {
+   "gem": [],
+   "datum": "2026-08-26"
   }
  }
 }
