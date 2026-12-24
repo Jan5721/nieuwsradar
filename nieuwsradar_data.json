@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "24-12-2026 01:09",
+ "bijgewerkt": "24-12-2026 01:28",
  "items": {
   "https://ditishelmond.nl/nieuwe-regels-voor-geitenhouderijen-op-komst-ook-in-helmond-eerder-zorgen/": {
    "titel": "Nieuwe regels voor geitenhouderijen op komst, ook in Helmond eerder zorgen",
@@ -6043,6 +6043,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 01:30"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#241226011049a2helmondrit153610": {
+   "titel": "A2 Helmond Rit: 153610",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#241226011049a2helmondrit153610",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-24T01:10:49+01:00",
+   "eerst_gezien": "2026-12-24T00:25:20.533641+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "24-12 01:10"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#241226001221a1helmondrit153591": {
    "titel": "A1 Helmond Rit: 153591",
@@ -18329,7 +18346,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 38,
+   "aantal": 39,
    "fout": ""
   },
   "112Brabant": {
@@ -22161,13 +22178,13 @@
    "gem": [],
    "datum": "2005-09-21"
   },
-  "ECLI:NL:RVS:2005:AU7970": {
-   "gem": [],
-   "datum": "2005-12-14"
-  },
   "ECLI:NL:RVS:2005:AU1790": {
    "gem": [],
    "datum": "2005-08-31"
+  },
+  "ECLI:NL:RVS:2005:AU7970": {
+   "gem": [],
+   "datum": "2005-12-14"
   },
   "ECLI:NL:RVS:2005:AU5861": {
    "gem": [],
@@ -22189,17 +22206,17 @@
    "gem": [],
    "datum": "2005-06-22"
   },
-  "ECLI:NL:RVS:2005:AT7993": {
+  "ECLI:NL:RVS:2005:AS3899": {
    "gem": [],
-   "datum": "2005-06-22"
+   "datum": "2005-01-26"
   },
   "ECLI:NL:RVS:2005:AS3179": {
    "gem": [],
    "datum": "2005-01-19"
   },
-  "ECLI:NL:RVS:2005:AS3899": {
+  "ECLI:NL:RVS:2005:AT7993": {
    "gem": [],
-   "datum": "2005-01-26"
+   "datum": "2005-06-22"
   },
   "ECLI:NL:RVS:2005:AU7564": {
    "gem": [],
@@ -22261,13 +22278,17 @@
    "gem": [],
    "datum": "2007-06-20"
   },
+  "ECLI:NL:RVS:2007:BC1391": {
+   "gem": [],
+   "datum": "2007-12-21"
+  },
   "ECLI:NL:RVS:2007:BB0364": {
    "gem": [],
    "datum": "2007-07-25"
   },
-  "ECLI:NL:RVS:2007:BC1391": {
+  "ECLI:NL:RVS:2007:BA4192": {
    "gem": [],
-   "datum": "2007-12-21"
+   "datum": "2007-05-02"
   },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
@@ -22276,10 +22297,6 @@
   "ECLI:NL:RVS:2007:AZ6376": {
    "gem": [],
    "datum": "2007-01-17"
-  },
-  "ECLI:NL:RVS:2007:BA4192": {
-   "gem": [],
-   "datum": "2007-05-02"
   },
   "ECLI:NL:RVS:2007:BA1122": {
    "gem": [],
@@ -22309,10 +22326,6 @@
    "gem": [],
    "datum": "2007-02-28"
   },
-  "ECLI:NL:RVS:2007:BB9494": {
-   "gem": [],
-   "datum": "2007-12-05"
-  },
   "ECLI:NL:RVS:2007:BB6339": {
    "gem": [],
    "datum": "2007-10-24"
@@ -22320,6 +22333,10 @@
   "ECLI:NL:RVS:2007:BB9936": {
    "gem": [],
    "datum": "2007-12-12"
+  },
+  "ECLI:NL:RVS:2007:BB9494": {
+   "gem": [],
+   "datum": "2007-12-05"
   },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
@@ -22341,10 +22358,6 @@
    "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2008:BC3587",
    "datum": "2008-02-06"
   },
-  "ECLI:NL:RVS:2008:BC8493": {
-   "gem": [],
-   "datum": "2008-04-02"
-  },
   "ECLI:NL:RVS:2008:BC3039": {
    "gem": [],
    "datum": "2008-01-30"
@@ -22365,33 +22378,25 @@
    "gem": [],
    "datum": "2009-05-20"
   },
-  "ECLI:NL:RVS:2009:BJ6636": {
+  "ECLI:NL:RVS:2021:1118": {
    "gem": [],
-   "datum": "2009-09-02"
+   "datum": "2021-05-26"
   },
-  "ECLI:NL:RVS:2026:6322": {
+  "ECLI:NL:RVS:2009:BH3954": {
    "gem": [],
-   "datum": "2026-10-28"
+   "datum": "2009-02-25"
   },
   "ECLI:NL:RVS:2026:3798": {
    "gem": [],
    "datum": "2026-07-01"
   },
-  "ECLI:NL:RVS:2026:4600": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:6357": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
   "ECLI:NL:RVS:2026:2910": {
    "gem": [],
    "datum": "2026-05-20"
   },
-  "ECLI:NL:RVS:2026:3055": {
+  "ECLI:NL:RVS:2026:4265": {
    "gem": [],
-   "datum": "2026-05-27"
+   "datum": "2026-07-22"
   }
  }
 }
