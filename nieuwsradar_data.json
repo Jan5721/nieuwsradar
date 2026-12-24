@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "24-12-2026 11:59",
+ "bijgewerkt": "24-12-2026 12:18",
  "items": {
   "https://ditishelmond.nl/helmond-geeft-groen-licht-aan-158-evenementen-voor-2027/": {
    "titel": "Helmond geeft groen licht aan 158 evenementen voor 2027",
@@ -427,6 +427,23 @@
    "prio": false,
    "tijd": "19-12 10:30"
   },
+  "https://dmgdeurne.nl/rokende-accus-van-hoogwerker-in-de-rips-veiliggesteld-door-brandweer/": {
+   "titel": "Rokende accu’s van hoogwerker in De Rips veiliggesteld door brandweer",
+   "link": "https://dmgdeurne.nl/rokende-accus-van-hoogwerker-in-de-rips-veiliggesteld-door-brandweer/",
+   "tekst": "De brandweer is donderdagochtend rond 10.50 uur gealarmeerd in verband met een brand in een loods bij een boerderij aan de Burgemeester van de Wildenberglaan in De Rips. Bij aankomst bleek dat er rook uit de accu’s van een hoogwerker kwam. Deze zijn door de brandweer in een bak …",
+   "datum": "2026-12-24T11:07:27+00:00",
+   "eerst_gezien": "2026-12-24T11:14:52.541671+00:00",
+   "bron": "DMG Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "omroep DMG",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "24-12 12:07"
+  },
   "https://dmgdeurne.nl/borduurwerken-maken-vrede-in-verschillende-talen-zichtbaar-in-deurnese-huis-voor-de-samenleving/": {
    "titel": "Borduurwerken maken ‘vrede’ in verschillende talen zichtbaar in Deurnese Huis voor de Samenleving",
    "link": "https://dmgdeurne.nl/borduurwerken-maken-vrede-in-verschillende-talen-zichtbaar-in-deurnese-huis-voor-de-samenleving/",
@@ -839,23 +856,6 @@
    "prio": false,
    "tijd": "20-12 10:42"
   },
-  "https://dmgdeurne.nl/kinderkerstwandeling-door-kasteelpark-in-deurne-opnieuw-groot-succes-met-ruim-600-bezoekers/": {
-   "titel": "Kinderkerstwandeling door Kasteelpark in Deurne opnieuw groot succes met ruim 600 bezoekers",
-   "link": "https://dmgdeurne.nl/kinderkerstwandeling-door-kasteelpark-in-deurne-opnieuw-groot-succes-met-ruim-600-bezoekers/",
-   "tekst": "De kerstwandeling door het Deurnese Kasteelpark kon zaterdagavond weer rekenen op veel belangstelling. In totaal 615 personen legden de route vol winterse verrassingen af. De deelnemers startten bij het kapelletje van het Gilde Sint Antonius Abt en werden via De Ossenbeemd en …",
-   "datum": "2026-12-20T09:24:14+00:00",
-   "eerst_gezien": "2026-12-20T09:29:33.743734+00:00",
-   "bron": "DMG Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "omroep DMG",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "20-12 10:24"
-  },
   "https://siris.nl/nieuws/artikel/video-fotos-toneelvereniging-crescendo-tovert-de-ruchte-om-tot-chocoladefabriek": {
    "titel": "[VIDEO + FOTO'S] Toneelvereniging Crescendo tovert de Ruchte om tot chocoladefabriek",
    "link": "https://siris.nl/nieuws/artikel/video-fotos-toneelvereniging-crescendo-tovert-de-ruchte-om-tot-chocoladefabriek",
@@ -869,7 +869,7 @@
    ],
    "soort": "omroep Siris",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "datum_bron": true,
@@ -3199,7 +3199,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "24-12 11:55"
@@ -3387,7 +3387,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "24-12 11:55"
@@ -4205,23 +4205,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 11:48"
-  },
-  "https://www.someren.nl/nieuws/artikel/bedankt-voor-jarenlange-inzet-bij-oud-papier-inzameling": {
-   "titel": "Bedankt voor jarenlange inzet bij oud papier inzameling",
-   "link": "https://www.someren.nl/nieuws/artikel/bedankt-voor-jarenlange-inzet-bij-oud-papier-inzameling",
-   "tekst": "",
-   "datum": "2026-12-17T11:09:48+00:00",
-   "eerst_gezien": "2026-12-17T11:32:38.116702+00:00",
-   "bron": "Gemeente Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 12:09"
   },
   "https://zoek.officielebekendmakingen.nl/gmb-2026-601687.html": {
    "titel": "Toestemming voor het wijzigen van de recreatiewoning naar woning aan Broekstraat 91 te Helmond",
@@ -5375,7 +5358,7 @@
    ],
    "soort": "bekendmaking",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "24-12 01:00"
@@ -5596,7 +5579,7 @@
    ],
    "soort": "bekendmaking",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "24-12 01:00"
@@ -5630,7 +5613,7 @@
    ],
    "soort": "bekendmaking",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "24-12 01:00"
@@ -5970,7 +5953,7 @@
    ],
    "soort": "bekendmaking",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "24-12 01:00"
@@ -6038,7 +6021,7 @@
    ],
    "soort": "bekendmaking",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "24-12 01:00"
@@ -6276,7 +6259,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "24-12 11:49"
@@ -6932,7 +6915,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -7690,23 +7673,6 @@
    "prio": false,
    "tijd": "23-12 15:05"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#231226133113a1helmondrit153375": {
-   "titel": "A1 Helmond Rit: 153375",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#231226133113a1helmondrit153375",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-23T13:31:13+01:00",
-   "eerst_gezien": "2026-12-23T12:37:16.537858+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "23-12 13:31"
-  },
   "https://112brabant.nl/2026/12/23/video/automobilist-verlaat-ongeval-en-wordt-gewond-in-berm-aangetroffen/": {
    "titel": "Automobilist verlaat ongeval en wordt gewond in berm aangetroffen",
    "link": "https://112brabant.nl/2026/12/23/video/automobilist-verlaat-ongeval-en-wordt-gewond-in-berm-aangetroffen/",
@@ -7758,6 +7724,40 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://dmgdeurne.nl/kinderkerstwandeling-door-kasteelpark-in-deurne-opnieuw-groot-succes-met-ruim-600-bezoekers/": {
+   "titel": "Kinderkerstwandeling door Kasteelpark in Deurne opnieuw groot succes met ruim 600 bezoekers",
+   "link": "https://dmgdeurne.nl/kinderkerstwandeling-door-kasteelpark-in-deurne-opnieuw-groot-succes-met-ruim-600-bezoekers/",
+   "tekst": "De kerstwandeling door het Deurnese Kasteelpark kon zaterdagavond weer rekenen op veel belangstelling. In totaal 615 personen legden de route vol winterse verrassingen af. De deelnemers startten bij het kapelletje van het Gilde Sint Antonius Abt en werden via De Ossenbeemd en …",
+   "datum": "2026-12-20T09:24:14+00:00",
+   "eerst_gezien": "2026-12-20T09:29:33.743734+00:00",
+   "bron": "DMG Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "omroep DMG",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "20-12 10:24"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#231226133113a1helmondrit153375": {
+   "titel": "A1 Helmond Rit: 153375",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#231226133113a1helmondrit153375",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-23T13:31:13+01:00",
+   "eerst_gezien": "2026-12-23T12:37:16.537858+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "23-12 13:31"
   },
   "https://siris.nl/nieuws/artikel/ivn-asten-someren-trekt-de-natuur-in-op-tweede-kerstdag": {
    "titel": "IVN Asten-Someren trekt de natuur in op tweede kerstdag",
@@ -10624,23 +10624,6 @@
    "prio": false,
    "tijd": "22-12 20:19"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#221226115610a2helmondrit152835": {
-   "titel": "A2 Helmond Rit: 152835",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#221226115610a2helmondrit152835",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-22T11:56:10+01:00",
-   "eerst_gezien": "2026-12-22T10:58:38.380993+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "22-12 11:56"
-  },
   "https://dmgdeurne.nl/dmg-radio-geeft-opnieuw-honderden-oliebollen-weg-dat-wordt-weer-een-gekkenhuis/": {
    "titel": "DMG Radio geeft opnieuw honderden oliebollen weg: ‘Dat wordt weer een gekkenhuis’",
    "link": "https://dmgdeurne.nl/dmg-radio-geeft-opnieuw-honderden-oliebollen-weg-dat-wordt-weer-een-gekkenhuis/",
@@ -10657,23 +10640,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 08:58"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6039501/asten-stelt-nieuwe-regels-voor-verblijfsbelasting-vast": {
-   "titel": "Asten stelt nieuwe regels voor verblijfsbelasting vast asten",
-   "link": "https://www.omroepbrabant.nl/nieuws/6039501/asten-stelt-nieuwe-regels-voor-verblijfsbelasting-vast",
-   "tekst": "",
-   "datum": "2026-12-17T11:14:00.159617+00:00",
-   "eerst_gezien": "2026-12-17T11:14:00.159617+00:00",
-   "bron": "Omroep Brabant lokaal Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 12:14"
   },
   "https://www.omroepbrabant.nl/nieuws/6040045/someren-stelt-hondenbelasting-voor-2027-vast": {
    "titel": "Someren stelt hondenbelasting voor 2027 vast someren",
@@ -13647,23 +13613,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://dmgdeurne.nl/deurnese-gemeenteraad-zegt-unaniem-steun-toe-aan-dmg-bij-vorming-van-toekomstige-streekomroep-1/": {
-   "titel": "Deurnese gemeenteraad zegt unaniem steun toe aan DMG bij vorming van toekomstige streekomroep",
-   "link": "https://dmgdeurne.nl/deurnese-gemeenteraad-zegt-unaniem-steun-toe-aan-dmg-bij-vorming-van-toekomstige-streekomroep-1/",
-   "tekst": "Lokale omroep DMG kan rekenen op de unanieme steun van de Deurnese gemeenteraad in de vorming van de toekomstige streekomroep. In de extra vergadering voor de behandeling van de begroting van 2027 zijn woensdagavond zowel een amendement van de fractie van DOE! als een motie van …",
-   "datum": "2026-12-17T11:14:43+00:00",
-   "eerst_gezien": "2026-12-17T11:32:38.116702+00:00",
-   "bron": "DMG Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "omroep DMG",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 12:14"
-  },
   "https://www.ed.nl/helmond/helmond-grijpt-in-bij-de-cacaofabriek-na-geheime-vergaderingen-over-schulden~a01bbda3/": {
    "titel": "Helmond grijpt in bij De Cacaofabriek na geheime vergaderingen over schulden",
    "link": "https://www.ed.nl/helmond/helmond-grijpt-in-bij-de-cacaofabriek-na-geheime-vergaderingen-over-schulden~a01bbda3/",
@@ -14311,23 +14260,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "20-12 20:49"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6039534/vergunning-voor-dakkapel-aan-sint-vincentiusstraat-in-neerkant": {
-   "titel": "Vergunning voor dakkapel aan Sint Vincentiusstraat in Neerkant deurne",
-   "link": "https://www.omroepbrabant.nl/nieuws/6039534/vergunning-voor-dakkapel-aan-sint-vincentiusstraat-in-neerkant",
-   "tekst": "",
-   "datum": "2026-12-17T11:14:00.159617+00:00",
-   "eerst_gezien": "2026-12-17T11:14:00.159617+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 12:14"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108974174/braziliaanse-moara-41-haalde-haar-zoontje-met-een-playstation-en-een-fiets-over-om-naar-eindhoven-te-gaan.html": {
    "titel": "Braziliaanse Moara (41) haalde haar zoontje met een PlayStation en een fiets over om naar Eindhoven te gaan",
@@ -19296,23 +19228,6 @@
    "prio": false,
    "tijd": "17-12 15:13"
   },
-  "https://dmgdeurne.nl/deurnese-gemeenteraad-zegt-unaniem-steun-toe-aan-dmg-bij-vorming-van-toekomstige-streekomroep/": {
-   "titel": "Deurnese gemeenteraad zegt unaniem steun toe aan DMG bij vorming van toekomstige streekomroep",
-   "link": "https://dmgdeurne.nl/deurnese-gemeenteraad-zegt-unaniem-steun-toe-aan-dmg-bij-vorming-van-toekomstige-streekomroep/",
-   "tekst": "Lokale omroep DMG kan rekenen op de unanieme steun van de Deurnese gemeenteraad in de vorming van de toekomstige streekomroep. In de extra vergadering voor de behandeling van de begroting van 2027 zijn woensdagavond zowel een amendement van de fractie van DOE! en een motie van …",
-   "datum": "2026-12-17T11:14:43+00:00",
-   "eerst_gezien": "2026-12-17T11:14:00.159617+00:00",
-   "bron": "DMG Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "omroep DMG",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 12:14"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten": {
    "titel": "Zitting: Dwangsom vanwege zwembad zonder vergunning in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten",
@@ -19419,7 +19334,7 @@
   },
   "Gemeente Someren": {
    "ok": true,
-   "aantal": 4,
+   "aantal": 3,
    "fout": ""
   },
   "Bekendmakingen Helmond": {
@@ -19464,7 +19379,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 34,
+   "aantal": 33,
    "fout": ""
   },
   "112Brabant": {
@@ -23480,6 +23395,10 @@
    "gem": [],
    "datum": "2008-04-02"
   },
+  "ECLI:NL:RVS:2008:BC3039": {
+   "gem": [],
+   "datum": "2008-01-30"
+  },
   "ECLI:NL:RVS:2008:BC5790": {
    "gem": [],
    "datum": "2008-03-05"
@@ -23488,29 +23407,41 @@
    "gem": [],
    "datum": "2008-09-24"
   },
-  "ECLI:NL:RVS:2021:1118": {
+  "ECLI:NL:RVS:2008:BC7643": {
    "gem": [],
-   "datum": "2021-05-26"
+   "datum": "2008-03-26"
   },
-  "ECLI:NL:RVS:2017:2271": {
+  "ECLI:NL:RVS:2009:BI4545": {
    "gem": [],
-   "datum": "2017-08-23"
+   "datum": "2009-05-20"
+  },
+  "ECLI:NL:RVS:2021:888": {
+   "gem": [],
+   "datum": "2021-04-28"
   },
   "ECLI:NL:RVS:2017:464": {
    "gem": [],
    "datum": "2017-02-22"
   },
-  "ECLI:NL:RVS:2002:AF2122": {
+  "ECLI:NL:RVS:2026:3798": {
    "gem": [],
-   "datum": "2002-12-18"
-  },
-  "ECLI:NL:RVS:2026:6322": {
-   "gem": [],
-   "datum": "2026-10-28"
+   "datum": "2026-07-01"
   },
   "ECLI:NL:RVS:2026:2910": {
    "gem": [],
    "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:602": {
+   "gem": [],
+   "datum": "2026-02-04"
+  },
+  "ECLI:NL:RVS:2026:1077": {
+   "gem": [],
+   "datum": "2026-02-25"
+  },
+  "ECLI:NL:RVS:2026:3270": {
+   "gem": [],
+   "datum": "2026-06-02"
   }
  }
 }
