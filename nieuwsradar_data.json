@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "24-12-2026 08:19",
+ "bijgewerkt": "24-12-2026 08:40",
  "items": {
   "https://ditishelmond.nl/nieuwe-regels-voor-geitenhouderijen-op-komst-ook-in-helmond-eerder-zorgen/": {
    "titel": "Nieuwe regels voor geitenhouderijen op komst, ook in Helmond eerder zorgen",
@@ -3123,7 +3123,7 @@
   "https://www.omroepbrabant.nl/nieuws/6039613/deurne-vraagt-om-betere-busverbindingen-in-alle-dorpen": {
    "titel": "Deurne vraagt om betere busverbindingen in alle dorpen",
    "link": "https://www.omroepbrabant.nl/nieuws/6039613/deurne-vraagt-om-betere-busverbindingen-in-alle-dorpen",
-   "tekst": "donderdag De gemeente Deurne vraagt de provincie Noord-Brabant om betere busverbindingen in de dorpen. De wensen zijn bedoeld voor de nieuwe aanbesteding van het openbaar vervoer, die ingaat in 2029.",
+   "tekst": "17 december 2026 De gemeente Deurne vraagt de provincie Noord-Brabant om betere busverbindingen in de dorpen. De wensen zijn bedoeld voor de nieuwe aanbesteding van het openbaar vervoer, die ingaat in 2029.",
    "datum": "2026-12-17T16:02:36.933842+00:00",
    "eerst_gezien": "2026-12-17T16:02:36.933842+00:00",
    "bron": "Omroep Brabant lokaal Deurne",
@@ -6037,7 +6037,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "24-12 07:56"
@@ -6620,23 +6620,6 @@
    "prio": false,
    "tijd": "23-12 08:17"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#231226071125a2somerenrit153174": {
-   "titel": "A2 Someren Rit: 153174",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#231226071125a2somerenrit153174",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-23T07:11:25+01:00",
-   "eerst_gezien": "2026-12-23T06:20:42.366405+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "23-12 07:11"
-  },
   "https://112brabant.nl/2026/12/23/video/automobilist-verlaat-ongeval-en-wordt-gewond-in-berm-aangetroffen/": {
    "titel": "Automobilist verlaat ongeval en wordt gewond in berm aangetroffen",
    "link": "https://112brabant.nl/2026/12/23/video/automobilist-verlaat-ongeval-en-wordt-gewond-in-berm-aangetroffen/",
@@ -6688,6 +6671,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#231226071125a2somerenrit153174": {
+   "titel": "A2 Someren Rit: 153174",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#231226071125a2somerenrit153174",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-23T07:11:25+01:00",
+   "eerst_gezien": "2026-12-23T06:20:42.366405+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "23-12 07:11"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108997324/terwijl-shanesca-op-de-bank-ligt-in-veldhoven-slaat-echtgenoot-haar-dood-met-een-hamer-andres-r-36-krijgt-celstraf-en-tbs.html": {
    "titel": "Terwijl Shanesca op de bank ligt in Veldhoven, slaat echtgenoot haar dood met een hamer; Andres R. (36) krijgt celstraf en tbs",
@@ -9227,23 +9227,6 @@
    "prio": false,
    "tijd": "22-12 08:48"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#221226082623a2helmondrit152720": {
-   "titel": "A2 Helmond Rit: 152720",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#221226082623a2helmondrit152720",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-22T08:26:23+01:00",
-   "eerst_gezien": "2026-12-22T07:41:01.853279+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "22-12 08:26"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108992324/een-stad-als-helmond-laat-de-cacaofabriek-niet-failliet-gaan-al-vindt-forum-voor-democratie-dat-onzin.html": {
    "titel": "Een stad als Helmond laat de Cacaofabriek niet failliet gaan, al vindt Forum voor Democratie dat onzin",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108992324/een-stad-als-helmond-laat-de-cacaofabriek-niet-failliet-gaan-al-vindt-forum-voor-democratie-dat-onzin.html",
@@ -11681,23 +11664,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "18-12 03:30"
-  },
-  "https://ditishelmond.nl/dier-van-de-week-maika/": {
-   "titel": "Dier van de Week: Maika",
-   "link": "https://ditishelmond.nl/dier-van-de-week-maika/",
-   "tekst": "Elke week stellen Stichting Dierenasiel en Dierenambulance Helmond het Dier […]",
-   "datum": "2026-12-17T07:30:26+00:00",
-   "eerst_gezien": "2026-12-17T07:58:41.545538+00:00",
-   "bron": "DitisHelmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "omroep DitisHelmond",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 08:30"
   },
   "https://www.omroepbrabant.nl/nieuws/6040183/gemeente-trekt-13-miljoen-euro-uit-om-de-cacaofabriek-in-helmond-te-redden": {
    "titel": "Gemeente trekt 1,3 miljoen euro uit om de Cacaofabriek in Helmond te redden",
@@ -18429,7 +18395,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 36,
+   "aantal": 35,
    "fout": ""
   },
   "112Brabant": {
@@ -22369,6 +22335,10 @@
    "gem": [],
    "datum": "2007-07-25"
   },
+  "ECLI:NL:RVS:2007:BA4192": {
+   "gem": [],
+   "datum": "2007-05-02"
+  },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
    "datum": "2007-03-28"
@@ -22376,10 +22346,6 @@
   "ECLI:NL:RVS:2007:AZ6376": {
    "gem": [],
    "datum": "2007-01-17"
-  },
-  "ECLI:NL:RVS:2007:BA4192": {
-   "gem": [],
-   "datum": "2007-05-02"
   },
   "ECLI:NL:RVS:2007:BA1122": {
    "gem": [],
@@ -22409,6 +22375,10 @@
    "gem": [],
    "datum": "2007-02-28"
   },
+  "ECLI:NL:RVS:2007:BB6339": {
+   "gem": [],
+   "datum": "2007-10-24"
+  },
   "ECLI:NL:RVS:2007:BB9936": {
    "gem": [],
    "datum": "2007-12-12"
@@ -22416,10 +22386,6 @@
   "ECLI:NL:RVS:2007:BB9494": {
    "gem": [],
    "datum": "2007-12-05"
-  },
-  "ECLI:NL:RVS:2007:BB6339": {
-   "gem": [],
-   "datum": "2007-10-24"
   },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
@@ -22453,6 +22419,10 @@
    "gem": [],
    "datum": "2008-03-05"
   },
+  "ECLI:NL:RVS:2008:BF2145": {
+   "gem": [],
+   "datum": "2008-09-24"
+  },
   "ECLI:NL:RVS:2008:BC7643": {
    "gem": [],
    "datum": "2008-03-26"
@@ -22469,9 +22439,17 @@
    "gem": [],
    "datum": "2021-04-28"
   },
+  "ECLI:NL:RVS:2021:1118": {
+   "gem": [],
+   "datum": "2021-05-26"
+  },
   "ECLI:NL:RVS:2009:BH3954": {
    "gem": [],
    "datum": "2009-02-25"
+  },
+  "ECLI:NL:RVS:2017:2271": {
+   "gem": [],
+   "datum": "2017-08-23"
   },
   "ECLI:NL:RVS:2017:464": {
    "gem": [],
@@ -22480,6 +22458,118 @@
   "ECLI:NL:RVS:2002:AF2122": {
    "gem": [],
    "datum": "2002-12-18"
+  },
+  "ECLI:NL:RVS:2026:6322": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:3798": {
+   "gem": [],
+   "datum": "2026-07-01"
+  },
+  "ECLI:NL:RVS:2026:4600": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:6357": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:2910": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:4265": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:602": {
+   "gem": [],
+   "datum": "2026-02-04"
+  },
+  "ECLI:NL:RVS:2026:3055": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:2570": {
+   "gem": [],
+   "datum": "2026-05-06"
+  },
+  "ECLI:NL:RVS:2026:1077": {
+   "gem": [],
+   "datum": "2026-02-25"
+  },
+  "ECLI:NL:RVS:2026:3270": {
+   "gem": [],
+   "datum": "2026-06-02"
+  },
+  "ECLI:NL:RVS:2026:193": {
+   "gem": [],
+   "datum": "2026-01-14"
+  },
+  "ECLI:NL:RVS:2026:6278": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6307": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6453": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6242": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6267": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6298": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6300": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6363": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6393": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
+  "ECLI:NL:RVS:2026:6484": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:6489": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:5788": {
+   "gem": [],
+   "datum": "2026-09-30"
+  },
+  "ECLI:NL:RVS:2026:2872": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:2843": {
+   "gem": [],
+   "datum": "2026-05-21"
+  },
+  "ECLI:NL:RVS:2026:6210": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5775": {
+   "gem": [],
+   "datum": "2026-09-30"
   }
  }
 }
