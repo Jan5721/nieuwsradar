@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "24-12-2026 12:38",
+ "bijgewerkt": "24-12-2026 12:57",
  "items": {
   "https://ditishelmond.nl/helmond-geeft-groen-licht-aan-158-evenementen-voor-2027/": {
    "titel": "Helmond geeft groen licht aan 158 evenementen voor 2027",
@@ -427,6 +427,23 @@
    "prio": false,
    "tijd": "19-12 10:30"
   },
+  "https://dmgdeurne.nl/openbaar-ministerie-gaat-in-beroep-tegen-opgelegde-straf-voor-moord-in-deurnes-verzorgingshuis/": {
+   "titel": "Openbaar Ministerie gaat in beroep tegen opgelegde straf voor moord in Deurnes verzorgingshuis",
+   "link": "https://dmgdeurne.nl/openbaar-ministerie-gaat-in-beroep-tegen-opgelegde-straf-voor-moord-in-deurnes-verzorgingshuis/",
+   "tekst": "Het Openbaar Ministerie (OM) gaat in hoger beroep tegen het vonnis van de rechtbank Den Bosch in de zaak rond de moord in een verzorgingshuis in Deurne. Hierbij bracht de 36-jarige Marc K. uit Oss de 79-jarige stiefvader van zijn vriendin door verstikking om het leven in de …",
+   "datum": "2026-12-24T11:47:19+00:00",
+   "eerst_gezien": "2026-12-24T11:53:52.977073+00:00",
+   "bron": "DMG Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "omroep DMG",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "24-12 12:47"
+  },
   "https://dmgdeurne.nl/zeldzame-supermaan-na-126-jaar-terug-met-kerst-maar-is-hij-ook-te-zien-in-gemeente-deurne/": {
    "titel": "Zeldzame supermaan na 126 jaar terug met kerst, maar is hij ook te zien in gemeente Deurne?",
    "link": "https://dmgdeurne.nl/zeldzame-supermaan-na-126-jaar-terug-met-kerst-maar-is-hij-ook-te-zien-in-gemeente-deurne/",
@@ -439,7 +456,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "24-12 12:31"
@@ -838,23 +855,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "20-12 14:13"
-  },
-  "https://dmgdeurne.nl/avontuur-bij-the-voice-kids-eindigt-voor-deurnese-marly-verberne-na-spannende-battle/": {
-   "titel": "Avontuur bij The Voice Kids eindigt voor Deurnese Marly Verberne na spannende ‘Battle’",
-   "link": "https://dmgdeurne.nl/avontuur-bij-the-voice-kids-eindigt-voor-deurnese-marly-verberne-na-spannende-battle/",
-   "tekst": "Voor de 15-jarige Marly Verberne is het avontuur bij The Voice Kids dit weekend helaas geëindigd. In de aflevering die vrijdag bij RTL 4 te zien was, moest ze het in The Battle opnemen tegen Waylon Elzer en Fileine Strik. Die laatste werd uiteindelijk gekozen door coach Ilse …",
-   "datum": "2026-12-20T12:19:20+00:00",
-   "eerst_gezien": "2026-12-20T12:22:06.654307+00:00",
-   "bron": "DMG Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "omroep DMG",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "20-12 13:19"
   },
   "https://siris.nl/nieuws/artikel/video-fotos-toneelvereniging-crescendo-tovert-de-ruchte-om-tot-chocoladefabriek": {
    "titel": "[VIDEO + FOTO'S] Toneelvereniging Crescendo tovert de Ruchte om tot chocoladefabriek",
@@ -2451,7 +2451,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "24-12 12:34"
@@ -3831,6 +3831,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 15:26"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6039539/muziekvereniging-someren-heide-stopt-met-ophalen-oud-papier": {
+   "titel": "Muziekvereniging Someren-Heide stopt met ophalen oud papier",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039539/muziekvereniging-someren-heide-stopt-met-ophalen-oud-papier",
+   "tekst": "17 december 2026 Muziekvereniging Someren-Heide stopt per 1 januari 2027 met het ophalen van oud papier in Someren. Blink neemt die taak over.",
+   "datum": "2026-12-24T11:53:52.977073+00:00",
+   "eerst_gezien": "2026-12-24T11:53:52.977073+00:00",
+   "bron": "Omroep Brabant lokaal Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "24-12 12:53"
   },
   "https://www.omroepbrabant.nl/nieuws/6039363/oud-papier-in-deel-someren-heide-voortaan-op-vrijdag-opgehaald": {
    "titel": "Oud papier in deel Someren-Heide voortaan op vrijdag opgehaald",
@@ -6230,6 +6247,40 @@
    "prio": false,
    "tijd": "24-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/109003990/gecrashte-auto-aangetroffen-in-beek-en-donk-kentekenplaten-verdwenen.html": {
+   "titel": "Gecrashte auto aangetroffen in Beek en Donk, kentekenplaten verdwenen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109003990/gecrashte-auto-aangetroffen-in-beek-en-donk-kentekenplaten-verdwenen.html",
+   "tekst": "",
+   "datum": "2026-12-24T11:49:06+00:00",
+   "eerst_gezien": "2026-12-24T11:53:52.977073+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "24-12 12:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109003946/kerstboodschap-burgemeester-sjoerd-potters-gemeente-helmond-video.html": {
+   "titel": "Kerstboodschap burgemeester Sjoerd Potters | Gemeente Helmond [video]",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109003946/kerstboodschap-burgemeester-sjoerd-potters-gemeente-helmond-video.html",
+   "tekst": "Een videoboodschap van de burgemeester, een aantal inwoners &én de kerstman! ððð¼ We wensen jullie allemaal hele...",
+   "datum": "2026-12-24T11:41:10+00:00",
+   "eerst_gezien": "2026-12-24T11:53:52.977073+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "24-12 12:41"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/109003452/buitendienst-brengt-brabantse-liedjes-naar-podium-nazareth-in-gemert.html": {
    "titel": "Buitendienst brengt Brabantse liedjes naar Podium Nazareth in Gemert",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109003452/buitendienst-brengt-brabantse-liedjes-naar-podium-nazareth-in-gemert.html",
@@ -6462,28 +6513,12 @@
    "prio": false,
    "tijd": "24-12 06:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/109001303/helmond-stapt-naar-rechter-om-huurschuld-failliete-topkok-de-rozario-op-te-eisen.html": {
-   "titel": "Helmond stapt naar rechter om huurschuld failliete topkok De Rozario op te eisen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109001303/helmond-stapt-naar-rechter-om-huurschuld-failliete-topkok-de-rozario-op-te-eisen.html",
-   "tekst": "",
-   "datum": "2026-12-23T23:42:06+00:00",
-   "eerst_gezien": "2026-12-23T23:46:57.103463+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109003746/om-in-beroep-in-zaak-over-moord-in-verzorgingshuis-deurne.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/109003894/om-in-beroep-in-zaak-over-moord-in-verzorgingshuis-deurne.html": {
    "titel": "OM in beroep in zaak over moord in verzorgingshuis Deurne",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109003746/om-in-beroep-in-zaak-over-moord-in-verzorgingshuis-deurne.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109003894/om-in-beroep-in-zaak-over-moord-in-verzorgingshuis-deurne.html",
    "tekst": "Het Openbaar Ministerie gaat in hoger beroep tegen het vonnis van de rechtbank in Den Bosch in de zaak rond de moord op een 79-jarige...",
-   "datum": "2026-12-24T11:19:03+00:00",
-   "eerst_gezien": "2026-12-24T11:34:17.201670+00:00",
+   "datum": "2026-12-24T11:33:04+00:00",
+   "eerst_gezien": "2026-12-24T11:53:52.977073+00:00",
    "bron": "Drimble Deurne",
    "gemeenten": [
     "Deurne"
@@ -6493,7 +6528,7 @@
    "nieuw": true,
    "dagen": 7,
    "prio": false,
-   "tijd": "24-12 12:19"
+   "tijd": "24-12 12:33"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109003360/om-in-beroep-in-zaak-over-moord-in-verzorgingshuis-deurne.html": {
    "titel": "OM in beroep in zaak over moord in verzorgingshuis Deurne",
@@ -6691,22 +6726,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "19-12 17:56"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108958426/aangifte-na-vernieling-van-verlichte-kerstboom-in-deurne-en-afgelasting-dit-heeft-geen-zin-meer-zo.html": {
-   "titel": "Aangifte na vernieling van verlichte kerstboom in Deurne en afgelasting: `Dit heeft geen zin meer zo`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108958426/aangifte-na-vernieling-van-verlichte-kerstboom-in-deurne-en-afgelasting-dit-heeft-geen-zin-meer-zo.html",
-   "tekst": "",
-   "datum": "2026-12-18T23:59:09+00:00",
-   "eerst_gezien": "2026-12-19T00:11:24.990404+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109002739/video-annemarie-van-de-astense-taoboerderij-brengt-jeugdboek-uit-over-taoisme-en-levenswijsheden.html": {
    "titel": "[VIDEO] Annemarie van de Astense Taoboerderij brengt jeugdboek uit over tao&ïsme en levenswijsheden",
@@ -7707,6 +7726,72 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://dmgdeurne.nl/avontuur-bij-the-voice-kids-eindigt-voor-deurnese-marly-verberne-na-spannende-battle/": {
+   "titel": "Avontuur bij The Voice Kids eindigt voor Deurnese Marly Verberne na spannende ‘Battle’",
+   "link": "https://dmgdeurne.nl/avontuur-bij-the-voice-kids-eindigt-voor-deurnese-marly-verberne-na-spannende-battle/",
+   "tekst": "Voor de 15-jarige Marly Verberne is het avontuur bij The Voice Kids dit weekend helaas geëindigd. In de aflevering die vrijdag bij RTL 4 te zien was, moest ze het in The Battle opnemen tegen Waylon Elzer en Fileine Strik. Die laatste werd uiteindelijk gekozen door coach Ilse …",
+   "datum": "2026-12-20T12:19:20+00:00",
+   "eerst_gezien": "2026-12-20T12:22:06.654307+00:00",
+   "bron": "DMG Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "omroep DMG",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "20-12 13:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109001303/helmond-stapt-naar-rechter-om-huurschuld-failliete-topkok-de-rozario-op-te-eisen.html": {
+   "titel": "Helmond stapt naar rechter om huurschuld failliete topkok De Rozario op te eisen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109001303/helmond-stapt-naar-rechter-om-huurschuld-failliete-topkok-de-rozario-op-te-eisen.html",
+   "tekst": "",
+   "datum": "2026-12-23T23:42:06+00:00",
+   "eerst_gezien": "2026-12-23T23:46:57.103463+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109003746/om-in-beroep-in-zaak-over-moord-in-verzorgingshuis-deurne.html": {
+   "titel": "OM in beroep in zaak over moord in verzorgingshuis Deurne",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109003746/om-in-beroep-in-zaak-over-moord-in-verzorgingshuis-deurne.html",
+   "tekst": "Het Openbaar Ministerie gaat in hoger beroep tegen het vonnis van de rechtbank in Den Bosch in de zaak rond de moord op een 79-jarige...",
+   "datum": "2026-12-24T11:19:03+00:00",
+   "eerst_gezien": "2026-12-24T11:34:17.201670+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "24-12 12:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108958426/aangifte-na-vernieling-van-verlichte-kerstboom-in-deurne-en-afgelasting-dit-heeft-geen-zin-meer-zo.html": {
+   "titel": "Aangifte na vernieling van verlichte kerstboom in Deurne en afgelasting: `Dit heeft geen zin meer zo`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108958426/aangifte-na-vernieling-van-verlichte-kerstboom-in-deurne-en-afgelasting-dit-heeft-geen-zin-meer-zo.html",
+   "tekst": "",
+   "datum": "2026-12-18T23:59:09+00:00",
+   "eerst_gezien": "2026-12-19T00:11:24.990404+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://dmgdeurne.nl/voetbaltrainer-john-elbers-maakt-overstap-van-rksv-liessel-naar-milheezer-boys/": {
    "titel": "Voetbaltrainer John Elbers maakt overstap van RKSV Liessel naar Milheezer Boys",
@@ -12864,23 +12949,6 @@
    "prio": false,
    "tijd": "17-12 15:55"
   },
-  "https://dmgdeurne.nl/politie-ontdekt-grote-hoeveelheden-gestolen-goederen-in-deurne-vier-personen-aangehouden/": {
-   "titel": "Politie ontdekt grote hoeveelheden gestolen goederen in Deurne; vier personen aangehouden",
-   "link": "https://dmgdeurne.nl/politie-ontdekt-grote-hoeveelheden-gestolen-goederen-in-deurne-vier-personen-aangehouden/",
-   "tekst": "De politie heeft woensdag in Deurne vier personen aangehouden op verdenking van diefstal van honderden uiteenlopende goederen. In een auto en een huisje op een recreatiepark in Deurne werden grote hoeveelheden gestolen speelgoed, verzorgings- en cosmetica-artikelen, etenswaren …",
-   "datum": "2026-12-17T11:46:49+00:00",
-   "eerst_gezien": "2026-12-17T11:51:59.994132+00:00",
-   "bron": "DMG Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "omroep DMG",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 12:46"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108978994/toine-krijgt-slecht-nieuws-en-viert-kerst-al-in-september-wat-kan-een-mens-toch-ontzettend-rijk-zijn-met-zon-gezin-om-zich.html": {
    "titel": "Toine krijgt slecht nieuws en viert kerst al in september: `Wat kan een mens toch ontzettend rijk zijn met zo`n gezin om zich...",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108978994/toine-krijgt-slecht-nieuws-en-viert-kerst-al-in-september-wat-kan-een-mens-toch-ontzettend-rijk-zijn-met-zon-gezin-om-zich.html",
@@ -14835,23 +14903,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "17-12 15:04"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108938755/video-prins-ron-en-prinses-liesbeth-genieten-van-avontuur-nieuwe-wereld-waar-je-instapt.html": {
-   "titel": "[VIDEO] Prins Ron en prinses Liesbeth genieten van avontuur: ´Nieuwe wereld waar je instapt´",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108938755/video-prins-ron-en-prinses-liesbeth-genieten-van-avontuur-nieuwe-wereld-waar-je-instapt.html",
-   "tekst": "Een nieuwe wereld waar hij instapt: zo ervaart Ron Breukers het prinsschap bij De Keijepaol. Hij voert samen met prinses Liesbeth Mensinck...",
-   "datum": "2026-12-17T11:53:02+00:00",
-   "eerst_gezien": "2026-12-17T12:10:08.116908+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "17-12 12:53"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108966821/is-de-nachttrein-van-breda-naar-milaan-een-goed-alternatief-voor-het-vliegtuig-verslaggever-inge-zocht-het-uit.html": {
    "titel": "Is de nachttrein van Breda naar Milaan een goed alternatief voor het vliegtuig' Verslaggever Inge zocht het uit",
@@ -19294,7 +19345,7 @@
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 29,
+   "aantal": 30,
    "fout": ""
   },
   "Gemeente Helmond": {
@@ -19339,12 +19390,12 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 15,
+   "aantal": 16,
    "fout": ""
   },
   "Drimble Deurne": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 13,
    "fout": ""
   },
   "Drimble Asten": {
@@ -23191,13 +23242,13 @@
    "gem": [],
    "datum": "2005-09-21"
   },
-  "ECLI:NL:RVS:2005:AU7970": {
-   "gem": [],
-   "datum": "2005-12-14"
-  },
   "ECLI:NL:RVS:2005:AU1790": {
    "gem": [],
    "datum": "2005-08-31"
+  },
+  "ECLI:NL:RVS:2005:AU7970": {
+   "gem": [],
+   "datum": "2005-12-14"
   },
   "ECLI:NL:RVS:2005:AU5861": {
    "gem": [],
@@ -23219,17 +23270,17 @@
    "gem": [],
    "datum": "2005-06-22"
   },
-  "ECLI:NL:RVS:2005:AT7993": {
+  "ECLI:NL:RVS:2005:AS3899": {
    "gem": [],
-   "datum": "2005-06-22"
+   "datum": "2005-01-26"
   },
   "ECLI:NL:RVS:2005:AS3179": {
    "gem": [],
    "datum": "2005-01-19"
   },
-  "ECLI:NL:RVS:2005:AS3899": {
+  "ECLI:NL:RVS:2005:AT7993": {
    "gem": [],
-   "datum": "2005-01-26"
+   "datum": "2005-06-22"
   },
   "ECLI:NL:RVS:2005:AU7564": {
    "gem": [],
@@ -23291,13 +23342,17 @@
    "gem": [],
    "datum": "2007-06-20"
   },
+  "ECLI:NL:RVS:2007:BC1391": {
+   "gem": [],
+   "datum": "2007-12-21"
+  },
   "ECLI:NL:RVS:2007:BB0364": {
    "gem": [],
    "datum": "2007-07-25"
   },
-  "ECLI:NL:RVS:2007:BC1391": {
+  "ECLI:NL:RVS:2007:BA4192": {
    "gem": [],
-   "datum": "2007-12-21"
+   "datum": "2007-05-02"
   },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
@@ -23306,10 +23361,6 @@
   "ECLI:NL:RVS:2007:AZ6376": {
    "gem": [],
    "datum": "2007-01-17"
-  },
-  "ECLI:NL:RVS:2007:BA4192": {
-   "gem": [],
-   "datum": "2007-05-02"
   },
   "ECLI:NL:RVS:2007:BA1122": {
    "gem": [],
@@ -23339,10 +23390,6 @@
    "gem": [],
    "datum": "2007-02-28"
   },
-  "ECLI:NL:RVS:2007:BB9494": {
-   "gem": [],
-   "datum": "2007-12-05"
-  },
   "ECLI:NL:RVS:2007:BB6339": {
    "gem": [],
    "datum": "2007-10-24"
@@ -23351,13 +23398,41 @@
    "gem": [],
    "datum": "2007-12-12"
   },
+  "ECLI:NL:RVS:2007:BB9494": {
+   "gem": [],
+   "datum": "2007-12-05"
+  },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
    "datum": "2007-11-07"
   },
+  "ECLI:NL:RVS:2003:AF4973": {
+   "gem": [],
+   "datum": "2003-02-26"
+  },
   "ECLI:NL:RVS:2008:BG8267": {
    "gem": [],
    "datum": "2008-12-24"
+  },
+  "ECLI:NL:RVS:2008:BC3587": {
+   "gem": [
+    "Someren"
+   ],
+   "titel": "Bij besluit van 26 augustus 2005 heeft het college van burgemeester en wethouders van Someren (hierna: het college) aan [wederpartij] bouwvergunning verleend voor het oprichten van een milieusluis en …",
+   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2008:BC3587",
+   "datum": "2008-02-06"
+  },
+  "ECLI:NL:RVS:2008:BC8493": {
+   "gem": [],
+   "datum": "2008-04-02"
+  },
+  "ECLI:NL:RVS:2008:BC3039": {
+   "gem": [],
+   "datum": "2008-01-30"
+  },
+  "ECLI:NL:RVS:2008:BC5790": {
+   "gem": [],
+   "datum": "2008-03-05"
   },
   "ECLI:NL:RVS:2008:BF2145": {
    "gem": [],
@@ -23379,11 +23454,39 @@
    "gem": [],
    "datum": "2021-04-28"
   },
+  "ECLI:NL:RVS:2021:1118": {
+   "gem": [],
+   "datum": "2021-05-26"
+  },
   "ECLI:NL:RVS:2009:BH3954": {
    "gem": [],
    "datum": "2009-02-25"
   },
+  "ECLI:NL:RVS:2017:2271": {
+   "gem": [],
+   "datum": "2017-08-23"
+  },
+  "ECLI:NL:RVS:2017:464": {
+   "gem": [],
+   "datum": "2017-02-22"
+  },
+  "ECLI:NL:RVS:2002:AF2122": {
+   "gem": [],
+   "datum": "2002-12-18"
+  },
   "ECLI:NL:RVS:2026:6322": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:3798": {
+   "gem": [],
+   "datum": "2026-07-01"
+  },
+  "ECLI:NL:RVS:2026:4600": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -23391,15 +23494,27 @@
    "gem": [],
    "datum": "2026-05-20"
   },
-  "ECLI:NL:RVS:2026:1077": {
+  "ECLI:NL:RVS:2026:4265": {
    "gem": [],
-   "datum": "2026-02-25"
+   "datum": "2026-07-22"
   },
-  "ECLI:NL:RVS:2026:193": {
+  "ECLI:NL:RVS:2026:602": {
    "gem": [],
-   "datum": "2026-01-14"
+   "datum": "2026-02-04"
+  },
+  "ECLI:NL:RVS:2026:3055": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:6451": {
+   "gem": [],
+   "datum": "2026-10-26"
   },
   "ECLI:NL:RVS:2026:6260": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6278": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -23407,29 +23522,25 @@
    "gem": [],
    "datum": "2026-10-28"
   },
+  "ECLI:NL:RVS:2026:6453": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
   "ECLI:NL:RVS:2026:6267": {
    "gem": [],
    "datum": "2026-10-29"
   },
-  "ECLI:NL:RVS:2026:6418": {
+  "ECLI:NL:RVS:2026:6363": {
    "gem": [],
    "datum": "2026-10-30"
   },
-  "ECLI:NL:RVS:2026:6393": {
+  "ECLI:NL:RVS:2026:6364": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6372": {
    "gem": [],
    "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6481": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:4280": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:4995": {
-   "gem": [],
-   "datum": "2026-08-26"
   }
  }
 }
