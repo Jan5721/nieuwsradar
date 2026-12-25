@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "25-12-2026 03:31",
+ "bijgewerkt": "25-12-2026 03:51",
  "items": {
   "https://ditishelmond.nl/zeldzame-supermaan-na-126-jaar-terug-met-kerst-maar-is-hij-ook-te-zien-in-gemeente-helmond/": {
    "titel": "Zeldzame supermaan na 126 jaar terug met kerst, maar is hij ook te zien in gemeente Helmond?",
@@ -4149,7 +4149,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "25-12 03:18"
@@ -4866,7 +4866,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "25-12 03:07"
@@ -13715,23 +13715,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108947261/70-jarige-man-meerdere-keren-beschoten-in-brommobiel-in-nuenen-verdachte-aangehouden.html": {
-   "titel": "70-jarige man meerdere keren beschoten in brommobiel in Nuenen, verdachte aangehouden",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108947261/70-jarige-man-meerdere-keren-beschoten-in-brommobiel-in-nuenen-verdachte-aangehouden.html",
-   "tekst": "De politie heeft woensdagavond 16 december een 28-jarige man uit Eindhoven aangehouden op verdenking van betrokkenheid bij een schietincident...",
-   "datum": "2026-12-18T02:30:06+00:00",
-   "eerst_gezien": "2026-12-18T02:46:30.570214+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 03:30"
-  },
   "https://www.omroepbrabant.nl/nieuws/6040183/gemeente-trekt-13-miljoen-euro-uit-om-de-cacaofabriek-in-helmond-te-redden": {
    "titel": "Gemeente trekt 1,3 miljoen euro uit om de Cacaofabriek in Helmond te redden",
    "link": "https://www.omroepbrabant.nl/nieuws/6040183/gemeente-trekt-13-miljoen-euro-uit-om-de-cacaofabriek-in-helmond-te-redden",
@@ -18396,12 +18379,12 @@
   "Bekendmakingen Helmond": {
    "ok": false,
    "aantal": 0,
-   "fout": "TimeoutError: The read operation timed out"
+   "fout": "HTTPError: HTTP Error 500: Internal Server Error"
   },
   "Bekendmakingen Deurne": {
    "ok": false,
    "aantal": 0,
-   "fout": "TimeoutError: The read operation timed out"
+   "fout": "HTTPError: HTTP Error 500: Internal Server Error"
   },
   "Bekendmakingen Asten": {
    "ok": false,
@@ -22239,13 +22222,13 @@
    "gem": [],
    "datum": "2005-09-21"
   },
-  "ECLI:NL:RVS:2005:AU1790": {
-   "gem": [],
-   "datum": "2005-08-31"
-  },
   "ECLI:NL:RVS:2005:AU7970": {
    "gem": [],
    "datum": "2005-12-14"
+  },
+  "ECLI:NL:RVS:2005:AU1790": {
+   "gem": [],
+   "datum": "2005-08-31"
   },
   "ECLI:NL:RVS:2005:AU5861": {
    "gem": [],
@@ -22267,17 +22250,17 @@
    "gem": [],
    "datum": "2005-06-22"
   },
-  "ECLI:NL:RVS:2005:AS3899": {
+  "ECLI:NL:RVS:2005:AT7993": {
    "gem": [],
-   "datum": "2005-01-26"
+   "datum": "2005-06-22"
   },
   "ECLI:NL:RVS:2005:AS3179": {
    "gem": [],
    "datum": "2005-01-19"
   },
-  "ECLI:NL:RVS:2005:AT7993": {
+  "ECLI:NL:RVS:2005:AS3899": {
    "gem": [],
-   "datum": "2005-06-22"
+   "datum": "2005-01-26"
   },
   "ECLI:NL:RVS:2005:AU7564": {
    "gem": [],
@@ -22339,13 +22322,13 @@
    "gem": [],
    "datum": "2007-06-20"
   },
-  "ECLI:NL:RVS:2007:BC1391": {
-   "gem": [],
-   "datum": "2007-12-21"
-  },
   "ECLI:NL:RVS:2007:BB0364": {
    "gem": [],
    "datum": "2007-07-25"
+  },
+  "ECLI:NL:RVS:2007:BC1391": {
+   "gem": [],
+   "datum": "2007-12-21"
   },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
@@ -22387,10 +22370,6 @@
    "gem": [],
    "datum": "2007-02-28"
   },
-  "ECLI:NL:RVS:2007:BB9936": {
-   "gem": [],
-   "datum": "2007-12-12"
-  },
   "ECLI:NL:RVS:2007:BB9494": {
    "gem": [],
    "datum": "2007-12-05"
@@ -22398,6 +22377,10 @@
   "ECLI:NL:RVS:2007:BB6339": {
    "gem": [],
    "datum": "2007-10-24"
+  },
+  "ECLI:NL:RVS:2007:BB9936": {
+   "gem": [],
+   "datum": "2007-12-12"
   },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
@@ -22443,25 +22426,69 @@
    "gem": [],
    "datum": "2009-05-20"
   },
-  "ECLI:NL:RVS:2017:464": {
+  "ECLI:NL:RVS:2009:BJ6636": {
    "gem": [],
-   "datum": "2017-02-22"
+   "datum": "2009-09-02"
+  },
+  "ECLI:NL:RVS:2021:888": {
+   "gem": [],
+   "datum": "2021-04-28"
+  },
+  "ECLI:NL:RVS:2017:2271": {
+   "gem": [],
+   "datum": "2017-08-23"
   },
   "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:3798": {
-   "gem": [],
-   "datum": "2026-07-01"
-  },
-  "ECLI:NL:RVS:2026:4600": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
   "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:4265": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:2570": {
+   "gem": [],
+   "datum": "2026-05-06"
+  },
+  "ECLI:NL:RVS:2026:6451": {
+   "gem": [],
+   "datum": "2026-10-26"
+  },
+  "ECLI:NL:RVS:2026:6307": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6242": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6297": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6299": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6486": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:6490": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2025:5794": {
+   "gem": [],
+   "datum": "2025-11-28"
+  },
+  "ECLI:NL:RVS:2026:6511": {
+   "gem": [],
+   "datum": "2026-11-04"
   }
  }
 }
