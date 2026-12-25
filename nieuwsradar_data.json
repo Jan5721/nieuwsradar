@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "25-12-2026 15:37",
+ "bijgewerkt": "25-12-2026 15:58",
  "items": {
   "https://ditishelmond.nl/helmondse-politie-treft-gestolen-auto-uit-someren-aan-in-stiphoutse-bossen/": {
    "titel": "Helmondse politie treft gestolen auto uit Someren aan in Stiphoutse bossen",
@@ -440,7 +440,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "25-12 15:26"
@@ -869,7 +869,7 @@
    ],
    "soort": "omroep Siris",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "datum_bron": true,
@@ -1342,7 +1342,7 @@
    ],
    "soort": "lokale pers",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "25-12 15:22"
@@ -1774,6 +1774,23 @@
    "prio": false,
    "tijd": "18-12 16:25"
   },
+  "https://www.peelbelangonline.nl/nieuws/algemeen/65501/gastbijdrage-wat-verandert-er-in-2027-op-energiegebied-": {
+   "titel": "Gastbijdrage - Wat verandert er in 2027 op energiegebied?",
+   "link": "https://www.peelbelangonline.nl/nieuws/algemeen/65501/gastbijdrage-wat-verandert-er-in-2027-op-energiegebied-",
+   "tekst": "GASTBIJDRAGE - In 2027 veranderen sommige regels, subsidies en belastingen. In dit artikel een overzicht van alle wijzigingen samengesteld door Energiehuis Slim Wonen.",
+   "datum": "2026-12-25T15:38:00+01:00",
+   "eerst_gezien": "2026-12-25T14:52:44.573009+00:00",
+   "bron": "Peelbelang",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "lokale pers",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "25-12 15:38"
+  },
   "https://www.peelbelangonline.nl/nieuws/algemeen/65479/onderzoek-babyboom-in-asten-heusden-en-ommel": {
    "titel": "Onderzoek: babyboom in Asten, Heusden en Ommel",
    "link": "https://www.peelbelangonline.nl/nieuws/algemeen/65479/onderzoek-babyboom-in-asten-heusden-en-ommel",
@@ -1945,20 +1962,19 @@
    "prio": false,
    "tijd": "25-12 14:00"
   },
-  "https://www.ed.nl/someren/oud-en-nieuwfeest-bij-jongerencentrum-komokus-afgelast-na-pinautomaat-in-wc-pot~a310152a/": {
-   "titel": "Oud-en-nieuwfeest bij jongerencentrum KomOkUs afgelast na pinautomaat in wc-pot",
-   "link": "https://www.ed.nl/someren/oud-en-nieuwfeest-bij-jongerencentrum-komokus-afgelast-na-pinautomaat-in-wc-pot~a310152a/",
+  "https://www.ed.nl/someren/pinautomaat-in-wc-pot-oud-en-nieuwfeest-bij-jongerencentrum-in-someren-eind-afgelast~a310152a/": {
+   "titel": "Pinauto­maat in wc-pot: oud-en-nieuwfeest bij jongeren­cen­trum in Someren-Eind afgelast",
+   "link": "https://www.ed.nl/someren/pinautomaat-in-wc-pot-oud-en-nieuwfeest-bij-jongerencentrum-in-someren-eind-afgelast~a310152a/",
    "tekst": "Het oud-en-nieuwfeest van jongerencentrum OJC KomOkUs in Someren-Eind is afgelast. De aanleiding is een vervelend incident tijdens de kerstviering. Afgelopen vrijdagavond gooide een bezoeker een pinautomaat in de wc-pot.",
    "datum": "2026-12-25T12:30:00+00:00",
-   "eerst_gezien": "2026-12-25T13:15:16.521385+00:00",
+   "eerst_gezien": "2026-12-25T14:52:44.573009+00:00",
    "bron": "ED Helmond",
    "gemeenten": [
-    "Helmond",
     "Someren"
    ],
    "soort": "regionale pers",
    "betaald": false,
-   "nieuw": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false,
    "tijd": "25-12 13:30"
@@ -6043,23 +6059,6 @@
    "prio": false,
    "tijd": "24-12 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/109011749/politie-treft-gestolen-auto-uit-someren-aan-in-stiphoutse-bossen.html": {
-   "titel": "Politie treft gestolen auto uit Someren aan in Stiphoutse bossen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109011749/politie-treft-gestolen-auto-uit-someren-aan-in-stiphoutse-bossen.html",
-   "tekst": "De Helmondse politie trof donderdagochtend een gestolen auto aan, die afkomstig was uit Someren. Het voertuig werd gevonden in de bossen...",
-   "datum": "2026-12-25T13:53:03+00:00",
-   "eerst_gezien": "2026-12-25T13:53:37.806999+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond",
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/109011616/oud-en-nieuwfeest-bij-jongerencentrum-komokus-afgelast-na-pinautomaat-in-wc-pot.html": {
    "titel": "Oud-en-nieuwfeest bij jongerencentrum KomOkUs afgelast na pinautomaat in wc-pot",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109011616/oud-en-nieuwfeest-bij-jongerencentrum-komokus-afgelast-na-pinautomaat-in-wc-pot.html",
@@ -6100,8 +6099,7 @@
    "eerst_gezien": "2026-12-25T12:54:02.037285+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
-    "Helmond",
-    "Someren"
+    "Helmond"
    ],
    "soort": "verzamelsite",
    "betaald": false,
@@ -6241,6 +6239,22 @@
    "dagen": 7,
    "prio": false,
    "tijd": "25-12 10:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109010688/burgemeester-dijsselbloem-ziet-af-van-sluiting-cafe-maxim-en-zet-voornemen-om-in-waarschuwing.html": {
+   "titel": "Burgemeester Dijsselbloem ziet af van sluiting café Maxim en zet voornemen om in waarschuwing",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109010688/burgemeester-dijsselbloem-ziet-af-van-sluiting-cafe-maxim-en-zet-voornemen-om-in-waarschuwing.html",
+   "tekst": "",
+   "datum": "2026-12-25T09:31:04+00:00",
+   "eerst_gezien": "2026-12-25T09:41:10.292207+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109010201/om-in-hoger-beroep-tegen-man-uit-oss-die-schoonvader-uit-liefde-zou-hebben-gedood.html": {
    "titel": "OM in hoger beroep tegen man uit Oss die schoonvader `uit liefde` zou hebben gedood",
@@ -6472,329 +6486,39 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/109002739/video-annemarie-van-de-astense-taoboerderij-brengt-jeugdboek-uit-over-taoisme-en-levenswijsheden.html": {
-   "titel": "[VIDEO] Annemarie van de Astense Taoboerderij brengt jeugdboek uit over tao&ïsme en levenswijsheden",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109002739/video-annemarie-van-de-astense-taoboerderij-brengt-jeugdboek-uit-over-taoisme-en-levenswijsheden.html",
-   "tekst": "Annemarie Koenen van de Taoboerderij in Asten bracht vorige maand een kinderboek uit genaamd Jouw schatten. Het boek gaat onder meer...",
-   "datum": "2026-12-24T08:53:04+00:00",
-   "eerst_gezien": "2026-12-24T08:57:13.526276+00:00",
-   "bron": "Drimble Asten",
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#251226153717a2helmondrit154231": {
+   "titel": "A2 Helmond Rit: 154231",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#251226153717a2helmondrit154231",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-25T15:37:17+01:00",
+   "eerst_gezien": "2026-12-25T14:52:44.573009+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
    "gemeenten": [
-    "Asten"
+    "Helmond"
    ],
-   "soort": "verzamelsite",
+   "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108996636/werkgroep-behoud-de-peel-spreekt-onvrede-uit-over-nieuwe-plannen-gemeente-asten-rondom-willemsveen-en-eeuwelse-loop.html": {
-   "titel": "Werkgroep Behoud de Peel spreekt onvrede uit over nieuwe plannen gemeente Asten rondom Willemsveen en Eeuwelse Loop",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108996636/werkgroep-behoud-de-peel-spreekt-onvrede-uit-over-nieuwe-plannen-gemeente-asten-rondom-willemsveen-en-eeuwelse-loop.html",
-   "tekst": "Werkgroep Behoud de Peel maakt bezwaar tegen ontwikkelingsplannen voor Willemsveen en Eeuwelse Loop. De gemeente Asten wil met de Ontwerpvisie...",
-   "datum": "2026-12-23T15:53:06+00:00",
-   "eerst_gezien": "2026-12-23T16:08:03.568143+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108995789/uitspraak-en-meer-duidelijkheid-voor-leegstaand-pand-van-voormalige-blokker.html": {
-   "titel": "Uitspraak en meer duidelijkheid voor leegstaand pand van voormalige Blokker",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108995789/uitspraak-en-meer-duidelijkheid-voor-leegstaand-pand-van-voormalige-blokker.html",
-   "tekst": "De Raad van State gaf vandaag duidelijkheid in een uitspraak over het voormalige Blokker-pand aan de Prins Bernhardstraat in Asten....",
-   "datum": "2026-12-23T13:53:04+00:00",
-   "eerst_gezien": "2026-12-23T13:53:59.867439+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108994829/zijn-vader-overleed-toen-johan-12-jaar-was-dus-moest-zijn-moeder-het-bedrijf-overeind-houden-dat-is-haar-gelukt-op-pure.html": {
-   "titel": "Zijn vader overleed toen Johan 12 jaar was, dus moest zijn moeder het bedrijf overeind houden: `Dat is haar gelukt, op pure...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108994829/zijn-vader-overleed-toen-johan-12-jaar-was-dus-moest-zijn-moeder-het-bedrijf-overeind-houden-dat-is-haar-gelukt-op-pure.html",
-   "tekst": "",
-   "datum": "2026-12-23T11:25:14+00:00",
-   "eerst_gezien": "2026-12-23T11:38:48.458561+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108994279/die-trucks-die-wielen-astenaar-johan-was-op-zijn-tiende-al-verkocht.html": {
-   "titel": "Die trucks, die wielen, Astenaar Johan was op zijn tiende al verkocht",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108994279/die-trucks-die-wielen-astenaar-johan-was-op-zijn-tiende-al-verkocht.html",
-   "tekst": "",
-   "datum": "2026-12-23T10:19:03+00:00",
-   "eerst_gezien": "2026-12-23T10:21:02.469231+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108992135/twee-keer-in-korte-tijd-ingebroken-bij-jeugdsoos-maar-de-kerstweek-gaat-gewoon-door-we-laten-de-pret-niet-drukken.html": {
-   "titel": "Twee keer in korte tijd ingebroken bij jeugdsoos, maar de kerstweek gaat gewoon door: `We laten de pret niet drukken`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108992135/twee-keer-in-korte-tijd-ingebroken-bij-jeugdsoos-maar-de-kerstweek-gaat-gewoon-door-we-laten-de-pret-niet-drukken.html",
-   "tekst": "",
-   "datum": "2026-12-22T22:59:11+00:00",
-   "eerst_gezien": "2026-12-22T23:15:58.987280+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108992113/op-de-tao-boerderij-in-asten-verschijnt-ontroerend-boek-over-yin-en-yang-de-kern-van-de-tao-in-eenvoudige-taal.html": {
-   "titel": "Op de Tao-boerderij in Asten verschijnt ontroerend boek over Yin en Yang: `De kern van de tao in eenvoudige taal`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108992113/op-de-tao-boerderij-in-asten-verschijnt-ontroerend-boek-over-yin-en-yang-de-kern-van-de-tao-in-eenvoudige-taal.html",
-   "tekst": "",
-   "datum": "2026-12-22T22:59:07+00:00",
-   "eerst_gezien": "2026-12-22T23:15:58.987280+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108991462/twee-keer-in-korte-tijd-ingebroken-bij-jeugdsoos-maar-de-kerstweek-gaat-gewoon-door-we-laten-de-pret-niet-drukken.html": {
-   "titel": "Twee keer in korte tijd ingebroken bij jeugdsoos, maar de kerstweek gaat gewoon door: `We laten de pret niet drukken`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108991462/twee-keer-in-korte-tijd-ingebroken-bij-jeugdsoos-maar-de-kerstweek-gaat-gewoon-door-we-laten-de-pret-niet-drukken.html",
-   "tekst": "",
-   "datum": "2026-12-22T22:42:11+00:00",
-   "eerst_gezien": "2026-12-22T22:56:00.833533+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108990060/op-de-tao-boerderij-in-asten-verschijnt-ontroerend-boek-over-yin-en-yang-de-kern-van-de-tao-in-eenvoudige-taal.html": {
-   "titel": "Op de Tao-boerderij in Asten verschijnt ontroerend boek over Yin en Yang: `De kern van de tao in eenvoudige taal`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108990060/op-de-tao-boerderij-in-asten-verschijnt-ontroerend-boek-over-yin-en-yang-de-kern-van-de-tao-in-eenvoudige-taal.html",
-   "tekst": "",
-   "datum": "2026-12-22T22:12:09+00:00",
-   "eerst_gezien": "2026-12-22T22:15:18.343562+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108987918/twee-keer-in-korte-tijd-ingebroken-bij-jeugdsoos-maar-de-kerstweek-gaat-gewoon-door-de-pret-laten-we-niet-drukken.html": {
-   "titel": "Twee keer in korte tijd ingebroken bij jeugdsoos, maar de kerstweek gaat gewoon door: `de pret laten we niet drukken`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108987918/twee-keer-in-korte-tijd-ingebroken-bij-jeugdsoos-maar-de-kerstweek-gaat-gewoon-door-de-pret-laten-we-niet-drukken.html",
-   "tekst": "",
-   "datum": "2026-12-22T16:31:03+00:00",
-   "eerst_gezien": "2026-12-22T16:37:25.794076+00:00",
-   "bron": "Drimble Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
+   "nieuw": true,
+   "dagen": 2,
    "prio": false,
-   "tijd": "22-12 17:31"
+   "tijd": "25-12 15:37"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108987663/aangepaste-openingstijden-voor-gemeentehuizen-asten-en-someren-tijdens-feestdagen.html": {
-   "titel": "Aangepaste openingstijden voor gemeentehuizen Asten en Someren tijdens feestdagen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108987663/aangepaste-openingstijden-voor-gemeentehuizen-asten-en-someren-tijdens-feestdagen.html",
-   "tekst": "De feestdagen komen eraan en dat betekent dat de gemeentehuizen in Asten en Someren andere openingstijden hanteren. Beide huizen zijn...",
-   "datum": "2026-12-22T15:53:04+00:00",
-   "eerst_gezien": "2026-12-22T15:58:03.702166+00:00",
-   "bron": "Drimble Asten",
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#251226153658a2helmondrit154230": {
+   "titel": "A2 Helmond Rit: 154230",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#251226153658a2helmondrit154230",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-25T15:36:58+01:00",
+   "eerst_gezien": "2026-12-25T14:52:44.573009+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
    "gemeenten": [
-    "Asten",
-    "Someren"
+    "Helmond"
    ],
-   "soort": "verzamelsite",
+   "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109011661/oud-en-nieuwfeest-bij-jongerencentrum-komokus-afgelast-na-pinautomaat-in-wc-pot.html": {
-   "titel": "Oud-en-nieuwfeest bij jongerencentrum KomOkUs afgelast na pinautomaat in wc-pot",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109011661/oud-en-nieuwfeest-bij-jongerencentrum-komokus-afgelast-na-pinautomaat-in-wc-pot.html",
-   "tekst": "",
-   "datum": "2026-12-25T13:28:04+00:00",
-   "eerst_gezien": "2026-12-25T13:53:37.806999+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109009092/voorzitter-die-psv-op-bezoek-kreeg-geeft-na-zestien-jaar-het-stokje-door-bij-someren.html": {
-   "titel": "Voorzitter die PSV op bezoek kreeg, geeft na zestien jaar het stokje door bij Someren",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109009092/voorzitter-die-psv-op-bezoek-kreeg-geeft-na-zestien-jaar-het-stokje-door-bij-someren.html",
-   "tekst": "",
-   "datum": "2026-12-24T22:59:23+00:00",
-   "eerst_gezien": "2026-12-24T23:11:48.035362+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109004927/voorzitter-die-psv-op-bezoek-kreeg-geeft-na-zestien-jaar-het-stokje-door.html": {
-   "titel": "Voorzitter die PSV op bezoek kreeg, geeft na zestien jaar het stokje door",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109004927/voorzitter-die-psv-op-bezoek-kreeg-geeft-na-zestien-jaar-het-stokje-door.html",
-   "tekst": "",
-   "datum": "2026-12-24T14:34:03+00:00",
-   "eerst_gezien": "2026-12-24T14:48:05.730933+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
+   "nieuw": true,
+   "dagen": 2,
    "prio": false,
-   "tijd": "24-12 15:34"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109004368/fotos-nto-houdt-laatste-concert-maar-leden-gaan-door-we-wilden-een-club-worden-en-dat-is-gelukt.html": {
-   "titel": "[FOTO´S] NTO houdt laatste concert, maar leden gaan door: ´We wilden een club worden en dat is gelukt´",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109004368/fotos-nto-houdt-laatste-concert-maar-leden-gaan-door-we-wilden-een-club-worden-en-dat-is-gelukt.html",
-   "tekst": "Het Nieuw Talent Orkest (NTO) speelde gisteravond nog &é&én keer. De Bunt was het decor voor het allerlaatste optreden van de nieuwe...",
-   "datum": "2026-12-24T12:53:03+00:00",
-   "eerst_gezien": "2026-12-24T13:10:54.626115+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109003482/video-fotos-toneelvereniging-crescendo-tovert-de-ruchte-om-tot-chocoladefabriek.html": {
-   "titel": "[VIDEO + FOTO´S] Toneelvereniging Crescendo tovert de Ruchte om tot chocoladefabriek",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109003482/video-fotos-toneelvereniging-crescendo-tovert-de-ruchte-om-tot-chocoladefabriek.html",
-   "tekst": "De Somerense Toneelvereniging Crescendo had op 19 december de premiè;re van hun voorstelling Charlie and the Chocolate Factory. De Ruchte...",
-   "datum": "2026-12-24T10:53:04+00:00",
-   "eerst_gezien": "2026-12-24T10:55:52.488126+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108996198/vrijwilligers-van-muziekvereniging-someren-heide-stoppen-in-nieuwe-jaar-met-ophalen-oud-papier.html": {
-   "titel": "Vrijwilligers van Muziekvereniging Someren-Heide stoppen in nieuwe jaar met ophalen oud-papier",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108996198/vrijwilligers-van-muziekvereniging-someren-heide-stoppen-in-nieuwe-jaar-met-ophalen-oud-papier.html",
-   "tekst": "Vrijwilligers van muziekvereniging Someren-Heide stoppen na dertig jaar met het ophalen van oud papier. Hun werkzaamheden worden vanaf...",
-   "datum": "2026-12-23T14:53:03+00:00",
-   "eerst_gezien": "2026-12-23T15:11:35.395158+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108988041/fotos-muziekvereniging-someren-heide-kent-drukbezocht-eindejaarsconcert.html": {
-   "titel": "[FOTO´S] Muziekvereniging Someren-Heide kent drukbezocht eindejaarsconcert",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108988041/fotos-muziekvereniging-someren-heide-kent-drukbezocht-eindejaarsconcert.html",
-   "tekst": "Muziekvereniging Someren-Heide hield afgelopen zondag een eindejaarsconcert. Samen met het Nieuw Talent Orkest (NTO) en een drumband...",
-   "datum": "2026-12-22T16:53:03+00:00",
-   "eerst_gezien": "2026-12-22T16:57:47.553453+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108978718/asten-en-someren-behoren-tot-vruchtbaarste-brabantse-gemeenten-van-2026.html": {
-   "titel": "Asten en Someren behoren tot vruchtbaarste Brabantse gemeenten van 2026",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108978718/asten-en-someren-behoren-tot-vruchtbaarste-brabantse-gemeenten-van-2026.html",
-   "tekst": "Er zijn ruim 18.600 Noord-Brabantse baby’s geboren in de eerste negen maanden van dit jaar. De ooievaar kwam opvallend vaak langs,...",
-   "datum": "2026-12-21T17:53:08+00:00",
-   "eerst_gezien": "2026-12-21T17:56:58.947846+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108976933/fotos-let-it-snow-someren-pakt-groots-uit.html": {
-   "titel": "[FOTO´S] Let It Snow Someren pakt groots uit",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108976933/fotos-let-it-snow-someren-pakt-groots-uit.html",
-   "tekst": "Muziekvereniging Somerens Lust bracht Someren-Eind afgelopen zaterdag in unieke kerstsferen. Met het evenement Let it Snow kreeg de toeschouwer...",
-   "datum": "2026-12-21T13:53:03+00:00",
-   "eerst_gezien": "2026-12-21T13:55:32.313287+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
+   "tijd": "25-12 15:36"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#251226151127a2astenrit154219": {
    "titel": "A2 Asten Rit: 154219",
@@ -7442,40 +7166,6 @@
    "prio": true,
    "tijd": "24-12 14:59"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#241226145202a2helmondrit153877": {
-   "titel": "A2 Helmond Rit: 153877",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#241226145202a2helmondrit153877",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-24T14:52:02+01:00",
-   "eerst_gezien": "2026-12-24T14:09:12.774007+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "24-12 14:52"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#241226144523a2helmondrit153875": {
-   "titel": "A2 Helmond Rit: 153875",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#241226144523a2helmondrit153875",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-24T14:45:23+01:00",
-   "eerst_gezien": "2026-12-24T13:50:03.986287+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "24-12 14:45"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655": {
    "titel": "Bij besluit van 10 augustus 2020 heeft het college van gedeputeerde staten van Noord-Brabant een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante], van 26 november …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655",
@@ -7509,6 +7199,399 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.ed.nl/someren/oud-en-nieuwfeest-bij-jongerencentrum-komokus-afgelast-na-pinautomaat-in-wc-pot~a310152a/": {
+   "titel": "Oud-en-nieuwfeest bij jongerencentrum KomOkUs afgelast na pinautomaat in wc-pot",
+   "link": "https://www.ed.nl/someren/oud-en-nieuwfeest-bij-jongerencentrum-komokus-afgelast-na-pinautomaat-in-wc-pot~a310152a/",
+   "tekst": "Het oud-en-nieuwfeest van jongerencentrum OJC KomOkUs in Someren-Eind is afgelast. De aanleiding is een vervelend incident tijdens de kerstviering. Afgelopen vrijdagavond gooide een bezoeker een pinautomaat in de wc-pot.",
+   "datum": "2026-12-25T12:30:00+00:00",
+   "eerst_gezien": "2026-12-25T13:15:16.521385+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond",
+    "Someren"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "25-12 13:30"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109011749/politie-treft-gestolen-auto-uit-someren-aan-in-stiphoutse-bossen.html": {
+   "titel": "Politie treft gestolen auto uit Someren aan in Stiphoutse bossen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109011749/politie-treft-gestolen-auto-uit-someren-aan-in-stiphoutse-bossen.html",
+   "tekst": "De Helmondse politie trof donderdagochtend een gestolen auto aan, die afkomstig was uit Someren. Het voertuig werd gevonden in de bossen...",
+   "datum": "2026-12-25T13:53:03+00:00",
+   "eerst_gezien": "2026-12-25T13:53:37.806999+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond",
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109002739/video-annemarie-van-de-astense-taoboerderij-brengt-jeugdboek-uit-over-taoisme-en-levenswijsheden.html": {
+   "titel": "[VIDEO] Annemarie van de Astense Taoboerderij brengt jeugdboek uit over tao&ïsme en levenswijsheden",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109002739/video-annemarie-van-de-astense-taoboerderij-brengt-jeugdboek-uit-over-taoisme-en-levenswijsheden.html",
+   "tekst": "Annemarie Koenen van de Taoboerderij in Asten bracht vorige maand een kinderboek uit genaamd Jouw schatten. Het boek gaat onder meer...",
+   "datum": "2026-12-24T08:53:04+00:00",
+   "eerst_gezien": "2026-12-24T08:57:13.526276+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108996636/werkgroep-behoud-de-peel-spreekt-onvrede-uit-over-nieuwe-plannen-gemeente-asten-rondom-willemsveen-en-eeuwelse-loop.html": {
+   "titel": "Werkgroep Behoud de Peel spreekt onvrede uit over nieuwe plannen gemeente Asten rondom Willemsveen en Eeuwelse Loop",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108996636/werkgroep-behoud-de-peel-spreekt-onvrede-uit-over-nieuwe-plannen-gemeente-asten-rondom-willemsveen-en-eeuwelse-loop.html",
+   "tekst": "Werkgroep Behoud de Peel maakt bezwaar tegen ontwikkelingsplannen voor Willemsveen en Eeuwelse Loop. De gemeente Asten wil met de Ontwerpvisie...",
+   "datum": "2026-12-23T15:53:06+00:00",
+   "eerst_gezien": "2026-12-23T16:08:03.568143+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108995789/uitspraak-en-meer-duidelijkheid-voor-leegstaand-pand-van-voormalige-blokker.html": {
+   "titel": "Uitspraak en meer duidelijkheid voor leegstaand pand van voormalige Blokker",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108995789/uitspraak-en-meer-duidelijkheid-voor-leegstaand-pand-van-voormalige-blokker.html",
+   "tekst": "De Raad van State gaf vandaag duidelijkheid in een uitspraak over het voormalige Blokker-pand aan de Prins Bernhardstraat in Asten....",
+   "datum": "2026-12-23T13:53:04+00:00",
+   "eerst_gezien": "2026-12-23T13:53:59.867439+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108994829/zijn-vader-overleed-toen-johan-12-jaar-was-dus-moest-zijn-moeder-het-bedrijf-overeind-houden-dat-is-haar-gelukt-op-pure.html": {
+   "titel": "Zijn vader overleed toen Johan 12 jaar was, dus moest zijn moeder het bedrijf overeind houden: `Dat is haar gelukt, op pure...",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108994829/zijn-vader-overleed-toen-johan-12-jaar-was-dus-moest-zijn-moeder-het-bedrijf-overeind-houden-dat-is-haar-gelukt-op-pure.html",
+   "tekst": "",
+   "datum": "2026-12-23T11:25:14+00:00",
+   "eerst_gezien": "2026-12-23T11:38:48.458561+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108994279/die-trucks-die-wielen-astenaar-johan-was-op-zijn-tiende-al-verkocht.html": {
+   "titel": "Die trucks, die wielen, Astenaar Johan was op zijn tiende al verkocht",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108994279/die-trucks-die-wielen-astenaar-johan-was-op-zijn-tiende-al-verkocht.html",
+   "tekst": "",
+   "datum": "2026-12-23T10:19:03+00:00",
+   "eerst_gezien": "2026-12-23T10:21:02.469231+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108992135/twee-keer-in-korte-tijd-ingebroken-bij-jeugdsoos-maar-de-kerstweek-gaat-gewoon-door-we-laten-de-pret-niet-drukken.html": {
+   "titel": "Twee keer in korte tijd ingebroken bij jeugdsoos, maar de kerstweek gaat gewoon door: `We laten de pret niet drukken`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108992135/twee-keer-in-korte-tijd-ingebroken-bij-jeugdsoos-maar-de-kerstweek-gaat-gewoon-door-we-laten-de-pret-niet-drukken.html",
+   "tekst": "",
+   "datum": "2026-12-22T22:59:11+00:00",
+   "eerst_gezien": "2026-12-22T23:15:58.987280+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108992113/op-de-tao-boerderij-in-asten-verschijnt-ontroerend-boek-over-yin-en-yang-de-kern-van-de-tao-in-eenvoudige-taal.html": {
+   "titel": "Op de Tao-boerderij in Asten verschijnt ontroerend boek over Yin en Yang: `De kern van de tao in eenvoudige taal`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108992113/op-de-tao-boerderij-in-asten-verschijnt-ontroerend-boek-over-yin-en-yang-de-kern-van-de-tao-in-eenvoudige-taal.html",
+   "tekst": "",
+   "datum": "2026-12-22T22:59:07+00:00",
+   "eerst_gezien": "2026-12-22T23:15:58.987280+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108991462/twee-keer-in-korte-tijd-ingebroken-bij-jeugdsoos-maar-de-kerstweek-gaat-gewoon-door-we-laten-de-pret-niet-drukken.html": {
+   "titel": "Twee keer in korte tijd ingebroken bij jeugdsoos, maar de kerstweek gaat gewoon door: `We laten de pret niet drukken`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108991462/twee-keer-in-korte-tijd-ingebroken-bij-jeugdsoos-maar-de-kerstweek-gaat-gewoon-door-we-laten-de-pret-niet-drukken.html",
+   "tekst": "",
+   "datum": "2026-12-22T22:42:11+00:00",
+   "eerst_gezien": "2026-12-22T22:56:00.833533+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108990060/op-de-tao-boerderij-in-asten-verschijnt-ontroerend-boek-over-yin-en-yang-de-kern-van-de-tao-in-eenvoudige-taal.html": {
+   "titel": "Op de Tao-boerderij in Asten verschijnt ontroerend boek over Yin en Yang: `De kern van de tao in eenvoudige taal`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108990060/op-de-tao-boerderij-in-asten-verschijnt-ontroerend-boek-over-yin-en-yang-de-kern-van-de-tao-in-eenvoudige-taal.html",
+   "tekst": "",
+   "datum": "2026-12-22T22:12:09+00:00",
+   "eerst_gezien": "2026-12-22T22:15:18.343562+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108987918/twee-keer-in-korte-tijd-ingebroken-bij-jeugdsoos-maar-de-kerstweek-gaat-gewoon-door-de-pret-laten-we-niet-drukken.html": {
+   "titel": "Twee keer in korte tijd ingebroken bij jeugdsoos, maar de kerstweek gaat gewoon door: `de pret laten we niet drukken`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108987918/twee-keer-in-korte-tijd-ingebroken-bij-jeugdsoos-maar-de-kerstweek-gaat-gewoon-door-de-pret-laten-we-niet-drukken.html",
+   "tekst": "",
+   "datum": "2026-12-22T16:31:03+00:00",
+   "eerst_gezien": "2026-12-22T16:37:25.794076+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "22-12 17:31"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108987663/aangepaste-openingstijden-voor-gemeentehuizen-asten-en-someren-tijdens-feestdagen.html": {
+   "titel": "Aangepaste openingstijden voor gemeentehuizen Asten en Someren tijdens feestdagen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108987663/aangepaste-openingstijden-voor-gemeentehuizen-asten-en-someren-tijdens-feestdagen.html",
+   "tekst": "De feestdagen komen eraan en dat betekent dat de gemeentehuizen in Asten en Someren andere openingstijden hanteren. Beide huizen zijn...",
+   "datum": "2026-12-22T15:53:04+00:00",
+   "eerst_gezien": "2026-12-22T15:58:03.702166+00:00",
+   "bron": "Drimble Asten",
+   "gemeenten": [
+    "Asten",
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109011661/oud-en-nieuwfeest-bij-jongerencentrum-komokus-afgelast-na-pinautomaat-in-wc-pot.html": {
+   "titel": "Oud-en-nieuwfeest bij jongerencentrum KomOkUs afgelast na pinautomaat in wc-pot",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109011661/oud-en-nieuwfeest-bij-jongerencentrum-komokus-afgelast-na-pinautomaat-in-wc-pot.html",
+   "tekst": "",
+   "datum": "2026-12-25T13:28:04+00:00",
+   "eerst_gezien": "2026-12-25T13:53:37.806999+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109009092/voorzitter-die-psv-op-bezoek-kreeg-geeft-na-zestien-jaar-het-stokje-door-bij-someren.html": {
+   "titel": "Voorzitter die PSV op bezoek kreeg, geeft na zestien jaar het stokje door bij Someren",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109009092/voorzitter-die-psv-op-bezoek-kreeg-geeft-na-zestien-jaar-het-stokje-door-bij-someren.html",
+   "tekst": "",
+   "datum": "2026-12-24T22:59:23+00:00",
+   "eerst_gezien": "2026-12-24T23:11:48.035362+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109004927/voorzitter-die-psv-op-bezoek-kreeg-geeft-na-zestien-jaar-het-stokje-door.html": {
+   "titel": "Voorzitter die PSV op bezoek kreeg, geeft na zestien jaar het stokje door",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109004927/voorzitter-die-psv-op-bezoek-kreeg-geeft-na-zestien-jaar-het-stokje-door.html",
+   "tekst": "",
+   "datum": "2026-12-24T14:34:03+00:00",
+   "eerst_gezien": "2026-12-24T14:48:05.730933+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "24-12 15:34"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109004368/fotos-nto-houdt-laatste-concert-maar-leden-gaan-door-we-wilden-een-club-worden-en-dat-is-gelukt.html": {
+   "titel": "[FOTO´S] NTO houdt laatste concert, maar leden gaan door: ´We wilden een club worden en dat is gelukt´",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109004368/fotos-nto-houdt-laatste-concert-maar-leden-gaan-door-we-wilden-een-club-worden-en-dat-is-gelukt.html",
+   "tekst": "Het Nieuw Talent Orkest (NTO) speelde gisteravond nog &é&én keer. De Bunt was het decor voor het allerlaatste optreden van de nieuwe...",
+   "datum": "2026-12-24T12:53:03+00:00",
+   "eerst_gezien": "2026-12-24T13:10:54.626115+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109003482/video-fotos-toneelvereniging-crescendo-tovert-de-ruchte-om-tot-chocoladefabriek.html": {
+   "titel": "[VIDEO + FOTO´S] Toneelvereniging Crescendo tovert de Ruchte om tot chocoladefabriek",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109003482/video-fotos-toneelvereniging-crescendo-tovert-de-ruchte-om-tot-chocoladefabriek.html",
+   "tekst": "De Somerense Toneelvereniging Crescendo had op 19 december de premiè;re van hun voorstelling Charlie and the Chocolate Factory. De Ruchte...",
+   "datum": "2026-12-24T10:53:04+00:00",
+   "eerst_gezien": "2026-12-24T10:55:52.488126+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108996198/vrijwilligers-van-muziekvereniging-someren-heide-stoppen-in-nieuwe-jaar-met-ophalen-oud-papier.html": {
+   "titel": "Vrijwilligers van Muziekvereniging Someren-Heide stoppen in nieuwe jaar met ophalen oud-papier",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108996198/vrijwilligers-van-muziekvereniging-someren-heide-stoppen-in-nieuwe-jaar-met-ophalen-oud-papier.html",
+   "tekst": "Vrijwilligers van muziekvereniging Someren-Heide stoppen na dertig jaar met het ophalen van oud papier. Hun werkzaamheden worden vanaf...",
+   "datum": "2026-12-23T14:53:03+00:00",
+   "eerst_gezien": "2026-12-23T15:11:35.395158+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108988041/fotos-muziekvereniging-someren-heide-kent-drukbezocht-eindejaarsconcert.html": {
+   "titel": "[FOTO´S] Muziekvereniging Someren-Heide kent drukbezocht eindejaarsconcert",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108988041/fotos-muziekvereniging-someren-heide-kent-drukbezocht-eindejaarsconcert.html",
+   "tekst": "Muziekvereniging Someren-Heide hield afgelopen zondag een eindejaarsconcert. Samen met het Nieuw Talent Orkest (NTO) en een drumband...",
+   "datum": "2026-12-22T16:53:03+00:00",
+   "eerst_gezien": "2026-12-22T16:57:47.553453+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108978718/asten-en-someren-behoren-tot-vruchtbaarste-brabantse-gemeenten-van-2026.html": {
+   "titel": "Asten en Someren behoren tot vruchtbaarste Brabantse gemeenten van 2026",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108978718/asten-en-someren-behoren-tot-vruchtbaarste-brabantse-gemeenten-van-2026.html",
+   "tekst": "Er zijn ruim 18.600 Noord-Brabantse baby’s geboren in de eerste negen maanden van dit jaar. De ooievaar kwam opvallend vaak langs,...",
+   "datum": "2026-12-21T17:53:08+00:00",
+   "eerst_gezien": "2026-12-21T17:56:58.947846+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Asten",
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108976933/fotos-let-it-snow-someren-pakt-groots-uit.html": {
+   "titel": "[FOTO´S] Let It Snow Someren pakt groots uit",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108976933/fotos-let-it-snow-someren-pakt-groots-uit.html",
+   "tekst": "Muziekvereniging Somerens Lust bracht Someren-Eind afgelopen zaterdag in unieke kerstsferen. Met het evenement Let it Snow kreeg de toeschouwer...",
+   "datum": "2026-12-21T13:53:03+00:00",
+   "eerst_gezien": "2026-12-21T13:55:32.313287+00:00",
+   "bron": "Drimble Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#241226145202a2helmondrit153877": {
+   "titel": "A2 Helmond Rit: 153877",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#241226145202a2helmondrit153877",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-24T14:52:02+01:00",
+   "eerst_gezien": "2026-12-24T14:09:12.774007+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "24-12 14:52"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#241226144523a2helmondrit153875": {
+   "titel": "A2 Helmond Rit: 153875",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#241226144523a2helmondrit153875",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-24T14:45:23+01:00",
+   "eerst_gezien": "2026-12-24T13:50:03.986287+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "24-12 14:45"
   },
   "https://dmgdeurne.nl/erik-van-den-bogaard-nieuwe-trainer-bij-spv-vlierden-alle-vertrouwen-dat-samenwerking-succes-gaat-worden/": {
    "titel": "Erik van den Bogaard nieuwe trainer bij SPV Vlierden: ‘Alle vertrouwen dat samenwerking succes gaat worden’",
@@ -7599,22 +7682,6 @@
    "datum_bron": true,
    "datum_pogingen": 1,
    "tijd": "19-12 22:00"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109010688/burgemeester-dijsselbloem-ziet-af-van-sluiting-cafe-maxim-en-zet-voornemen-om-in-waarschuwing.html": {
-   "titel": "Burgemeester Dijsselbloem ziet af van sluiting café Maxim en zet voornemen om in waarschuwing",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109010688/burgemeester-dijsselbloem-ziet-af-van-sluiting-cafe-maxim-en-zet-voornemen-om-in-waarschuwing.html",
-   "tekst": "",
-   "datum": "2026-12-25T09:31:04+00:00",
-   "eerst_gezien": "2026-12-25T09:41:10.292207+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108975639/fotos-somerenaar-jan-van-eijk-krijgt-koninklijke-onderscheiding-voor-zeventig-jaar-vrijwilligerswerk.html": {
    "titel": "[FOTO´S] Somerenaar Jan van Eijk krijgt koninklijke onderscheiding voor zeventig jaar vrijwilligerswerk",
@@ -11892,23 +11959,6 @@
    "prio": false,
    "tijd": "22-12 10:01"
   },
-  "https://ditishelmond.nl/ilse-van-kraaij-blijft-ook-volgend-jaar-de-stadskunstenaar-van-helmond-verder-bouwen-aan-mijn-projecten/": {
-   "titel": "Ilse van Kraaij blijft ook volgend jaar de stadskunstenaar van Helmond: ‘Verder bouwen aan mijn projecten’",
-   "link": "https://ditishelmond.nl/ilse-van-kraaij-blijft-ook-volgend-jaar-de-stadskunstenaar-van-helmond-verder-bouwen-aan-mijn-projecten/",
-   "tekst": "Ilse van Kraaij blijft ook in 2027 stadskunstenaar van Helmond. […]",
-   "datum": "2026-12-18T14:50:13+00:00",
-   "eerst_gezien": "2026-12-18T15:05:56.179736+00:00",
-   "bron": "DitisHelmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "omroep DitisHelmond",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 15:50"
-  },
   "https://dmgdeurne.nl/leerlingen-en-medewerkers-peellandcollege-nemen-frisse-duik-in-vijver-voor-het-goede-doel/": {
    "titel": "Leerlingen en medewerkers Peellandcollege nemen frisse duik in vijver voor het goede doel",
    "link": "https://dmgdeurne.nl/leerlingen-en-medewerkers-peellandcollege-nemen-frisse-duik-in-vijver-voor-het-goede-doel/",
@@ -13623,23 +13673,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.omroepbrabant.nl/nieuws/6038487/winterwandeling-in-someren-eind-op-20-december": {
-   "titel": "Winterwandeling in Someren-Eind op 20 december",
-   "link": "https://www.omroepbrabant.nl/nieuws/6038487/winterwandeling-in-someren-eind-op-20-december",
-   "tekst": "11 december 2026 Wandelsportvereniging Hermode houdt zondag 20 december een winterwandeling in Someren-Eind. Deelnemers kunnen kiezen uit routes van vijf of tien kilometer.",
-   "datum": "2026-12-18T14:46:27.150384+00:00",
-   "eerst_gezien": "2026-12-18T14:46:27.150384+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 15:46"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108981459/motorrijder-gaat-ervandoor-als-handhavers-hem-stopteken-geven-in-helmond-andere-weggebruikers-in-gevaar.html": {
    "titel": "Motorrijder gaat ervandoor als handhavers hem stopteken geven in Helmond: `Andere weggebruikers in gevaar`",
@@ -17523,55 +17556,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108951999/helmond-verliest-grip-op-varenschut-grondeigenaren-mogen-nu-ook-aan-speculanten-verkopen.html": {
-   "titel": "Helmond verliest grip op Varenschut, grondeigenaren mogen nu ook aan speculanten verkopen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951999/helmond-verliest-grip-op-varenschut-grondeigenaren-mogen-nu-ook-aan-speculanten-verkopen.html",
-   "tekst": "",
-   "datum": "2026-12-18T14:49:08+00:00",
-   "eerst_gezien": "2026-12-18T15:05:56.179736+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108951997/psv-trainer-bosz-over-kerstgedachte-kerstborrel-en-een-kerstspeech-van-marcel-brands-niet-alles-was-goed.html": {
-   "titel": "PSV-trainer Bosz over kerstgedachte, kerstborrel én een kerstspeech van Marcel Brands: `Niet alles was goed`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951997/psv-trainer-bosz-over-kerstgedachte-kerstborrel-en-een-kerstspeech-van-marcel-brands-niet-alles-was-goed.html",
-   "tekst": "",
-   "datum": "2026-12-18T14:49:07+00:00",
-   "eerst_gezien": "2026-12-18T15:05:56.179736+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 15:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108951875/helmond-verliest-grip-op-varenschut-grondeigenaren-mogen-nu-ook-aan-speculanten-verkopen.html": {
-   "titel": "Helmond verliest grip op Varenschut, grondeigenaren mogen nu ook aan speculanten verkopen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108951875/helmond-verliest-grip-op-varenschut-grondeigenaren-mogen-nu-ook-aan-speculanten-verkopen.html",
-   "tekst": "",
-   "datum": "2026-12-18T14:34:05+00:00",
-   "eerst_gezien": "2026-12-18T14:46:27.150384+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.omroepbrabant.nl/nieuws/6039824/politie-vindt-275-kilo-zwaar-illegaal-vuurwerk-in-huis-in-helmond": {
    "titel": "Politie vindt 27,5 kilo zwaar illegaal vuurwerk in huis in Helmond",
    "link": "https://www.omroepbrabant.nl/nieuws/6039824/politie-vindt-275-kilo-zwaar-illegaal-vuurwerk-in-huis-in-helmond",
@@ -17663,7 +17647,7 @@
   },
   "Peelbelang": {
    "ok": true,
-   "aantal": 9,
+   "aantal": 10,
    "fout": ""
   },
   "ED Helmond": {
@@ -17762,14 +17746,14 @@
    "fout": ""
   },
   "Drimble Asten": {
-   "ok": true,
-   "aantal": 11,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "TimeoutError: The read operation timed out"
   },
   "Drimble Someren": {
-   "ok": true,
-   "aantal": 9,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "TimeoutError: The read operation timed out"
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
@@ -21689,6 +21673,10 @@
    "gem": [],
    "datum": "2007-07-25"
   },
+  "ECLI:NL:RVS:2007:BA4192": {
+   "gem": [],
+   "datum": "2007-05-02"
+  },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
    "datum": "2007-03-28"
@@ -21697,21 +21685,37 @@
    "gem": [],
    "datum": "2007-01-17"
   },
-  "ECLI:NL:RVS:2007:BA4192": {
+  "ECLI:NL:RVS:2007:BA1122": {
    "gem": [],
-   "datum": "2007-05-02"
+   "datum": "2007-03-21"
   },
   "ECLI:NL:RVS:2007:BB9960": {
    "gem": [],
    "datum": "2007-12-12"
   },
+  "ECLI:NL:RVS:2007:BA4148": {
+   "gem": [],
+   "datum": "2007-05-02"
+  },
+  "ECLI:NL:RVS:2007:BB4279": {
+   "gem": [],
+   "datum": "2007-09-26"
+  },
   "ECLI:NL:RVS:2007:AZ6369": {
    "gem": [],
    "datum": "2007-01-17"
   },
+  "ECLI:NL:RVS:2007:BA0065": {
+   "gem": [],
+   "datum": "2007-03-07"
+  },
   "ECLI:NL:RVS:2007:AZ9485": {
    "gem": [],
    "datum": "2007-02-28"
+  },
+  "ECLI:NL:RVS:2007:BB6339": {
+   "gem": [],
+   "datum": "2007-10-24"
   },
   "ECLI:NL:RVS:2007:BB9936": {
    "gem": [],
@@ -21721,51 +21725,59 @@
    "gem": [],
    "datum": "2007-12-05"
   },
-  "ECLI:NL:RVS:2008:BC3587": {
-   "gem": [
-    "Someren"
-   ],
-   "titel": "Bij besluit van 26 augustus 2005 heeft het college van burgemeester en wethouders van Someren (hierna: het college) aan [wederpartij] bouwvergunning verleend voor het oprichten van een milieusluis en …",
-   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2008:BC3587",
-   "datum": "2008-02-06"
-  },
-  "ECLI:NL:RVS:2008:BC8493": {
+  "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
-   "datum": "2008-04-02"
+   "datum": "2007-11-07"
   },
   "ECLI:NL:RVS:2008:BC5790": {
    "gem": [],
    "datum": "2008-03-05"
   },
-  "ECLI:NL:RVS:2017:2271": {
+  "ECLI:NL:RVS:2008:BC7643": {
    "gem": [],
-   "datum": "2017-08-23"
+   "datum": "2008-03-26"
   },
-  "ECLI:NL:RVS:2026:6322": {
+  "ECLI:NL:RVS:2009:BJ6636": {
    "gem": [],
-   "datum": "2026-10-28"
+   "datum": "2009-09-02"
   },
-  "ECLI:NL:RVS:2026:4600": {
+  "ECLI:NL:RVS:2017:464": {
    "gem": [],
-   "datum": "2026-08-05"
+   "datum": "2017-02-22"
   },
-  "ECLI:NL:RVS:2026:193": {
+  "ECLI:NL:RVS:2026:602": {
    "gem": [],
-   "datum": "2026-01-14"
+   "datum": "2026-02-04"
   },
-  "ECLI:NL:RVS:2026:6307": {
+  "ECLI:NL:RVS:2026:3055": {
    "gem": [],
-   "datum": "2026-10-28"
+   "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:6270": {
+  "ECLI:NL:RVS:2026:2570": {
+   "gem": [],
+   "datum": "2026-05-06"
+  },
+  "ECLI:NL:RVS:2026:3270": {
+   "gem": [],
+   "datum": "2026-06-02"
+  },
+  "ECLI:NL:RVS:2026:6297": {
    "gem": [],
    "datum": "2026-10-29"
   },
-  "ECLI:NL:RVS:2026:6289": {
+  "ECLI:NL:RVS:2026:6298": {
    "gem": [],
    "datum": "2026-10-29"
   },
-  "ECLI:NL:RVS:2026:6396": {
+  "ECLI:NL:RVS:2026:6300": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6364": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6405": {
    "gem": [],
    "datum": "2026-11-02"
   },
@@ -21773,29 +21785,33 @@
    "gem": [],
    "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:4252": {
+  "ECLI:NL:RVS:2026:4398": {
    "gem": [],
-   "datum": "2026-07-22"
+   "datum": "2026-07-29"
   },
-  "ECLI:NL:RVS:2026:3946": {
+  "ECLI:NL:RVS:2026:6553": {
+   "gem": [],
+   "datum": "2026-11-10"
+  },
+  "ECLI:NL:RVS:2026:1377": {
+   "gem": [],
+   "datum": "2026-03-11"
+  },
+  "ECLI:NL:RVS:2026:3947": {
    "gem": [],
    "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:5876": {
+  "ECLI:NL:RVS:2026:3953": {
    "gem": [],
-   "datum": "2026-10-08"
+   "datum": "2026-07-08"
   },
-  "ECLI:NL:RVS:2026:5880": {
+  "ECLI:NL:RVS:2026:745": {
    "gem": [],
-   "datum": "2026-10-08"
+   "datum": "2026-02-11"
   },
-  "ECLI:NL:RVS:2026:3009": {
+  "ECLI:NL:RVS:2026:6110": {
    "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:6199": {
-   "gem": [],
-   "datum": "2026-10-21"
+   "datum": "2026-10-16"
   }
  }
 }
