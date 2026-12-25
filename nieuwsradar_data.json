@@ -1,6 +1,23 @@
 {
- "bijgewerkt": "25-12-2026 10:06",
+ "bijgewerkt": "25-12-2026 10:25",
  "items": {
+  "https://ditishelmond.nl/fotos-het-jaar-2026-in-beeld-dit-is-wat-er-gebeurde-in-gemeente-helmond/": {
+   "titel": "[FOTO’S] Helmond in beeld: deze bijzondere nieuwsfoto’s sprongen eruit in 2026",
+   "link": "https://ditishelmond.nl/fotos-het-jaar-2026-in-beeld-dit-is-wat-er-gebeurde-in-gemeente-helmond/",
+   "tekst": "Het afgelopen jaar leverde in Helmond heel wat bijzondere nieuwsfoto’s […]",
+   "datum": "2026-12-25T09:00:14+00:00",
+   "eerst_gezien": "2026-12-25T09:22:26.400621+00:00",
+   "bron": "DitisHelmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "omroep DitisHelmond",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "25-12 10:00"
+  },
   "https://ditishelmond.nl/zeldzame-supermaan-na-126-jaar-terug-met-kerst-maar-is-hij-ook-te-zien-in-gemeente-helmond/": {
    "titel": "Zeldzame supermaan na 126 jaar terug met kerst, maar is hij ook te zien in gemeente Helmond?",
    "link": "https://ditishelmond.nl/zeldzame-supermaan-na-126-jaar-terug-met-kerst-maar-is-hij-ook-te-zien-in-gemeente-helmond/",
@@ -409,23 +426,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "20-12 10:30"
-  },
-  "https://ditishelmond.nl/gemeente-past-tijden-voor-afvalinzameling-aan-tijdens-de-feestdagen/": {
-   "titel": "Gemeente past tijden voor afvalinzameling aan tijdens de feestdagen",
-   "link": "https://ditishelmond.nl/gemeente-past-tijden-voor-afvalinzameling-aan-tijdens-de-feestdagen/",
-   "tekst": "Tijdens de kerstperiode en de jaarwisseling gelden in Helmond aangepaste […]",
-   "datum": "2026-12-20T08:00:36+00:00",
-   "eerst_gezien": "2026-12-20T08:31:13.445002+00:00",
-   "bron": "DitisHelmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "omroep DitisHelmond",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "20-12 09:00"
   },
   "https://dmgdeurne.nl/openbaar-ministerie-gaat-in-beroep-tegen-opgelegde-straf-voor-moord-in-deurnes-verzorgingshuis/": {
    "titel": "Openbaar Ministerie gaat in beroep tegen opgelegde straf voor moord in Deurnes verzorgingshuis",
@@ -2142,7 +2142,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "24-12 10:00"
@@ -2350,23 +2350,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 17:34"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6040912/ramkraak-bij-juwelier-en-kerstkaarten-voor-rouw-dit-gebeurde-vandaag": {
-   "titel": "Ramkraak bij juwelier en kerstkaarten voor rouw: dit gebeurde vandaag",
-   "link": "https://www.omroepbrabant.nl/nieuws/6040912/ramkraak-bij-juwelier-en-kerstkaarten-voor-rouw-dit-gebeurde-vandaag",
-   "tekst": "Een kaartjesactie voor mensen die iemand missen, een geplunderde juwelierszaak in Sint-Oedenrode en plannen voor een winkel met app in Helenaveen. Deze vijf verhalen moet je donderdag gelezen hebben. Dieven hebben rond halfzes met een bestelbus de pui van juwelier Opaal aan de …",
-   "datum": "2026-12-24T18:15:00+00:00",
-   "eerst_gezien": "2026-12-24T18:19:27.361322+00:00",
-   "bron": "Omroep Brabant",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-12 19:15"
   },
   "https://www.omroepbrabant.nl/nieuws/6040863/kantoor-helmond-sport-dicht-tijdens-feestdagen": {
    "titel": "Kantoor Helmond Sport dicht tijdens feestdagen",
@@ -6825,6 +6808,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#251226101304a2heusdenastenrit154122": {
+   "titel": "A2 Heusden Asten Rit: 154122",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#251226101304a2heusdenastenrit154122",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-25T10:13:04+01:00",
+   "eerst_gezien": "2026-12-25T09:22:26.400621+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "25-12 10:13"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#251226094256a1helmondrit154111": {
    "titel": "A1 Helmond Rit: 154111",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#251226094256a1helmondrit154111",
@@ -7352,40 +7352,6 @@
    "prio": false,
    "tijd": "24-12 14:08"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#241226112710a1helmondrit153770": {
-   "titel": "A1 Helmond Rit: 153770",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#241226112710a1helmondrit153770",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-24T11:27:10+01:00",
-   "eerst_gezien": "2026-12-24T10:36:01.510761+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "24-12 11:27"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#241226112510a2deurnerit153769": {
-   "titel": "A2 Deurne Rit: 153769",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#241226112510a2deurnerit153769",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-24T11:25:10+01:00",
-   "eerst_gezien": "2026-12-24T10:36:01.510761+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "24-12 11:25"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655": {
    "titel": "Bij besluit van 10 augustus 2020 heeft het college van gedeputeerde staten van Noord-Brabant een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante], van 26 november …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655",
@@ -7419,6 +7385,74 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://ditishelmond.nl/gemeente-past-tijden-voor-afvalinzameling-aan-tijdens-de-feestdagen/": {
+   "titel": "Gemeente past tijden voor afvalinzameling aan tijdens de feestdagen",
+   "link": "https://ditishelmond.nl/gemeente-past-tijden-voor-afvalinzameling-aan-tijdens-de-feestdagen/",
+   "tekst": "Tijdens de kerstperiode en de jaarwisseling gelden in Helmond aangepaste […]",
+   "datum": "2026-12-20T08:00:36+00:00",
+   "eerst_gezien": "2026-12-20T08:31:13.445002+00:00",
+   "bron": "DitisHelmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "omroep DitisHelmond",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "20-12 09:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6040912/ramkraak-bij-juwelier-en-kerstkaarten-voor-rouw-dit-gebeurde-vandaag": {
+   "titel": "Ramkraak bij juwelier en kerstkaarten voor rouw: dit gebeurde vandaag",
+   "link": "https://www.omroepbrabant.nl/nieuws/6040912/ramkraak-bij-juwelier-en-kerstkaarten-voor-rouw-dit-gebeurde-vandaag",
+   "tekst": "Een kaartjesactie voor mensen die iemand missen, een geplunderde juwelierszaak in Sint-Oedenrode en plannen voor een winkel met app in Helenaveen. Deze vijf verhalen moet je donderdag gelezen hebben. Dieven hebben rond halfzes met een bestelbus de pui van juwelier Opaal aan de …",
+   "datum": "2026-12-24T18:15:00+00:00",
+   "eerst_gezien": "2026-12-24T18:19:27.361322+00:00",
+   "bron": "Omroep Brabant",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "24-12 19:15"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#241226112710a1helmondrit153770": {
+   "titel": "A1 Helmond Rit: 153770",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#241226112710a1helmondrit153770",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-24T11:27:10+01:00",
+   "eerst_gezien": "2026-12-24T10:36:01.510761+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "24-12 11:27"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#241226112510a2deurnerit153769": {
+   "titel": "A2 Deurne Rit: 153769",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#241226112510a2deurnerit153769",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-24T11:25:10+01:00",
+   "eerst_gezien": "2026-12-24T10:36:01.510761+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "24-12 11:25"
   },
   "https://www.ed.nl/helmond/superkerstmaan-kerstavond-2026-helmond~a215c341/": {
    "titel": "Dit bijzondere fenomeen zie je voor het eerst sinds 126 jaar op kerstavond boven Helmond",
@@ -11754,23 +11788,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://www.omroepbrabant.nl/nieuws/6038382/helmond-stelt-nieuwe-regels-vast-voor-straatnamen-en-huisnummers": {
-   "titel": "Helmond stelt nieuwe regels vast voor straatnamen en huisnummers",
-   "link": "https://www.omroepbrabant.nl/nieuws/6038382/helmond-stelt-nieuwe-regels-vast-voor-straatnamen-en-huisnummers",
-   "tekst": "11 december 2026 De gemeenteraad van Helmond heeft op 1 december 2026 de Verordening naamgeving en nummering (adressen) Helmond 2026 vastgesteld. De nieuwe regels gaan in op de dag na de bekendmaking.",
-   "datum": "2026-12-18T09:16:40.102093+00:00",
-   "eerst_gezien": "2026-12-18T09:16:40.102093+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 10:16"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108992324/een-stad-als-helmond-laat-de-cacaofabriek-niet-failliet-gaan-al-vindt-forum-voor-democratie-dat-onzin.html": {
    "titel": "Een stad als Helmond laat de Cacaofabriek niet failliet gaan, al vindt Forum voor Democratie dat onzin",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108992324/een-stad-als-helmond-laat-de-cacaofabriek-niet-failliet-gaan-al-vindt-forum-voor-democratie-dat-onzin.html",
@@ -12647,23 +12664,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "22-12 12:13"
-  },
-  "https://ditishelmond.nl/roel-uit-helmond-pakt-zijn-huis-in-tegen-kou-en-hitte-dat-scheelt-gewoon-een-hoop/": {
-   "titel": "Roel uit Helmond pakt zijn huis in tegen kou én hitte: ‘Dat scheelt gewoon een hoop’",
-   "link": "https://ditishelmond.nl/roel-uit-helmond-pakt-zijn-huis-in-tegen-kou-en-hitte-dat-scheelt-gewoon-een-hoop/",
-   "tekst": "Brabanders isoleren er op los: sinds 2021 is in onze […]",
-   "datum": "2026-12-18T09:05:22+00:00",
-   "eerst_gezien": "2026-12-18T09:16:40.102093+00:00",
-   "bron": "DitisHelmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "omroep DitisHelmond",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 10:05"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108985479/dieven-willen-voor-meer-dan-50-euro-aan-koffie-stelen-uit-supermarkt-in-helmond-politie-houdt-twee-verdachten-aan.html": {
    "titel": "Dieven willen voor meer dan 50 euro aan koffie stelen uit supermarkt in Helmond, politie houdt twee verdachten aan",
@@ -18050,87 +18050,6 @@
    "prio": false,
    "tijd": "18-12 10:31"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108948965/winterkasteel-helmond-2026-dit-is-er-allemaal-te-beleven.html": {
-   "titel": "Winterkasteel Helmond 2026: dit is er allemaal te beleven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108948965/winterkasteel-helmond-2026-dit-is-er-allemaal-te-beleven.html",
-   "tekst": "",
-   "datum": "2026-12-18T09:19:04+00:00",
-   "eerst_gezien": "2026-12-18T09:35:05.093184+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108948964/mario-habets-vervangt-geert-geerts-in-eindhovense-raad.html": {
-   "titel": "Mario Habets vervangt Geert Geerts in Eindhovense raad",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108948964/mario-habets-vervangt-geert-geerts-in-eindhovense-raad.html",
-   "tekst": "",
-   "datum": "2026-12-18T09:19:04+00:00",
-   "eerst_gezien": "2026-12-18T09:35:05.093184+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "18-12 10:19"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108948920/winterkasteel-helmond-2026-dit-is-er-allemaal-te-beleven.html": {
-   "titel": "Winterkasteel Helmond 2026: dit is er allemaal te beleven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108948920/winterkasteel-helmond-2026-dit-is-er-allemaal-te-beleven.html",
-   "tekst": "",
-   "datum": "2026-12-18T09:13:25+00:00",
-   "eerst_gezien": "2026-12-18T09:16:40.102093+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108948919/mario-habets-vervangt-geert-geerts-in-eindhovense-raad.html": {
-   "titel": "Mario Habets vervangt Geert Geerts in Eindhovense raad",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108948919/mario-habets-vervangt-geert-geerts-in-eindhovense-raad.html",
-   "tekst": "",
-   "datum": "2026-12-18T09:13:25+00:00",
-   "eerst_gezien": "2026-12-18T09:16:40.102093+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108948809/winterkasteel-helmond-2026-dit-is-er-allemaal-te-beleven.html": {
-   "titel": "Winterkasteel Helmond 2026: dit is er allemaal te beleven",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108948809/winterkasteel-helmond-2026-dit-is-er-allemaal-te-beleven.html",
-   "tekst": "",
-   "datum": "2026-12-18T09:04:21+00:00",
-   "eerst_gezien": "2026-12-18T09:16:40.102093+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.omroepbrabant.nl/nieuws/6039769/vakantiehuis-vol-gestolen-spullen-5-maanden-cel-voor-boodschappenbende": {
    "titel": "Vakantiehuis vol gestolen spullen: 5 maanden cel voor boodschappenbende",
    "link": "https://www.omroepbrabant.nl/nieuws/6039769/vakantiehuis-vol-gestolen-spullen-5-maanden-cel-voor-boodschappenbende",
@@ -18214,7 +18133,7 @@
   },
   "Omroep Brabant": {
    "ok": true,
-   "aantal": 1,
+   "aantal": 0,
    "fout": ""
   },
   "Omroep Brabant lokaal Helmond": {
@@ -18299,7 +18218,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 33,
+   "aantal": 32,
    "fout": ""
   },
   "112Brabant": {
@@ -22251,9 +22170,29 @@
    "gem": [],
    "datum": "2007-03-07"
   },
+  "ECLI:NL:RVS:2007:AZ9485": {
+   "gem": [],
+   "datum": "2007-02-28"
+  },
+  "ECLI:NL:RVS:2007:BB6339": {
+   "gem": [],
+   "datum": "2007-10-24"
+  },
   "ECLI:NL:RVS:2007:BB9936": {
    "gem": [],
    "datum": "2007-12-12"
+  },
+  "ECLI:NL:RVS:2007:BB9494": {
+   "gem": [],
+   "datum": "2007-12-05"
+  },
+  "ECLI:NL:RVS:2007:BB7330": {
+   "gem": [],
+   "datum": "2007-11-07"
+  },
+  "ECLI:NL:RVS:2003:AF4973": {
+   "gem": [],
+   "datum": "2003-02-26"
   },
   "ECLI:NL:RVS:2008:BG8267": {
    "gem": [],
@@ -22271,9 +22210,25 @@
    "gem": [],
    "datum": "2008-04-02"
   },
+  "ECLI:NL:RVS:2008:BC3039": {
+   "gem": [],
+   "datum": "2008-01-30"
+  },
+  "ECLI:NL:RVS:2008:BC5790": {
+   "gem": [],
+   "datum": "2008-03-05"
+  },
   "ECLI:NL:RVS:2008:BF2145": {
    "gem": [],
    "datum": "2008-09-24"
+  },
+  "ECLI:NL:RVS:2008:BC7643": {
+   "gem": [],
+   "datum": "2008-03-26"
+  },
+  "ECLI:NL:RVS:2009:BI4545": {
+   "gem": [],
+   "datum": "2009-05-20"
   },
   "ECLI:NL:RVS:2009:BJ6636": {
    "gem": [],
@@ -22282,78 +22237,6 @@
   "ECLI:NL:RVS:2009:BH3954": {
    "gem": [],
    "datum": "2009-02-25"
-  },
-  "ECLI:NL:RVS:2017:464": {
-   "gem": [],
-   "datum": "2017-02-22"
-  },
-  "ECLI:NL:RVS:2002:AF2122": {
-   "gem": [],
-   "datum": "2002-12-18"
-  },
-  "ECLI:NL:RVS:2026:6357": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:4265": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:193": {
-   "gem": [],
-   "datum": "2026-01-14"
-  },
-  "ECLI:NL:RVS:2026:6260": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6452": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6242": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6393": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6400": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6497": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:5216": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:6553": {
-   "gem": [],
-   "datum": "2026-11-10"
-  },
-  "ECLI:NL:RVS:2026:3953": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:5777": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5963": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:3970": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:6218": {
-   "gem": [],
-   "datum": "2026-10-21"
   }
  }
 }
