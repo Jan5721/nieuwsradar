@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "26-12-2026 03:35",
+ "bijgewerkt": "26-12-2026 03:55",
  "items": {
   "https://ditishelmond.nl/helmondse-politie-treft-gestolen-auto-uit-someren-aan-in-stiphoutse-bossen/": {
    "titel": "Helmondse politie treft gestolen auto uit Someren aan in Stiphoutse bossen",
@@ -4003,23 +4003,6 @@
    "prio": false,
    "tijd": "21-12 10:16"
   },
-  "https://www.helmond.nl/1/nieuws/2026/december/ingrijpende-veranderingen-nodig-om-culturele-functie-cacaofabriek-te-behouden": {
-   "titel": "Ingrijpende veranderingen nodig om culturele functie Cacaofabriek te behouden",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/ingrijpende-veranderingen-nodig-om-culturele-functie-cacaofabriek-te-behouden",
-   "tekst": "De financiële en organisatorische situatie van de Cacaofabriek staat al geruime tijd onder druk. De gemeente is tot de conclusie gekomen dat een ingrijpende aanpassing van de dagelijkse bedrijfsvoering noodzakelijk is om de culturele functie van de Cacaofabriek overeind te …",
-   "datum": "2026-12-21T11:32:19+00:00",
-   "eerst_gezien": "2026-12-21T13:14:50.899952+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "21-12 12:32"
-  },
   "https://www.deurne.nl/nieuws/samen-veilig-en-feestelijk-het-nieuwe-jaar-in": {
    "titel": "Samen veilig en feestelijk het nieuwe jaar in",
    "link": "https://www.deurne.nl/nieuws/samen-veilig-en-feestelijk-het-nieuwe-jaar-in",
@@ -6788,7 +6771,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "26-12 03:04"
@@ -6805,7 +6788,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "26-12 03:03"
@@ -6822,7 +6805,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "26-12 02:55"
@@ -7438,6 +7421,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/ingrijpende-veranderingen-nodig-om-culturele-functie-cacaofabriek-te-behouden": {
+   "titel": "Ingrijpende veranderingen nodig om culturele functie Cacaofabriek te behouden",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/ingrijpende-veranderingen-nodig-om-culturele-functie-cacaofabriek-te-behouden",
+   "tekst": "De financiële en organisatorische situatie van de Cacaofabriek staat al geruime tijd onder druk. De gemeente is tot de conclusie gekomen dat een ingrijpende aanpassing van de dagelijkse bedrijfsvoering noodzakelijk is om de culturele functie van de Cacaofabriek overeind te …",
+   "datum": "2026-12-21T11:32:19+00:00",
+   "eerst_gezien": "2026-12-21T13:14:50.899952+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "21-12 12:32"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#251226083445a2helmondrit154095": {
    "titel": "A2 Helmond Rit: 154095",
@@ -16812,9 +16812,9 @@
    "fout": ""
   },
   "Gemeente Helmond": {
-   "ok": true,
-   "aantal": 1,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "TimeoutError: The read operation timed out"
   },
   "Gemeente Deurne": {
    "ok": true,
@@ -20421,10 +20421,6 @@
    "gem": [],
    "datum": "2007-07-25"
   },
-  "ECLI:NL:RVS:2007:BA4192": {
-   "gem": [],
-   "datum": "2007-05-02"
-  },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
    "datum": "2007-03-28"
@@ -20432,6 +20428,10 @@
   "ECLI:NL:RVS:2007:AZ6376": {
    "gem": [],
    "datum": "2007-01-17"
+  },
+  "ECLI:NL:RVS:2007:BA4192": {
+   "gem": [],
+   "datum": "2007-05-02"
   },
   "ECLI:NL:RVS:2007:BA1122": {
    "gem": [],
@@ -20461,10 +20461,6 @@
    "gem": [],
    "datum": "2007-02-28"
   },
-  "ECLI:NL:RVS:2007:BB6339": {
-   "gem": [],
-   "datum": "2007-10-24"
-  },
   "ECLI:NL:RVS:2007:BB9936": {
    "gem": [],
    "datum": "2007-12-12"
@@ -20472,6 +20468,10 @@
   "ECLI:NL:RVS:2007:BB9494": {
    "gem": [],
    "datum": "2007-12-05"
+  },
+  "ECLI:NL:RVS:2007:BB6339": {
+   "gem": [],
+   "datum": "2007-10-24"
   },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
@@ -20581,17 +20581,69 @@
    "gem": [],
    "datum": "2026-05-06"
   },
+  "ECLI:NL:RVS:2026:1077": {
+   "gem": [],
+   "datum": "2026-02-25"
+  },
+  "ECLI:NL:RVS:2026:3270": {
+   "gem": [],
+   "datum": "2026-06-02"
+  },
   "ECLI:NL:RVS:2026:193": {
    "gem": [],
    "datum": "2026-01-14"
   },
-  "ECLI:NL:RVS:2026:6451": {
-   "gem": [],
-   "datum": "2026-10-26"
-  },
-  "ECLI:NL:RVS:2026:6306": {
+  "ECLI:NL:RVS:2026:6308": {
    "gem": [],
    "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6297": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6298": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6299": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6364": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6400": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
+  "ECLI:NL:RVS:2026:6487": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:6325": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6500": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:6572": {
+   "gem": [],
+   "datum": "2026-11-11"
+  },
+  "ECLI:NL:RVS:2026:3947": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:5981": {
+   "gem": [],
+   "datum": "2026-10-08"
+  },
+  "ECLI:NL:RVS:2026:5962": {
+   "gem": [],
+   "datum": "2026-10-14"
   }
  }
 }
