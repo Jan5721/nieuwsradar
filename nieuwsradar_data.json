@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "26-12-2026 09:32",
+ "bijgewerkt": "26-12-2026 09:51",
  "items": {
   "https://ditishelmond.nl/helmondse-politie-treft-gestolen-auto-uit-someren-aan-in-stiphoutse-bossen/": {
    "titel": "Helmondse politie treft gestolen auto uit Someren aan in Stiphoutse bossen",
@@ -6022,7 +6022,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "26-12 09:13"
@@ -6775,6 +6775,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#261226093930a2helmondrit154576": {
+   "titel": "A2 Helmond Rit: 154576",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#261226093930a2helmondrit154576",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-26T09:39:30+01:00",
+   "eerst_gezien": "2026-12-26T08:48:26.761768+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "26-12 09:39"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#261226091131a2astenrit154571": {
    "titel": "A2 Asten Rit: 154571",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#261226091131a2astenrit154571",
@@ -6787,7 +6804,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "26-12 09:11"
@@ -10889,23 +10906,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://ditishelmond.nl/bijzonder-gedenkplekje-zorgt-ervoor-dat-boom-aan-burgemeester-van-houtlaan-blijft-staan/": {
-   "titel": "Bijzonder gedenkplekje zorgt ervoor dat boom aan Burgemeester van Houtlaan blijft staan",
-   "link": "https://ditishelmond.nl/bijzonder-gedenkplekje-zorgt-ervoor-dat-boom-aan-burgemeester-van-houtlaan-blijft-staan/",
-   "tekst": "De gemeente Helmond heeft een aantal bomen aan de Burgemeester […]",
-   "datum": "2026-12-19T08:30:14+00:00",
-   "eerst_gezien": "2026-12-19T09:26:24.583878+00:00",
-   "bron": "DitisHelmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "omroep DitisHelmond",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "19-12 09:30"
   },
   "https://www.ed.nl/helmond/drie-autos-botsen-op-n270-in-helmond-betrokkenen-nagekeken-in-ambulance~a4e64340/": {
    "titel": "Drie auto’s botsen op N270 in Helmond, betrokkenen nagekeken in ambulance",
@@ -16703,39 +16703,6 @@
    "prio": false,
    "tijd": "19-12 09:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108959664/eindelijk-houdt-helmond-sport-doelman-menno-bergsen-zijn-doel-schoon-eigenlijk-jammer-dat-we-nu-winterstop-hebben.html": {
-   "titel": "Eindelijk houdt Helmond Sport-doelman Menno Bergsen zijn doel schoon: `Eigenlijk jammer dat we nú winterstop hebben`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108959664/eindelijk-houdt-helmond-sport-doelman-menno-bergsen-zijn-doel-schoon-eigenlijk-jammer-dat-we-nu-winterstop-hebben.html",
-   "tekst": "",
-   "datum": "2026-12-19T08:36:06+00:00",
-   "eerst_gezien": "2026-12-19T08:45:13.645182+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "19-12 09:36"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108959633/lezers-raken-niet-uitgepraat-over-willy-van-der-kuijlen-hij-maakte-ons-c1-elftal-van-hvv-kampioen.html": {
-   "titel": "Lezers raken niet uitgepraat over Willy van der Kuijlen: `Hij maakte ons C1-elftal van HVV kampioen`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108959633/lezers-raken-niet-uitgepraat-over-willy-van-der-kuijlen-hij-maakte-ons-c1-elftal-van-hvv-kampioen.html",
-   "tekst": "",
-   "datum": "2026-12-19T08:31:04+00:00",
-   "eerst_gezien": "2026-12-19T08:45:13.645182+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108960270/beekdalproject-de-run-stuit-op-verzet-maar-we-kunnen-niet-alles-compenseren.html": {
    "titel": "Beekdalproject De Run stuit op verzet: `Maar we kunnen niet alles compenseren`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108960270/beekdalproject-de-run-stuit-op-verzet-maar-we-kunnen-niet-alles-compenseren.html",
@@ -16921,7 +16888,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 31,
+   "aantal": 32,
    "fout": ""
   },
   "112Brabant": {
@@ -20361,13 +20328,13 @@
    "gem": [],
    "datum": "2005-09-21"
   },
-  "ECLI:NL:RVS:2005:AU7970": {
-   "gem": [],
-   "datum": "2005-12-14"
-  },
   "ECLI:NL:RVS:2005:AU1790": {
    "gem": [],
    "datum": "2005-08-31"
+  },
+  "ECLI:NL:RVS:2005:AU7970": {
+   "gem": [],
+   "datum": "2005-12-14"
   },
   "ECLI:NL:RVS:2005:AU5861": {
    "gem": [],
@@ -20389,17 +20356,17 @@
    "gem": [],
    "datum": "2005-06-22"
   },
-  "ECLI:NL:RVS:2005:AT7993": {
+  "ECLI:NL:RVS:2005:AS3899": {
    "gem": [],
-   "datum": "2005-06-22"
+   "datum": "2005-01-26"
   },
   "ECLI:NL:RVS:2005:AS3179": {
    "gem": [],
    "datum": "2005-01-19"
   },
-  "ECLI:NL:RVS:2005:AS3899": {
+  "ECLI:NL:RVS:2005:AT7993": {
    "gem": [],
-   "datum": "2005-01-26"
+   "datum": "2005-06-22"
   },
   "ECLI:NL:RVS:2005:AU7564": {
    "gem": [],
@@ -20461,13 +20428,13 @@
    "gem": [],
    "datum": "2007-06-20"
   },
-  "ECLI:NL:RVS:2007:BB0364": {
-   "gem": [],
-   "datum": "2007-07-25"
-  },
   "ECLI:NL:RVS:2007:BC1391": {
    "gem": [],
    "datum": "2007-12-21"
+  },
+  "ECLI:NL:RVS:2007:BB0364": {
+   "gem": [],
+   "datum": "2007-07-25"
   },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
@@ -20509,6 +20476,10 @@
    "gem": [],
    "datum": "2007-02-28"
   },
+  "ECLI:NL:RVS:2007:BB9936": {
+   "gem": [],
+   "datum": "2007-12-12"
+  },
   "ECLI:NL:RVS:2007:BB9494": {
    "gem": [],
    "datum": "2007-12-05"
@@ -20516,10 +20487,6 @@
   "ECLI:NL:RVS:2007:BB6339": {
    "gem": [],
    "datum": "2007-10-24"
-  },
-  "ECLI:NL:RVS:2007:BB9936": {
-   "gem": [],
-   "datum": "2007-12-12"
   },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
@@ -20533,14 +20500,6 @@
    "gem": [],
    "datum": "2008-12-24"
   },
-  "ECLI:NL:RVS:2008:BC3587": {
-   "gem": [
-    "Someren"
-   ],
-   "titel": "Bij besluit van 26 augustus 2005 heeft het college van burgemeester en wethouders van Someren (hierna: het college) aan [wederpartij] bouwvergunning verleend voor het oprichten van een milieusluis en …",
-   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2008:BC3587",
-   "datum": "2008-02-06"
-  },
   "ECLI:NL:RVS:2008:BC8493": {
    "gem": [],
    "datum": "2008-04-02"
@@ -20553,225 +20512,33 @@
    "gem": [],
    "datum": "2008-03-05"
   },
-  "ECLI:NL:RVS:2008:BF2145": {
-   "gem": [],
-   "datum": "2008-09-24"
-  },
   "ECLI:NL:RVS:2008:BC7643": {
    "gem": [],
    "datum": "2008-03-26"
-  },
-  "ECLI:NL:RVS:2009:BI4545": {
-   "gem": [],
-   "datum": "2009-05-20"
-  },
-  "ECLI:NL:RVS:2009:BJ6636": {
-   "gem": [],
-   "datum": "2009-09-02"
-  },
-  "ECLI:NL:RVS:2021:888": {
-   "gem": [],
-   "datum": "2021-04-28"
-  },
-  "ECLI:NL:RVS:2021:1118": {
-   "gem": [],
-   "datum": "2021-05-26"
-  },
-  "ECLI:NL:RVS:2009:BH3954": {
-   "gem": [],
-   "datum": "2009-02-25"
   },
   "ECLI:NL:RVS:2017:2271": {
    "gem": [],
    "datum": "2017-08-23"
   },
-  "ECLI:NL:RVS:2017:464": {
-   "gem": [],
-   "datum": "2017-02-22"
-  },
-  "ECLI:NL:RVS:2002:AF2122": {
-   "gem": [],
-   "datum": "2002-12-18"
-  },
-  "ECLI:NL:RVS:2026:6322": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
   "ECLI:NL:RVS:2026:3798": {
    "gem": [],
    "datum": "2026-07-01"
-  },
-  "ECLI:NL:RVS:2026:4600": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:6357": {
-   "gem": [],
-   "datum": "2026-10-28"
   },
   "ECLI:NL:RVS:2026:2910": {
    "gem": [],
    "datum": "2026-05-20"
   },
-  "ECLI:NL:RVS:2026:4265": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
   "ECLI:NL:RVS:2026:602": {
    "gem": [],
    "datum": "2026-02-04"
-  },
-  "ECLI:NL:RVS:2026:3055": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:2570": {
-   "gem": [],
-   "datum": "2026-05-06"
   },
   "ECLI:NL:RVS:2026:1077": {
    "gem": [],
    "datum": "2026-02-25"
   },
-  "ECLI:NL:RVS:2026:3270": {
-   "gem": [],
-   "datum": "2026-06-02"
-  },
-  "ECLI:NL:RVS:2026:193": {
-   "gem": [],
-   "datum": "2026-01-14"
-  },
   "ECLI:NL:RVS:2026:6451": {
    "gem": [],
    "datum": "2026-10-26"
-  },
-  "ECLI:NL:RVS:2026:6260": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6278": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6306": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6307": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6308": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6452": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6453": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6242": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6267": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6270": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6289": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6297": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6298": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6299": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6300": {
-   "gem": [],
-   "datum": "2026-10-30"
-  },
-  "ECLI:NL:RVS:2026:6363": {
-   "gem": [],
-   "datum": "2026-10-30"
-  },
-  "ECLI:NL:RVS:2026:6364": {
-   "gem": [],
-   "datum": "2026-10-30"
-  },
-  "ECLI:NL:RVS:2026:6418": {
-   "gem": [],
-   "datum": "2026-10-30"
-  },
-  "ECLI:NL:RVS:2026:6372": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6393": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6394": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6396": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6398": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6400": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6405": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6479": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6480": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6481": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6483": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6484": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6486": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6487": {
-   "gem": [],
-   "datum": "2026-11-04"
   }
  }
 }
