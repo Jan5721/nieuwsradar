@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "27-12-2026 06:14",
+ "bijgewerkt": "27-12-2026 06:33",
  "items": {
   "https://ditishelmond.nl/hooikoorts-met-kerst-recordaantal-elzenpollen-gevonden-in-helmond/": {
    "titel": "Hooikoorts met kerst? Recordaantal elzenpollen gevonden in Helmond",
@@ -6672,6 +6672,40 @@
    "dagen": 7,
    "prio": false
   },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655": {
+   "titel": "Bij besluit van 10 augustus 2020 heeft het college van gedeputeerde staten van Noord-Brabant een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante], van 26 november …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:7655",
+   "datum": "2026-12-23T00:00:00+00:00",
+   "eerst_gezien": "2026-12-23T10:00:28.345025+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "23-12 01:00"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7677": {
+   "titel": "Bij besluit van 31 oktober 2023 heeft de raad van de gemeente Asten het bestemmingsplan \"Asten, Prins Bernhardstraat 1, 2022\" vastgesteld. Het bestemmingsplan voorziet in de bouw van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7677",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:7677",
+   "datum": "2026-12-23T00:00:00+00:00",
+   "eerst_gezien": "2026-12-23T10:00:28.345025+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "23-12 01:00"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#271226040431a2helmondrit154904": {
    "titel": "A2 Helmond Rit: 154904",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271226040431a2helmondrit154904",
@@ -7215,40 +7249,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "26-12 09:11"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655": {
-   "titel": "Bij besluit van 10 augustus 2020 heeft het college van gedeputeerde staten van Noord-Brabant een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante], van 26 november …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:7655",
-   "datum": "2026-12-23T00:00:00+00:00",
-   "eerst_gezien": "2026-12-23T10:00:28.345025+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "23-12 01:00"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7677": {
-   "titel": "Bij besluit van 31 oktober 2023 heeft de raad van de gemeente Asten het bestemmingsplan \"Asten, Prins Bernhardstraat 1, 2022\" vastgesteld. Het bestemmingsplan voorziet in de bouw van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7677",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:7677",
-   "datum": "2026-12-23T00:00:00+00:00",
-   "eerst_gezien": "2026-12-23T10:00:28.345025+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "23-12 01:00"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#261226082514a2helmondrit154559": {
    "titel": "A2 Helmond Rit: 154559",
@@ -16785,7 +16785,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 32,
+   "aantal": 0,
    "fout": ""
   },
   "112Brabant": {
@@ -20141,13 +20141,13 @@
    "gem": [],
    "datum": "2005-09-21"
   },
-  "ECLI:NL:RVS:2005:AU1790": {
-   "gem": [],
-   "datum": "2005-08-31"
-  },
   "ECLI:NL:RVS:2005:AU7970": {
    "gem": [],
    "datum": "2005-12-14"
+  },
+  "ECLI:NL:RVS:2005:AU1790": {
+   "gem": [],
+   "datum": "2005-08-31"
   },
   "ECLI:NL:RVS:2005:AU5861": {
    "gem": [],
@@ -20169,17 +20169,17 @@
    "gem": [],
    "datum": "2005-06-22"
   },
-  "ECLI:NL:RVS:2005:AS3899": {
+  "ECLI:NL:RVS:2005:AT7993": {
    "gem": [],
-   "datum": "2005-01-26"
+   "datum": "2005-06-22"
   },
   "ECLI:NL:RVS:2005:AS3179": {
    "gem": [],
    "datum": "2005-01-19"
   },
-  "ECLI:NL:RVS:2005:AT7993": {
+  "ECLI:NL:RVS:2005:AS3899": {
    "gem": [],
-   "datum": "2005-06-22"
+   "datum": "2005-01-26"
   },
   "ECLI:NL:RVS:2005:AU7564": {
    "gem": [],
@@ -20241,17 +20241,13 @@
    "gem": [],
    "datum": "2007-06-20"
   },
-  "ECLI:NL:RVS:2007:BC1391": {
-   "gem": [],
-   "datum": "2007-12-21"
-  },
   "ECLI:NL:RVS:2007:BB0364": {
    "gem": [],
    "datum": "2007-07-25"
   },
-  "ECLI:NL:RVS:2007:BA4192": {
+  "ECLI:NL:RVS:2007:BC1391": {
    "gem": [],
-   "datum": "2007-05-02"
+   "datum": "2007-12-21"
   },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
@@ -20260,6 +20256,10 @@
   "ECLI:NL:RVS:2007:AZ6376": {
    "gem": [],
    "datum": "2007-01-17"
+  },
+  "ECLI:NL:RVS:2007:BA4192": {
+   "gem": [],
+   "datum": "2007-05-02"
   },
   "ECLI:NL:RVS:2007:BA1122": {
    "gem": [],
@@ -20289,6 +20289,10 @@
    "gem": [],
    "datum": "2007-02-28"
   },
+  "ECLI:NL:RVS:2007:BB9494": {
+   "gem": [],
+   "datum": "2007-12-05"
+  },
   "ECLI:NL:RVS:2007:BB6339": {
    "gem": [],
    "datum": "2007-10-24"
@@ -20296,10 +20300,6 @@
   "ECLI:NL:RVS:2007:BB9936": {
    "gem": [],
    "datum": "2007-12-12"
-  },
-  "ECLI:NL:RVS:2007:BB9494": {
-   "gem": [],
-   "datum": "2007-12-05"
   },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
@@ -20365,9 +20365,9 @@
    "gem": [],
    "datum": "2017-08-23"
   },
-  "ECLI:NL:RVS:2017:464": {
+  "ECLI:NL:RVS:2026:4600": {
    "gem": [],
-   "datum": "2017-02-22"
+   "datum": "2026-08-05"
   }
  }
 }
