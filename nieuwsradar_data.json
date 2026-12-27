@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "27-12-2026 20:36",
+ "bijgewerkt": "27-12-2026 20:57",
  "items": {
   "https://ditishelmond.nl/ivn-helmond-heeft-ook-in-het-nieuwe-jaar-een-volle-agenda/": {
    "titel": "IVN Helmond heeft ook in het nieuwe jaar een volle agenda",
@@ -13,7 +13,7 @@
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "27-12 20:09"
@@ -2148,6 +2148,23 @@
    "prio": false,
    "tijd": "27-12 09:47"
   },
+  "https://www.omroepbrabant.nl/nieuws/6041053/geen-treinen-tussen-eindhoven-en-helmond-door-aanrijding": {
+   "titel": "Geen treinen tussen Eindhoven en Helmond door aanrijding",
+   "link": "https://www.omroepbrabant.nl/nieuws/6041053/geen-treinen-tussen-eindhoven-en-helmond-door-aanrijding",
+   "tekst": "",
+   "datum": "2026-12-27T19:52:14.208852+00:00",
+   "eerst_gezien": "2026-12-27T19:52:14.208852+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-12 20:52"
+  },
   "https://www.omroepbrabant.nl/nieuws/6041046/brandweer-rukt-uit-voor-rook-in-huis-in-helmond-mogelijk-door-vuurwerk": {
    "titel": "Brandweer rukt uit voor rook in huis in Helmond, mogelijk door vuurwerk",
    "link": "https://www.omroepbrabant.nl/nieuws/6041046/brandweer-rukt-uit-voor-rook-in-huis-in-helmond-mogelijk-door-vuurwerk",
@@ -2168,7 +2185,7 @@
   "https://www.omroepbrabant.nl/nieuws/6040992/robins-restaurant-is-volgeboekt-met-kerst-tot-de-kelder-blank-staat": {
    "titel": "Robins restaurant is volgeboekt met kerst, tot de kelder blank staat",
    "link": "https://www.omroepbrabant.nl/nieuws/6040992/robins-restaurant-is-volgeboekt-met-kerst-tot-de-kelder-blank-staat",
-   "tekst": "Grillhouse By Onsz in de Helmondse wijk Brandevoort moet voorlopig dicht door een groot waterlek, terwijl de zaak met kerst helemaal volgeboekt was. Eigenaar Robin Wegereef baalt enorm: “Gasten keken uit naar een mooi kerstdiner, het is …",
+   "tekst": "",
    "datum": "2026-12-26T14:03:11.395353+00:00",
    "eerst_gezien": "2026-12-26T14:03:11.395353+00:00",
    "bron": "Omroep Brabant lokaal Helmond",
@@ -2181,23 +2198,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "26-12 15:03"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6040966/grillrestaurant-kampt-met-flinke-waterschade-en-sluit-de-deuren-met-kerst": {
-   "titel": "Grillrestaurant kampt met flinke waterschade en sluit de deuren met kerst",
-   "link": "https://www.omroepbrabant.nl/nieuws/6040966/grillrestaurant-kampt-met-flinke-waterschade-en-sluit-de-deuren-met-kerst",
-   "tekst": "vrijdag Grillrestaurant By Onsz in Helmond heeft vrijdag te kampen met forse waterschade. Daardoor sluit het grillhouse op tweede kerstdag noodgedwongen de deuren. Een forse tegenvaller voor de eigenaars, want het restaurant was voor die …",
-   "datum": "2026-12-25T19:09:34.683185+00:00",
-   "eerst_gezien": "2026-12-25T19:09:34.683185+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-12 20:09"
   },
   "https://www.omroepbrabant.nl/nieuws/6040806/vergunning-voor-carnaval-snookertown-in-helmond": {
    "titel": "Vergunning voor Carnaval Snookertown in Helmond helmond",
@@ -2249,6 +2249,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 10:20"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6040966/grillrestaurant-kampt-met-flinke-waterschade-en-sluit-de-deuren-met-kerst": {
+   "titel": "Grillrestaurant kampt met flinke waterschade en sluit de deuren met kerst",
+   "link": "https://www.omroepbrabant.nl/nieuws/6040966/grillrestaurant-kampt-met-flinke-waterschade-en-sluit-de-deuren-met-kerst",
+   "tekst": "vrijdag Grillrestaurant By Onsz in Helmond heeft vrijdag te kampen met forse waterschade. Daardoor sluit het grillhouse op tweede kerstdag noodgedwongen de deuren. Een forse tegenvaller voor de eigenaars, want het restaurant was voor die …",
+   "datum": "2026-12-25T19:09:34.683185+00:00",
+   "eerst_gezien": "2026-12-25T19:09:34.683185+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "25-12 20:09"
   },
   "https://www.omroepbrabant.nl/nieuws/6040937/hooikoorts-met-kerst-recordaantal-elzenpollen-gevonden-in-helmond": {
    "titel": "Hooikoorts met kerst? Recordaantal elzenpollen gevonden in Helmond",
@@ -2622,23 +2639,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "24-12 17:44"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6039598/elkerliek-zet-schijf-van-vijf-in-voor-zelfredzaamheid": {
-   "titel": "Elkerliek zet Schijf van Vijf in voor zelfredzaamheid",
-   "link": "https://www.omroepbrabant.nl/nieuws/6039598/elkerliek-zet-schijf-van-vijf-in-voor-zelfredzaamheid",
-   "tekst": "17 december 2026 Het Elkerliek in Helmond voert de Schijf van Vijf voor zelfredzaamheid in het hele ziekenhuis in. Medewerkers volgen daarvoor scholing. De aanpak moet patiënten helpen zo zelfstandig mogelijk te herstellen.",
-   "datum": "2026-12-24T14:48:05.730933+00:00",
-   "eerst_gezien": "2026-12-24T14:48:05.730933+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-12 15:48"
   },
   "https://www.omroepbrabant.nl/nieuws/6041052/auto-vliegt-in-brand-in-deurne-bestuurder-pakt-snel-bloemen-en-telefoon": {
    "titel": "Auto vliegt in brand in Deurne, bestuurder pakt snel bloemen en telefoon",
@@ -6591,6 +6591,57 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#271226203639a1helmondrit155220": {
+   "titel": "A1 Helmond Rit: 155220",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271226203639a1helmondrit155220",
+   "tekst": "MKA Brabant-Zuidoost (OvD-G 804)",
+   "datum": "2026-12-27T20:36:39+01:00",
+   "eerst_gezien": "2026-12-27T19:52:14.208852+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "27-12 20:36"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#271226203428ongevalspoorvervoerletsehoofdstraathelmond": {
+   "titel": "Ongeval spoorvervoer letse Hoofdstraat Helmond",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271226203428ongevalspoorvervoerletsehoofdstraathelmond",
+   "tekst": "Politie Oost-Brabant (Persinformatie Brabant-Zuidoost)",
+   "datum": "2026-12-27T20:34:28+01:00",
+   "eerst_gezien": "2026-12-27T19:52:14.208852+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 politie",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "27-12 20:34"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#271226203226a1helmondrit155219": {
+   "titel": "A1 Helmond Rit: 155219",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271226203226a1helmondrit155219",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-27T20:32:26+01:00",
+   "eerst_gezien": "2026-12-27T19:52:14.208852+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "27-12 20:32"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#271226203111ongevalspoorvervoerletsehelmondhelmondthout403he": {
    "titel": "Ongeval spoorvervoer letse Helmond - Helmond 't Hout 40,3 Helmond",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271226203111ongevalspoorvervoerletsehelmondhelmondthout403he",
@@ -6603,7 +6654,7 @@
    ],
    "soort": "112 politie",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "27-12 20:31"
@@ -7100,6 +7151,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6039598/elkerliek-zet-schijf-van-vijf-in-voor-zelfredzaamheid": {
+   "titel": "Elkerliek zet Schijf van Vijf in voor zelfredzaamheid",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039598/elkerliek-zet-schijf-van-vijf-in-voor-zelfredzaamheid",
+   "tekst": "17 december 2026 Het Elkerliek in Helmond voert de Schijf van Vijf voor zelfredzaamheid in het hele ziekenhuis in. Medewerkers volgen daarvoor scholing. De aanpak moet patiënten helpen zo zelfstandig mogelijk te herstellen.",
+   "datum": "2026-12-24T14:48:05.730933+00:00",
+   "eerst_gezien": "2026-12-24T14:48:05.730933+00:00",
+   "bron": "Omroep Brabant lokaal Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "24-12 15:48"
   },
   "https://ditishelmond.nl/bloembakken-in-brouwhuis-dreigen-te-verdwijnen-wijkraad-zoekt-vrijwilligers/": {
    "titel": "Bloembakken in Brouwhuis dreigen te verdwijnen: wijkraad zoekt vrijwilligers",
@@ -16202,23 +16270,6 @@
    "prio": false,
    "tijd": "20-12 23:15"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108970169/housewive-chayenne-35-opent-boutique-in-mierlo-ik-doe-alles-wat-voor-de-hand-komt.html": {
-   "titel": "`Housewive` Chayenne (35) opent boutique in Mierlo: `Ik doe alles wat voor de hand komt`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108970169/housewive-chayenne-35-opent-boutique-in-mierlo-ik-doe-alles-wat-voor-de-hand-komt.html",
-   "tekst": "",
-   "datum": "2026-12-20T19:49:22+00:00",
-   "eerst_gezien": "2026-12-20T19:51:34.546527+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "20-12 20:49"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108974174/braziliaanse-moara-41-haalde-haar-zoontje-met-een-playstation-en-een-fiets-over-om-naar-eindhoven-te-gaan.html": {
    "titel": "Braziliaanse Moara (41) haalde haar zoontje met een PlayStation en een fiets over om naar Eindhoven te gaan",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108974174/braziliaanse-moara-41-haalde-haar-zoontje-met-een-playstation-en-een-fiets-over-om-naar-eindhoven-te-gaan.html",
@@ -16437,7 +16488,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 31,
    "fout": ""
   },
   "112Brabant": {
@@ -19793,13 +19844,13 @@
    "gem": [],
    "datum": "2005-09-21"
   },
-  "ECLI:NL:RVS:2005:AU1790": {
-   "gem": [],
-   "datum": "2005-08-31"
-  },
   "ECLI:NL:RVS:2005:AU7970": {
    "gem": [],
    "datum": "2005-12-14"
+  },
+  "ECLI:NL:RVS:2005:AU1790": {
+   "gem": [],
+   "datum": "2005-08-31"
   },
   "ECLI:NL:RVS:2005:AU5861": {
    "gem": [],
@@ -19821,17 +19872,17 @@
    "gem": [],
    "datum": "2005-06-22"
   },
-  "ECLI:NL:RVS:2005:AS3899": {
+  "ECLI:NL:RVS:2005:AT7993": {
    "gem": [],
-   "datum": "2005-01-26"
+   "datum": "2005-06-22"
   },
   "ECLI:NL:RVS:2005:AS3179": {
    "gem": [],
    "datum": "2005-01-19"
   },
-  "ECLI:NL:RVS:2005:AT7993": {
+  "ECLI:NL:RVS:2005:AS3899": {
    "gem": [],
-   "datum": "2005-06-22"
+   "datum": "2005-01-26"
   },
   "ECLI:NL:RVS:2005:AU7564": {
    "gem": [],
@@ -19893,17 +19944,13 @@
    "gem": [],
    "datum": "2007-06-20"
   },
-  "ECLI:NL:RVS:2007:BC1391": {
-   "gem": [],
-   "datum": "2007-12-21"
-  },
   "ECLI:NL:RVS:2007:BB0364": {
    "gem": [],
    "datum": "2007-07-25"
   },
-  "ECLI:NL:RVS:2007:BA4192": {
+  "ECLI:NL:RVS:2007:BC1391": {
    "gem": [],
-   "datum": "2007-05-02"
+   "datum": "2007-12-21"
   },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
@@ -19912,6 +19959,10 @@
   "ECLI:NL:RVS:2007:AZ6376": {
    "gem": [],
    "datum": "2007-01-17"
+  },
+  "ECLI:NL:RVS:2007:BA4192": {
+   "gem": [],
+   "datum": "2007-05-02"
   },
   "ECLI:NL:RVS:2007:BA1122": {
    "gem": [],
@@ -19941,6 +19992,10 @@
    "gem": [],
    "datum": "2007-02-28"
   },
+  "ECLI:NL:RVS:2007:BB9494": {
+   "gem": [],
+   "datum": "2007-12-05"
+  },
   "ECLI:NL:RVS:2007:BB6339": {
    "gem": [],
    "datum": "2007-10-24"
@@ -19948,10 +20003,6 @@
   "ECLI:NL:RVS:2007:BB9936": {
    "gem": [],
    "datum": "2007-12-12"
-  },
-  "ECLI:NL:RVS:2007:BB9494": {
-   "gem": [],
-   "datum": "2007-12-05"
   },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
@@ -20053,15 +20104,15 @@
    "gem": [],
    "datum": "2026-02-04"
   },
-  "ECLI:NL:RVS:2026:3270": {
+  "ECLI:NL:RVS:2026:3055": {
    "gem": [],
-   "datum": "2026-06-02"
+   "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:6451": {
+  "ECLI:NL:RVS:2026:193": {
    "gem": [],
-   "datum": "2026-10-26"
+   "datum": "2026-01-14"
   },
-  "ECLI:NL:RVS:2026:6306": {
+  "ECLI:NL:RVS:2026:6260": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -20069,93 +20120,53 @@
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6308": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6270": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6289": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6297": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6299": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6300": {
+  "ECLI:NL:RVS:2026:6364": {
    "gem": [],
    "datum": "2026-10-30"
   },
-  "ECLI:NL:RVS:2026:6372": {
+  "ECLI:NL:RVS:2026:6394": {
    "gem": [],
    "datum": "2026-11-02"
   },
-  "ECLI:NL:RVS:2026:6481": {
+  "ECLI:NL:RVS:2026:6490": {
    "gem": [],
    "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:6483": {
+  "ECLI:NL:RVS:2026:6495": {
    "gem": [],
    "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:6484": {
+  "ECLI:NL:RVS:2026:6501": {
    "gem": [],
    "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:3666": {
+  "ECLI:NL:RVS:2026:2145": {
    "gem": [],
-   "datum": "2026-06-24"
+   "datum": "2026-04-22"
   },
-  "ECLI:NL:RVS:2026:4589": {
+  "ECLI:NL:RVS:2026:6084": {
    "gem": [],
-   "datum": "2026-08-05"
+   "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:4252": {
+  "ECLI:NL:RVS:2026:2944": {
    "gem": [],
-   "datum": "2026-07-22"
+   "datum": "2026-05-21"
   },
-  "ECLI:NL:RVS:2026:6506": {
+  "ECLI:NL:RVS:2026:3018": {
    "gem": [],
-   "datum": "2026-11-04"
+   "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:6548": {
-   "gem": [],
-   "datum": "2026-11-10"
-  },
-  "ECLI:NL:RVS:2026:6553": {
-   "gem": [],
-   "datum": "2026-11-10"
-  },
-  "ECLI:NL:RVS:2026:6569": {
+  "ECLI:NL:RVS:2026:6658": {
    "gem": [],
    "datum": "2026-11-11"
   },
-  "ECLI:NL:RVS:2026:6095": {
+  "ECLI:NL:RVS:2026:6650": {
    "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-11-11"
   },
-  "ECLI:NL:RVS:2026:2090": {
+  "ECLI:NL:RVS:2026:6199": {
    "gem": [],
-   "datum": "2026-04-15"
-  },
-  "ECLI:NL:RVS:2026:5889": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:5861": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
-  "ECLI:NL:RVS:2026:6070": {
-   "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-10-21"
   }
  }
 }
