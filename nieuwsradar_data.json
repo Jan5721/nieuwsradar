@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "27-12-2026 21:36",
+ "bijgewerkt": "27-12-2026 21:55",
  "items": {
   "https://ditishelmond.nl/geen-treinverkeer-tussen-helmond-en-eindhoven-door-aanrijding-2/": {
    "titel": "Geen treinverkeer tussen Helmond en Eindhoven door aanrijding",
@@ -856,6 +856,25 @@
    "prio": false,
    "tijd": "23-12 11:52"
   },
+  "https://siris.nl/nieuws/artikel/veldtoertocht-asten-bekende-bossen-krijgen-een-onverwachte-wending": {
+   "titel": "Veldtoertocht Asten: Bekende bossen krijgen een onverwachte wending",
+   "link": "https://siris.nl/nieuws/artikel/veldtoertocht-asten-bekende-bossen-krijgen-een-onverwachte-wending",
+   "tekst": "",
+   "datum": "2026-12-27T20:46:00+00:00",
+   "eerst_gezien": "2026-12-27T20:51:52.005641+00:00",
+   "bron": "Siris",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "omroep Siris",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "datum_bron": true,
+   "datum_pogingen": 1,
+   "tijd": "27-12 21:46"
+  },
   "https://siris.nl/nieuws/artikel/vrijwilligers-van-cv-de-kaauw-voetjes-halen-kerstbomen-op-zowel-in-someren-als-in-asten": {
    "titel": "Vrijwilligers van CV de Kaauw Voetjes halen kerstbomen op: zowel in Someren als in Asten",
    "link": "https://siris.nl/nieuws/artikel/vrijwilligers-van-cv-de-kaauw-voetjes-halen-kerstbomen-op-zowel-in-someren-als-in-asten",
@@ -869,7 +888,7 @@
    ],
    "soort": "omroep Siris",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "datum_bron": true,
@@ -1309,25 +1328,6 @@
    "datum_bron": true,
    "datum_pogingen": 1,
    "tijd": "21-12 14:44"
-  },
-  "https://siris.nl/nieuws/artikel/fotos-somerenaar-jan-van-eijk-krijgt-koninklijke-onderscheiding-voor-zeventig-jaar-vrijwilligerswerk": {
-   "titel": "[FOTO'S] Somerenaar Jan van Eijk krijgt koninklijke onderscheiding voor zeventig jaar vrijwilligerswerk",
-   "link": "https://siris.nl/nieuws/artikel/fotos-somerenaar-jan-van-eijk-krijgt-koninklijke-onderscheiding-voor-zeventig-jaar-vrijwilligerswerk",
-   "tekst": "",
-   "datum": "2026-12-21T09:55:00+00:00",
-   "eerst_gezien": "2026-12-21T10:14:22.840304+00:00",
-   "bron": "Siris",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "omroep Siris",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "datum_bron": true,
-   "datum_pogingen": 1,
-   "tijd": "21-12 10:55"
   },
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65372/musis-sacrum-bakt-oliebollen-op-oudejaarsdag": {
    "titel": "Musis Sacrum bakt oliebollen op oudejaarsdag",
@@ -5815,7 +5815,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "27-12 21:29"
@@ -5832,7 +5832,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "27-12 21:19"
@@ -7169,6 +7169,25 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://siris.nl/nieuws/artikel/fotos-somerenaar-jan-van-eijk-krijgt-koninklijke-onderscheiding-voor-zeventig-jaar-vrijwilligerswerk": {
+   "titel": "[FOTO'S] Somerenaar Jan van Eijk krijgt koninklijke onderscheiding voor zeventig jaar vrijwilligerswerk",
+   "link": "https://siris.nl/nieuws/artikel/fotos-somerenaar-jan-van-eijk-krijgt-koninklijke-onderscheiding-voor-zeventig-jaar-vrijwilligerswerk",
+   "tekst": "",
+   "datum": "2026-12-21T09:55:00+00:00",
+   "eerst_gezien": "2026-12-21T10:14:22.840304+00:00",
+   "bron": "Siris",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "omroep Siris",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "datum_bron": true,
+   "datum_pogingen": 1,
+   "tijd": "21-12 10:55"
   },
   "https://siris.nl/nieuws/artikel/museum-klok-peel-pakt-uit-met-lego-paradijs-en-veel-entertainment": {
    "titel": "Museum Klok & Peel pakt uit met LEGO-paradijs en veel entertainment",
@@ -20174,6 +20193,10 @@
    "gem": [],
    "datum": "2007-05-02"
   },
+  "ECLI:NL:RVS:2007:BA1122": {
+   "gem": [],
+   "datum": "2007-03-21"
+  },
   "ECLI:NL:RVS:2007:BB9960": {
    "gem": [],
    "datum": "2007-12-12"
@@ -20181,6 +20204,10 @@
   "ECLI:NL:RVS:2007:BA4148": {
    "gem": [],
    "datum": "2007-05-02"
+  },
+  "ECLI:NL:RVS:2007:BB4279": {
+   "gem": [],
+   "datum": "2007-09-26"
   },
   "ECLI:NL:RVS:2007:AZ6369": {
    "gem": [],
@@ -20190,9 +20217,25 @@
    "gem": [],
    "datum": "2007-03-07"
   },
+  "ECLI:NL:RVS:2007:AZ9485": {
+   "gem": [],
+   "datum": "2007-02-28"
+  },
+  "ECLI:NL:RVS:2007:BB9494": {
+   "gem": [],
+   "datum": "2007-12-05"
+  },
+  "ECLI:NL:RVS:2007:BB6339": {
+   "gem": [],
+   "datum": "2007-10-24"
+  },
   "ECLI:NL:RVS:2007:BB9936": {
    "gem": [],
    "datum": "2007-12-12"
+  },
+  "ECLI:NL:RVS:2007:BB7330": {
+   "gem": [],
+   "datum": "2007-11-07"
   },
   "ECLI:NL:RVS:2003:AF4973": {
    "gem": [],
@@ -20214,69 +20257,41 @@
    "gem": [],
    "datum": "2008-04-02"
   },
+  "ECLI:NL:RVS:2008:BC3039": {
+   "gem": [],
+   "datum": "2008-01-30"
+  },
   "ECLI:NL:RVS:2008:BC5790": {
    "gem": [],
    "datum": "2008-03-05"
   },
-  "ECLI:NL:RVS:2026:4265": {
+  "ECLI:NL:RVS:2008:BF2145": {
    "gem": [],
-   "datum": "2026-07-22"
+   "datum": "2008-09-24"
   },
-  "ECLI:NL:RVS:2026:602": {
+  "ECLI:NL:RVS:2008:BC7643": {
    "gem": [],
-   "datum": "2026-02-04"
+   "datum": "2008-03-26"
   },
-  "ECLI:NL:RVS:2026:3055": {
+  "ECLI:NL:RVS:2009:BI4545": {
    "gem": [],
-   "datum": "2026-05-27"
+   "datum": "2009-05-20"
   },
-  "ECLI:NL:RVS:2026:2570": {
+  "ECLI:NL:RVS:2009:BJ6636": {
    "gem": [],
-   "datum": "2026-05-06"
+   "datum": "2009-09-02"
   },
-  "ECLI:NL:RVS:2026:1077": {
+  "ECLI:NL:RVS:2021:1118": {
    "gem": [],
-   "datum": "2026-02-25"
+   "datum": "2021-05-26"
   },
-  "ECLI:NL:RVS:2026:6260": {
+  "ECLI:NL:RVS:2002:AF2122": {
+   "gem": [],
+   "datum": "2002-12-18"
+  },
+  "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6453": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6300": {
-   "gem": [],
-   "datum": "2026-10-30"
-  },
-  "ECLI:NL:RVS:2026:6486": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6500": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6505": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:3685": {
-   "gem": [],
-   "datum": "2026-06-24"
-  },
-  "ECLI:NL:RVS:2026:6079": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6002": {
-   "gem": [],
-   "datum": "2026-10-12"
-  },
-  "ECLI:NL:RVS:2026:5963": {
-   "gem": [],
-   "datum": "2026-10-14"
   }
  }
 }
