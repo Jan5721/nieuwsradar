@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "27-12-2026 18:56",
+ "bijgewerkt": "27-12-2026 19:17",
  "items": {
   "https://ditishelmond.nl/japanse-fantasiewereld-otakat-landt-in-helmond-dit-is-een-escape-from-reality/": {
    "titel": "Japanse fantasiewereld Otakat landt in Helmond: ‘Dit is een escape from reality’",
@@ -13,7 +13,7 @@
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "27-12 18:35"
@@ -2796,7 +2796,7 @@
   "https://www.omroepbrabant.nl/nieuws/6040162/vrouw-68-opgelicht-door-deze-nepagent-politie-deelt-beelden": {
    "titel": "Vrouw (68) opgelicht door deze nepagent: politie deelt beelden",
    "link": "https://www.omroepbrabant.nl/nieuws/6040162/vrouw-68-opgelicht-door-deze-nepagent-politie-deelt-beelden",
-   "tekst": "maandag Een vrouw (68) in Deurne werd in september opgelicht door een nepagent. De man maakte haar meerdere sieraden en geld afhandig. Maandag deelt de politie beelden van de nepagent.",
+   "tekst": "21 december 2026 Een vrouw (68) in Deurne werd in september opgelicht door een nepagent. De man maakte haar meerdere sieraden en geld afhandig. Maandag deelt de politie beelden van de nepagent.",
    "datum": "2026-12-21T14:34:46.248387+00:00",
    "eerst_gezien": "2026-12-21T14:34:46.248387+00:00",
    "bron": "Omroep Brabant lokaal Deurne",
@@ -6591,6 +6591,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#271226191052p1bob03brwegvervoerautohelmondsewegdeurne223231": {
+   "titel": "P 1 BOB-03 BR wegvervoer (Auto) Helmondseweg Deurne 223231",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271226191052p1bob03brwegvervoerautohelmondsewegdeurne223231",
+   "tekst": "Centrum monitorcode Brandweer Helmond BrabantZuidOost",
+   "datum": "2026-12-27T19:10:52+01:00",
+   "eerst_gezien": "2026-12-27T18:12:35.889085+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 brandweer",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "27-12 19:10"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#271226181226a1helmondrit155172": {
    "titel": "A1 Helmond Rit: 155172",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271226181226a1helmondrit155172",
@@ -7050,23 +7067,6 @@
    "prio": false,
    "tijd": "27-12 01:08"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#271226000136a2helmondrit154849": {
-   "titel": "A2 Helmond Rit: 154849",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271226000136a2helmondrit154849",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-27T00:01:36+01:00",
-   "eerst_gezien": "2026-12-26T23:05:23.323202+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "27-12 00:01"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655": {
    "titel": "Bij besluit van 10 augustus 2020 heeft het college van gedeputeerde staten van Noord-Brabant een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante], van 26 november …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655",
@@ -7100,6 +7100,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#271226000136a2helmondrit154849": {
+   "titel": "A2 Helmond Rit: 154849",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271226000136a2helmondrit154849",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-27T00:01:36+01:00",
+   "eerst_gezien": "2026-12-26T23:05:23.323202+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "27-12 00:01"
   },
   "https://ditishelmond.nl/helmond-sport-gaat-trainen-op-sportpark-stiphout-vooruit-geschikt-om-dagelijks-te-trainen/": {
    "titel": "Helmond Sport gaat trainen op sportpark Stiphout Vooruit: ‘Geschikt om dagelijks te trainen’",
@@ -19776,13 +19793,13 @@
    "gem": [],
    "datum": "2005-09-21"
   },
-  "ECLI:NL:RVS:2005:AU1790": {
-   "gem": [],
-   "datum": "2005-08-31"
-  },
   "ECLI:NL:RVS:2005:AU7970": {
    "gem": [],
    "datum": "2005-12-14"
+  },
+  "ECLI:NL:RVS:2005:AU1790": {
+   "gem": [],
+   "datum": "2005-08-31"
   },
   "ECLI:NL:RVS:2005:AU5861": {
    "gem": [],
@@ -19804,17 +19821,17 @@
    "gem": [],
    "datum": "2005-06-22"
   },
-  "ECLI:NL:RVS:2005:AS3899": {
+  "ECLI:NL:RVS:2005:AT7993": {
    "gem": [],
-   "datum": "2005-01-26"
+   "datum": "2005-06-22"
   },
   "ECLI:NL:RVS:2005:AS3179": {
    "gem": [],
    "datum": "2005-01-19"
   },
-  "ECLI:NL:RVS:2005:AT7993": {
+  "ECLI:NL:RVS:2005:AS3899": {
    "gem": [],
-   "datum": "2005-06-22"
+   "datum": "2005-01-26"
   },
   "ECLI:NL:RVS:2005:AU7564": {
    "gem": [],
@@ -19876,13 +19893,13 @@
    "gem": [],
    "datum": "2007-06-20"
   },
-  "ECLI:NL:RVS:2007:BC1391": {
-   "gem": [],
-   "datum": "2007-12-21"
-  },
   "ECLI:NL:RVS:2007:BB0364": {
    "gem": [],
    "datum": "2007-07-25"
+  },
+  "ECLI:NL:RVS:2007:BC1391": {
+   "gem": [],
+   "datum": "2007-12-21"
   },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
@@ -19916,13 +19933,13 @@
    "gem": [],
    "datum": "2007-01-17"
   },
+  "ECLI:NL:RVS:2007:BA0065": {
+   "gem": [],
+   "datum": "2007-03-07"
+  },
   "ECLI:NL:RVS:2007:AZ9485": {
    "gem": [],
    "datum": "2007-02-28"
-  },
-  "ECLI:NL:RVS:2007:BB9936": {
-   "gem": [],
-   "datum": "2007-12-12"
   },
   "ECLI:NL:RVS:2007:BB9494": {
    "gem": [],
@@ -19932,9 +19949,29 @@
    "gem": [],
    "datum": "2007-10-24"
   },
+  "ECLI:NL:RVS:2007:BB9936": {
+   "gem": [],
+   "datum": "2007-12-12"
+  },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
    "datum": "2007-11-07"
+  },
+  "ECLI:NL:RVS:2003:AF4973": {
+   "gem": [],
+   "datum": "2003-02-26"
+  },
+  "ECLI:NL:RVS:2008:BG8267": {
+   "gem": [],
+   "datum": "2008-12-24"
+  },
+  "ECLI:NL:RVS:2008:BC3587": {
+   "gem": [
+    "Someren"
+   ],
+   "titel": "Bij besluit van 26 augustus 2005 heeft het college van burgemeester en wethouders van Someren (hierna: het college) aan [wederpartij] bouwvergunning verleend voor het oprichten van een milieusluis en …",
+   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2008:BC3587",
+   "datum": "2008-02-06"
   },
   "ECLI:NL:RVS:2008:BC8493": {
    "gem": [],
@@ -19944,9 +19981,21 @@
    "gem": [],
    "datum": "2008-01-30"
   },
+  "ECLI:NL:RVS:2008:BC5790": {
+   "gem": [],
+   "datum": "2008-03-05"
+  },
+  "ECLI:NL:RVS:2008:BF2145": {
+   "gem": [],
+   "datum": "2008-09-24"
+  },
   "ECLI:NL:RVS:2008:BC7643": {
    "gem": [],
    "datum": "2008-03-26"
+  },
+  "ECLI:NL:RVS:2009:BI4545": {
+   "gem": [],
+   "datum": "2009-05-20"
   },
   "ECLI:NL:RVS:2009:BJ6636": {
    "gem": [],
@@ -19968,6 +20017,54 @@
    "gem": [],
    "datum": "2017-08-23"
   },
+  "ECLI:NL:RVS:2017:464": {
+   "gem": [],
+   "datum": "2017-02-22"
+  },
+  "ECLI:NL:RVS:2002:AF2122": {
+   "gem": [],
+   "datum": "2002-12-18"
+  },
+  "ECLI:NL:RVS:2026:6322": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:3798": {
+   "gem": [],
+   "datum": "2026-07-01"
+  },
+  "ECLI:NL:RVS:2026:4600": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:6357": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:2910": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:4265": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:602": {
+   "gem": [],
+   "datum": "2026-02-04"
+  },
+  "ECLI:NL:RVS:2026:3055": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:2570": {
+   "gem": [],
+   "datum": "2026-05-06"
+  },
+  "ECLI:NL:RVS:2026:1077": {
+   "gem": [],
+   "datum": "2026-02-25"
+  },
   "ECLI:NL:RVS:2026:3270": {
    "gem": [],
    "datum": "2026-06-02"
@@ -19980,15 +20077,63 @@
    "gem": [],
    "datum": "2026-10-26"
   },
+  "ECLI:NL:RVS:2026:6260": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6278": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6306": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6307": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6308": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6452": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6242": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6289": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
   "ECLI:NL:RVS:2026:6297": {
    "gem": [],
    "datum": "2026-10-29"
   },
-  "ECLI:NL:RVS:2026:6372": {
+  "ECLI:NL:RVS:2026:6298": {
    "gem": [],
-   "datum": "2026-11-02"
+   "datum": "2026-10-29"
   },
-  "ECLI:NL:RVS:2026:6394": {
+  "ECLI:NL:RVS:2026:6299": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6363": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6364": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6418": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6393": {
    "gem": [],
    "datum": "2026-11-02"
   },
@@ -19996,33 +20141,61 @@
    "gem": [],
    "datum": "2026-11-02"
   },
-  "ECLI:NL:RVS:2026:6499": {
+  "ECLI:NL:RVS:2026:6400": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
+  "ECLI:NL:RVS:2026:6479": {
    "gem": [],
    "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:4280": {
+  "ECLI:NL:RVS:2026:6484": {
    "gem": [],
-   "datum": "2026-07-22"
+   "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:6325": {
+  "ECLI:NL:RVS:2026:6492": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:6494": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:4398": {
+   "gem": [],
+   "datum": "2026-07-29"
+  },
+  "ECLI:NL:RVS:2026:5216": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:5954": {
+   "gem": [],
+   "datum": "2026-10-09"
+  },
+  "ECLI:NL:RVS:2026:6568": {
+   "gem": [],
+   "datum": "2026-11-11"
+  },
+  "ECLI:NL:RVS:2026:78": {
+   "gem": [],
+   "datum": "2026-01-07"
+  },
+  "ECLI:NL:RVS:2026:3947": {
+   "gem": [],
+   "datum": "2026-07-08"
+  },
+  "ECLI:NL:RVS:2026:6324": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6506": {
+  "ECLI:NL:RVS:2026:5963": {
    "gem": [],
-   "datum": "2026-11-04"
+   "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:6511": {
+  "ECLI:NL:RVS:2026:5965": {
    "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2025:4538": {
-   "gem": [],
-   "datum": "2025-09-24"
-  },
-  "ECLI:NL:RVS:2026:6577": {
-   "gem": [],
-   "datum": "2026-11-11"
+   "datum": "2026-10-14"
   }
  }
 }
