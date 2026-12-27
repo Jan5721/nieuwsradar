@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "27-12-2026 17:01",
+ "bijgewerkt": "27-12-2026 17:20",
  "items": {
   "https://ditishelmond.nl/hooikoorts-met-kerst-recordaantal-elzenpollen-gevonden-in-helmond/": {
    "titel": "Hooikoorts met kerst? Recordaantal elzenpollen gevonden in Helmond",
@@ -441,7 +441,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "27-12 16:44"
@@ -2194,7 +2194,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "27-12 16:57"
@@ -3511,7 +3511,7 @@
   "https://www.omroepbrabant.nl/nieuws/6040027/jan-van-eijk-krijgt-koninklijke-onderscheiding": {
    "titel": "Jan van Eijk krijgt koninklijke onderscheiding",
    "link": "https://www.omroepbrabant.nl/nieuws/6040027/jan-van-eijk-krijgt-koninklijke-onderscheiding",
-   "tekst": "maandag Jan van Eijk heeft zondag 20 december een koninklijke onderscheiding ontvangen. Hij kreeg de onderscheiding in het gemeentehuis van Someren.",
+   "tekst": "21 december 2026 Jan van Eijk heeft zondag 20 december een koninklijke onderscheiding ontvangen. Hij kreeg de onderscheiding in het gemeentehuis van Someren.",
    "datum": "2026-12-21T11:14:44.297384+00:00",
    "eerst_gezien": "2026-12-21T11:14:44.297384+00:00",
    "bron": "Omroep Brabant lokaal Someren",
@@ -6626,6 +6626,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#271226170240a1helmondrit155146": {
+   "titel": "A1 Helmond Rit: 155146",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271226170240a1helmondrit155146",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-27T17:02:40+01:00",
+   "eerst_gezien": "2026-12-27T16:16:56.141949+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "27-12 17:02"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#271226162409a2helmondrit155125": {
    "titel": "A2 Helmond Rit: 155125",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271226162409a2helmondrit155125",
@@ -9203,23 +9220,6 @@
    "prio": false,
    "tijd": "26-12 14:38"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#251226170832a2deurnerit154281": {
-   "titel": "A2 Deurne Rit: 154281",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#251226170832a2deurnerit154281",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-25T17:08:32+01:00",
-   "eerst_gezien": "2026-12-25T16:34:23.991782+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "25-12 17:08"
-  },
   "https://www.omroepbrabant.nl/nieuws/6039293/stroomstoring-in-helmond-oorzaak-en-aantal-adressen-onbekend": {
    "titel": "Stroomstoring in Helmond: oorzaak en aantal adressen onbekend",
    "link": "https://www.omroepbrabant.nl/nieuws/6039293/stroomstoring-in-helmond-oorzaak-en-aantal-adressen-onbekend",
@@ -10282,26 +10282,6 @@
    "datum_bron": true,
    "datum_pogingen": 1,
    "tijd": "20-12 18:18"
-  },
-  "https://siris.nl/nieuws/artikel/astens-mannenkoor-zet-kersttraditie-voort-met-spetterend-optreden": {
-   "titel": "Astens Mannenkoor zet kersttraditie voort met spetterend optreden",
-   "link": "https://siris.nl/nieuws/artikel/astens-mannenkoor-zet-kersttraditie-voort-met-spetterend-optreden",
-   "tekst": "",
-   "datum": "2026-12-20T16:10:00+00:00",
-   "eerst_gezien": "2026-12-20T16:24:36.153125+00:00",
-   "bron": "Siris",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "omroep Siris",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "datum_bron": true,
-   "datum_pogingen": 1,
-   "tijd": "20-12 17:10"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109012043/therapeut-hoort-man-56-uit-helmond-zeggen-dat-hij-zijn-ex-wil-wurgen-rechter-legt-celstraf-op.html": {
    "titel": "Therapeut hoort man (56) uit Helmond zeggen dat hij zijn ex wil wurgen, rechter legt celstraf op",
@@ -13267,7 +13247,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "20-12 17:53"
   },
   "https://www.ed.nl/regionale-economie/die-trucks-die-wielen-astenaar-johan-was-op-zijn-tiende-al-verkocht~a860b2ac/": {
    "titel": "Die trucks, die wielen, Astenaar Johan was op zijn tiende al verkocht",
@@ -16510,7 +16491,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 29,
    "fout": ""
   },
   "112Brabant": {
@@ -19974,10 +19955,6 @@
    "gem": [],
    "datum": "2007-07-25"
   },
-  "ECLI:NL:RVS:2007:BA4192": {
-   "gem": [],
-   "datum": "2007-05-02"
-  },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
    "datum": "2007-03-28"
@@ -19985,6 +19962,10 @@
   "ECLI:NL:RVS:2007:AZ6376": {
    "gem": [],
    "datum": "2007-01-17"
+  },
+  "ECLI:NL:RVS:2007:BA4192": {
+   "gem": [],
+   "datum": "2007-05-02"
   },
   "ECLI:NL:RVS:2007:BA1122": {
    "gem": [],
@@ -20014,10 +19995,6 @@
    "gem": [],
    "datum": "2007-02-28"
   },
-  "ECLI:NL:RVS:2007:BB6339": {
-   "gem": [],
-   "datum": "2007-10-24"
-  },
   "ECLI:NL:RVS:2007:BB9936": {
    "gem": [],
    "datum": "2007-12-12"
@@ -20025,6 +20002,10 @@
   "ECLI:NL:RVS:2007:BB9494": {
    "gem": [],
    "datum": "2007-12-05"
+  },
+  "ECLI:NL:RVS:2007:BB6339": {
+   "gem": [],
+   "datum": "2007-10-24"
   },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
@@ -20054,67 +20035,47 @@
    "gem": [],
    "datum": "2008-01-30"
   },
-  "ECLI:NL:RVS:2008:BC5790": {
-   "gem": [],
-   "datum": "2008-03-05"
-  },
   "ECLI:NL:RVS:2008:BF2145": {
    "gem": [],
    "datum": "2008-09-24"
   },
-  "ECLI:NL:RVS:2008:BC7643": {
+  "ECLI:NL:RVS:2021:888": {
    "gem": [],
-   "datum": "2008-03-26"
-  },
-  "ECLI:NL:RVS:2009:BI4545": {
-   "gem": [],
-   "datum": "2009-05-20"
-  },
-  "ECLI:NL:RVS:2021:1118": {
-   "gem": [],
-   "datum": "2021-05-26"
-  },
-  "ECLI:NL:RVS:2017:464": {
-   "gem": [],
-   "datum": "2017-02-22"
+   "datum": "2021-04-28"
   },
   "ECLI:NL:RVS:2026:6322": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:3798": {
+  "ECLI:NL:RVS:2026:4600": {
    "gem": [],
-   "datum": "2026-07-01"
+   "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:602": {
+  "ECLI:NL:RVS:2026:3270": {
    "gem": [],
-   "datum": "2026-02-04"
+   "datum": "2026-06-02"
   },
   "ECLI:NL:RVS:2026:6451": {
    "gem": [],
    "datum": "2026-10-26"
   },
-  "ECLI:NL:RVS:2026:6306": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
   "ECLI:NL:RVS:2026:6308": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6242": {
+  "ECLI:NL:RVS:2026:6452": {
    "gem": [],
-   "datum": "2026-10-29"
+   "datum": "2026-10-28"
   },
   "ECLI:NL:RVS:2026:6363": {
    "gem": [],
    "datum": "2026-10-30"
   },
-  "ECLI:NL:RVS:2026:6372": {
+  "ECLI:NL:RVS:2026:6364": {
    "gem": [],
-   "datum": "2026-11-02"
+   "datum": "2026-10-30"
   },
-  "ECLI:NL:RVS:2026:6400": {
+  "ECLI:NL:RVS:2026:6398": {
    "gem": [],
    "datum": "2026-11-02"
   },
@@ -20122,29 +20083,21 @@
    "gem": [],
    "datum": "2026-11-02"
   },
-  "ECLI:NL:RVS:2026:4280": {
-   "gem": [],
-   "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:4995": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:6506": {
+  "ECLI:NL:RVS:2026:6490": {
    "gem": [],
    "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:6076": {
+  "ECLI:NL:RVS:2026:6492": {
    "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:3033": {
+  "ECLI:NL:RVS:2026:3666": {
    "gem": [],
-   "datum": "2026-05-27"
+   "datum": "2026-06-24"
   },
-  "ECLI:NL:RVS:2026:5834": {
+  "ECLI:NL:RVS:2026:6575": {
    "gem": [],
-   "datum": "2026-10-01"
+   "datum": "2026-11-11"
   }
  }
 }
