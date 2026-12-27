@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "27-12-2026 04:00",
+ "bijgewerkt": "27-12-2026 04:19",
  "items": {
   "https://ditishelmond.nl/hooikoorts-met-kerst-recordaantal-elzenpollen-gevonden-in-helmond/": {
    "titel": "Hooikoorts met kerst? Recordaantal elzenpollen gevonden in Helmond",
@@ -6671,6 +6671,23 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#271226040431a2helmondrit154904": {
+   "titel": "A2 Helmond Rit: 154904",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271226040431a2helmondrit154904",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-27T04:04:31+01:00",
+   "eerst_gezien": "2026-12-27T03:15:59.005790+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "27-12 04:04"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#271226012918a2astenrit154876": {
    "titel": "A2 Asten Rit: 154876",
@@ -16768,7 +16785,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 35,
+   "aantal": 36,
    "fout": ""
   },
   "112Brabant": {
@@ -16782,9 +16799,9 @@
    "fout": ""
   },
   "Raad van State persagenda": {
-   "ok": false,
+   "ok": true,
    "aantal": 0,
-   "fout": "TimeoutError: The read operation timed out"
+   "fout": ""
   }
  },
  "rvs_cache": {
@@ -20124,13 +20141,13 @@
    "gem": [],
    "datum": "2005-09-21"
   },
-  "ECLI:NL:RVS:2005:AU1790": {
-   "gem": [],
-   "datum": "2005-08-31"
-  },
   "ECLI:NL:RVS:2005:AU7970": {
    "gem": [],
    "datum": "2005-12-14"
+  },
+  "ECLI:NL:RVS:2005:AU1790": {
+   "gem": [],
+   "datum": "2005-08-31"
   },
   "ECLI:NL:RVS:2005:AU5861": {
    "gem": [],
@@ -20152,17 +20169,17 @@
    "gem": [],
    "datum": "2005-06-22"
   },
-  "ECLI:NL:RVS:2005:AS3899": {
+  "ECLI:NL:RVS:2005:AT7993": {
    "gem": [],
-   "datum": "2005-01-26"
+   "datum": "2005-06-22"
   },
   "ECLI:NL:RVS:2005:AS3179": {
    "gem": [],
    "datum": "2005-01-19"
   },
-  "ECLI:NL:RVS:2005:AT7993": {
+  "ECLI:NL:RVS:2005:AS3899": {
    "gem": [],
-   "datum": "2005-06-22"
+   "datum": "2005-01-26"
   },
   "ECLI:NL:RVS:2005:AU7564": {
    "gem": [],
@@ -20224,13 +20241,13 @@
    "gem": [],
    "datum": "2007-06-20"
   },
-  "ECLI:NL:RVS:2007:BC1391": {
-   "gem": [],
-   "datum": "2007-12-21"
-  },
   "ECLI:NL:RVS:2007:BB0364": {
    "gem": [],
    "datum": "2007-07-25"
+  },
+  "ECLI:NL:RVS:2007:BC1391": {
+   "gem": [],
+   "datum": "2007-12-21"
   },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
@@ -20272,10 +20289,6 @@
    "gem": [],
    "datum": "2007-02-28"
   },
-  "ECLI:NL:RVS:2007:BB9936": {
-   "gem": [],
-   "datum": "2007-12-12"
-  },
   "ECLI:NL:RVS:2007:BB9494": {
    "gem": [],
    "datum": "2007-12-05"
@@ -20283,6 +20296,10 @@
   "ECLI:NL:RVS:2007:BB6339": {
    "gem": [],
    "datum": "2007-10-24"
+  },
+  "ECLI:NL:RVS:2007:BB9936": {
+   "gem": [],
+   "datum": "2007-12-12"
   },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
@@ -20340,6 +20357,10 @@
    "gem": [],
    "datum": "2021-05-26"
   },
+  "ECLI:NL:RVS:2009:BH3954": {
+   "gem": [],
+   "datum": "2009-02-25"
+  },
   "ECLI:NL:RVS:2017:2271": {
    "gem": [],
    "datum": "2017-08-23"
@@ -20348,21 +20369,25 @@
    "gem": [],
    "datum": "2017-02-22"
   },
-  "ECLI:NL:RVS:2002:AF2122": {
+  "ECLI:NL:RVS:2026:6322": {
    "gem": [],
-   "datum": "2002-12-18"
+   "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:3798": {
+  "ECLI:NL:RVS:2026:4600": {
    "gem": [],
-   "datum": "2026-07-01"
+   "datum": "2026-08-05"
   },
   "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:602": {
+  "ECLI:NL:RVS:2026:2910": {
    "gem": [],
-   "datum": "2026-02-04"
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:4265": {
+   "gem": [],
+   "datum": "2026-07-22"
   },
   "ECLI:NL:RVS:2026:3055": {
    "gem": [],
