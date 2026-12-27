@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "27-12-2026 10:28",
+ "bijgewerkt": "27-12-2026 10:48",
  "items": {
   "https://ditishelmond.nl/hooikoorts-met-kerst-recordaantal-elzenpollen-gevonden-in-helmond/": {
    "titel": "Hooikoorts met kerst? Recordaantal elzenpollen gevonden in Helmond",
@@ -440,7 +440,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "27-12 10:17"
@@ -457,7 +457,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "27-12 10:14"
@@ -2227,7 +2227,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "27-12 09:47"
@@ -5901,7 +5901,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5917,7 +5917,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5933,7 +5933,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5949,7 +5949,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -7197,23 +7197,6 @@
    "prio": false,
    "tijd": "26-12 12:36"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#261226120347a1somerenrit154651": {
-   "titel": "A1 Someren Rit: 154651",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#261226120347a1somerenrit154651",
-   "tekst": "Ambulance 22-109 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-26T12:03:47+01:00",
-   "eerst_gezien": "2026-12-26T11:03:57.313228+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "26-12 12:03"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655": {
    "titel": "Bij besluit van 10 augustus 2020 heeft het college van gedeputeerde staten van Noord-Brabant een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante], van 26 november …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655",
@@ -7247,6 +7230,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#261226120347a1somerenrit154651": {
+   "titel": "A1 Someren Rit: 154651",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#261226120347a1somerenrit154651",
+   "tekst": "Ambulance 22-109 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-26T12:03:47+01:00",
+   "eerst_gezien": "2026-12-26T11:03:57.313228+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "26-12 12:03"
   },
   "https://dmgdeurne.nl/strijd-bij-dmg-carnavalskraker-en-deurnes-concours-carnavalesk-komt-op-gang-drukke-tijden-voor-artiesten/": {
    "titel": "Strijd bij DMG Carnavalskraker en Deurnes Concours Carnavalesk komt op gang: drukke tijden voor artiesten",
@@ -9263,23 +9263,6 @@
    "prio": false,
    "tijd": "25-12 10:51"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#251226103701a2helenaveenrit154130": {
-   "titel": "A2 Helenaveen Rit: 154130",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#251226103701a2helenaveenrit154130",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-25T10:37:01+01:00",
-   "eerst_gezien": "2026-12-25T09:41:10.292207+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "25-12 10:37"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/109003482/video-fotos-toneelvereniging-crescendo-tovert-de-ruchte-om-tot-chocoladefabriek.html": {
    "titel": "[VIDEO + FOTO´S] Toneelvereniging Crescendo tovert de Ruchte om tot chocoladefabriek",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109003482/video-fotos-toneelvereniging-crescendo-tovert-de-ruchte-om-tot-chocoladefabriek.html",
@@ -10335,23 +10318,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "25-12 06:37"
-  },
-  "https://ditishelmond.nl/video-terugblikken-en-vooruitkijken-met-burgemeester-sjoerd-potters-dat-raakte-mij/": {
-   "titel": "[VIDEO] Terugblikken en vooruitkijken met burgemeester Sjoerd Potters: ‘Dat raakte mij’",
-   "link": "https://ditishelmond.nl/video-terugblikken-en-vooruitkijken-met-burgemeester-sjoerd-potters-dat-raakte-mij/",
-   "tekst": "In het burgemeestergesprek van 2026 blikt burgemeester Sjoerd Potters samen […]",
-   "datum": "2026-12-20T09:30:51+00:00",
-   "eerst_gezien": "2026-12-20T10:08:18.597146+00:00",
-   "bron": "DitisHelmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "omroep DitisHelmond",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "20-12 10:30"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109009683/recordaantal-elzenpollen-in-de-lucht-in-leiden-en-helmond.html": {
    "titel": "Recordaantal elzenpollen in de lucht in Leiden en Helmond",
@@ -11504,23 +11470,6 @@
    "prio": false,
    "tijd": "24-12 12:19"
   },
-  "https://dmgdeurne.nl/voetbaltrainer-john-elbers-maakt-overstap-van-rksv-liessel-naar-milheezer-boys/": {
-   "titel": "Voetbaltrainer John Elbers maakt overstap van RKSV Liessel naar Milheezer Boys",
-   "link": "https://dmgdeurne.nl/voetbaltrainer-john-elbers-maakt-overstap-van-rksv-liessel-naar-milheezer-boys/",
-   "tekst": "Milheezer Boys heeft John Elbers aangesteld als nieuwe hoofdtrainer voor het seizoen 2027/2028. De ervaren oefenmeester uit de Zeilberg maakt komende zomer de overstap van RKSV Liessel naar de club uit Milheeze. “Met John halen we een ervaren trainer in huis die het regionale …",
-   "datum": "2026-12-20T09:42:57+00:00",
-   "eerst_gezien": "2026-12-20T09:47:44.540987+00:00",
-   "bron": "DMG Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "omroep DMG",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "20-12 10:42"
-  },
   "https://www.omroepbrabant.nl/nieuws/6036366/dit-oude-fietspad-is-prachtig-maar-is-toe-aan-een-opknapbeurt-onveilig": {
    "titel": "Dit oude fietspad is prachtig maar is toe aan een opknapbeurt: 'Onveilig'",
    "link": "https://www.omroepbrabant.nl/nieuws/6036366/dit-oude-fietspad-is-prachtig-maar-is-toe-aan-een-opknapbeurt-onveilig",
@@ -11537,23 +11486,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "21-12 16:33"
-  },
-  "https://dmgdeurne.nl/kinderkerstwandeling-door-kasteelpark-in-deurne-opnieuw-groot-succes-met-ruim-600-bezoekers/": {
-   "titel": "Kinderkerstwandeling door Kasteelpark in Deurne opnieuw groot succes met ruim 600 bezoekers",
-   "link": "https://dmgdeurne.nl/kinderkerstwandeling-door-kasteelpark-in-deurne-opnieuw-groot-succes-met-ruim-600-bezoekers/",
-   "tekst": "De kerstwandeling door het Deurnese Kasteelpark kon zaterdagavond weer rekenen op veel belangstelling. In totaal 615 personen legden de route vol winterse verrassingen af. De deelnemers startten bij het kapelletje van het Gilde Sint Antonius Abt en werden via De Ossenbeemd en …",
-   "datum": "2026-12-20T09:24:14+00:00",
-   "eerst_gezien": "2026-12-20T09:29:33.743734+00:00",
-   "bron": "DMG Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "omroep DMG",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "20-12 10:24"
   },
   "https://www.omroepbrabant.nl/nieuws/6040597/asten-wil-pacht-van-zes-hectare-gemeentegrond-verlengen": {
    "titel": "Asten wil pacht van zes hectare gemeentegrond verlengen asten",
@@ -16468,57 +16400,6 @@
    "prio": false,
    "tijd": "20-12 14:31"
   },
-  "https://www.ed.nl/helmond/in-twee-jaar-tijd-200-minder-leegstaande-woningen-in-helmond~a43adb2a/": {
-   "titel": "In twee jaar tijd 200 minder leegstaande woningen in Helmond",
-   "link": "https://www.ed.nl/helmond/in-twee-jaar-tijd-200-minder-leegstaande-woningen-in-helmond~a43adb2a/",
-   "tekst": "Het aantal leegstaande huizen in Helmond is voor het tweede jaar op rij gedaald, blijkt uit nieuwe cijfers van het Centraal Bureau voor de Statistiek. In de hele gemeente stonden begin dit jaar 710 woningen leeg, 200 minder dan twee jaar eerder en het laagste aantal sinds 2023.",
-   "datum": "2026-12-20T09:24:08+00:00",
-   "eerst_gezien": "2026-12-20T09:29:33.743734+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "20-12 10:24"
-  },
-  "https://www.ed.nl/deurne/aantal-leegstaande-woningen-in-deurne-neemt-iets-toe~a3a3d360/": {
-   "titel": "Aantal leegstaande woningen in Deurne neemt iets toe",
-   "link": "https://www.ed.nl/deurne/aantal-leegstaande-woningen-in-deurne-neemt-iets-toe~a3a3d360/",
-   "tekst": "Na een daling in 2024 is het aantal leegstaande huizen in Deurne vorig jaar weer iets toegenomen, blijkt uit nieuwe cijfers van het Centraal Bureau voor de Statistiek. In de hele gemeente stonden begin dit jaar 300 woningen leeg, tegen 280 een jaar eerder.",
-   "datum": "2026-12-20T09:24:18+00:00",
-   "eerst_gezien": "2026-12-20T09:29:33.743734+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "20-12 10:24"
-  },
-  "https://www.ed.nl/asten/leegstaand-woonoppervlak-in-asten-afgelopen-jaar-gedaald~a6798b05/": {
-   "titel": "Leegstaand woonoppervlak in Asten afgelopen jaar gedaald",
-   "link": "https://www.ed.nl/asten/leegstaand-woonoppervlak-in-asten-afgelopen-jaar-gedaald~a6798b05/",
-   "tekst": "Van al het woonoppervlak in de gemeente Asten stond begin dit jaar 24.090 vierkante meter leeg, verdeeld over afgerond 160 woningen, blijkt uit nieuwe cijfers van het Centraal Bureau voor de Statistiek. Dat leegstaande oppervlak is afgelopen jaar gedaald.",
-   "datum": "2026-12-20T09:24:26+00:00",
-   "eerst_gezien": "2026-12-20T09:29:33.743734+00:00",
-   "bron": "ED Asten",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "20-12 10:24"
-  },
   "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten": {
    "titel": "Zitting: Dwangsom vanwege zwembad zonder vergunning in Asten",
    "link": "https://www.raadvanstate.nl/actueel/persagenda/#donderdag-10-december-2026-13-30-uur-dwangsom-vanwege-zwembad-zonder-vergunning-in-asten",
@@ -16670,7 +16551,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 30,
+   "aantal": 29,
    "fout": ""
   },
   "112Brabant": {
@@ -20026,13 +19907,13 @@
    "gem": [],
    "datum": "2005-09-21"
   },
-  "ECLI:NL:RVS:2005:AU7970": {
-   "gem": [],
-   "datum": "2005-12-14"
-  },
   "ECLI:NL:RVS:2005:AU1790": {
    "gem": [],
    "datum": "2005-08-31"
+  },
+  "ECLI:NL:RVS:2005:AU7970": {
+   "gem": [],
+   "datum": "2005-12-14"
   },
   "ECLI:NL:RVS:2005:AU5861": {
    "gem": [],
@@ -20054,17 +19935,17 @@
    "gem": [],
    "datum": "2005-06-22"
   },
-  "ECLI:NL:RVS:2005:AT7993": {
+  "ECLI:NL:RVS:2005:AS3899": {
    "gem": [],
-   "datum": "2005-06-22"
+   "datum": "2005-01-26"
   },
   "ECLI:NL:RVS:2005:AS3179": {
    "gem": [],
    "datum": "2005-01-19"
   },
-  "ECLI:NL:RVS:2005:AS3899": {
+  "ECLI:NL:RVS:2005:AT7993": {
    "gem": [],
-   "datum": "2005-01-26"
+   "datum": "2005-06-22"
   },
   "ECLI:NL:RVS:2005:AU7564": {
    "gem": [],
@@ -20126,13 +20007,17 @@
    "gem": [],
    "datum": "2007-06-20"
   },
+  "ECLI:NL:RVS:2007:BC1391": {
+   "gem": [],
+   "datum": "2007-12-21"
+  },
   "ECLI:NL:RVS:2007:BB0364": {
    "gem": [],
    "datum": "2007-07-25"
   },
-  "ECLI:NL:RVS:2007:BC1391": {
+  "ECLI:NL:RVS:2007:BA4192": {
    "gem": [],
-   "datum": "2007-12-21"
+   "datum": "2007-05-02"
   },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
@@ -20141,10 +20026,6 @@
   "ECLI:NL:RVS:2007:AZ6376": {
    "gem": [],
    "datum": "2007-01-17"
-  },
-  "ECLI:NL:RVS:2007:BA4192": {
-   "gem": [],
-   "datum": "2007-05-02"
   },
   "ECLI:NL:RVS:2007:BA1122": {
    "gem": [],
@@ -20174,10 +20055,6 @@
    "gem": [],
    "datum": "2007-02-28"
   },
-  "ECLI:NL:RVS:2007:BB9494": {
-   "gem": [],
-   "datum": "2007-12-05"
-  },
   "ECLI:NL:RVS:2007:BB6339": {
    "gem": [],
    "datum": "2007-10-24"
@@ -20185,6 +20062,10 @@
   "ECLI:NL:RVS:2007:BB9936": {
    "gem": [],
    "datum": "2007-12-12"
+  },
+  "ECLI:NL:RVS:2007:BB9494": {
+   "gem": [],
+   "datum": "2007-12-05"
   },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
@@ -20198,13 +20079,49 @@
    "gem": [],
    "datum": "2008-12-24"
   },
+  "ECLI:NL:RVS:2008:BC3587": {
+   "gem": [
+    "Someren"
+   ],
+   "titel": "Bij besluit van 26 augustus 2005 heeft het college van burgemeester en wethouders van Someren (hierna: het college) aan [wederpartij] bouwvergunning verleend voor het oprichten van een milieusluis en …",
+   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2008:BC3587",
+   "datum": "2008-02-06"
+  },
   "ECLI:NL:RVS:2008:BC8493": {
    "gem": [],
    "datum": "2008-04-02"
   },
+  "ECLI:NL:RVS:2008:BC3039": {
+   "gem": [],
+   "datum": "2008-01-30"
+  },
   "ECLI:NL:RVS:2008:BC5790": {
    "gem": [],
    "datum": "2008-03-05"
+  },
+  "ECLI:NL:RVS:2008:BF2145": {
+   "gem": [],
+   "datum": "2008-09-24"
+  },
+  "ECLI:NL:RVS:2008:BC7643": {
+   "gem": [],
+   "datum": "2008-03-26"
+  },
+  "ECLI:NL:RVS:2009:BI4545": {
+   "gem": [],
+   "datum": "2009-05-20"
+  },
+  "ECLI:NL:RVS:2009:BJ6636": {
+   "gem": [],
+   "datum": "2009-09-02"
+  },
+  "ECLI:NL:RVS:2021:888": {
+   "gem": [],
+   "datum": "2021-04-28"
+  },
+  "ECLI:NL:RVS:2021:1118": {
+   "gem": [],
+   "datum": "2021-05-26"
   },
   "ECLI:NL:RVS:2009:BH3954": {
    "gem": [],
@@ -20214,17 +20131,61 @@
    "gem": [],
    "datum": "2017-08-23"
   },
+  "ECLI:NL:RVS:2017:464": {
+   "gem": [],
+   "datum": "2017-02-22"
+  },
+  "ECLI:NL:RVS:2002:AF2122": {
+   "gem": [],
+   "datum": "2002-12-18"
+  },
+  "ECLI:NL:RVS:2026:6322": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
   "ECLI:NL:RVS:2026:3798": {
    "gem": [],
    "datum": "2026-07-01"
+  },
+  "ECLI:NL:RVS:2026:4600": {
+   "gem": [],
+   "datum": "2026-08-05"
   },
   "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
+  "ECLI:NL:RVS:2026:2910": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
   "ECLI:NL:RVS:2026:4265": {
    "gem": [],
    "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:602": {
+   "gem": [],
+   "datum": "2026-02-04"
+  },
+  "ECLI:NL:RVS:2026:3055": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:3270": {
+   "gem": [],
+   "datum": "2026-06-02"
+  },
+  "ECLI:NL:RVS:2026:193": {
+   "gem": [],
+   "datum": "2026-01-14"
+  },
+  "ECLI:NL:RVS:2026:6451": {
+   "gem": [],
+   "datum": "2026-10-26"
+  },
+  "ECLI:NL:RVS:2026:6260": {
+   "gem": [],
+   "datum": "2026-10-28"
   },
   "ECLI:NL:RVS:2026:6278": {
    "gem": [],
@@ -20238,49 +20199,85 @@
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6396": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6405": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6325": {
+  "ECLI:NL:RVS:2026:6452": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:3666": {
+  "ECLI:NL:RVS:2026:6267": {
    "gem": [],
-   "datum": "2026-06-24"
+   "datum": "2026-10-29"
   },
-  "ECLI:NL:RVS:2026:6510": {
+  "ECLI:NL:RVS:2026:6299": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6418": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6372": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
+  "ECLI:NL:RVS:2026:6398": {
+   "gem": [],
+   "datum": "2026-11-02"
+  },
+  "ECLI:NL:RVS:2026:6481": {
    "gem": [],
    "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:5954": {
+  "ECLI:NL:RVS:2026:6492": {
    "gem": [],
-   "datum": "2026-10-09"
+   "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:6576": {
+  "ECLI:NL:RVS:2026:4252": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:4995": {
+   "gem": [],
+   "datum": "2026-08-26"
+  },
+  "ECLI:NL:RVS:2026:6575": {
    "gem": [],
    "datum": "2026-11-11"
   },
-  "ECLI:NL:RVS:2026:6627": {
+  "ECLI:NL:RVS:2026:6227": {
    "gem": [],
-   "datum": "2026-11-12"
+   "datum": "2026-10-21"
   },
-  "ECLI:NL:RVS:2026:5878": {
-   "gem": [],
-   "datum": "2026-10-08"
-  },
-  "ECLI:NL:RVS:2026:6083": {
+  "ECLI:NL:RVS:2026:6076": {
    "gem": [],
    "datum": "2026-10-14"
   },
-  "ECLI:NL:RVS:2026:4444": {
+  "ECLI:NL:RVS:2026:2879": {
    "gem": [],
-   "datum": "2026-07-29"
+   "datum": "2026-05-22"
+  },
+  "ECLI:NL:RVS:2026:3023": {
+   "gem": [],
+   "datum": "2026-05-27"
+  },
+  "ECLI:NL:RVS:2026:6049": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
+  "ECLI:NL:RVS:2026:5905": {
+   "gem": [],
+   "datum": "2026-10-07"
+  },
+  "ECLI:NL:RVS:2026:6202": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:6207": {
+   "gem": [],
+   "datum": "2026-10-21"
+  },
+  "ECLI:NL:RVS:2026:5839": {
+   "gem": [],
+   "datum": "2026-10-02"
   }
  }
 }
