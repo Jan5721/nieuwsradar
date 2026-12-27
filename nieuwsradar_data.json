@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "27-12-2026 21:17",
+ "bijgewerkt": "27-12-2026 21:36",
  "items": {
   "https://ditishelmond.nl/geen-treinverkeer-tussen-helmond-en-eindhoven-door-aanrijding-2/": {
    "titel": "Geen treinverkeer tussen Helmond en Eindhoven door aanrijding",
@@ -13,7 +13,7 @@
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "27-12 20:54"
@@ -440,7 +440,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "27-12 21:00"
@@ -856,6 +856,26 @@
    "prio": false,
    "tijd": "23-12 11:52"
   },
+  "https://siris.nl/nieuws/artikel/vrijwilligers-van-cv-de-kaauw-voetjes-halen-kerstbomen-op-zowel-in-someren-als-in-asten": {
+   "titel": "Vrijwilligers van CV de Kaauw Voetjes halen kerstbomen op: zowel in Someren als in Asten",
+   "link": "https://siris.nl/nieuws/artikel/vrijwilligers-van-cv-de-kaauw-voetjes-halen-kerstbomen-op-zowel-in-someren-als-in-asten",
+   "tekst": "",
+   "datum": "2026-12-27T20:28:00+00:00",
+   "eerst_gezien": "2026-12-27T20:32:41.999161+00:00",
+   "bron": "Siris",
+   "gemeenten": [
+    "Asten",
+    "Someren"
+   ],
+   "soort": "omroep Siris",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "datum_bron": true,
+   "datum_pogingen": 1,
+   "tijd": "27-12 21:28"
+  },
   "https://siris.nl/nieuws/artikel/pionieren-rond-de-groote-peel-krijgt-herdruk-van-tweehonderd-boeken-na-positieve-ontvangst": {
    "titel": "Pionieren rond de Groote Peel krijgt herdruk van tweehonderd boeken na positieve ontvangst",
    "link": "https://siris.nl/nieuws/artikel/pionieren-rond-de-groote-peel-krijgt-herdruk-van-tweehonderd-boeken-na-positieve-ontvangst",
@@ -869,7 +889,7 @@
    ],
    "soort": "omroep Siris",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "datum_bron": true,
@@ -1308,26 +1328,6 @@
    "datum_bron": true,
    "datum_pogingen": 1,
    "tijd": "21-12 10:55"
-  },
-  "https://siris.nl/nieuws/artikel/museum-klok-peel-pakt-uit-met-lego-paradijs-en-veel-entertainment": {
-   "titel": "Museum Klok & Peel pakt uit met LEGO-paradijs en veel entertainment",
-   "link": "https://siris.nl/nieuws/artikel/museum-klok-peel-pakt-uit-met-lego-paradijs-en-veel-entertainment",
-   "tekst": "",
-   "datum": "2026-12-20T23:09:00+00:00",
-   "eerst_gezien": "2026-12-20T23:21:11.133090+00:00",
-   "bron": "Siris",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "omroep Siris",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "datum_bron": true,
-   "datum_pogingen": 1,
-   "tijd": "21-12 00:09"
   },
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65372/musis-sacrum-bakt-oliebollen-op-oudejaarsdag": {
    "titel": "Musis Sacrum bakt oliebollen op oudejaarsdag",
@@ -3779,6 +3779,40 @@
    "prio": false,
    "tijd": "21-12 12:32"
   },
+  "https://www.deurne.nl/nieuws/samen-veilig-en-feestelijk-het-nieuwe-jaar-in": {
+   "titel": "Samen veilig en feestelijk het nieuwe jaar in",
+   "link": "https://www.deurne.nl/nieuws/samen-veilig-en-feestelijk-het-nieuwe-jaar-in",
+   "tekst": "",
+   "datum": "2026-12-22T00:00:00+00:00",
+   "eerst_gezien": "2026-12-22T15:18:51.549277+00:00",
+   "bron": "Gemeente Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "22-12 01:00"
+  },
+  "https://www.deurne.nl/nieuws/uitnodiging-afscheid-burgemeester-greet-buter": {
+   "titel": "Uitnodiging afscheid burgemeester Greet Buter",
+   "link": "https://www.deurne.nl/nieuws/uitnodiging-afscheid-burgemeester-greet-buter",
+   "tekst": "",
+   "datum": "2026-12-21T00:00:00+00:00",
+   "eerst_gezien": "2026-12-21T14:54:16.997915+00:00",
+   "bron": "Gemeente Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "21-12 01:00"
+  },
   "https://www.someren.nl/nieuws/artikel/omkijken-naar-elkaar": {
    "titel": "Omkijken naar elkaar",
    "link": "https://www.someren.nl/nieuws/artikel/omkijken-naar-elkaar",
@@ -5769,12 +5803,29 @@
    "prio": false,
    "tijd": "24-12 01:00"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/109022916/ruim-71000-euro-voor-afgedankte-kerstballen-en-bomen-goede-doelen-blij-met-kerstkringloopwinkel.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/109022936/bestuurder-redt-bos-bloemen-en-telefoon-uit-brandende-auto.html": {
+   "titel": "Bestuurder redt bos bloemen en telefoon uit brandende auto",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109022936/bestuurder-redt-bos-bloemen-en-telefoon-uit-brandende-auto.html",
+   "tekst": "Op de Helmondseweg in Deurne is zondag een personenauto tijdens het rijden in brand gevlogen. Het voertuig reed op een gedeelte van de weg dat niet...",
+   "datum": "2026-12-27T20:29:03+00:00",
+   "eerst_gezien": "2026-12-27T20:32:41.999161+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-12 21:29"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109022922/ruim-71000-euro-voor-afgedankte-kerstballen-en-bomen-goede-doelen-blij-met-kerstkringloopwinkel.html": {
    "titel": "Ruim 71.000 euro voor afgedankte kerstballen en -bomen: goede doelen blij met kerstkringloopwinkel",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109022916/ruim-71000-euro-voor-afgedankte-kerstballen-en-bomen-goede-doelen-blij-met-kerstkringloopwinkel.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109022922/ruim-71000-euro-voor-afgedankte-kerstballen-en-bomen-goede-doelen-blij-met-kerstkringloopwinkel.html",
    "tekst": "",
-   "datum": "2026-12-27T20:13:25+00:00",
-   "eerst_gezien": "2026-12-27T20:13:03.782461+00:00",
+   "datum": "2026-12-27T20:19:04+00:00",
+   "eerst_gezien": "2026-12-27T20:32:41.999161+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -5784,7 +5835,7 @@
    "nieuw": true,
    "dagen": 7,
    "prio": false,
-   "tijd": "27-12 21:13"
+   "tijd": "27-12 21:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109022859/geen-treinen-tussen-eindhoven-en-helmond-na-aanrijding-op-het-spoor.html": {
    "titel": "Geen treinen tussen Eindhoven en Helmond na aanrijding op het spoor",
@@ -5798,7 +5849,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "27-12 20:49"
@@ -5815,7 +5866,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "27-12 20:13"
@@ -5968,40 +6019,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "27-12 14:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109021480/eindhovenaar-francois-53-slaapt-in-een-tentje-maar-heeft-een-plan-dat-hem-miljonair-moet-maken.html": {
-   "titel": "Eindhovenaar François (53) slaapt in een tentje, maar heeft een plan dat hem miljonair moet maken",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109021480/eindhovenaar-francois-53-slaapt-in-een-tentje-maar-heeft-een-plan-dat-hem-miljonair-moet-maken.html",
-   "tekst": "",
-   "datum": "2026-12-27T12:49:08+00:00",
-   "eerst_gezien": "2026-12-27T13:00:00.294954+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-12 13:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109021478/vrouw-20-rijdt-met-auto-in-op-mensen-in-centrum-van-eindhoven-twee-mensen-geraakt.html": {
-   "titel": "Vrouw (20) rijdt met auto in op mensen in centrum van Eindhoven, twee mensen geraakt",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109021478/vrouw-20-rijdt-met-auto-in-op-mensen-in-centrum-van-eindhoven-twee-mensen-geraakt.html",
-   "tekst": "",
-   "datum": "2026-12-27T12:49:08+00:00",
-   "eerst_gezien": "2026-12-27T13:00:00.294954+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-12 13:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109021542/mark-van-kessel-en-rick-paffen-de-snelsten-in-kasteelloop-horst-uitslagen.html": {
    "titel": "Mark van Kessel en Rick Paffen de snelsten in Kasteelloop Horst (uitslagen)",
@@ -6239,22 +6256,6 @@
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108991736/opnieuw-ongeval-met-drie-voertuigen-op-de-n270-in-helmond.html",
    "tekst": "",
    "datum": "2026-12-22T22:51:01+00:00",
-   "eerst_gezien": "2026-12-22T22:56:00.833533+00:00",
-   "bron": "Drimble Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108991460/drie-autos-botsen-op-n270-in-helmond-betrokkenen-nagekeken-in-ambulance.html": {
-   "titel": "Drie auto`s botsen op N270 in Helmond, betrokkenen nagekeken in ambulance",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108991460/drie-autos-botsen-op-n270-in-helmond-betrokkenen-nagekeken-in-ambulance.html",
-   "tekst": "",
-   "datum": "2026-12-22T22:42:11+00:00",
    "eerst_gezien": "2026-12-22T22:56:00.833533+00:00",
    "bron": "Drimble Deurne",
    "gemeenten": [
@@ -6569,7 +6570,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "27-12 20:54"
@@ -6586,7 +6587,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "27-12 20:53"
@@ -7130,7 +7131,7 @@
    ],
    "soort": "112-nieuws",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "27-12 21:04"
@@ -7168,6 +7169,93 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://siris.nl/nieuws/artikel/museum-klok-peel-pakt-uit-met-lego-paradijs-en-veel-entertainment": {
+   "titel": "Museum Klok & Peel pakt uit met LEGO-paradijs en veel entertainment",
+   "link": "https://siris.nl/nieuws/artikel/museum-klok-peel-pakt-uit-met-lego-paradijs-en-veel-entertainment",
+   "tekst": "",
+   "datum": "2026-12-20T23:09:00+00:00",
+   "eerst_gezien": "2026-12-20T23:21:11.133090+00:00",
+   "bron": "Siris",
+   "gemeenten": [
+    "Asten",
+    "Someren"
+   ],
+   "soort": "omroep Siris",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "datum_bron": true,
+   "datum_pogingen": 1,
+   "tijd": "21-12 00:09"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109022916/ruim-71000-euro-voor-afgedankte-kerstballen-en-bomen-goede-doelen-blij-met-kerstkringloopwinkel.html": {
+   "titel": "Ruim 71.000 euro voor afgedankte kerstballen en -bomen: goede doelen blij met kerstkringloopwinkel",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109022916/ruim-71000-euro-voor-afgedankte-kerstballen-en-bomen-goede-doelen-blij-met-kerstkringloopwinkel.html",
+   "tekst": "",
+   "datum": "2026-12-27T20:13:25+00:00",
+   "eerst_gezien": "2026-12-27T20:13:03.782461+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-12 21:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109021480/eindhovenaar-francois-53-slaapt-in-een-tentje-maar-heeft-een-plan-dat-hem-miljonair-moet-maken.html": {
+   "titel": "Eindhovenaar François (53) slaapt in een tentje, maar heeft een plan dat hem miljonair moet maken",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109021480/eindhovenaar-francois-53-slaapt-in-een-tentje-maar-heeft-een-plan-dat-hem-miljonair-moet-maken.html",
+   "tekst": "",
+   "datum": "2026-12-27T12:49:08+00:00",
+   "eerst_gezien": "2026-12-27T13:00:00.294954+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-12 13:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109021478/vrouw-20-rijdt-met-auto-in-op-mensen-in-centrum-van-eindhoven-twee-mensen-geraakt.html": {
+   "titel": "Vrouw (20) rijdt met auto in op mensen in centrum van Eindhoven, twee mensen geraakt",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109021478/vrouw-20-rijdt-met-auto-in-op-mensen-in-centrum-van-eindhoven-twee-mensen-geraakt.html",
+   "tekst": "",
+   "datum": "2026-12-27T12:49:08+00:00",
+   "eerst_gezien": "2026-12-27T13:00:00.294954+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-12 13:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/108991460/drie-autos-botsen-op-n270-in-helmond-betrokkenen-nagekeken-in-ambulance.html": {
+   "titel": "Drie auto`s botsen op N270 in Helmond, betrokkenen nagekeken in ambulance",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/108991460/drie-autos-botsen-op-n270-in-helmond-betrokkenen-nagekeken-in-ambulance.html",
+   "tekst": "",
+   "datum": "2026-12-22T22:42:11+00:00",
+   "eerst_gezien": "2026-12-22T22:56:00.833533+00:00",
+   "bron": "Drimble Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://ditishelmond.nl/helmondse-peuters-missen-extra-hulp-door-gemeentelijke-regels/": {
    "titel": "Helmondse peuters missen extra hulp door gemeentelijke regels",
@@ -7223,40 +7311,6 @@
    "datum_bron": true,
    "datum_pogingen": 1,
    "tijd": "21-12 00:08"
-  },
-  "https://www.deurne.nl/nieuws/samen-veilig-en-feestelijk-het-nieuwe-jaar-in": {
-   "titel": "Samen veilig en feestelijk het nieuwe jaar in",
-   "link": "https://www.deurne.nl/nieuws/samen-veilig-en-feestelijk-het-nieuwe-jaar-in",
-   "tekst": "",
-   "datum": "2026-12-22T00:00:00+00:00",
-   "eerst_gezien": "2026-12-22T15:18:51.549277+00:00",
-   "bron": "Gemeente Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "22-12 01:00"
-  },
-  "https://www.deurne.nl/nieuws/uitnodiging-afscheid-burgemeester-greet-buter": {
-   "titel": "Uitnodiging afscheid burgemeester Greet Buter",
-   "link": "https://www.deurne.nl/nieuws/uitnodiging-afscheid-burgemeester-greet-buter",
-   "tekst": "",
-   "datum": "2026-12-21T00:00:00+00:00",
-   "eerst_gezien": "2026-12-21T14:54:16.997915+00:00",
-   "bron": "Gemeente Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "21-12 01:00"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109022696/saltos-vuurhappen-en-een-braziliaanse-tango-in-de-lucht-jong-en-oud-zit-op-het-puntje-van-de-stoel-tijdens-het-kerstwintercircus.html": {
    "titel": "Salto`s, vuurhappen en een Braziliaanse tango in de lucht; jong en oud zit op het puntje van de stoel tijdens het Kerstwintercircus",
@@ -16588,9 +16642,9 @@
    "fout": ""
   },
   "Gemeente Deurne": {
-   "ok": false,
-   "aantal": 0,
-   "fout": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "aantal": 2,
+   "fout": ""
   },
   "Gemeente Asten": {
    "ok": true,
@@ -16624,12 +16678,12 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 13,
    "fout": ""
   },
   "Drimble Deurne": {
    "ok": true,
-   "aantal": 16,
+   "aantal": 15,
    "fout": ""
   },
   "Drimble Asten": {
@@ -20120,10 +20174,6 @@
    "gem": [],
    "datum": "2007-05-02"
   },
-  "ECLI:NL:RVS:2007:BA1122": {
-   "gem": [],
-   "datum": "2007-03-21"
-  },
   "ECLI:NL:RVS:2007:BB9960": {
    "gem": [],
    "datum": "2007-12-12"
@@ -20131,10 +20181,6 @@
   "ECLI:NL:RVS:2007:BA4148": {
    "gem": [],
    "datum": "2007-05-02"
-  },
-  "ECLI:NL:RVS:2007:BB4279": {
-   "gem": [],
-   "datum": "2007-09-26"
   },
   "ECLI:NL:RVS:2007:AZ6369": {
    "gem": [],
@@ -20144,25 +20190,9 @@
    "gem": [],
    "datum": "2007-03-07"
   },
-  "ECLI:NL:RVS:2007:AZ9485": {
-   "gem": [],
-   "datum": "2007-02-28"
-  },
-  "ECLI:NL:RVS:2007:BB9494": {
-   "gem": [],
-   "datum": "2007-12-05"
-  },
-  "ECLI:NL:RVS:2007:BB6339": {
-   "gem": [],
-   "datum": "2007-10-24"
-  },
   "ECLI:NL:RVS:2007:BB9936": {
    "gem": [],
    "datum": "2007-12-12"
-  },
-  "ECLI:NL:RVS:2007:BB7330": {
-   "gem": [],
-   "datum": "2007-11-07"
   },
   "ECLI:NL:RVS:2003:AF4973": {
    "gem": [],
@@ -20184,73 +20214,9 @@
    "gem": [],
    "datum": "2008-04-02"
   },
-  "ECLI:NL:RVS:2008:BC3039": {
-   "gem": [],
-   "datum": "2008-01-30"
-  },
   "ECLI:NL:RVS:2008:BC5790": {
    "gem": [],
    "datum": "2008-03-05"
-  },
-  "ECLI:NL:RVS:2008:BF2145": {
-   "gem": [],
-   "datum": "2008-09-24"
-  },
-  "ECLI:NL:RVS:2008:BC7643": {
-   "gem": [],
-   "datum": "2008-03-26"
-  },
-  "ECLI:NL:RVS:2009:BI4545": {
-   "gem": [],
-   "datum": "2009-05-20"
-  },
-  "ECLI:NL:RVS:2009:BJ6636": {
-   "gem": [],
-   "datum": "2009-09-02"
-  },
-  "ECLI:NL:RVS:2021:888": {
-   "gem": [],
-   "datum": "2021-04-28"
-  },
-  "ECLI:NL:RVS:2021:1118": {
-   "gem": [],
-   "datum": "2021-05-26"
-  },
-  "ECLI:NL:RVS:2009:BH3954": {
-   "gem": [],
-   "datum": "2009-02-25"
-  },
-  "ECLI:NL:RVS:2017:2271": {
-   "gem": [],
-   "datum": "2017-08-23"
-  },
-  "ECLI:NL:RVS:2017:464": {
-   "gem": [],
-   "datum": "2017-02-22"
-  },
-  "ECLI:NL:RVS:2002:AF2122": {
-   "gem": [],
-   "datum": "2002-12-18"
-  },
-  "ECLI:NL:RVS:2026:6322": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:3798": {
-   "gem": [],
-   "datum": "2026-07-01"
-  },
-  "ECLI:NL:RVS:2026:4600": {
-   "gem": [],
-   "datum": "2026-08-05"
-  },
-  "ECLI:NL:RVS:2026:6357": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:2910": {
-   "gem": [],
-   "datum": "2026-05-20"
   },
   "ECLI:NL:RVS:2026:4265": {
    "gem": [],
@@ -20272,39 +20238,7 @@
    "gem": [],
    "datum": "2026-02-25"
   },
-  "ECLI:NL:RVS:2026:3270": {
-   "gem": [],
-   "datum": "2026-06-02"
-  },
-  "ECLI:NL:RVS:2026:193": {
-   "gem": [],
-   "datum": "2026-01-14"
-  },
-  "ECLI:NL:RVS:2026:6451": {
-   "gem": [],
-   "datum": "2026-10-26"
-  },
   "ECLI:NL:RVS:2026:6260": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6278": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6306": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6307": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6308": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6452": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -20312,105 +20246,37 @@
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6242": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6267": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6270": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6289": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6297": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6298": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6299": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
   "ECLI:NL:RVS:2026:6300": {
    "gem": [],
    "datum": "2026-10-30"
-  },
-  "ECLI:NL:RVS:2026:6363": {
-   "gem": [],
-   "datum": "2026-10-30"
-  },
-  "ECLI:NL:RVS:2026:6364": {
-   "gem": [],
-   "datum": "2026-10-30"
-  },
-  "ECLI:NL:RVS:2026:6418": {
-   "gem": [],
-   "datum": "2026-10-30"
-  },
-  "ECLI:NL:RVS:2026:6372": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6393": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6394": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6396": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6398": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6400": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6405": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6479": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6480": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6481": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6483": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6484": {
-   "gem": [],
-   "datum": "2026-11-04"
   },
   "ECLI:NL:RVS:2026:6486": {
    "gem": [],
    "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:6487": {
+  "ECLI:NL:RVS:2026:6500": {
    "gem": [],
    "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:6505": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:3685": {
+   "gem": [],
+   "datum": "2026-06-24"
+  },
+  "ECLI:NL:RVS:2026:6079": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6002": {
+   "gem": [],
+   "datum": "2026-10-12"
+  },
+  "ECLI:NL:RVS:2026:5963": {
+   "gem": [],
+   "datum": "2026-10-14"
   }
  }
 }
