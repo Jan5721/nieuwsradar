@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "27-12-2026 01:46",
+ "bijgewerkt": "27-12-2026 02:06",
  "items": {
   "https://ditishelmond.nl/hooikoorts-met-kerst-recordaantal-elzenpollen-gevonden-in-helmond/": {
    "titel": "Hooikoorts met kerst? Recordaantal elzenpollen gevonden in Helmond",
@@ -6684,7 +6684,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "27-12 01:29"
@@ -6701,7 +6701,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "27-12 01:26"
@@ -7284,23 +7284,6 @@
    "prio": false,
    "tijd": "26-12 05:05"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#261226030443a2helmondrit154498": {
-   "titel": "A2 Helmond Rit: 154498",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#261226030443a2helmondrit154498",
-   "tekst": "Ambulance 22-104 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-26T03:04:43+01:00",
-   "eerst_gezien": "2026-12-26T02:30:43.850338+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "26-12 03:04"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655": {
    "titel": "Bij besluit van 10 augustus 2020 heeft het college van gedeputeerde staten van Noord-Brabant een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante], van 26 november …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655",
@@ -7334,6 +7317,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#261226030443a2helmondrit154498": {
+   "titel": "A2 Helmond Rit: 154498",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#261226030443a2helmondrit154498",
+   "tekst": "Ambulance 22-104 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-26T03:04:43+01:00",
+   "eerst_gezien": "2026-12-26T02:30:43.850338+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "26-12 03:04"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#261226030315a2ommelrit154497": {
    "titel": "A2 Ommel Rit: 154497",
@@ -16819,7 +16819,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 37,
+   "aantal": 36,
    "fout": ""
   },
   "112Brabant": {
@@ -20283,6 +20283,10 @@
    "gem": [],
    "datum": "2007-07-25"
   },
+  "ECLI:NL:RVS:2007:BA4192": {
+   "gem": [],
+   "datum": "2007-05-02"
+  },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
    "datum": "2007-03-28"
@@ -20290,10 +20294,6 @@
   "ECLI:NL:RVS:2007:AZ6376": {
    "gem": [],
    "datum": "2007-01-17"
-  },
-  "ECLI:NL:RVS:2007:BA4192": {
-   "gem": [],
-   "datum": "2007-05-02"
   },
   "ECLI:NL:RVS:2007:BA1122": {
    "gem": [],
@@ -20323,6 +20323,10 @@
    "gem": [],
    "datum": "2007-02-28"
   },
+  "ECLI:NL:RVS:2007:BB6339": {
+   "gem": [],
+   "datum": "2007-10-24"
+  },
   "ECLI:NL:RVS:2007:BB9936": {
    "gem": [],
    "datum": "2007-12-12"
@@ -20330,10 +20334,6 @@
   "ECLI:NL:RVS:2007:BB9494": {
    "gem": [],
    "datum": "2007-12-05"
-  },
-  "ECLI:NL:RVS:2007:BB6339": {
-   "gem": [],
-   "datum": "2007-10-24"
   },
   "ECLI:NL:RVS:2007:BB7330": {
    "gem": [],
@@ -20355,37 +20355,13 @@
    "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2008:BC3587",
    "datum": "2008-02-06"
   },
-  "ECLI:NL:RVS:2008:BC8493": {
-   "gem": [],
-   "datum": "2008-04-02"
-  },
-  "ECLI:NL:RVS:2008:BC3039": {
-   "gem": [],
-   "datum": "2008-01-30"
-  },
   "ECLI:NL:RVS:2008:BC5790": {
    "gem": [],
    "datum": "2008-03-05"
   },
-  "ECLI:NL:RVS:2008:BF2145": {
-   "gem": [],
-   "datum": "2008-09-24"
-  },
-  "ECLI:NL:RVS:2008:BC7643": {
-   "gem": [],
-   "datum": "2008-03-26"
-  },
   "ECLI:NL:RVS:2009:BI4545": {
    "gem": [],
    "datum": "2009-05-20"
-  },
-  "ECLI:NL:RVS:2009:BJ6636": {
-   "gem": [],
-   "datum": "2009-09-02"
-  },
-  "ECLI:NL:RVS:2021:888": {
-   "gem": [],
-   "datum": "2021-04-28"
   },
   "ECLI:NL:RVS:2021:1118": {
    "gem": [],
@@ -20395,22 +20371,6 @@
    "gem": [],
    "datum": "2009-02-25"
   },
-  "ECLI:NL:RVS:2017:2271": {
-   "gem": [],
-   "datum": "2017-08-23"
-  },
-  "ECLI:NL:RVS:2017:464": {
-   "gem": [],
-   "datum": "2017-02-22"
-  },
-  "ECLI:NL:RVS:2002:AF2122": {
-   "gem": [],
-   "datum": "2002-12-18"
-  },
-  "ECLI:NL:RVS:2026:6322": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
   "ECLI:NL:RVS:2026:3798": {
    "gem": [],
    "datum": "2026-07-01"
@@ -20419,41 +20379,9 @@
    "gem": [],
    "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:6357": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:2910": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
   "ECLI:NL:RVS:2026:4265": {
    "gem": [],
    "datum": "2026-07-22"
-  },
-  "ECLI:NL:RVS:2026:602": {
-   "gem": [],
-   "datum": "2026-02-04"
-  },
-  "ECLI:NL:RVS:2026:3055": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:2570": {
-   "gem": [],
-   "datum": "2026-05-06"
-  },
-  "ECLI:NL:RVS:2026:1077": {
-   "gem": [],
-   "datum": "2026-02-25"
-  },
-  "ECLI:NL:RVS:2026:3270": {
-   "gem": [],
-   "datum": "2026-06-02"
-  },
-  "ECLI:NL:RVS:2026:193": {
-   "gem": [],
-   "datum": "2026-01-14"
   },
   "ECLI:NL:RVS:2026:6451": {
    "gem": [],
@@ -20463,27 +20391,7 @@
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6278": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6306": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6307": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6308": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
   "ECLI:NL:RVS:2026:6452": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6453": {
    "gem": [],
    "datum": "2026-10-28"
   },
@@ -20491,71 +20399,19 @@
    "gem": [],
    "datum": "2026-10-29"
   },
-  "ECLI:NL:RVS:2026:6267": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6270": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6289": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6297": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6298": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6299": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6300": {
+  "ECLI:NL:RVS:2026:6418": {
    "gem": [],
    "datum": "2026-10-30"
-  },
-  "ECLI:NL:RVS:2026:6363": {
-   "gem": [],
-   "datum": "2026-10-30"
-  },
-  "ECLI:NL:RVS:2026:6372": {
-   "gem": [],
-   "datum": "2026-11-02"
   },
   "ECLI:NL:RVS:2026:6393": {
    "gem": [],
    "datum": "2026-11-02"
   },
-  "ECLI:NL:RVS:2026:6396": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6400": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:6479": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
   "ECLI:NL:RVS:2026:6480": {
    "gem": [],
    "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:6481": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6490": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6495": {
+  "ECLI:NL:RVS:2026:6497": {
    "gem": [],
    "datum": "2026-11-04"
   },
@@ -20563,29 +20419,21 @@
    "gem": [],
    "datum": "2026-04-15"
   },
-  "ECLI:NL:RVS:2026:4847": {
+  "ECLI:NL:RVS:2026:4589": {
    "gem": [],
-   "datum": "2026-08-19"
+   "datum": "2026-08-05"
   },
-  "ECLI:NL:RVS:2026:3652": {
-   "gem": [],
-   "datum": "2026-06-24"
-  },
-  "ECLI:NL:RVS:2026:6504": {
+  "ECLI:NL:RVS:2026:6506": {
    "gem": [],
    "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:6682": {
+  "ECLI:NL:RVS:2026:6587": {
    "gem": [],
    "datum": "2026-11-11"
   },
-  "ECLI:NL:RVS:2026:3958": {
+  "ECLI:NL:RVS:2026:6458": {
    "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2020:3159": {
-   "gem": [],
-   "datum": "2020-01-07"
+   "datum": "2026-11-06"
   }
  }
 }
