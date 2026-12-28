@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "28-12-2026 05:21",
+ "bijgewerkt": "28-12-2026 05:40",
  "items": {
   "https://ditishelmond.nl/politieachtervolging-eindigt-met-auto-tegen-boom-in-de-stiphoutse-bossen/": {
    "titel": "Politieachtervolging eindigt met auto tegen boom in de Stiphoutse bossen",
@@ -3778,23 +3778,6 @@
    "prio": false,
    "tijd": "23-12 09:59"
   },
-  "https://www.helmond.nl/1/nieuws/2026/december/ingrijpende-veranderingen-nodig-om-culturele-functie-cacaofabriek-te-behouden": {
-   "titel": "Ingrijpende veranderingen nodig om culturele functie Cacaofabriek te behouden",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/ingrijpende-veranderingen-nodig-om-culturele-functie-cacaofabriek-te-behouden",
-   "tekst": "De financiële en organisatorische situatie van de Cacaofabriek staat al geruime tijd onder druk. De gemeente is tot de conclusie gekomen dat een ingrijpende aanpassing van de dagelijkse bedrijfsvoering noodzakelijk is om de culturele functie van de Cacaofabriek overeind te …",
-   "datum": "2026-12-21T11:32:19+00:00",
-   "eerst_gezien": "2026-12-21T13:14:50.899952+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "21-12 12:32"
-  },
   "https://www.deurne.nl/nieuws/samen-veilig-en-feestelijk-het-nieuwe-jaar-in": {
    "titel": "Samen veilig en feestelijk het nieuwe jaar in",
    "link": "https://www.deurne.nl/nieuws/samen-veilig-en-feestelijk-het-nieuwe-jaar-in",
@@ -6874,6 +6857,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/ingrijpende-veranderingen-nodig-om-culturele-functie-cacaofabriek-te-behouden": {
+   "titel": "Ingrijpende veranderingen nodig om culturele functie Cacaofabriek te behouden",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/ingrijpende-veranderingen-nodig-om-culturele-functie-cacaofabriek-te-behouden",
+   "tekst": "De financiële en organisatorische situatie van de Cacaofabriek staat al geruime tijd onder druk. De gemeente is tot de conclusie gekomen dat een ingrijpende aanpassing van de dagelijkse bedrijfsvoering noodzakelijk is om de culturele functie van de Cacaofabriek overeind te …",
+   "datum": "2026-12-21T11:32:19+00:00",
+   "eerst_gezien": "2026-12-21T13:14:50.899952+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "21-12 12:32"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#271226071413a1helmondrit154942": {
    "titel": "A1 Helmond Rit: 154942",
@@ -16405,9 +16405,9 @@
    "fout": ""
   },
   "Gemeente Helmond": {
-   "ok": true,
-   "aantal": 1,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "ParseError: no element found: line 2, column 0"
   },
   "Gemeente Deurne": {
    "ok": true,
@@ -19754,13 +19754,13 @@
    "gem": [],
    "datum": "2005-09-21"
   },
-  "ECLI:NL:RVS:2005:AU7970": {
-   "gem": [],
-   "datum": "2005-12-14"
-  },
   "ECLI:NL:RVS:2005:AU1790": {
    "gem": [],
    "datum": "2005-08-31"
+  },
+  "ECLI:NL:RVS:2005:AU7970": {
+   "gem": [],
+   "datum": "2005-12-14"
   },
   "ECLI:NL:RVS:2005:AU5861": {
    "gem": [],
@@ -19782,17 +19782,17 @@
    "gem": [],
    "datum": "2005-06-22"
   },
-  "ECLI:NL:RVS:2005:AT7993": {
+  "ECLI:NL:RVS:2005:AS3899": {
    "gem": [],
-   "datum": "2005-06-22"
+   "datum": "2005-01-26"
   },
   "ECLI:NL:RVS:2005:AS3179": {
    "gem": [],
    "datum": "2005-01-19"
   },
-  "ECLI:NL:RVS:2005:AS3899": {
+  "ECLI:NL:RVS:2005:AT7993": {
    "gem": [],
-   "datum": "2005-01-26"
+   "datum": "2005-06-22"
   },
   "ECLI:NL:RVS:2005:AU7564": {
    "gem": [],
@@ -19854,13 +19854,13 @@
    "gem": [],
    "datum": "2007-06-20"
   },
-  "ECLI:NL:RVS:2007:BB0364": {
-   "gem": [],
-   "datum": "2007-07-25"
-  },
   "ECLI:NL:RVS:2007:BC1391": {
    "gem": [],
    "datum": "2007-12-21"
+  },
+  "ECLI:NL:RVS:2007:BB0364": {
+   "gem": [],
+   "datum": "2007-07-25"
   },
   "ECLI:NL:RVS:2007:BA1675": {
    "gem": [],
@@ -19886,13 +19886,37 @@
    "gem": [],
    "datum": "2007-05-02"
   },
+  "ECLI:NL:RVS:2007:BB4279": {
+   "gem": [],
+   "datum": "2007-09-26"
+  },
+  "ECLI:NL:RVS:2007:AZ6369": {
+   "gem": [],
+   "datum": "2007-01-17"
+  },
   "ECLI:NL:RVS:2007:BA0065": {
    "gem": [],
    "datum": "2007-03-07"
   },
+  "ECLI:NL:RVS:2007:AZ9485": {
+   "gem": [],
+   "datum": "2007-02-28"
+  },
+  "ECLI:NL:RVS:2007:BB9936": {
+   "gem": [],
+   "datum": "2007-12-12"
+  },
   "ECLI:NL:RVS:2007:BB9494": {
    "gem": [],
    "datum": "2007-12-05"
+  },
+  "ECLI:NL:RVS:2007:BB6339": {
+   "gem": [],
+   "datum": "2007-10-24"
+  },
+  "ECLI:NL:RVS:2007:BB7330": {
+   "gem": [],
+   "datum": "2007-11-07"
   },
   "ECLI:NL:RVS:2003:AF4973": {
    "gem": [],
@@ -19902,43 +19926,55 @@
    "gem": [],
    "datum": "2008-12-24"
   },
+  "ECLI:NL:RVS:2008:BC3587": {
+   "gem": [
+    "Someren"
+   ],
+   "titel": "Bij besluit van 26 augustus 2005 heeft het college van burgemeester en wethouders van Someren (hierna: het college) aan [wederpartij] bouwvergunning verleend voor het oprichten van een milieusluis en …",
+   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2008:BC3587",
+   "datum": "2008-02-06"
+  },
   "ECLI:NL:RVS:2008:BC8493": {
    "gem": [],
    "datum": "2008-04-02"
   },
-  "ECLI:NL:RVS:2008:BC3039": {
+  "ECLI:NL:RVS:2008:BF2145": {
    "gem": [],
-   "datum": "2008-01-30"
-  },
-  "ECLI:NL:RVS:2008:BC5790": {
-   "gem": [],
-   "datum": "2008-03-05"
+   "datum": "2008-09-24"
   },
   "ECLI:NL:RVS:2008:BC7643": {
    "gem": [],
    "datum": "2008-03-26"
   },
-  "ECLI:NL:RVS:2002:AF2122": {
+  "ECLI:NL:RVS:2021:888": {
    "gem": [],
-   "datum": "2002-12-18"
+   "datum": "2021-04-28"
   },
-  "ECLI:NL:RVS:2026:3055": {
+  "ECLI:NL:RVS:2009:BH3954": {
    "gem": [],
-   "datum": "2026-05-27"
+   "datum": "2009-02-25"
   },
-  "ECLI:NL:RVS:2026:1077": {
+  "ECLI:NL:RVS:2026:3270": {
    "gem": [],
-   "datum": "2026-02-25"
+   "datum": "2026-06-02"
+  },
+  "ECLI:NL:RVS:2026:6451": {
+   "gem": [],
+   "datum": "2026-10-26"
+  },
+  "ECLI:NL:RVS:2026:6260": {
+   "gem": [],
+   "datum": "2026-10-28"
   },
   "ECLI:NL:RVS:2026:6278": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6307": {
+  "ECLI:NL:RVS:2026:6306": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6405": {
+  "ECLI:NL:RVS:2026:6393": {
    "gem": [],
    "datum": "2026-11-02"
   },
@@ -19946,41 +19982,13 @@
    "gem": [],
    "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:3666": {
-   "gem": [],
-   "datum": "2026-06-24"
-  },
-  "ECLI:NL:RVS:2026:6508": {
+  "ECLI:NL:RVS:2026:6495": {
    "gem": [],
    "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2026:6564": {
+  "ECLI:NL:RVS:2025:5794": {
    "gem": [],
-   "datum": "2026-11-11"
-  },
-  "ECLI:NL:RVS:2026:6608": {
-   "gem": [],
-   "datum": "2026-11-12"
-  },
-  "ECLI:NL:RVS:2026:6626": {
-   "gem": [],
-   "datum": "2026-11-12"
-  },
-  "ECLI:NL:RVS:2026:3957": {
-   "gem": [],
-   "datum": "2026-07-08"
-  },
-  "ECLI:NL:RVS:2026:5793": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:5865": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:6114": {
-   "gem": [],
-   "datum": "2026-10-15"
+   "datum": "2025-11-28"
   }
  }
 }
