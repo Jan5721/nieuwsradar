@@ -1,8 +1,8 @@
 {
- "bijgewerkt": "29-12-2026 12:07",
+ "bijgewerkt": "29-12-2026 12:25",
  "items": {
   "https://ditishelmond.nl/vuurwerkverbod-zorgt-voor-financiele-kater-bij-helmondse-vuurwerkverkoper/": {
-   "titel": "Vuurwerkverbod zorgt voor ‘financiële kater’ bij Helmondse vuurwerkverkoper",
+   "titel": "Vuurwerkverbod zorgt voor ‘financiële kater’ bij Helmondse vuurwerkverkopers",
    "link": "https://ditishelmond.nl/vuurwerkverbod-zorgt-voor-financiele-kater-bij-helmondse-vuurwerkverkoper/",
    "tekst": "Een enorme kater: zo omschrijft vuurwerkverkoper Bart de Turck uit […]",
    "datum": "2026-12-29T11:00:07+00:00",
@@ -13,7 +13,7 @@
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "29-12 12:00"
@@ -439,7 +439,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "29-12 12:04"
@@ -1327,26 +1327,6 @@
    "datum_pogingen": 1,
    "tijd": "22-12 18:45"
   },
-  "https://siris.nl/nieuws/artikel/bas-van-loon-loopt-elke-dag-een-halve-marathon-om-geld-op-te-halen-voor-onderzoek-naar-ziekte-van-huntington": {
-   "titel": "Bas van Loon loopt elke dag een halve marathon om geld op te halen voor onderzoek naar ziekte van Huntington",
-   "link": "https://siris.nl/nieuws/artikel/bas-van-loon-loopt-elke-dag-een-halve-marathon-om-geld-op-te-halen-voor-onderzoek-naar-ziekte-van-huntington",
-   "tekst": "22/12",
-   "datum": "2026-12-22T11:17:00+00:00",
-   "eerst_gezien": "2026-12-22T11:18:28.723990+00:00",
-   "bron": "Siris",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "omroep Siris",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "datum_bron": true,
-   "datum_pogingen": 1,
-   "tijd": "22-12 12:17"
-  },
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65519/de-peppel-wint-wintereditie-pubquiz-level-62-in-liessel": {
    "titel": "De Peppel wint wintereditie Pubquiz Level 62 in Liessel",
    "link": "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65519/de-peppel-wint-wintereditie-pubquiz-level-62-in-liessel",
@@ -1859,18 +1839,18 @@
    "prio": false,
    "tijd": "22-12 13:16"
   },
-  "https://www.ed.nl/eindhoven/uitkeringen-in-helmond-eindhoven-en-via-kempenplus-lopen-vertraging-op-door-storing-bij-bng~a488478b/": {
-   "titel": "Uitkeringen in Helmond, Eindhoven en via KempenPlus lopen vertraging op door storing bij BNG",
-   "link": "https://www.ed.nl/eindhoven/uitkeringen-in-helmond-eindhoven-en-via-kempenplus-lopen-vertraging-op-door-storing-bij-bng~a488478b/",
+  "https://www.ed.nl/eindhoven/uitkeringen-in-helmond-eindhoven-en-via-kempenplus-vertraagd-door-storing-bij-bng-bank~a488478b/": {
+   "titel": "Uitkeringen in Helmond, Eindhoven en via KempenPlus vertraagd door storing bij BNG Bank",
+   "link": "https://www.ed.nl/eindhoven/uitkeringen-in-helmond-eindhoven-en-via-kempenplus-vertraagd-door-storing-bij-bng-bank~a488478b/",
    "tekst": "Door een storing bij de landelijke bank BNG kunnen enkele gemeenten in Zuidoost-Brabant momenteel geen uitkeringen uitbetalen. Dat geldt in ieder geval voor Helmond, Eindhoven en mensen die hun uitkering krijgen via KempenPlus.",
-   "datum": "2026-12-29T10:59:17+00:00",
-   "eerst_gezien": "2026-12-29T11:04:46.232952+00:00",
+   "datum": "2026-12-29T10:59:00+00:00",
+   "eerst_gezien": "2026-12-29T11:23:04.355253+00:00",
    "bron": "ED Helmond",
    "gemeenten": [
     "Helmond"
    ],
    "soort": "regionale pers",
-   "betaald": false,
+   "betaald": true,
    "nieuw": true,
    "dagen": 7,
    "prio": false,
@@ -2229,7 +2209,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "29-12 12:04"
@@ -5737,6 +5717,56 @@
    "prio": false,
    "tijd": "24-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/109035444/van-klimaatgeweld-tot-chipwinsten-en-woningnood-zo-werd-2026-voor-zuidoost-brabant-een-jaar-van-extremen.html": {
+   "titel": "Van klimaatgeweld tot chipwinsten en woningnood: zo werd 2026 voor Zuidoost-Brabant een jaar van extremen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109035444/van-klimaatgeweld-tot-chipwinsten-en-woningnood-zo-werd-2026-voor-zuidoost-brabant-een-jaar-van-extremen.html",
+   "tekst": "",
+   "datum": "2026-12-29T11:19:04+00:00",
+   "eerst_gezien": "2026-12-29T11:23:04.355253+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-12 12:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109035386/uitkeringen-in-helmond-eindhoven-en-via-kempenplus-lopen-vertraging-op-door-storing-bij-bng-bank.html": {
+   "titel": "Uitkeringen in Helmond, Eindhoven en via KempenPlus lopen vertraging op door storing bij BNG Bank",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109035386/uitkeringen-in-helmond-eindhoven-en-via-kempenplus-lopen-vertraging-op-door-storing-bij-bng-bank.html",
+   "tekst": "",
+   "datum": "2026-12-29T11:13:24+00:00",
+   "eerst_gezien": "2026-12-29T11:23:04.355253+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-12 12:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109035383/van-klimaatgeweld-tot-chipwinsten-en-woningnood-zo-werd-2026-voor-zuidoost-brabant-een-jaar-van-extremen.html": {
+   "titel": "Van klimaatgeweld tot chipwinsten en woningnood: zo werd 2026 voor Zuidoost-Brabant een jaar van extremen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109035383/van-klimaatgeweld-tot-chipwinsten-en-woningnood-zo-werd-2026-voor-zuidoost-brabant-een-jaar-van-extremen.html",
+   "tekst": "",
+   "datum": "2026-12-29T11:13:24+00:00",
+   "eerst_gezien": "2026-12-29T11:23:04.355253+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/109035301/uitkeringen-in-helmond-eindhoven-en-via-kempenplus-lopen-vertraging-op-door-storing-bij-bng.html": {
    "titel": "Uitkeringen in Helmond, Eindhoven en via KempenPlus lopen vertraging op door storing bij BNG",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109035301/uitkeringen-in-helmond-eindhoven-en-via-kempenplus-lopen-vertraging-op-door-storing-bij-bng.html",
@@ -5749,7 +5779,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5765,7 +5795,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "29-12 12:01"
@@ -5782,7 +5812,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5798,7 +5828,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5814,7 +5844,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "29-12 11:49"
@@ -5831,7 +5861,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "29-12 11:49"
@@ -5848,7 +5878,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5864,7 +5894,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5957,54 +5987,6 @@
    "tekst": "Door een verstoring bij de Bank Nederlandse Gemeenten kunnen wij vandaag helaas geen betalingen uitvoeren (zoals uw uitkeringen en leefgeld)....",
    "datum": "2026-12-29T08:58:02+00:00",
    "eerst_gezien": "2026-12-29T09:27:03.659875+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109034432/zoon-van-architect-piet-blom-over-speelhuisbrand-ik-dacht-dit-is-nog-te-redden.html": {
-   "titel": "Zoon van architect Piet Blom over Speelhuisbrand: `Ik dacht: dit is nog te redden`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109034432/zoon-van-architect-piet-blom-over-speelhuisbrand-ik-dacht-dit-is-nog-te-redden.html",
-   "tekst": "",
-   "datum": "2026-12-29T08:49:07+00:00",
-   "eerst_gezien": "2026-12-29T08:53:54.413057+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109034431/kom-hierheen-het-gaat-niet-goed-frans-en-danielle-blikken-terug-op-angstige-avond-dat-speelhuis-afbrandde.html": {
-   "titel": "`Kom hierheen, het gaat niet goed`: Frans en Daniëlle blikken terug op angstige avond dat Speelhuis afbrandde",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109034431/kom-hierheen-het-gaat-niet-goed-frans-en-danielle-blikken-terug-op-angstige-avond-dat-speelhuis-afbrandde.html",
-   "tekst": "",
-   "datum": "2026-12-29T08:49:07+00:00",
-   "eerst_gezien": "2026-12-29T08:53:54.413057+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109034318/de-fatale-avond-in-helmond-laat-wethouder-jan-van-den-heuvel-niet-los-we-hebben-gruwelijk-veel-geluk-gehad.html": {
-   "titel": "De fatale avond in Helmond laat wethouder Jan van den Heuvel niet los: `We hebben gruwelijk veel geluk gehad`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109034318/de-fatale-avond-in-helmond-laat-wethouder-jan-van-den-heuvel-niet-los-we-hebben-gruwelijk-veel-geluk-gehad.html",
-   "tekst": "",
-   "datum": "2026-12-29T08:31:04+00:00",
-   "eerst_gezien": "2026-12-29T08:34:44.749355+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -6614,7 +6596,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "29-12 12:03"
@@ -6631,7 +6613,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "29-12 12:03"
@@ -6648,7 +6630,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "29-12 11:50"
@@ -7265,40 +7247,6 @@
    "prio": true,
    "tijd": "28-12 14:05"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#281226140355p1bob02reanimatiewethoudervandeutekompleinhelmon": {
-   "titel": "P 1 BOB-02 Reanimatie Wethouder van Deutekomplein Helmond 223231",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281226140355p1bob02reanimatiewethoudervandeutekompleinhelmon",
-   "tekst": "Centrum monitorcode Brandweer Helmond BrabantZuidOost",
-   "datum": "2026-12-28T14:03:55+01:00",
-   "eerst_gezien": "2026-12-28T13:13:14.785461+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 brandweer",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "28-12 14:03"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#281226140315a2helmondrit155514": {
-   "titel": "A2 Helmond Rit: 155514",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281226140315a2helmondrit155514",
-   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-28T14:03:15+01:00",
-   "eerst_gezien": "2026-12-28T13:13:14.785461+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "28-12 14:03"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655": {
    "titel": "Bij besluit van 10 augustus 2020 heeft het college van gedeputeerde staten van Noord-Brabant een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante], van 26 november …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655",
@@ -7332,6 +7280,105 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.ed.nl/eindhoven/uitkeringen-in-helmond-eindhoven-en-via-kempenplus-lopen-vertraging-op-door-storing-bij-bng~a488478b/": {
+   "titel": "Uitkeringen in Helmond, Eindhoven en via KempenPlus lopen vertraging op door storing bij BNG",
+   "link": "https://www.ed.nl/eindhoven/uitkeringen-in-helmond-eindhoven-en-via-kempenplus-lopen-vertraging-op-door-storing-bij-bng~a488478b/",
+   "tekst": "Door een storing bij de landelijke bank BNG kunnen enkele gemeenten in Zuidoost-Brabant momenteel geen uitkeringen uitbetalen. Dat geldt in ieder geval voor Helmond, Eindhoven en mensen die hun uitkering krijgen via KempenPlus.",
+   "datum": "2026-12-29T10:59:17+00:00",
+   "eerst_gezien": "2026-12-29T11:04:46.232952+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-12 11:59"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109034432/zoon-van-architect-piet-blom-over-speelhuisbrand-ik-dacht-dit-is-nog-te-redden.html": {
+   "titel": "Zoon van architect Piet Blom over Speelhuisbrand: `Ik dacht: dit is nog te redden`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109034432/zoon-van-architect-piet-blom-over-speelhuisbrand-ik-dacht-dit-is-nog-te-redden.html",
+   "tekst": "",
+   "datum": "2026-12-29T08:49:07+00:00",
+   "eerst_gezien": "2026-12-29T08:53:54.413057+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109034431/kom-hierheen-het-gaat-niet-goed-frans-en-danielle-blikken-terug-op-angstige-avond-dat-speelhuis-afbrandde.html": {
+   "titel": "`Kom hierheen, het gaat niet goed`: Frans en Daniëlle blikken terug op angstige avond dat Speelhuis afbrandde",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109034431/kom-hierheen-het-gaat-niet-goed-frans-en-danielle-blikken-terug-op-angstige-avond-dat-speelhuis-afbrandde.html",
+   "tekst": "",
+   "datum": "2026-12-29T08:49:07+00:00",
+   "eerst_gezien": "2026-12-29T08:53:54.413057+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109034318/de-fatale-avond-in-helmond-laat-wethouder-jan-van-den-heuvel-niet-los-we-hebben-gruwelijk-veel-geluk-gehad.html": {
+   "titel": "De fatale avond in Helmond laat wethouder Jan van den Heuvel niet los: `We hebben gruwelijk veel geluk gehad`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109034318/de-fatale-avond-in-helmond-laat-wethouder-jan-van-den-heuvel-niet-los-we-hebben-gruwelijk-veel-geluk-gehad.html",
+   "tekst": "",
+   "datum": "2026-12-29T08:31:04+00:00",
+   "eerst_gezien": "2026-12-29T08:34:44.749355+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#281226140355p1bob02reanimatiewethoudervandeutekompleinhelmon": {
+   "titel": "P 1 BOB-02 Reanimatie Wethouder van Deutekomplein Helmond 223231",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281226140355p1bob02reanimatiewethoudervandeutekompleinhelmon",
+   "tekst": "Centrum monitorcode Brandweer Helmond BrabantZuidOost",
+   "datum": "2026-12-28T14:03:55+01:00",
+   "eerst_gezien": "2026-12-28T13:13:14.785461+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 brandweer",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "28-12 14:03"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#281226140315a2helmondrit155514": {
+   "titel": "A2 Helmond Rit: 155514",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281226140315a2helmondrit155514",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-28T14:03:15+01:00",
+   "eerst_gezien": "2026-12-28T13:13:14.785461+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "28-12 14:03"
   },
   "https://ditishelmond.nl/helmond-geeft-groen-licht-aan-158-evenementen-voor-2027/": {
    "titel": "Helmond geeft groen licht aan 158 evenementen voor 2027",
@@ -14827,7 +14874,8 @@
    "betaald": false,
    "nieuw": false,
    "dagen": 7,
-   "prio": false
+   "prio": false,
+   "tijd": "22-12 12:53"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108997324/terwijl-shanesca-op-de-bank-ligt-in-veldhoven-slaat-echtgenoot-haar-dood-met-een-hamer-andres-r-36-krijgt-celstraf-en-tbs.html": {
    "titel": "Terwijl Shanesca op de bank ligt in Veldhoven, slaat echtgenoot haar dood met een hamer; Andres R. (36) krijgt celstraf en tbs",
@@ -16563,23 +16611,6 @@
    "prio": false,
    "tijd": "22-12 12:49"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108985710/eindhoven-geeft-ondernemers-persoonlijke-hulp-om-winkelcentra-aantrekkelijk-te-houden-al-dat-geklaag-lost-niks-op.html": {
-   "titel": "Eindhoven geeft ondernemers persoonlijke hulp om winkelcentra aantrekkelijk te houden: `Al dat geklaag lost niks op`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108985710/eindhoven-geeft-ondernemers-persoonlijke-hulp-om-winkelcentra-aantrekkelijk-te-houden-al-dat-geklaag-lost-niks-op.html",
-   "tekst": "",
-   "datum": "2026-12-22T11:13:24+00:00",
-   "eerst_gezien": "2026-12-22T11:18:28.723990+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "22-12 12:13"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108986567/jeugdtheaterschool-annatheater-houdt-proeflessen-in-helmond.html": {
    "titel": "Jeugdtheaterschool Annatheater houdt proeflessen in Helmond",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108986567/jeugdtheaterschool-annatheater-houdt-proeflessen-in-helmond.html",
@@ -16627,7 +16658,7 @@
   },
   "Siris": {
    "ok": true,
-   "aantal": 25,
+   "aantal": 24,
    "fout": ""
   },
   "Weekblad voor Deurne": {
@@ -16747,7 +16778,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 41,
+   "aantal": 39,
    "fout": ""
   },
   "112Brabant": {
@@ -19835,6 +19866,34 @@
    "gem": [],
    "datum": "2026-12-23"
   },
+  "ECLI:NL:RVS:2026:6392": {
+   "gem": [],
+   "datum": "2026-11-03"
+  },
+  "ECLI:NL:RVS:2026:6395": {
+   "gem": [],
+   "datum": "2026-11-03"
+  },
+  "ECLI:NL:RVS:2026:6403": {
+   "gem": [],
+   "datum": "2026-11-03"
+  },
+  "ECLI:NL:RVS:2026:6413": {
+   "gem": [],
+   "datum": "2026-11-03"
+  },
+  "ECLI:NL:RVS:2026:6415": {
+   "gem": [],
+   "datum": "2026-11-03"
+  },
+  "ECLI:NL:RVS:2026:6520": {
+   "gem": [],
+   "datum": "2026-11-03"
+  },
+  "ECLI:NL:RVS:2026:6377": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
   "ECLI:NL:RVS:2026:6417": {
    "gem": [],
    "datum": "2026-11-04"
@@ -20418,34 +20477,6 @@
   "ECLI:NL:RVS:2007:BB0364": {
    "gem": [],
    "datum": "2007-07-25"
-  },
-  "ECLI:NL:RVS:2007:BA4192": {
-   "gem": [],
-   "datum": "2007-05-02"
-  },
-  "ECLI:NL:RVS:2007:BA1675": {
-   "gem": [],
-   "datum": "2007-03-28"
-  },
-  "ECLI:NL:RVS:2007:AZ6376": {
-   "gem": [],
-   "datum": "2007-01-17"
-  },
-  "ECLI:NL:RVS:2007:BA1122": {
-   "gem": [],
-   "datum": "2007-03-21"
-  },
-  "ECLI:NL:RVS:2007:BB9960": {
-   "gem": [],
-   "datum": "2007-12-12"
-  },
-  "ECLI:NL:RVS:2007:BA4148": {
-   "gem": [],
-   "datum": "2007-05-02"
-  },
-  "ECLI:NL:RVS:2007:BB4279": {
-   "gem": [],
-   "datum": "2007-09-26"
   }
  }
 }
