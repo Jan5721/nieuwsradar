@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "29-12-2026 13:24",
+ "bijgewerkt": "29-12-2026 13:43",
  "items": {
   "https://ditishelmond.nl/burgemeester-en-wethouders-delen-oliebollen-uit-in-de-helmondse-wijken/": {
    "titel": "Burgemeester en wethouders delen oliebollen uit in de Helmondse wijken",
@@ -13,7 +13,7 @@
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "29-12 13:00"
@@ -1836,7 +1836,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "29-12 13:00"
@@ -5698,7 +5698,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -6518,7 +6518,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "29-12 13:17"
@@ -6535,7 +6535,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "29-12 13:16"
@@ -7169,23 +7169,6 @@
    "prio": false,
    "tijd": "28-12 15:21"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#281226145821a2helmondrit155531": {
-   "titel": "A2 Helmond Rit: 155531",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281226145821a2helmondrit155531",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-28T14:58:21+01:00",
-   "eerst_gezien": "2026-12-28T14:13:10.158531+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "28-12 14:58"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655": {
    "titel": "Bij besluit van 10 augustus 2020 heeft het college van gedeputeerde staten van Noord-Brabant een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante], van 26 november …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655",
@@ -7219,6 +7202,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#281226145821a2helmondrit155531": {
+   "titel": "A2 Helmond Rit: 155531",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281226145821a2helmondrit155531",
+   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-28T14:58:21+01:00",
+   "eerst_gezien": "2026-12-28T14:13:10.158531+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "28-12 14:58"
   },
   "https://ditishelmond.nl/taekwondo-kampioen-jersey-16-droomt-van-nieuwe-wereldtitel-maar-moet-eerst-geld-inzamelen/": {
    "titel": "Taekwon-do-kampioen Jersey (16) droomt van nieuwe wereldtitel, maar moet eerst geld inzamelen",
@@ -7352,23 +7352,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "28-12 14:55"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6038766/marc-k-filmde-hoe-hij-zijn-schoonvader-doodde-en-krijgt-drie-jaar-cel": {
-   "titel": "Marc K. filmde hoe hij zijn schoonvader doodde en krijgt drie jaar cel",
-   "link": "https://www.omroepbrabant.nl/nieuws/6038766/marc-k-filmde-hoe-hij-zijn-schoonvader-doodde-en-krijgt-drie-jaar-cel",
-   "tekst": "15 december 2026 Marc K. (36) uit Oss is dinsdag veroordeeld tot drie jaar cel voor de moord op zijn stervende schoonvader (79) in een verzorgingshuis in Deurne. De straf is opvallend veel lager dan de twaalf jaar cel die justitie had …",
-   "datum": "2026-12-22T12:38:28.947265+00:00",
-   "eerst_gezien": "2026-12-22T12:38:28.947265+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "22-12 13:38"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109034750/meer-gemeenten-melden-problemen-met-uitbetalen-uitkeringen.html": {
    "titel": "Meer gemeenten melden problemen met uitbetalen uitkeringen",
@@ -10517,23 +10500,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "23-12 09:59"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#271226133714a1helmondrit155072": {
-   "titel": "A1 Helmond Rit: 155072",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#271226133714a1helmondrit155072",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-27T13:37:14+01:00",
-   "eerst_gezien": "2026-12-27T12:40:25.675934+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "27-12 13:37"
   },
   "https://www.omroepbrabant.nl/nieuws/6040632/plan-voor-zes-appartementen-aan-pastoriestraat-in-vlierden-vastgesteld": {
    "titel": "Plan voor zes appartementen aan Pastoriestraat in Vlierden vastgesteld deurne",
@@ -16882,7 +16848,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 40,
+   "aantal": 39,
    "fout": ""
   },
   "112Brabant": {
@@ -20314,25 +20280,61 @@
    "gem": [],
    "datum": "2026-09-29"
   },
+  "ECLI:NL:RVS:2026:4168": {
+   "gem": [],
+   "datum": "2026-07-17"
+  },
+  "ECLI:NL:RVS:2026:5232": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:7541": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2021:953": {
+   "gem": [],
+   "datum": "2021-05-04"
+  },
+  "ECLI:NL:RVS:2021:1468": {
+   "gem": [],
+   "datum": "2021-07-07"
+  },
+  "ECLI:NL:RVS:2026:4744": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2020:738": {
+   "gem": [],
+   "datum": "2020-03-11"
+  },
+  "ECLI:NL:RVS:2022:1109": {
+   "gem": [],
+   "datum": "2022-04-14"
+  },
   "ECLI:NL:RVS:2022:1440": {
    "gem": [],
    "datum": "2022-05-18"
   },
-  "ECLI:NL:RVS:2023:579": {
+  "ECLI:NL:RVS:2024:3420": {
    "gem": [],
-   "datum": "2023-02-15"
+   "datum": "2024-08-21"
   },
-  "ECLI:NL:RVS:2023:1367": {
+  "ECLI:NL:RVS:2025:3096": {
    "gem": [],
-   "datum": "2023-04-05"
+   "datum": "2025-07-09"
   },
-  "ECLI:NL:RVS:2006:AU9815": {
+  "ECLI:NL:RVS:2026:4434": {
    "gem": [],
-   "datum": "2006-01-18"
+   "datum": "2026-07-29"
   },
-  "ECLI:NL:RVS:2005:AS3899": {
+  "ECLI:NL:RVS:2023:981": {
    "gem": [],
-   "datum": "2005-01-26"
+   "datum": "2023-03-13"
+  },
+  "ECLI:NL:RVS:2026:855": {
+   "gem": [],
+   "datum": "2026-02-16"
   }
  }
 }
