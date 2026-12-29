@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "29-12-2026 22:32",
+ "bijgewerkt": "29-12-2026 22:50",
  "items": {
   "https://ditishelmond.nl/update-deel-gedupeerden-in-helmond-krijgt-ondanks-bankstoring-alsnog-geld/": {
    "titel": "[UPDATE] Deel gedupeerden in Helmond krijgt ondanks bankstoring alsnog geld",
@@ -6999,23 +6999,6 @@
    "prio": false,
    "tijd": "29-12 06:40"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291226030439a1somerenrit155725": {
-   "titel": "A1 Someren Rit: 155725",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291226030439a1somerenrit155725",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-29T03:04:39+01:00",
-   "eerst_gezien": "2026-12-29T02:20:21.132268+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "29-12 03:04"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655": {
    "titel": "Bij besluit van 10 augustus 2020 heeft het college van gedeputeerde staten van Noord-Brabant een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante], van 26 november …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655",
@@ -7049,6 +7032,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291226030439a1somerenrit155725": {
+   "titel": "A1 Someren Rit: 155725",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291226030439a1somerenrit155725",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-29T03:04:39+01:00",
+   "eerst_gezien": "2026-12-29T02:20:21.132268+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "29-12 03:04"
   },
   "https://www.omroepbrabant.nl/nieuws/6039119/voedselbank-zamelt-houdbare-producten-in-someren-in": {
    "titel": "Voedselbank zamelt houdbare producten in Someren in",
@@ -16292,23 +16292,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108989222/waarschuwing-na-mogelijke-vergiftiging-van-twee-honden-in-bossen-bij-lieshout.html": {
-   "titel": "Waarschuwing na mogelijke vergiftiging van twee honden in bossen bij Lieshout",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108989222/waarschuwing-na-mogelijke-vergiftiging-van-twee-honden-in-bossen-bij-lieshout.html",
-   "tekst": "",
-   "datum": "2026-12-22T21:31:16+00:00",
-   "eerst_gezien": "2026-12-22T21:35:04.681923+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "22-12 22:31"
-  },
   "https://www.omroepbrabant.nl/nieuws/6040466/gemeente-deurne-wil-grond-aan-bakelseweg-verpachten": {
    "titel": "Gemeente Deurne wil grond aan Bakelseweg verpachten deurne",
    "link": "https://www.omroepbrabant.nl/nieuws/6040466/gemeente-deurne-wil-grond-aan-bakelseweg-verpachten",
@@ -16526,7 +16509,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 38,
+   "aantal": 37,
    "fout": ""
   },
   "112Brabant": {
@@ -19962,21 +19945,45 @@
    "gem": [],
    "datum": "2026-07-17"
   },
+  "ECLI:NL:RVS:2026:5232": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:7541": {
    "gem": [],
    "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2021:953": {
+   "gem": [],
+   "datum": "2021-05-04"
   },
   "ECLI:NL:RVS:2021:1468": {
    "gem": [],
    "datum": "2021-07-07"
   },
+  "ECLI:NL:RVS:2026:4744": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
   "ECLI:NL:RVS:2020:738": {
    "gem": [],
    "datum": "2020-03-11"
   },
+  "ECLI:NL:RVS:2022:1109": {
+   "gem": [],
+   "datum": "2022-04-14"
+  },
   "ECLI:NL:RVS:2022:1440": {
    "gem": [],
    "datum": "2022-05-18"
+  },
+  "ECLI:NL:RVS:2023:579": {
+   "gem": [],
+   "datum": "2023-02-15"
+  },
+  "ECLI:NL:RVS:2023:1367": {
+   "gem": [],
+   "datum": "2023-04-05"
   },
   "ECLI:NL:RVS:2023:2590": {
    "gem": [],
@@ -19985,6 +19992,22 @@
   "ECLI:NL:RVS:2024:3420": {
    "gem": [],
    "datum": "2024-08-21"
+  },
+  "ECLI:NL:RVS:2025:764": {
+   "gem": [],
+   "datum": "2025-02-26"
+  },
+  "ECLI:NL:RVS:2025:3096": {
+   "gem": [],
+   "datum": "2025-07-09"
+  },
+  "ECLI:NL:RVS:2026:4434": {
+   "gem": [],
+   "datum": "2026-07-29"
+  },
+  "ECLI:NL:RVS:2023:981": {
+   "gem": [],
+   "datum": "2023-03-13"
   },
   "ECLI:NL:RVS:2026:855": {
    "gem": [],
@@ -19998,6 +20021,26 @@
    "gem": [],
    "datum": "2006-09-20"
   },
+  "ECLI:NL:RVS:2006:AZ2778": {
+   "gem": [],
+   "datum": "2006-11-22"
+  },
+  "ECLI:NL:RVS:2006:AV2229": {
+   "gem": [],
+   "datum": "2006-02-22"
+  },
+  "ECLI:NL:RVS:2006:AZ2249": {
+   "gem": [
+    "Deurne"
+   ],
+   "titel": "Bij besluit van 14 maart 2006 heeft verweerder aan [vergunninghouder] een vergunning als bedoeld in artikel 8.4, eerste lid, van de Wet milieubeheer verleend voor een nertsenhouderij, gelegen op het …",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
+   "datum": "2006-11-15"
+  },
+  "ECLI:NL:RVS:2006:AU9815": {
+   "gem": [],
+   "datum": "2006-01-18"
+  },
   "ECLI:NL:RVS:2006:AW4013": {
    "gem": [],
    "datum": "2006-04-26"
@@ -20005,6 +20048,22 @@
   "ECLI:NL:RVS:2006:AX9042": {
    "gem": [],
    "datum": "2006-06-21"
+  },
+  "ECLI:NL:RVS:2006:AY8928": {
+   "gem": [],
+   "datum": "2006-09-27"
+  },
+  "ECLI:NL:RVS:2006:AZ4270": {
+   "gem": [],
+   "datum": "2006-12-13"
+  },
+  "ECLI:NL:RVS:2006:AZ5176": {
+   "gem": [],
+   "datum": "2006-12-27"
+  },
+  "ECLI:NL:RVS:2006:AY9851": {
+   "gem": [],
+   "datum": "2006-10-11"
   },
   "ECLI:NL:RVS:2006:AY8939": {
    "gem": [],
@@ -20014,61 +20073,141 @@
    "gem": [],
    "datum": "2006-11-07"
   },
+  "ECLI:NL:RVS:2006:AV3846": {
+   "gem": [
+    "Asten"
+   ],
+   "titel": "Bij besluit van 20 december 2004 heeft verweerder aan appellanten een last onder dwangsom opgelegd wegens het in werking hebben van een veehouderij op het perceel [locatie] te [plaats], gemeente …",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AV3846",
+   "datum": "2006-03-08"
+  },
+  "ECLI:NL:RVS:2006:AZ0352": {
+   "gem": [],
+   "datum": "2006-10-18"
+  },
+  "ECLI:NL:RVS:2006:AZ0816": {
+   "gem": [],
+   "datum": "2006-10-25"
+  },
+  "ECLI:NL:RVS:2005:AT9715": {
+   "gem": [],
+   "datum": "2005-07-20"
+  },
+  "ECLI:NL:RVS:2005:AS5518": {
+   "gem": [],
+   "datum": "2005-02-09"
+  },
   "ECLI:NL:RVS:2005:AU2970": {
    "gem": [],
    "datum": "2005-09-21"
+  },
+  "ECLI:NL:RVS:2005:AU1790": {
+   "gem": [],
+   "datum": "2005-08-31"
   },
   "ECLI:NL:RVS:2005:AU7970": {
    "gem": [],
    "datum": "2005-12-14"
   },
+  "ECLI:NL:RVS:2005:AU5861": {
+   "gem": [],
+   "datum": "2005-11-09"
+  },
   "ECLI:NL:RVS:2005:AU0427": {
    "gem": [],
    "datum": "2005-08-03"
+  },
+  "ECLI:NL:RVS:2005:AU0765": {
+   "gem": [],
+   "datum": "2005-08-10"
+  },
+  "ECLI:NL:RVS:2005:AU3369": {
+   "gem": [],
+   "datum": "2005-09-28"
+  },
+  "ECLI:NL:RVS:2005:AT7992": {
+   "gem": [],
+   "datum": "2005-06-22"
+  },
+  "ECLI:NL:RVS:2005:AS3899": {
+   "gem": [],
+   "datum": "2005-01-26"
   },
   "ECLI:NL:RVS:2005:AS3179": {
    "gem": [],
    "datum": "2005-01-19"
   },
+  "ECLI:NL:RVS:2005:AT7993": {
+   "gem": [],
+   "datum": "2005-06-22"
+  },
+  "ECLI:NL:RVS:2005:AU7564": {
+   "gem": [],
+   "datum": "2005-12-07"
+  },
+  "ECLI:NL:RVS:2005:AU7190": {
+   "gem": [],
+   "datum": "2005-11-30"
+  },
+  "ECLI:NL:RVS:2005:AT5667": {
+   "gem": [],
+   "datum": "2005-05-18"
+  },
+  "ECLI:NL:RVS:2005:AU0767": {
+   "gem": [],
+   "datum": "2005-08-10"
+  },
+  "ECLI:NL:RVS:2005:AU5830": {
+   "gem": [],
+   "datum": "2005-11-01"
+  },
+  "ECLI:NL:RVS:2005:AT3242": {
+   "gem": [],
+   "datum": "2005-04-06"
+  },
   "ECLI:NL:RVS:2005:AU0389": {
    "gem": [],
    "datum": "2005-08-03"
+  },
+  "ECLI:NL:RVS:2005:AU7960": {
+   "gem": [],
+   "datum": "2005-12-14"
+  },
+  "ECLI:NL:RVS:2005:AT3270": {
+   "gem": [],
+   "datum": "2005-04-06"
   },
   "ECLI:NL:RVS:2005:AT8435": {
    "gem": [],
    "datum": "2005-06-29"
   },
-  "ECLI:NL:RVS:2007:BB4279": {
+  "ECLI:NL:RVS:2004:AR7982": {
    "gem": [],
-   "datum": "2007-09-26"
+   "datum": "2004-12-22"
   },
-  "ECLI:NL:RVS:2007:BA0065": {
+  "ECLI:NL:RVS:2005:AT2798": {
    "gem": [],
-   "datum": "2007-03-07"
+   "datum": "2005-03-30"
   },
-  "ECLI:NL:RVS:2026:6511": {
+  "ECLI:NL:RVS:2007:BB2943": {
    "gem": [],
-   "datum": "2026-11-04"
+   "datum": "2007-09-05"
   },
-  "ECLI:NL:RVS:2026:3497": {
+  "ECLI:NL:RVS:2007:AZ5862": {
    "gem": [],
-   "datum": "2026-06-17"
+   "datum": "2007-01-10"
   },
-  "ECLI:NL:RVS:2026:78": {
+  "ECLI:NL:RVS:2007:BA7615": {
    "gem": [],
-   "datum": "2026-01-07"
+   "datum": "2007-06-20"
   },
-  "ECLI:NL:RVS:2025:4133": {
+  "ECLI:NL:RVS:2007:BC1391": {
    "gem": [],
-   "datum": "2025-08-27"
+   "datum": "2007-12-21"
   },
-  "ECLI:NL:RVS:2026:3013": {
+  "ECLI:NL:RVS:2007:BB0364": {
    "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:3018": {
-   "gem": [],
-   "datum": "2026-05-27"
+   "datum": "2007-07-25"
   }
  }
 }
