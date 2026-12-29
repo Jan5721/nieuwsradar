@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "29-12-2026 03:24",
+ "bijgewerkt": "29-12-2026 03:44",
  "items": {
   "https://ditishelmond.nl/gewapende-overval-uit-2023-op-helmondse-tabakszaak-is-opgelost/": {
    "titel": "Gewapende overval uit 2023 op Helmondse tabakszaak is opgelost",
@@ -6267,7 +6267,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "29-12 03:04"
@@ -6284,7 +6284,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "29-12 03:02"
@@ -19602,89 +19602,69 @@
    "gem": [],
    "datum": "2007-12-12"
   },
+  "ECLI:NL:RVS:2007:BB9494": {
+   "gem": [],
+   "datum": "2007-12-05"
+  },
+  "ECLI:NL:RVS:2007:BB7330": {
+   "gem": [],
+   "datum": "2007-11-07"
+  },
+  "ECLI:NL:RVS:2003:AF4973": {
+   "gem": [],
+   "datum": "2003-02-26"
+  },
   "ECLI:NL:RVS:2008:BG8267": {
    "gem": [],
    "datum": "2008-12-24"
   },
-  "ECLI:NL:RVS:2008:BC3587": {
-   "gem": [
-    "Someren"
-   ],
-   "titel": "Bij besluit van 26 augustus 2005 heeft het college van burgemeester en wethouders van Someren (hierna: het college) aan [wederpartij] bouwvergunning verleend voor het oprichten van een milieusluis en …",
-   "tekst": "Bestuursrecht; Omgevingsrecht · ECLI:NL:RVS:2008:BC3587",
-   "datum": "2008-02-06"
-  },
-  "ECLI:NL:RVS:2008:BC8493": {
+  "ECLI:NL:RVS:2008:BC5790": {
    "gem": [],
-   "datum": "2008-04-02"
+   "datum": "2008-03-05"
   },
-  "ECLI:NL:RVS:2008:BC3039": {
+  "ECLI:NL:RVS:2008:BF2145": {
    "gem": [],
-   "datum": "2008-01-30"
+   "datum": "2008-09-24"
   },
   "ECLI:NL:RVS:2008:BC7643": {
    "gem": [],
    "datum": "2008-03-26"
   },
-  "ECLI:NL:RVS:2009:BH3954": {
+  "ECLI:NL:RVS:2009:BJ6636": {
    "gem": [],
-   "datum": "2009-02-25"
+   "datum": "2009-09-02"
   },
-  "ECLI:NL:RVS:2002:AF2122": {
+  "ECLI:NL:RVS:2021:888": {
    "gem": [],
-   "datum": "2002-12-18"
+   "datum": "2021-04-28"
   },
-  "ECLI:NL:RVS:2026:6322": {
+  "ECLI:NL:RVS:2017:2271": {
    "gem": [],
-   "datum": "2026-10-28"
+   "datum": "2017-08-23"
   },
   "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:4265": {
+  "ECLI:NL:RVS:2026:2910": {
    "gem": [],
-   "datum": "2026-07-22"
+   "datum": "2026-05-20"
   },
-  "ECLI:NL:RVS:2026:2570": {
-   "gem": [],
-   "datum": "2026-05-06"
-  },
-  "ECLI:NL:RVS:2026:6308": {
+  "ECLI:NL:RVS:2026:6278": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:6297": {
+  "ECLI:NL:RVS:2026:6398": {
    "gem": [],
-   "datum": "2026-10-29"
+   "datum": "2026-11-02"
   },
-  "ECLI:NL:RVS:2026:6298": {
+  "ECLI:NL:RVS:2026:2073": {
    "gem": [],
-   "datum": "2026-10-29"
+   "datum": "2026-04-15"
   },
-  "ECLI:NL:RVS:2026:6484": {
+  "ECLI:NL:RVS:2026:3949": {
    "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6489": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6501": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:6573": {
-   "gem": [],
-   "datum": "2026-11-11"
-  },
-  "ECLI:NL:RVS:2026:5953": {
-   "gem": [],
-   "datum": "2026-10-09"
-  },
-  "ECLI:NL:RVS:2026:6069": {
-   "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2026-07-08"
   }
  }
 }
