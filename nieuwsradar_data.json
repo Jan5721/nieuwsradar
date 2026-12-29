@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "29-12-2026 15:40",
+ "bijgewerkt": "29-12-2026 15:59",
  "items": {
   "https://ditishelmond.nl/burgemeester-en-wethouders-delen-oliebollen-uit-in-de-helmondse-wijken/": {
    "titel": "Burgemeester en wethouders delen oliebollen uit in de Helmondse wijken",
@@ -1892,19 +1892,19 @@
    "prio": false,
    "tijd": "29-12 13:00"
   },
-  "https://www.ed.nl/eindhoven/uitkeringen-in-helmond-eindhoven-en-via-kempenplus-vertraagd-door-storing-bij-bng-bank~a488478b/": {
-   "titel": "Uitkeringen in Helmond, Eindhoven en via KempenPlus vertraagd door storing bij BNG Bank",
-   "link": "https://www.ed.nl/eindhoven/uitkeringen-in-helmond-eindhoven-en-via-kempenplus-vertraagd-door-storing-bij-bng-bank~a488478b/",
+  "https://www.ed.nl/eindhoven/uitkeringen-vertraagd-door-storing-bij-bng-bank-maar-eindhoven-heeft-een-oplossing~a488478b/": {
+   "titel": "Uitkeringen vertraagd door storing bij BNG Bank, maar Eindhoven heeft een oplossing",
+   "link": "https://www.ed.nl/eindhoven/uitkeringen-vertraagd-door-storing-bij-bng-bank-maar-eindhoven-heeft-een-oplossing~a488478b/",
    "tekst": "Door een storing bij de landelijke bank BNG kunnen enkele gemeenten in Zuidoost-Brabant momenteel geen uitkeringen uitbetalen. Dat geldt in ieder geval voor Helmond, Eindhoven en mensen die hun uitkering krijgen via KempenPlus.",
    "datum": "2026-12-29T10:59:00+00:00",
-   "eerst_gezien": "2026-12-29T11:23:04.355253+00:00",
+   "eerst_gezien": "2026-12-29T14:55:39.213284+00:00",
    "bron": "ED Helmond",
    "gemeenten": [
     "Helmond"
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false,
    "tijd": "29-12 11:59"
@@ -5718,6 +5718,22 @@
    "prio": false,
    "tijd": "24-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/109036929/uitkeringen-vertraagd-door-storing-bij-bng-bank-maar-eindhoven-heeft-een-oplossing.html": {
+   "titel": "Uitkeringen vertraagd door storing bij BNG Bank, maar Eindhoven heeft een oplossing",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109036929/uitkeringen-vertraagd-door-storing-bij-bng-bank-maar-eindhoven-heeft-een-oplossing.html",
+   "tekst": "",
+   "datum": "2026-12-29T14:55:07+00:00",
+   "eerst_gezien": "2026-12-29T14:55:39.213284+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/109036693/teleurstelling-in-neerkant-nu-bouwgroothandel-niet-verkast-dit-was-een-mooie-plek-geweest.html": {
    "titel": "Teleurstelling in Neerkant nu bouwgroothandel niet verkast: `Dit was een mooie plek geweest`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109036693/teleurstelling-in-neerkant-nu-bouwgroothandel-niet-verkast-dit-was-een-mooie-plek-geweest.html",
@@ -5730,7 +5746,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5746,7 +5762,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "29-12 15:19"
@@ -5900,40 +5916,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "29-12 12:36"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109035474/meer-gemeenten-kunnen-uitkeringen-niet-betalen-door-problemen-bij-bng-bank.html": {
-   "titel": "Meer gemeenten kunnen uitkeringen niet betalen door problemen bij BNG Bank",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109035474/meer-gemeenten-kunnen-uitkeringen-niet-betalen-door-problemen-bij-bng-bank.html",
-   "tekst": "Meerdere gemeenten in Nederland kunnen door het beveiligingsincident bij BNG Bank hun uitkeringen niet op tijd betalen. Inwoners van onder...",
-   "datum": "2026-12-29T11:23:05+00:00",
-   "eerst_gezien": "2026-12-29T11:41:26.023863+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-12 12:23"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109035444/van-klimaatgeweld-tot-chipwinsten-en-woningnood-zo-werd-2026-voor-zuidoost-brabant-een-jaar-van-extremen.html": {
-   "titel": "Van klimaatgeweld tot chipwinsten en woningnood: zo werd 2026 voor Zuidoost-Brabant een jaar van extremen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109035444/van-klimaatgeweld-tot-chipwinsten-en-woningnood-zo-werd-2026-voor-zuidoost-brabant-een-jaar-van-extremen.html",
-   "tekst": "",
-   "datum": "2026-12-29T11:19:04+00:00",
-   "eerst_gezien": "2026-12-29T11:23:04.355253+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-12 12:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109031950/tractoren-met-lampjes-zetten-deurne-op-zn-kop-langs-de-route-staan-massaal-mensen.html": {
    "titel": "Tractoren met lampjes zetten Deurne op z`n kop: langs de route staan massaal mensen.",
@@ -6474,6 +6456,40 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291226155114a1helmondrit155979": {
+   "titel": "A1 Helmond Rit: 155979",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291226155114a1helmondrit155979",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-29T15:51:14+01:00",
+   "eerst_gezien": "2026-12-29T14:55:39.213284+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "29-12 15:51"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291226154248a2vwsastenrit155971": {
+   "titel": "A2 vws Asten Rit: 155971",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291226154248a2vwsastenrit155971",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-29T15:42:48+01:00",
+   "eerst_gezien": "2026-12-29T14:55:39.213284+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "29-12 15:42"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#291226152143a2helmondrit155966": {
    "titel": "A2 Helmond Rit: 155966",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291226152143a2helmondrit155966",
@@ -6486,7 +6502,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "29-12 15:21"
@@ -7052,40 +7068,6 @@
    "prio": false,
    "tijd": "28-12 17:30"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#281226171314a2ommelrit155594": {
-   "titel": "A2 Ommel Rit: 155594",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281226171314a2ommelrit155594",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-28T17:13:14+01:00",
-   "eerst_gezien": "2026-12-28T16:30:11.530433+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "28-12 17:13"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#281226164932a2deurnerit155580": {
-   "titel": "A2 Deurne Rit: 155580",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281226164932a2deurnerit155580",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-28T16:49:32+01:00",
-   "eerst_gezien": "2026-12-28T16:11:44.133941+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "28-12 16:49"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655": {
    "titel": "Bij besluit van 10 augustus 2020 heeft het college van gedeputeerde staten van Noord-Brabant een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante], van 26 november …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655",
@@ -7119,6 +7101,91 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.ed.nl/eindhoven/uitkeringen-in-helmond-eindhoven-en-via-kempenplus-vertraagd-door-storing-bij-bng-bank~a488478b/": {
+   "titel": "Uitkeringen in Helmond, Eindhoven en via KempenPlus vertraagd door storing bij BNG Bank",
+   "link": "https://www.ed.nl/eindhoven/uitkeringen-in-helmond-eindhoven-en-via-kempenplus-vertraagd-door-storing-bij-bng-bank~a488478b/",
+   "tekst": "Door een storing bij de landelijke bank BNG kunnen enkele gemeenten in Zuidoost-Brabant momenteel geen uitkeringen uitbetalen. Dat geldt in ieder geval voor Helmond, Eindhoven en mensen die hun uitkering krijgen via KempenPlus.",
+   "datum": "2026-12-29T10:59:00+00:00",
+   "eerst_gezien": "2026-12-29T11:23:04.355253+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-12 11:59"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109035474/meer-gemeenten-kunnen-uitkeringen-niet-betalen-door-problemen-bij-bng-bank.html": {
+   "titel": "Meer gemeenten kunnen uitkeringen niet betalen door problemen bij BNG Bank",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109035474/meer-gemeenten-kunnen-uitkeringen-niet-betalen-door-problemen-bij-bng-bank.html",
+   "tekst": "Meerdere gemeenten in Nederland kunnen door het beveiligingsincident bij BNG Bank hun uitkeringen niet op tijd betalen. Inwoners van onder...",
+   "datum": "2026-12-29T11:23:05+00:00",
+   "eerst_gezien": "2026-12-29T11:41:26.023863+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-12 12:23"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109035444/van-klimaatgeweld-tot-chipwinsten-en-woningnood-zo-werd-2026-voor-zuidoost-brabant-een-jaar-van-extremen.html": {
+   "titel": "Van klimaatgeweld tot chipwinsten en woningnood: zo werd 2026 voor Zuidoost-Brabant een jaar van extremen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109035444/van-klimaatgeweld-tot-chipwinsten-en-woningnood-zo-werd-2026-voor-zuidoost-brabant-een-jaar-van-extremen.html",
+   "tekst": "",
+   "datum": "2026-12-29T11:19:04+00:00",
+   "eerst_gezien": "2026-12-29T11:23:04.355253+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-12 12:19"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#281226171314a2ommelrit155594": {
+   "titel": "A2 Ommel Rit: 155594",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281226171314a2ommelrit155594",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-28T17:13:14+01:00",
+   "eerst_gezien": "2026-12-28T16:30:11.530433+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "28-12 17:13"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#281226164932a2deurnerit155580": {
+   "titel": "A2 Deurne Rit: 155580",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281226164932a2deurnerit155580",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-28T16:49:32+01:00",
+   "eerst_gezien": "2026-12-28T16:11:44.133941+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "28-12 16:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109035386/uitkeringen-in-helmond-eindhoven-en-via-kempenplus-lopen-vertraging-op-door-storing-bij-bng-bank.html": {
    "titel": "Uitkeringen in Helmond, Eindhoven en via KempenPlus lopen vertraging op door storing bij BNG Bank",
@@ -16631,40 +16698,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/108987146/nuenen-begint-aan-langetermijnplan-voor-wonen-ruimte-en-voorzieningen.html": {
-   "titel": "Nuenen begint aan langetermijnplan voor wonen, ruimte en voorzieningen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108987146/nuenen-begint-aan-langetermijnplan-voor-wonen-ruimte-en-voorzieningen.html",
-   "tekst": "",
-   "datum": "2026-12-22T14:49:08+00:00",
-   "eerst_gezien": "2026-12-22T14:57:31.576069+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "22-12 15:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/108987094/nieuwe-bulkautomaat-statiegeld-in-helmond-video.html": {
-   "titel": "Nieuwe bulkautomaat statiegeld in Helmond [video]",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/108987094/nieuwe-bulkautomaat-statiegeld-in-helmond-video.html",
-   "tekst": "Een hele tas vol statiegeld' Breng ´m in &é&én keer weg! â»ï¸ Aan de Europaweg in Helmond staat een nieuwe statiegeldautomaat....",
-   "datum": "2026-12-22T14:41:09+00:00",
-   "eerst_gezien": "2026-12-22T14:57:31.576069+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "22-12 15:41"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/108987824/een-stad-als-helmond-laat-de-cacaofabriek-niet-failliet-gaan-al-vindt-forum-voor-democratie-dat-onzin.html": {
    "titel": "Een stad als Helmond laat de Cacaofabriek niet failliet gaan, al vindt Forum voor Democratie dat onzin",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/108987824/een-stad-als-helmond-laat-de-cacaofabriek-niet-failliet-gaan-al-vindt-forum-voor-democratie-dat-onzin.html",
@@ -16812,7 +16845,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 13,
+   "aantal": 12,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -20296,101 +20329,29 @@
    "gem": [],
    "datum": "2022-04-14"
   },
+  "ECLI:NL:RVS:2022:1440": {
+   "gem": [],
+   "datum": "2022-05-18"
+  },
   "ECLI:NL:RVS:2023:579": {
    "gem": [],
    "datum": "2023-02-15"
+  },
+  "ECLI:NL:RVS:2023:1367": {
+   "gem": [],
+   "datum": "2023-04-05"
   },
   "ECLI:NL:RVS:2023:2590": {
    "gem": [],
    "datum": "2023-07-05"
   },
-  "ECLI:NL:RVS:2024:3420": {
-   "gem": [],
-   "datum": "2024-08-21"
-  },
   "ECLI:NL:RVS:2025:764": {
    "gem": [],
    "datum": "2025-02-26"
   },
-  "ECLI:NL:RVS:2026:4434": {
+  "ECLI:NL:RVS:2025:3096": {
    "gem": [],
-   "datum": "2026-07-29"
-  },
-  "ECLI:NL:RVS:2010:BO8251": {
-   "gem": [],
-   "datum": "2010-12-22"
-  },
-  "ECLI:NL:RVS:2006:AY8514": {
-   "gem": [],
-   "datum": "2006-09-20"
-  },
-  "ECLI:NL:RVS:2006:AU9815": {
-   "gem": [],
-   "datum": "2006-01-18"
-  },
-  "ECLI:NL:RVS:2006:AZ4270": {
-   "gem": [],
-   "datum": "2006-12-13"
-  },
-  "ECLI:NL:RVS:2006:AV3846": {
-   "gem": [
-    "Asten"
-   ],
-   "titel": "Bij besluit van 20 december 2004 heeft verweerder aan appellanten een last onder dwangsom opgelegd wegens het in werking hebben van een veehouderij op het perceel [locatie] te [plaats], gemeente …",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AV3846",
-   "datum": "2006-03-08"
-  },
-  "ECLI:NL:RVS:2005:AT9715": {
-   "gem": [],
-   "datum": "2005-07-20"
-  },
-  "ECLI:NL:RVS:2005:AU2970": {
-   "gem": [],
-   "datum": "2005-09-21"
-  },
-  "ECLI:NL:RVS:2005:AU0765": {
-   "gem": [],
-   "datum": "2005-08-10"
-  },
-  "ECLI:NL:RVS:2005:AU7960": {
-   "gem": [],
-   "datum": "2005-12-14"
-  },
-  "ECLI:NL:RVS:2007:BA7615": {
-   "gem": [],
-   "datum": "2007-06-20"
-  },
-  "ECLI:NL:RVS:2003:AF4973": {
-   "gem": [],
-   "datum": "2003-02-26"
-  },
-  "ECLI:NL:RVS:2026:2910": {
-   "gem": [],
-   "datum": "2026-05-20"
-  },
-  "ECLI:NL:RVS:2026:6299": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6506": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2025:508": {
-   "gem": [],
-   "datum": "2025-02-12"
-  },
-  "ECLI:NL:RVS:2026:6701": {
-   "gem": [],
-   "datum": "2026-11-13"
-  },
-  "ECLI:NL:RVS:2026:6094": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6096": {
-   "gem": [],
-   "datum": "2026-10-14"
+   "datum": "2025-07-09"
   }
  }
 }
