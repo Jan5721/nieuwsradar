@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "30-12-2026 01:41",
+ "bijgewerkt": "30-12-2026 02:00",
  "items": {
   "https://ditishelmond.nl/update-deel-gedupeerden-in-helmond-krijgt-ondanks-bankstoring-alsnog-geld/": {
    "titel": "[UPDATE] Deel gedupeerden in Helmond krijgt ondanks bankstoring alsnog geld",
@@ -6004,7 +6004,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "30-12 01:30"
@@ -19340,10 +19340,6 @@
    "gem": [],
    "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:6025": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
   "ECLI:NL:RVS:2026:5411": {
    "gem": [],
    "datum": "2026-09-16"
@@ -19368,10 +19364,6 @@
    "gem": [],
    "datum": "2026-07-17"
   },
-  "ECLI:NL:RVS:2026:5232": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
   "ECLI:NL:RVS:2026:7541": {
    "gem": [],
    "datum": "2026-11-04"
@@ -19380,69 +19372,109 @@
    "gem": [],
    "datum": "2021-05-04"
   },
-  "ECLI:NL:RVS:2021:1468": {
-   "gem": [],
-   "datum": "2021-07-07"
-  },
   "ECLI:NL:RVS:2026:4744": {
    "gem": [],
    "datum": "2026-08-12"
   },
-  "ECLI:NL:RVS:2020:738": {
+  "ECLI:NL:RVS:2022:1109": {
    "gem": [],
-   "datum": "2020-03-11"
+   "datum": "2022-04-14"
   },
   "ECLI:NL:RVS:2022:1440": {
    "gem": [],
    "datum": "2022-05-18"
   },
-  "ECLI:NL:RVS:2023:2590": {
+  "ECLI:NL:RVS:2023:579": {
    "gem": [],
-   "datum": "2023-07-05"
+   "datum": "2023-02-15"
+  },
+  "ECLI:NL:RVS:2023:1367": {
+   "gem": [],
+   "datum": "2023-04-05"
   },
   "ECLI:NL:RVS:2024:3420": {
    "gem": [],
    "datum": "2024-08-21"
   },
-  "ECLI:NL:RVS:2026:4434": {
+  "ECLI:NL:RVS:2023:981": {
    "gem": [],
-   "datum": "2026-07-29"
+   "datum": "2023-03-13"
   },
-  "ECLI:NL:RVS:2026:855": {
+  "ECLI:NL:RVS:2010:BO8251": {
    "gem": [],
-   "datum": "2026-02-16"
+   "datum": "2010-12-22"
   },
-  "ECLI:NL:RVS:2006:AY8514": {
-   "gem": [],
-   "datum": "2006-09-20"
+  "ECLI:NL:RVS:2006:AZ2249": {
+   "gem": [
+    "Deurne"
+   ],
+   "titel": "Bij besluit van 14 maart 2006 heeft verweerder aan [vergunninghouder] een vergunning als bedoeld in artikel 8.4, eerste lid, van de Wet milieubeheer verleend voor een nertsenhouderij, gelegen op het …",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
+   "datum": "2006-11-15"
   },
-  "ECLI:NL:RVS:2006:AZ2778": {
+  "ECLI:NL:RVS:2006:AU9815": {
    "gem": [],
-   "datum": "2006-11-22"
+   "datum": "2006-01-18"
   },
-  "ECLI:NL:RVS:2006:AV2229": {
+  "ECLI:NL:RVS:2006:AW4013": {
    "gem": [],
-   "datum": "2006-02-22"
-  },
-  "ECLI:NL:RVS:2006:AX9042": {
-   "gem": [],
-   "datum": "2006-06-21"
+   "datum": "2006-04-26"
   },
   "ECLI:NL:RVS:2006:AY8928": {
    "gem": [],
    "datum": "2006-09-27"
   },
-  "ECLI:NL:RVS:2006:AY9851": {
+  "ECLI:NL:RVS:2006:AZ0352": {
    "gem": [],
-   "datum": "2006-10-11"
+   "datum": "2006-10-18"
   },
-  "ECLI:NL:RVS:2006:AV3846": {
-   "gem": [
-    "Asten"
-   ],
-   "titel": "Bij besluit van 20 december 2004 heeft verweerder aan appellanten een last onder dwangsom opgelegd wegens het in werking hebben van een veehouderij op het perceel [locatie] te [plaats], gemeente …",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AV3846",
-   "datum": "2006-03-08"
+  "ECLI:NL:RVS:2006:AZ0816": {
+   "gem": [],
+   "datum": "2006-10-25"
+  },
+  "ECLI:NL:RVS:2005:AU0427": {
+   "gem": [],
+   "datum": "2005-08-03"
+  },
+  "ECLI:NL:RVS:2005:AT7992": {
+   "gem": [],
+   "datum": "2005-06-22"
+  },
+  "ECLI:NL:RVS:2005:AT2798": {
+   "gem": [],
+   "datum": "2005-03-30"
+  },
+  "ECLI:NL:RVS:2007:BA4192": {
+   "gem": [],
+   "datum": "2007-05-02"
+  },
+  "ECLI:NL:RVS:2008:BG8267": {
+   "gem": [],
+   "datum": "2008-12-24"
+  },
+  "ECLI:NL:RVS:2026:3798": {
+   "gem": [],
+   "datum": "2026-07-01"
+  },
+  "ECLI:NL:RVS:2026:1077": {
+   "gem": [],
+   "datum": "2026-02-25"
+  },
+  "ECLI:NL:RVS:2026:6297": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6083": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:6098": {
+   "gem": [],
+   "datum": "2026-10-14"
+  },
+  "ECLI:NL:RVS:2026:745": {
+   "gem": [],
+   "datum": "2026-02-11"
   }
  }
 }
