@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "30-12-2026 05:34",
+ "bijgewerkt": "30-12-2026 05:55",
  "items": {
   "https://ditishelmond.nl/update-deel-gedupeerden-in-helmond-krijgt-ondanks-bankstoring-alsnog-geld/": {
    "titel": "[UPDATE] Deel gedupeerden in Helmond krijgt ondanks bankstoring alsnog geld",
@@ -9538,23 +9538,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "28-12 06:22"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#281226053854a2helmondrit155339": {
-   "titel": "A2 Helmond Rit: 155339",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281226053854a2helmondrit155339",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-28T05:38:54+01:00",
-   "eerst_gezien": "2026-12-28T04:56:34.414807+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "28-12 05:38"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/108993181/automobilist-verlaat-ongeval-en-wordt-gewond-in-berm-aangetroffen.html": {
    "titel": "Automobilist verlaat ongeval en wordt gewond in berm aangetroffen",
@@ -19431,9 +19414,17 @@
    "gem": [],
    "datum": "2021-05-04"
   },
+  "ECLI:NL:RVS:2021:1468": {
+   "gem": [],
+   "datum": "2021-07-07"
+  },
   "ECLI:NL:RVS:2026:4744": {
    "gem": [],
    "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2020:738": {
+   "gem": [],
+   "datum": "2020-03-11"
   },
   "ECLI:NL:RVS:2022:1109": {
    "gem": [],
@@ -19443,6 +19434,18 @@
    "gem": [],
    "datum": "2022-05-18"
   },
+  "ECLI:NL:RVS:2023:579": {
+   "gem": [],
+   "datum": "2023-02-15"
+  },
+  "ECLI:NL:RVS:2023:1367": {
+   "gem": [],
+   "datum": "2023-04-05"
+  },
+  "ECLI:NL:RVS:2023:2590": {
+   "gem": [],
+   "datum": "2023-07-05"
+  },
   "ECLI:NL:RVS:2024:3420": {
    "gem": [],
    "datum": "2024-08-21"
@@ -19450,6 +19453,10 @@
   "ECLI:NL:RVS:2025:764": {
    "gem": [],
    "datum": "2025-02-26"
+  },
+  "ECLI:NL:RVS:2025:3096": {
+   "gem": [],
+   "datum": "2025-07-09"
   },
   "ECLI:NL:RVS:2023:981": {
    "gem": [],
@@ -19459,9 +19466,9 @@
    "gem": [],
    "datum": "2026-02-16"
   },
-  "ECLI:NL:RVS:2006:AY8514": {
+  "ECLI:NL:RVS:2006:AV2229": {
    "gem": [],
-   "datum": "2006-09-20"
+   "datum": "2006-02-22"
   },
   "ECLI:NL:RVS:2006:AU9815": {
    "gem": [],
@@ -19471,25 +19478,57 @@
    "gem": [],
    "datum": "2006-04-26"
   },
-  "ECLI:NL:RVS:2006:AY9851": {
+  "ECLI:NL:RVS:2006:AY8928": {
    "gem": [],
-   "datum": "2006-10-11"
+   "datum": "2006-09-27"
+  },
+  "ECLI:NL:RVS:2006:AZ5176": {
+   "gem": [],
+   "datum": "2006-12-27"
   },
   "ECLI:NL:RVS:2006:AY8939": {
    "gem": [],
    "datum": "2006-09-27"
   },
-  "ECLI:NL:RVS:2005:AS3899": {
+  "ECLI:NL:RVS:2005:AT9715": {
    "gem": [],
-   "datum": "2005-01-26"
+   "datum": "2005-07-20"
+  },
+  "ECLI:NL:RVS:2005:AU7970": {
+   "gem": [],
+   "datum": "2005-12-14"
+  },
+  "ECLI:NL:RVS:2005:AU0427": {
+   "gem": [],
+   "datum": "2005-08-03"
+  },
+  "ECLI:NL:RVS:2005:AT7992": {
+   "gem": [],
+   "datum": "2005-06-22"
   },
   "ECLI:NL:RVS:2005:AU7564": {
    "gem": [],
    "datum": "2005-12-07"
   },
-  "ECLI:NL:RVS:2007:BA4192": {
+  "ECLI:NL:RVS:2005:AU7960": {
    "gem": [],
-   "datum": "2007-05-02"
+   "datum": "2005-12-14"
+  },
+  "ECLI:NL:RVS:2007:BA7615": {
+   "gem": [],
+   "datum": "2007-06-20"
+  },
+  "ECLI:NL:RVS:2007:BB0364": {
+   "gem": [],
+   "datum": "2007-07-25"
+  },
+  "ECLI:NL:RVS:2007:BB9936": {
+   "gem": [],
+   "datum": "2007-12-12"
+  },
+  "ECLI:NL:RVS:2026:6357": {
+   "gem": [],
+   "datum": "2026-10-28"
   }
  }
 }
