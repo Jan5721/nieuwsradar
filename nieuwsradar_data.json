@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "30-12-2026 09:12",
+ "bijgewerkt": "30-12-2026 09:31",
  "items": {
   "https://ditishelmond.nl/brandmelder-wekt-bewoonster-na-brand-in-wc-ruimte-brandweer-krijgt-vuur-onder-controle/": {
    "titel": "Brandmelder wekt bewoonster na brand in wc-ruimte: brandweer krijgt vuur onder controle",
@@ -13,7 +13,7 @@
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-12 09:06"
@@ -853,6 +853,26 @@
    "prio": false,
    "tijd": "25-12 13:40"
   },
+  "https://siris.nl/nieuws/artikel/olympia-boys-nodigt-ieder-betrokken-lid-uit-voor-nieuwjaarsreceptie": {
+   "titel": "Olympia Boys nodigt ieder betrokken lid uit voor nieuwjaarsreceptie",
+   "link": "https://siris.nl/nieuws/artikel/olympia-boys-nodigt-ieder-betrokken-lid-uit-voor-nieuwjaarsreceptie",
+   "tekst": "",
+   "datum": "2026-12-30T08:23:00+00:00",
+   "eerst_gezien": "2026-12-30T08:27:48.733576+00:00",
+   "bron": "Siris",
+   "gemeenten": [
+    "Asten",
+    "Someren"
+   ],
+   "soort": "omroep Siris",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "datum_bron": true,
+   "datum_pogingen": 1,
+   "tijd": "30-12 09:23"
+  },
   "https://siris.nl/nieuws/artikel/nieuwjaarsbijeenkomst-nwc-staat-in-het-teken-van-nieuwe-website-en-jubilarissen": {
    "titel": "Nieuwjaarsbijeenkomst NWC staat in het teken van nieuwe website en jubilarissen",
    "link": "https://siris.nl/nieuws/artikel/nieuwjaarsbijeenkomst-nwc-staat-in-het-teken-van-nieuwe-website-en-jubilarissen",
@@ -1308,25 +1328,6 @@
    "datum_bron": true,
    "datum_pogingen": 1,
    "tijd": "24-12 11:14"
-  },
-  "https://siris.nl/nieuws/artikel/video-annemarie-van-de-astense-taoboerderij-brengt-jeugdboek-uit-over-taoisme-en-levenswijsheden": {
-   "titel": "[VIDEO] Annemarie van de Astense Taoboerderij brengt jeugdboek uit over taoïsme en levenswijsheden",
-   "link": "https://siris.nl/nieuws/artikel/video-annemarie-van-de-astense-taoboerderij-brengt-jeugdboek-uit-over-taoisme-en-levenswijsheden",
-   "tekst": "",
-   "datum": "2026-12-24T08:21:00+00:00",
-   "eerst_gezien": "2026-12-24T08:34:12.837080+00:00",
-   "bron": "Siris",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "omroep Siris",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "datum_bron": true,
-   "datum_pogingen": 1,
-   "tijd": "24-12 09:21"
   },
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65475/alzheimer-cafe-over-zinvolle-daginvulling-bij-dementie": {
    "titel": "Alzheimer Café over zinvolle daginvulling bij dementie",
@@ -2434,23 +2435,6 @@
    "prio": false,
    "tijd": "30-12 06:29"
   },
-  "https://www.omroepbrabant.nl/nieuws/6040436/duurzaam-dierdonk-organiseert-bezoek-over-verduurzaming-van-woningen": {
-   "titel": "Duurzaam Dierdonk organiseert bezoek over verduurzaming van woningen",
-   "link": "https://www.omroepbrabant.nl/nieuws/6040436/duurzaam-dierdonk-organiseert-bezoek-over-verduurzaming-van-woningen",
-   "tekst": "22 december 2026 Duurzaam Dierdonk organiseert zaterdagmiddag 10 oktober opnieuw Gluren bij je Buren. Twee buurtgenoten delen in Dierdonk hun ervaringen met het verduurzamen van hun woning, waaronder het gebruik van een thuisbatterij.",
-   "datum": "2026-12-23T08:19:14.134897+00:00",
-   "eerst_gezien": "2026-12-23T08:19:14.134897+00:00",
-   "bron": "Omroep Brabant lokaal Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-12 09:19"
-  },
   "https://www.omroepbrabant.nl/nieuws/6040423/drie-autos-botsen-op-n270-in-helmond-rijbaan-afgesloten": {
    "titel": "Drie auto's botsen op N270 in Helmond, rijbaan afgesloten",
    "link": "https://www.omroepbrabant.nl/nieuws/6040423/drie-autos-botsen-op-n270-in-helmond-rijbaan-afgesloten",
@@ -2790,23 +2774,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "24-12 07:17"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6040414/deurne-wijst-op-vuurwerkverbod-rond-jaarwisseling": {
-   "titel": "Deurne wijst op vuurwerkverbod rond jaarwisseling",
-   "link": "https://www.omroepbrabant.nl/nieuws/6040414/deurne-wijst-op-vuurwerkverbod-rond-jaarwisseling",
-   "tekst": "22 december 2026 In Deurne geldt tijdens de jaarwisseling het landelijke verbod op consumentenvuurwerk. Klein vuurwerk, zoals sterretjes en knalerwten, is wel toegestaan.",
-   "datum": "2026-12-23T08:19:14.134897+00:00",
-   "eerst_gezien": "2026-12-23T08:19:14.134897+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-12 09:19"
   },
   "https://www.omroepbrabant.nl/nieuws/6040193/greet-buter-neemt-afscheid-als-burgemeester-van-deurne": {
    "titel": "Greet Buter neemt afscheid als burgemeester van Deurne",
@@ -3386,23 +3353,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-12 08:28"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6040421/kaasmakerij-de-zuivelschuur-in-someren-eind-sluit-de-deuren": {
-   "titel": "Kaasmakerij De Zuivelschuur in Someren-Eind sluit de deuren",
-   "link": "https://www.omroepbrabant.nl/nieuws/6040421/kaasmakerij-de-zuivelschuur-in-someren-eind-sluit-de-deuren",
-   "tekst": "22 december 2026 Marion Maas stopt met haar kaasmakerij De Zuivelschuur in Someren-Eind. Ze heeft besloten te stoppen omdat het kleinschalige kaasmaken lichamelijk en financieel veel vraagt.",
-   "datum": "2026-12-23T08:19:14.134897+00:00",
-   "eerst_gezien": "2026-12-23T08:19:14.134897+00:00",
-   "bron": "Omroep Brabant lokaal Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "23-12 09:19"
   },
   "https://www.omroepbrabant.nl/nieuws/6040327/someren-heeft-op-twee-na-hoogste-geboortecijfer-van-brabant": {
    "titel": "Someren heeft op twee na hoogste geboortecijfer van Brabant",
@@ -4612,6 +4562,23 @@
    "prio": false,
    "tijd": "28-12 01:00"
   },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-610725.html": {
+   "titel": "Kennisgeving besluit op aanvraag omgevingsvergunning Moostdijk 5 5758PV Neerkant",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-610725.html",
+   "tekst": "het verbouwen van het woonhuis",
+   "datum": "2026-12-30T00:00:00+00:00",
+   "eerst_gezien": "2026-12-30T08:27:48.733576+00:00",
+   "bron": "Bekendmakingen Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-12 01:00"
+  },
   "https://zoek.officielebekendmakingen.nl/gmb-2026-605075.html": {
    "titel": "Kennisgeving voornemen tot verpachting van gemeentegrond",
    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-605075.html",
@@ -4765,6 +4732,23 @@
    "prio": false,
    "tijd": "24-12 01:00"
   },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-610640.html": {
+   "titel": "Gemeente Asten - geen omgevingsvergunning nodig, Diesdonkerweg 26 5724PG Ommel",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-610640.html",
+   "tekst": "het plaatsen van een mantelzorgwoning",
+   "datum": "2026-12-30T00:00:00+00:00",
+   "eerst_gezien": "2026-12-30T08:27:48.733576+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-12 01:00"
+  },
   "https://zoek.officielebekendmakingen.nl/gmb-2026-609000.html": {
    "titel": "Gemeente Asten - verleende omgevingsvergunning, Industrielaan 8 5721BC Asten",
    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-609000.html",
@@ -4781,6 +4765,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "29-12 01:00"
+  },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-609711.html": {
+   "titel": "Gemeente Asten, besluit aanvraag omgevingsvergunning, Waardjesweg 66 te Heusden",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-609711.html",
+   "tekst": "",
+   "datum": "2026-12-30T00:00:00+00:00",
+   "eerst_gezien": "2026-12-30T08:27:48.733576+00:00",
+   "bron": "Bekendmakingen Asten",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-12 01:00"
   },
   "https://zoek.officielebekendmakingen.nl/gmb-2026-603261.html": {
    "titel": "Gemeente Asten - buiten behandeling laten omgevingsvergunning, Ommelseweg 44a 5721WV Asten",
@@ -4986,6 +4987,23 @@
    "prio": false,
    "tijd": "24-12 01:00"
   },
+  "https://zoek.officielebekendmakingen.nl/gmb-2026-609673.html": {
+   "titel": "Gemeente Someren - besluit aanvraag omgevingsvergunning – Milieustraat Someren",
+   "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-609673.html",
+   "tekst": "",
+   "datum": "2026-12-30T00:00:00+00:00",
+   "eerst_gezien": "2026-12-30T08:27:48.733576+00:00",
+   "bron": "Bekendmakingen Someren",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "bekendmaking",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-12 01:00"
+  },
   "https://zoek.officielebekendmakingen.nl/gmb-2026-604557.html": {
    "titel": "Gemeente ​Someren, aanvraag omgevingsvergunning, Teunis Spekbaan 5​ te Someren",
    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-604557.html",
@@ -5173,6 +5191,23 @@
    "prio": false,
    "tijd": "24-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/109042982/hockeykampioene-laura-nunnink-31-zet-punt-achter-interlandloopbaan.html": {
+   "titel": "Hockeykampioene Laura Nunnink (31) zet punt achter interlandloopbaan",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109042982/hockeykampioene-laura-nunnink-31-zet-punt-achter-interlandloopbaan.html",
+   "tekst": "",
+   "datum": "2026-12-30T08:25:11+00:00",
+   "eerst_gezien": "2026-12-30T08:27:48.733576+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-12 09:25"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/109042768/ondernemer-en-bourgondier-martin-thijssens-78-overleden-hij-heeft-voor-twee-geleefd.html": {
    "titel": "Ondernemer en bourgondiër Martin Thijssens (78) overleden; `Hij heeft voor twee geleefd`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109042768/ondernemer-en-bourgondier-martin-thijssens-78-overleden-hij-heeft-voor-twee-geleefd.html",
@@ -5185,7 +5220,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-12 08:49"
@@ -5370,23 +5405,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109039914/andere-bank-schiet-gemeenten-te-hulp-om-uitkeringen-toch-op-tijd-te-betalen.html": {
-   "titel": "Andere bank schiet gemeenten te hulp om uitkeringen toch op tijd te betalen",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109039914/andere-bank-schiet-gemeenten-te-hulp-om-uitkeringen-toch-op-tijd-te-betalen.html",
-   "tekst": "Een aantal gemeenten heeft dinsdagmiddag maatregelen genomen om de betaling van de uitkeringen via een andere bank te laten verlopen....",
-   "datum": "2026-12-29T22:17:05+00:00",
-   "eerst_gezien": "2026-12-29T22:25:02.618797+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-12 23:17"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109037791/nieuwe-financiele-opsteker-voor-ebusco-miljoenen-aan-schulden-omgezet-in-aandelen.html": {
    "titel": "Nieuwe financiële opsteker voor Ebusco: miljoenen aan schulden omgezet in aandelen",
@@ -5972,7 +5990,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "30-12 08:49"
@@ -6741,6 +6759,42 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://siris.nl/nieuws/artikel/video-annemarie-van-de-astense-taoboerderij-brengt-jeugdboek-uit-over-taoisme-en-levenswijsheden": {
+   "titel": "[VIDEO] Annemarie van de Astense Taoboerderij brengt jeugdboek uit over taoïsme en levenswijsheden",
+   "link": "https://siris.nl/nieuws/artikel/video-annemarie-van-de-astense-taoboerderij-brengt-jeugdboek-uit-over-taoisme-en-levenswijsheden",
+   "tekst": "",
+   "datum": "2026-12-24T08:21:00+00:00",
+   "eerst_gezien": "2026-12-24T08:34:12.837080+00:00",
+   "bron": "Siris",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "omroep Siris",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "datum_bron": true,
+   "datum_pogingen": 1,
+   "tijd": "24-12 09:21"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109039914/andere-bank-schiet-gemeenten-te-hulp-om-uitkeringen-toch-op-tijd-te-betalen.html": {
+   "titel": "Andere bank schiet gemeenten te hulp om uitkeringen toch op tijd te betalen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109039914/andere-bank-schiet-gemeenten-te-hulp-om-uitkeringen-toch-op-tijd-te-betalen.html",
+   "tekst": "Een aantal gemeenten heeft dinsdagmiddag maatregelen genomen om de betaling van de uitkeringen via een andere bank te laten verlopen....",
+   "datum": "2026-12-29T22:17:05+00:00",
+   "eerst_gezien": "2026-12-29T22:25:02.618797+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-12 23:17"
   },
   "https://ditishelmond.nl/zeldzame-supermaan-na-126-jaar-terug-met-kerst-maar-is-hij-ook-te-zien-in-gemeente-helmond/": {
    "titel": "Zeldzame supermaan na 126 jaar terug met kerst, maar is hij ook te zien in gemeente Helmond?",
@@ -16102,12 +16156,12 @@
   },
   "Omroep Brabant lokaal Helmond": {
    "ok": true,
-   "aantal": 30,
+   "aantal": 29,
    "fout": ""
   },
   "Omroep Brabant lokaal Deurne": {
    "ok": true,
-   "aantal": 23,
+   "aantal": 22,
    "fout": ""
   },
   "Omroep Brabant lokaal Asten": {
@@ -16117,7 +16171,7 @@
   },
   "Omroep Brabant lokaal Someren": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 27,
    "fout": ""
   },
   "Gemeente Helmond": {
@@ -16147,17 +16201,17 @@
   },
   "Bekendmakingen Deurne": {
    "ok": true,
-   "aantal": 15,
+   "aantal": 16,
    "fout": ""
   },
   "Bekendmakingen Asten": {
    "ok": true,
-   "aantal": 15,
+   "aantal": 17,
    "fout": ""
   },
   "Bekendmakingen Someren": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 15,
    "fout": ""
   },
   "Drimble Helmond": {
@@ -19606,85 +19660,77 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:4168": {
+  "ECLI:NL:RVS:2026:5232": {
    "gem": [],
-   "datum": "2026-07-17"
+   "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2021:953": {
+  "ECLI:NL:RVS:2026:7541": {
    "gem": [],
-   "datum": "2021-05-04"
+   "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2021:1468": {
+  "ECLI:NL:RVS:2023:579": {
    "gem": [],
-   "datum": "2021-07-07"
-  },
-  "ECLI:NL:RVS:2020:738": {
-   "gem": [],
-   "datum": "2020-03-11"
+   "datum": "2023-02-15"
   },
   "ECLI:NL:RVS:2023:1367": {
    "gem": [],
    "datum": "2023-04-05"
   },
-  "ECLI:NL:RVS:2023:2590": {
+  "ECLI:NL:RVS:2024:3420": {
    "gem": [],
-   "datum": "2023-07-05"
-  },
-  "ECLI:NL:RVS:2025:764": {
-   "gem": [],
-   "datum": "2025-02-26"
+   "datum": "2024-08-21"
   },
   "ECLI:NL:RVS:2026:4434": {
    "gem": [],
    "datum": "2026-07-29"
   },
-  "ECLI:NL:RVS:2010:BO8251": {
+  "ECLI:NL:RVS:2006:AX9042": {
    "gem": [],
-   "datum": "2010-12-22"
+   "datum": "2006-06-21"
   },
-  "ECLI:NL:RVS:2006:AY8514": {
+  "ECLI:NL:RVS:2006:AY8928": {
    "gem": [],
-   "datum": "2006-09-20"
+   "datum": "2006-09-27"
   },
-  "ECLI:NL:RVS:2006:AZ2778": {
+  "ECLI:NL:RVS:2006:AZ4270": {
    "gem": [],
-   "datum": "2006-11-22"
-  },
-  "ECLI:NL:RVS:2006:AV2229": {
-   "gem": [],
-   "datum": "2006-02-22"
-  },
-  "ECLI:NL:RVS:2006:AU9815": {
-   "gem": [],
-   "datum": "2006-01-18"
-  },
-  "ECLI:NL:RVS:2006:AW4013": {
-   "gem": [],
-   "datum": "2006-04-26"
+   "datum": "2006-12-13"
   },
   "ECLI:NL:RVS:2006:AY9851": {
    "gem": [],
    "datum": "2006-10-11"
   },
-  "ECLI:NL:RVS:2006:AY8939": {
-   "gem": [],
-   "datum": "2006-09-27"
-  },
-  "ECLI:NL:RVS:2006:AZ0816": {
-   "gem": [],
-   "datum": "2006-10-25"
+  "ECLI:NL:RVS:2006:AV3846": {
+   "gem": [
+    "Asten"
+   ],
+   "titel": "Bij besluit van 20 december 2004 heeft verweerder aan appellanten een last onder dwangsom opgelegd wegens het in werking hebben van een veehouderij op het perceel [locatie] te [plaats], gemeente …",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AV3846",
+   "datum": "2006-03-08"
   },
   "ECLI:NL:RVS:2005:AS5518": {
    "gem": [],
    "datum": "2005-02-09"
   },
-  "ECLI:NL:RVS:2005:AU0767": {
+  "ECLI:NL:RVS:2005:AT7993": {
    "gem": [],
-   "datum": "2005-08-10"
+   "datum": "2005-06-22"
   },
-  "ECLI:NL:RVS:2007:BA4192": {
+  "ECLI:NL:RVS:2005:AS3179": {
    "gem": [],
-   "datum": "2007-05-02"
+   "datum": "2005-01-19"
+  },
+  "ECLI:NL:RVS:2005:AU7564": {
+   "gem": [],
+   "datum": "2005-12-07"
+  },
+  "ECLI:NL:RVS:2005:AU7190": {
+   "gem": [],
+   "datum": "2005-11-30"
+  },
+  "ECLI:NL:RVS:2005:AU5830": {
+   "gem": [],
+   "datum": "2005-11-01"
   }
  }
 }
