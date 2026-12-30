@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "30-12-2026 05:14",
+ "bijgewerkt": "30-12-2026 05:34",
  "items": {
   "https://ditishelmond.nl/update-deel-gedupeerden-in-helmond-krijgt-ondanks-bankstoring-alsnog-geld/": {
    "titel": "[UPDATE] Deel gedupeerden in Helmond krijgt ondanks bankstoring alsnog geld",
@@ -6021,7 +6021,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "30-12 04:55"
@@ -19431,17 +19431,9 @@
    "gem": [],
    "datum": "2021-05-04"
   },
-  "ECLI:NL:RVS:2021:1468": {
-   "gem": [],
-   "datum": "2021-07-07"
-  },
   "ECLI:NL:RVS:2026:4744": {
    "gem": [],
    "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2020:738": {
-   "gem": [],
-   "datum": "2020-03-11"
   },
   "ECLI:NL:RVS:2022:1109": {
    "gem": [],
@@ -19451,18 +19443,6 @@
    "gem": [],
    "datum": "2022-05-18"
   },
-  "ECLI:NL:RVS:2023:579": {
-   "gem": [],
-   "datum": "2023-02-15"
-  },
-  "ECLI:NL:RVS:2023:1367": {
-   "gem": [],
-   "datum": "2023-04-05"
-  },
-  "ECLI:NL:RVS:2023:2590": {
-   "gem": [],
-   "datum": "2023-07-05"
-  },
   "ECLI:NL:RVS:2024:3420": {
    "gem": [],
    "datum": "2024-08-21"
@@ -19470,14 +19450,6 @@
   "ECLI:NL:RVS:2025:764": {
    "gem": [],
    "datum": "2025-02-26"
-  },
-  "ECLI:NL:RVS:2025:3096": {
-   "gem": [],
-   "datum": "2025-07-09"
-  },
-  "ECLI:NL:RVS:2026:4434": {
-   "gem": [],
-   "datum": "2026-07-29"
   },
   "ECLI:NL:RVS:2023:981": {
    "gem": [],
@@ -19491,17 +19463,33 @@
    "gem": [],
    "datum": "2006-09-20"
   },
-  "ECLI:NL:RVS:2006:AZ2778": {
+  "ECLI:NL:RVS:2006:AU9815": {
    "gem": [],
-   "datum": "2006-11-22"
+   "datum": "2006-01-18"
   },
-  "ECLI:NL:RVS:2006:AV2229": {
+  "ECLI:NL:RVS:2006:AW4013": {
    "gem": [],
-   "datum": "2006-02-22"
+   "datum": "2006-04-26"
   },
-  "ECLI:NL:RVS:2006:AX9042": {
+  "ECLI:NL:RVS:2006:AY9851": {
    "gem": [],
-   "datum": "2006-06-21"
+   "datum": "2006-10-11"
+  },
+  "ECLI:NL:RVS:2006:AY8939": {
+   "gem": [],
+   "datum": "2006-09-27"
+  },
+  "ECLI:NL:RVS:2005:AS3899": {
+   "gem": [],
+   "datum": "2005-01-26"
+  },
+  "ECLI:NL:RVS:2005:AU7564": {
+   "gem": [],
+   "datum": "2005-12-07"
+  },
+  "ECLI:NL:RVS:2007:BA4192": {
+   "gem": [],
+   "datum": "2007-05-02"
   }
  }
 }
