@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "30-12-2026 22:55",
+ "bijgewerkt": "30-12-2026 23:14",
  "items": {
   "https://ditishelmond.nl/winkeldief-steelt-koffie-en-entrecote-en-vlucht-via-station-brouwhuis/": {
    "titel": "Winkeldief steelt koffie en entrecote en vlucht via station Brouwhuis",
@@ -5826,6 +5826,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#301226230821a1astenrit156551": {
+   "titel": "A1 Asten Rit: 156551",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301226230821a1astenrit156551",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-30T23:08:21+01:00",
+   "eerst_gezien": "2026-12-30T22:11:10.291841+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "30-12 23:08"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#301226213844a2deurnerit156532": {
    "titel": "A2 Deurne Rit: 156532",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301226213844a2deurnerit156532",
@@ -6506,23 +6523,6 @@
    "prio": false,
    "tijd": "29-12 18:25"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291226174227a2helmondrit156025": {
-   "titel": "A2 Helmond Rit: 156025",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291226174227a2helmondrit156025",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-29T17:42:27+01:00",
-   "eerst_gezien": "2026-12-29T16:50:48.736718+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-12 17:42"
-  },
   "https://112brabant.nl/2026/12/30/auto-belandt-op-zijn-zij-door-vermoedelijke-aquaplaning/": {
    "titel": "Auto belandt op zijn zij door vermoedelijke aquaplaning",
    "link": "https://112brabant.nl/2026/12/30/auto-belandt-op-zijn-zij-door-vermoedelijke-aquaplaning/",
@@ -6590,6 +6590,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291226174227a2helmondrit156025": {
+   "titel": "A2 Helmond Rit: 156025",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291226174227a2helmondrit156025",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-29T17:42:27+01:00",
+   "eerst_gezien": "2026-12-29T16:50:48.736718+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "29-12 17:42"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#291226171158a2helmondrit156014": {
    "titel": "A2 Helmond Rit: 156014",
@@ -19221,77 +19238,49 @@
    "gem": [],
    "datum": "2021-07-07"
   },
+  "ECLI:NL:RVS:2026:4744": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
   "ECLI:NL:RVS:2020:738": {
    "gem": [],
    "datum": "2020-03-11"
+  },
+  "ECLI:NL:RVS:2022:1109": {
+   "gem": [],
+   "datum": "2022-04-14"
   },
   "ECLI:NL:RVS:2022:1440": {
    "gem": [],
    "datum": "2022-05-18"
   },
+  "ECLI:NL:RVS:2023:579": {
+   "gem": [],
+   "datum": "2023-02-15"
+  },
   "ECLI:NL:RVS:2023:1367": {
    "gem": [],
    "datum": "2023-04-05"
   },
-  "ECLI:NL:RVS:2023:2590": {
+  "ECLI:NL:RVS:2024:3420": {
    "gem": [],
-   "datum": "2023-07-05"
+   "datum": "2024-08-21"
   },
-  "ECLI:NL:RVS:2025:764": {
+  "ECLI:NL:RVS:2026:4434": {
    "gem": [],
-   "datum": "2025-02-26"
-  },
-  "ECLI:NL:RVS:2023:981": {
-   "gem": [],
-   "datum": "2023-03-13"
+   "datum": "2026-07-29"
   },
   "ECLI:NL:RVS:2010:BO8251": {
    "gem": [],
    "datum": "2010-12-22"
   },
+  "ECLI:NL:RVS:2006:AZ2778": {
+   "gem": [],
+   "datum": "2006-11-22"
+  },
   "ECLI:NL:RVS:2006:AV2229": {
    "gem": [],
    "datum": "2006-02-22"
-  },
-  "ECLI:NL:RVS:2006:AU9815": {
-   "gem": [],
-   "datum": "2006-01-18"
-  },
-  "ECLI:NL:RVS:2006:AZ4270": {
-   "gem": [],
-   "datum": "2006-12-13"
-  },
-  "ECLI:NL:RVS:2006:AZ5176": {
-   "gem": [],
-   "datum": "2006-12-27"
-  },
-  "ECLI:NL:RVS:2006:AY8939": {
-   "gem": [],
-   "datum": "2006-09-27"
-  },
-  "ECLI:NL:RVS:2006:AZ0352": {
-   "gem": [],
-   "datum": "2006-10-18"
-  },
-  "ECLI:NL:RVS:2005:AU2970": {
-   "gem": [],
-   "datum": "2005-09-21"
-  },
-  "ECLI:NL:RVS:2005:AU1790": {
-   "gem": [],
-   "datum": "2005-08-31"
-  },
-  "ECLI:NL:RVS:2005:AS3179": {
-   "gem": [],
-   "datum": "2005-01-19"
-  },
-  "ECLI:NL:RVS:2005:AT5667": {
-   "gem": [],
-   "datum": "2005-05-18"
-  },
-  "ECLI:NL:RVS:2005:AU5830": {
-   "gem": [],
-   "datum": "2005-11-01"
   }
  }
 }
