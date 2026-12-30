@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "30-12-2026 21:20",
+ "bijgewerkt": "30-12-2026 21:38",
  "items": {
   "https://ditishelmond.nl/winkeldief-steelt-koffie-en-entrecote-en-vlucht-via-station-brouwhuis/": {
    "titel": "Winkeldief steelt koffie en entrecote en vlucht via station Brouwhuis",
@@ -5872,7 +5872,7 @@
    ],
    "soort": "112 politie",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "30-12 21:17"
@@ -5889,7 +5889,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "30-12 21:16"
@@ -9033,23 +9033,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#281226212955a2helmondrit155678": {
-   "titel": "A2 Helmond Rit: 155678",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281226212955a2helmondrit155678",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-28T21:29:55+01:00",
-   "eerst_gezien": "2026-12-28T20:47:53.719664+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "28-12 21:29"
   },
   "https://www.ed.nl/deurne/bijna-zes-op-de-tien-vrouwen-in-deurne-verdienen-genoeg-om-van-hun-eigen-inkomen-te-leven-verschil-met-mannen-groter-dan-gemiddeld~a8af0304/": {
    "titel": "Bijna zes op de tien vrouwen in Deurne verdienen genoeg om van hun eigen inkomen te leven, verschil met mannen groter dan gemiddeld",
