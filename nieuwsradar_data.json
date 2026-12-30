@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "30-12-2026 02:00",
+ "bijgewerkt": "30-12-2026 02:20",
  "items": {
   "https://ditishelmond.nl/update-deel-gedupeerden-in-helmond-krijgt-ondanks-bankstoring-alsnog-geld/": {
    "titel": "[UPDATE] Deel gedupeerden in Helmond krijgt ondanks bankstoring alsnog geld",
@@ -3659,6 +3659,23 @@
    "prio": false,
    "tijd": "23-12 14:53"
   },
+  "https://www.helmond.nl/1/nieuws/2026/december/uitbetaling-vertraagd-door-storing-bij-bng": {
+   "titel": "Uitbetaling vertraagd door storing bij BNG",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/uitbetaling-vertraagd-door-storing-bij-bng",
+   "tekst": "Vandaag is er een storing bij de Bank Nederlandse Gemeenten. Met hulp van de Rabobank is het gelukt om de meest dringende betalingen te doen.",
+   "datum": "2026-12-29T09:49:32+00:00",
+   "eerst_gezien": "2026-12-29T09:46:03.503392+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-12 10:49"
+  },
   "https://www.someren.nl/nieuws/artikel/omkijken-naar-elkaar": {
    "titel": "Omkijken naar elkaar",
    "link": "https://www.someren.nl/nieuws/artikel/omkijken-naar-elkaar",
@@ -5992,6 +6009,40 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#301226020508a2helmondrit156156": {
+   "titel": "A2 Helmond Rit: 156156",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301226020508a2helmondrit156156",
+   "tekst": "Ambulance 22-102 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-30T02:05:08+01:00",
+   "eerst_gezien": "2026-12-30T01:16:26.184502+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "30-12 02:05"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#301226020139a2helmondrit156154": {
+   "titel": "A2 Helmond Rit: 156154",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301226020139a2helmondrit156154",
+   "tekst": "Ambulance 22-127 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-30T02:01:39+01:00",
+   "eerst_gezien": "2026-12-30T01:16:26.184502+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "30-12 02:01"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#301226013045a2somerenrit156148": {
    "titel": "A2 Someren Rit: 156148",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301226013045a2somerenrit156148",
@@ -6654,23 +6705,6 @@
    "dagen": 2,
    "prio": true,
    "tijd": "29-12 07:00"
-  },
-  "https://www.helmond.nl/1/nieuws/2026/december/uitbetaling-vertraagd-door-storing-bij-bng": {
-   "titel": "Uitbetaling vertraagd door storing bij BNG",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/uitbetaling-vertraagd-door-storing-bij-bng",
-   "tekst": "Vandaag is er een storing bij de Bank Nederlandse Gemeenten. Met hulp van de Rabobank is het gelukt om de meest dringende betalingen te doen.",
-   "datum": "2026-12-29T09:49:32+00:00",
-   "eerst_gezien": "2026-12-29T09:46:03.503392+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-12 10:49"
   },
   "https://www.omroepbrabant.nl/nieuws/6039121/someren-trakteert-inwoners-op-gratis-schaatsen": {
    "titel": "Someren trakteert inwoners op gratis schaatsen",
@@ -9521,23 +9555,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "28-12 03:37"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#281226021538a2helmondrit155309": {
-   "titel": "A2 Helmond Rit: 155309",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281226021538a2helmondrit155309",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-28T02:15:38+01:00",
-   "eerst_gezien": "2026-12-28T01:20:43.828158+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "28-12 02:15"
   },
   "https://www.ed.nl/someren/wat-weet-jij-over-het-afgelopen-jaar-in-someren-test-je-kennis-met-deze-eindejaarsquiz~a42b84b2/": {
    "titel": "Wat weet jij over het afgelopen jaar in Someren? Test je kennis met deze eindejaarsquiz",
@@ -15871,9 +15888,9 @@
    "fout": ""
   },
   "Gemeente Helmond": {
-   "ok": false,
-   "aantal": 0,
-   "fout": "ParseError: no element found: line 2, column 0"
+   "ok": true,
+   "aantal": 1,
+   "fout": ""
   },
   "Gemeente Deurne": {
    "ok": true,
@@ -15932,7 +15949,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 36,
+   "aantal": 38,
    "fout": ""
   },
   "112Brabant": {
@@ -19340,6 +19357,10 @@
    "gem": [],
    "datum": "2026-09-30"
   },
+  "ECLI:NL:RVS:2026:6025": {
+   "gem": [],
+   "datum": "2026-10-15"
+  },
   "ECLI:NL:RVS:2026:5411": {
    "gem": [],
    "datum": "2026-09-16"
@@ -19364,6 +19385,10 @@
    "gem": [],
    "datum": "2026-07-17"
   },
+  "ECLI:NL:RVS:2026:5232": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:7541": {
    "gem": [],
    "datum": "2026-11-04"
@@ -19372,9 +19397,17 @@
    "gem": [],
    "datum": "2021-05-04"
   },
+  "ECLI:NL:RVS:2021:1468": {
+   "gem": [],
+   "datum": "2021-07-07"
+  },
   "ECLI:NL:RVS:2026:4744": {
    "gem": [],
    "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2020:738": {
+   "gem": [],
+   "datum": "2020-03-11"
   },
   "ECLI:NL:RVS:2022:1109": {
    "gem": [],
@@ -19392,17 +19425,25 @@
    "gem": [],
    "datum": "2023-04-05"
   },
-  "ECLI:NL:RVS:2024:3420": {
+  "ECLI:NL:RVS:2023:2590": {
    "gem": [],
-   "datum": "2024-08-21"
+   "datum": "2023-07-05"
   },
-  "ECLI:NL:RVS:2023:981": {
+  "ECLI:NL:RVS:2026:4434": {
    "gem": [],
-   "datum": "2023-03-13"
+   "datum": "2026-07-29"
   },
-  "ECLI:NL:RVS:2010:BO8251": {
+  "ECLI:NL:RVS:2026:855": {
    "gem": [],
-   "datum": "2010-12-22"
+   "datum": "2026-02-16"
+  },
+  "ECLI:NL:RVS:2006:AZ2778": {
+   "gem": [],
+   "datum": "2006-11-22"
+  },
+  "ECLI:NL:RVS:2006:AV2229": {
+   "gem": [],
+   "datum": "2006-02-22"
   },
   "ECLI:NL:RVS:2006:AZ2249": {
    "gem": [
@@ -19420,61 +19461,9 @@
    "gem": [],
    "datum": "2006-04-26"
   },
-  "ECLI:NL:RVS:2006:AY8928": {
+  "ECLI:NL:RVS:2006:AX9042": {
    "gem": [],
-   "datum": "2006-09-27"
-  },
-  "ECLI:NL:RVS:2006:AZ0352": {
-   "gem": [],
-   "datum": "2006-10-18"
-  },
-  "ECLI:NL:RVS:2006:AZ0816": {
-   "gem": [],
-   "datum": "2006-10-25"
-  },
-  "ECLI:NL:RVS:2005:AU0427": {
-   "gem": [],
-   "datum": "2005-08-03"
-  },
-  "ECLI:NL:RVS:2005:AT7992": {
-   "gem": [],
-   "datum": "2005-06-22"
-  },
-  "ECLI:NL:RVS:2005:AT2798": {
-   "gem": [],
-   "datum": "2005-03-30"
-  },
-  "ECLI:NL:RVS:2007:BA4192": {
-   "gem": [],
-   "datum": "2007-05-02"
-  },
-  "ECLI:NL:RVS:2008:BG8267": {
-   "gem": [],
-   "datum": "2008-12-24"
-  },
-  "ECLI:NL:RVS:2026:3798": {
-   "gem": [],
-   "datum": "2026-07-01"
-  },
-  "ECLI:NL:RVS:2026:1077": {
-   "gem": [],
-   "datum": "2026-02-25"
-  },
-  "ECLI:NL:RVS:2026:6297": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6083": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6098": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:745": {
-   "gem": [],
-   "datum": "2026-02-11"
+   "datum": "2006-06-21"
   }
  }
 }
