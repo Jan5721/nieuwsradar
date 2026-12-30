@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "30-12-2026 19:44",
+ "bijgewerkt": "30-12-2026 20:05",
  "items": {
   "https://ditishelmond.nl/winkeldief-steelt-koffie-en-entrecote-en-vlucht-via-station-brouwhuis/": {
    "titel": "Winkeldief steelt koffie en entrecote en vlucht via station Brouwhuis",
@@ -1666,7 +1666,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-12 19:30"
@@ -2024,7 +2024,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-12 19:41"
@@ -5140,6 +5140,22 @@
    "prio": false,
    "tijd": "24-12 01:00"
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/109046896/het-enige-koor-dat-wekelijks-gregoriaans-zong-in-de-kerk-houdt-ermee-op-het-is-mooi-geweest.html": {
+   "titel": "Het enige koor dat wekelijks gregoriaans zong in de kerk houdt ermee op: `Het is mooi geweest`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109046896/het-enige-koor-dat-wekelijks-gregoriaans-zong-in-de-kerk-houdt-ermee-op-het-is-mooi-geweest.html",
+   "tekst": "",
+   "datum": "2026-12-30T18:49:08+00:00",
+   "eerst_gezien": "2026-12-30T19:00:30.513081+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/109046820/zo-vergaat-het-de-tijdelijk-vertrokken-psvers-van-scoren-op-tweede-kerstdag-tot-mogelijk-weerzien.html": {
    "titel": "Zo vergaat het de (tijdelijk) vertrokken PSV`ers: van scoren op tweede kerstdag tot mogelijk weerzien",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109046820/zo-vergaat-het-de-tijdelijk-vertrokken-psvers-van-scoren-op-tweede-kerstdag-tot-mogelijk-weerzien.html",
@@ -5152,7 +5168,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "30-12 19:31"
@@ -5169,7 +5185,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5185,7 +5201,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -5391,22 +5407,6 @@
   "https://drimble.nl/regio/noord-brabant/helmond/109045623/bollen-bakken-en-praatjes-maken-meehelpen-bij-de-helmondsche-gebakkroam.html": {
    "titel": "Bollen bakken en praatjes maken: meehelpen bij de Helmondsche Gebakkroam",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109045623/bollen-bakken-en-praatjes-maken-meehelpen-bij-de-helmondsche-gebakkroam.html",
-   "tekst": "",
-   "datum": "2026-12-30T15:13:25+00:00",
-   "eerst_gezien": "2026-12-30T15:28:18.674708+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109045622/voormalig-zaalvoetbalinternational-uit-eindhoven-langer-vast-voor-witwaszaak.html": {
-   "titel": "Voormalig zaalvoetbalinternational uit Eindhoven langer vast voor witwaszaak",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109045622/voormalig-zaalvoetbalinternational-uit-eindhoven-langer-vast-voor-witwaszaak.html",
    "tekst": "",
    "datum": "2026-12-30T15:13:25+00:00",
    "eerst_gezien": "2026-12-30T15:28:18.674708+00:00",
@@ -6711,6 +6711,22 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109045622/voormalig-zaalvoetbalinternational-uit-eindhoven-langer-vast-voor-witwaszaak.html": {
+   "titel": "Voormalig zaalvoetbalinternational uit Eindhoven langer vast voor witwaszaak",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109045622/voormalig-zaalvoetbalinternational-uit-eindhoven-langer-vast-voor-witwaszaak.html",
+   "tekst": "",
+   "datum": "2026-12-30T15:13:25+00:00",
+   "eerst_gezien": "2026-12-30T15:28:18.674708+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://www.omroepbrabant.nl/nieuws/6039824/politie-vindt-meer-dan-23-kilo-illegaal-vuurwerk-na-anonieme-tip-in-helmond": {
    "titel": "Politie vindt meer dan 23 kilo illegaal vuurwerk na anonieme tip in Helmond",
@@ -8918,23 +8934,6 @@
    "prio": false,
    "tijd": "28-12 20:54"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#281226194919p2bob03brbuitenrembrandtlaanhelmond223231": {
-   "titel": "P 2 BOB-03 BR buiten Rembrandtlaan Helmond 223231",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281226194919p2bob03brbuitenrembrandtlaanhelmond223231",
-   "tekst": "Centrum monitorcode Brandweer Helmond BrabantZuidOost",
-   "datum": "2026-12-28T19:49:19+01:00",
-   "eerst_gezien": "2026-12-28T19:09:45.499245+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 brandweer",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "28-12 19:49"
-  },
   "https://www.ed.nl/sport/niet-alleen-goud-wat-er-blinkt-in-de-wereld-van-de-cross-danny-van-lierop-leeft-van-een-paar-honderd-euro~ac24c757/": {
    "titel": "Niet alleen goud wat er blinkt in de wereld van de cross, Danny van Lierop leeft van een paar honderd euro",
    "link": "https://www.ed.nl/sport/niet-alleen-goud-wat-er-blinkt-in-de-wereld-van-de-cross-danny-van-lierop-leeft-van-een-paar-honderd-euro~ac24c757/",
@@ -8985,23 +8984,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "24-12 12:33"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#281226194639a2astenrit155662": {
-   "titel": "A2 Asten Rit: 155662",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#281226194639a2astenrit155662",
-   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-28T19:46:39+01:00",
-   "eerst_gezien": "2026-12-28T18:48:54.949128+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "28-12 19:46"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109035653/eindhoven-in-actie-tegen-wildgroei-opslagboxen-en-kleine-bedrijfsloodsen.html": {
    "titel": "Eindhoven in actie tegen wildgroei opslagboxen en kleine bedrijfsloodsen",
@@ -19121,45 +19103,85 @@
    "gem": [],
    "datum": "2021-07-07"
   },
-  "ECLI:NL:RVS:2026:4744": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2020:738": {
-   "gem": [],
-   "datum": "2020-03-11"
-  },
-  "ECLI:NL:RVS:2022:1109": {
-   "gem": [],
-   "datum": "2022-04-14"
-  },
-  "ECLI:NL:RVS:2022:1440": {
-   "gem": [],
-   "datum": "2022-05-18"
-  },
   "ECLI:NL:RVS:2023:2590": {
    "gem": [],
    "datum": "2023-07-05"
   },
-  "ECLI:NL:RVS:2025:764": {
+  "ECLI:NL:RVS:2024:3420": {
    "gem": [],
-   "datum": "2025-02-26"
+   "datum": "2024-08-21"
   },
-  "ECLI:NL:RVS:2026:4434": {
+  "ECLI:NL:RVS:2025:3096": {
    "gem": [],
-   "datum": "2026-07-29"
+   "datum": "2025-07-09"
   },
-  "ECLI:NL:RVS:2023:981": {
+  "ECLI:NL:RVS:2006:AW4013": {
    "gem": [],
-   "datum": "2023-03-13"
+   "datum": "2006-04-26"
   },
-  "ECLI:NL:RVS:2010:BO8251": {
+  "ECLI:NL:RVS:2006:AZ5176": {
    "gem": [],
-   "datum": "2010-12-22"
+   "datum": "2006-12-27"
   },
-  "ECLI:NL:RVS:2006:AZ2778": {
+  "ECLI:NL:RVS:2006:AY8939": {
    "gem": [],
-   "datum": "2006-11-22"
+   "datum": "2006-09-27"
+  },
+  "ECLI:NL:RVS:2005:AT9715": {
+   "gem": [],
+   "datum": "2005-07-20"
+  },
+  "ECLI:NL:RVS:2005:AS3899": {
+   "gem": [],
+   "datum": "2005-01-26"
+  },
+  "ECLI:NL:RVS:2005:AU7190": {
+   "gem": [],
+   "datum": "2005-11-30"
+  },
+  "ECLI:NL:RVS:2005:AT3242": {
+   "gem": [],
+   "datum": "2005-04-06"
+  },
+  "ECLI:NL:RVS:2004:AR7982": {
+   "gem": [],
+   "datum": "2004-12-22"
+  },
+  "ECLI:NL:RVS:2007:BB2943": {
+   "gem": [],
+   "datum": "2007-09-05"
+  },
+  "ECLI:NL:RVS:2007:BB9960": {
+   "gem": [],
+   "datum": "2007-12-12"
+  },
+  "ECLI:NL:RVS:2003:AF4973": {
+   "gem": [],
+   "datum": "2003-02-26"
+  },
+  "ECLI:NL:RVS:2009:BJ6636": {
+   "gem": [],
+   "datum": "2009-09-02"
+  },
+  "ECLI:NL:RVS:2026:4600": {
+   "gem": [],
+   "datum": "2026-08-05"
+  },
+  "ECLI:NL:RVS:2026:6298": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6493": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:5216": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:6599": {
+   "gem": [],
+   "datum": "2026-11-13"
   }
  }
 }
