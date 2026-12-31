@@ -1,6 +1,23 @@
 {
- "bijgewerkt": "31-12-2026 15:07",
+ "bijgewerkt": "31-12-2026 15:27",
  "items": {
+  "https://ditishelmond.nl/rijpelbergse-turnvereniging-ht35-sluit-jaar-af-met-clubkampioenschappen-en-jubilarissen/": {
+   "titel": "Rijpelbergse turnvereniging HT’35 sluit jaar af met clubkampioenschappen en jubilarissen",
+   "link": "https://ditishelmond.nl/rijpelbergse-turnvereniging-ht35-sluit-jaar-af-met-clubkampioenschappen-en-jubilarissen/",
+   "tekst": "De jaarlijkse clubkampioenschappen van turnvereniging HT’35 vonden in Turncentrum Rakthof […]",
+   "datum": "2026-12-31T14:00:46+00:00",
+   "eerst_gezien": "2026-12-31T14:22:44.517326+00:00",
+   "bron": "DitisHelmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "omroep DitisHelmond",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "31-12 15:00"
+  },
   "https://ditishelmond.nl/fotos-helmonds-college-bezoekt-wijken-tijdens-heel-helmond-uit-zijn-oliebol/": {
    "titel": "[FOTO’s] Helmonds college bezoekt wijken tijdens ‘Heel Helmond uit zijn (olie)bol’",
    "link": "https://ditishelmond.nl/fotos-helmonds-college-bezoekt-wijken-tijdens-heel-helmond-uit-zijn-oliebol/",
@@ -411,23 +428,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "27-12 19:13"
-  },
-  "https://ditishelmond.nl/japanse-fantasiewereld-otakat-landt-in-helmond-dit-is-een-escape-from-reality/": {
-   "titel": "Japanse fantasiewereld Otakat landt in Helmond: ‘Dit is een escape from reality’",
-   "link": "https://ditishelmond.nl/japanse-fantasiewereld-otakat-landt-in-helmond-dit-is-een-escape-from-reality/",
-   "tekst": "Alsof je midden in Tokio staat: mangakunstwerken in duizend kleuren, […]",
-   "datum": "2026-12-27T17:35:22+00:00",
-   "eerst_gezien": "2026-12-27T17:53:23.004813+00:00",
-   "bron": "DitisHelmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "omroep DitisHelmond",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-12 18:35"
   },
   "https://dmgdeurne.nl/djs-van-dmg-zorgen-voor-vuurwerk-op-de-radio-met-twaalf-uur-durende-marathonuitzending-1/": {
    "titel": "Dj’s van DMG zorgen voor ‘vuurwerk’ op de radio met twaalf uur durende marathonuitzending",
@@ -871,7 +871,7 @@
    ],
    "soort": "omroep Siris",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "datum_bron": true,
@@ -1653,7 +1653,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "31-12 15:00"
@@ -3268,7 +3268,7 @@
    ],
    "soort": "gemeente",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "31-12 15:03"
@@ -4530,6 +4530,22 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/109053876/van-3000-vuurwerkpakketten-naar-31-verbod-pakt-desastreus-uit-voor-jan-el-blanco-de-wit.html": {
+   "titel": "Van 3000 vuurwerkpakketten naar 31: verbod pakt desastreus uit voor Jan `El Blanco` de Wit",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109053876/van-3000-vuurwerkpakketten-naar-31-verbod-pakt-desastreus-uit-voor-jan-el-blanco-de-wit.html",
+   "tekst": "",
+   "datum": "2026-12-31T14:13:25+00:00",
+   "eerst_gezien": "2026-12-31T14:22:44.517326+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/109053789/zeven-brabantse-bedrijven-failliet-maaltijdmaker-gaat-voor-het-tweede-jaar-op-rij-bankroet.html": {
    "titel": "Zeven Brabantse bedrijven failliet, maaltijdmaker gaat voor het tweede jaar op rij bankroet",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109053789/zeven-brabantse-bedrijven-failliet-maaltijdmaker-gaat-voor-het-tweede-jaar-op-rij-bankroet.html",
@@ -4542,7 +4558,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "31-12 15:01"
@@ -4559,7 +4575,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4575,7 +4591,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4591,7 +4607,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4764,23 +4780,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "31-12 11:31"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109052294/live-oud-en-nieuw-jeroen-35-houdt-vanavond-grote-lichtshow-met-muziek-en-36000-lampjes-gewoon-bij-hem-thuis-hier.html": {
-   "titel": "LIVE OUD EN NIEUW | Jeroen (35) houdt vanavond grote lichtshow met muziek en 36.000 lampjes, gewoon bij hem thuis • Hier...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109052294/live-oud-en-nieuw-jeroen-35-houdt-vanavond-grote-lichtshow-met-muziek-en-36000-lampjes-gewoon-bij-hem-thuis-hier.html",
-   "tekst": "",
-   "datum": "2026-12-31T10:13:25+00:00",
-   "eerst_gezien": "2026-12-31T10:14:12.734856+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "31-12 11:13"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109043999/inwoners-uit-de-peelregio-stemmen-opvallend-vaak-op-het-dorp-voor-de-top-2000.html": {
    "titel": "Inwoners uit de Peelregio stemmen opvallend vaak op ‘Het Dorp’ voor de Top 2000",
@@ -5342,6 +5341,40 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226152027a2deurnerit156877": {
+   "titel": "A2 Deurne Rit: 156877",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226152027a2deurnerit156877",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-31T15:20:27+01:00",
+   "eerst_gezien": "2026-12-31T14:22:44.517326+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "31-12 15:20"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226151719a1helmondrit156875": {
+   "titel": "A1 Helmond Rit: 156875",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226151719a1helmondrit156875",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-31T15:17:19+01:00",
+   "eerst_gezien": "2026-12-31T14:22:44.517326+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "31-12 15:17"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#311226140247a2astenrit156849": {
    "titel": "A2 Asten Rit: 156849",
@@ -5920,6 +5953,40 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://ditishelmond.nl/japanse-fantasiewereld-otakat-landt-in-helmond-dit-is-een-escape-from-reality/": {
+   "titel": "Japanse fantasiewereld Otakat landt in Helmond: ‘Dit is een escape from reality’",
+   "link": "https://ditishelmond.nl/japanse-fantasiewereld-otakat-landt-in-helmond-dit-is-een-escape-from-reality/",
+   "tekst": "Alsof je midden in Tokio staat: mangakunstwerken in duizend kleuren, […]",
+   "datum": "2026-12-27T17:35:22+00:00",
+   "eerst_gezien": "2026-12-27T17:53:23.004813+00:00",
+   "bron": "DitisHelmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "omroep DitisHelmond",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-12 18:35"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109052294/live-oud-en-nieuw-jeroen-35-houdt-vanavond-grote-lichtshow-met-muziek-en-36000-lampjes-gewoon-bij-hem-thuis-hier.html": {
+   "titel": "LIVE OUD EN NIEUW | Jeroen (35) houdt vanavond grote lichtshow met muziek en 36.000 lampjes, gewoon bij hem thuis • Hier...",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109052294/live-oud-en-nieuw-jeroen-35-houdt-vanavond-grote-lichtshow-met-muziek-en-36000-lampjes-gewoon-bij-hem-thuis-hier.html",
+   "tekst": "",
+   "datum": "2026-12-31T10:13:25+00:00",
+   "eerst_gezien": "2026-12-31T10:14:12.734856+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "31-12 11:13"
   },
   "https://siris.nl/nieuws/artikel/wandelaars-kunnen-in-nationaal-park-de-peel-nog-verschillende-keren-terecht-om-het-jaar-actief-af-te-sluiten": {
    "titel": "Wandelaars kunnen in Nationaal Park de Peel nog verschillende keren terecht om het jaar actief af te sluiten",
@@ -8606,23 +8673,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "29-12 15:42"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291226152143a2helmondrit155966": {
-   "titel": "A2 Helmond Rit: 155966",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291226152143a2helmondrit155966",
-   "tekst": "Ambulance 22-125 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-29T15:21:43+01:00",
-   "eerst_gezien": "2026-12-29T14:35:58.581406+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-12 15:21"
   },
   "https://ditishelmond.nl/helmondse-politie-treft-gestolen-auto-uit-someren-aan-in-stiphoutse-bossen/": {
    "titel": "Helmondse politie treft gestolen auto uit Someren aan in Stiphoutse bossen",
@@ -14878,23 +14928,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/109004879/op-bezoek-bij-aad-de-mos-twintig-jaar-nadat-hij-arnhem-een-onvergetelijke-kerstavond-bezorgde-ik-ben-geen-terugkijker.html": {
-   "titel": "Op bezoek bij Aad de Mos, twintig jaar nadat hij Arnhem een onvergetelijke kerstavond bezorgde: `Ik ben geen terugkijker`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109004879/op-bezoek-bij-aad-de-mos-twintig-jaar-nadat-hij-arnhem-een-onvergetelijke-kerstavond-bezorgde-ik-ben-geen-terugkijker.html",
-   "tekst": "",
-   "datum": "2026-12-24T14:19:04+00:00",
-   "eerst_gezien": "2026-12-24T14:28:46.868344+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-12 15:19"
-  },
   "https://www.ed.nl/helmond/kippenvel-in-de-arena-applaus-in-ahoy-en-nu-in-the-voice-kids-deze-oekraiense-tiener-is-niet-te-stoppen~a9dded18/": {
    "titel": "Kippenvel in de Arena, applaus in Ahoy en nu in ‘The Voice Kids’: deze Oekraïense tiener is niet te stoppen",
    "link": "https://www.ed.nl/helmond/kippenvel-in-de-arena-applaus-in-ahoy-en-nu-in-the-voice-kids-deze-oekraiense-tiener-is-niet-te-stoppen~a9dded18/",
@@ -15063,7 +15096,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 30,
+   "aantal": 32,
    "fout": ""
   },
   "112Brabant": {
@@ -18783,10 +18816,6 @@
    "gem": [],
    "datum": "2026-09-30"
   },
-  "ECLI:NL:RVS:2026:6025": {
-   "gem": [],
-   "datum": "2026-10-15"
-  },
   "ECLI:NL:RVS:2026:5411": {
    "gem": [],
    "datum": "2026-09-16"
@@ -18803,49 +18832,53 @@
    "gem": [],
    "datum": "2026-09-09"
   },
-  "ECLI:NL:RVS:2026:5603": {
-   "gem": [],
-   "datum": "2026-09-29"
-  },
   "ECLI:NL:RVS:2026:4168": {
    "gem": [],
    "datum": "2026-07-17"
   },
-  "ECLI:NL:RVS:2021:953": {
+  "ECLI:NL:RVS:2026:7541": {
    "gem": [],
-   "datum": "2021-05-04"
+   "datum": "2026-11-04"
   },
   "ECLI:NL:RVS:2021:1468": {
    "gem": [],
    "datum": "2021-07-07"
   },
-  "ECLI:NL:RVS:2022:1109": {
+  "ECLI:NL:RVS:2020:738": {
    "gem": [],
-   "datum": "2022-04-14"
+   "datum": "2020-03-11"
   },
-  "ECLI:NL:RVS:2023:579": {
+  "ECLI:NL:RVS:2022:1440": {
    "gem": [],
-   "datum": "2023-02-15"
+   "datum": "2022-05-18"
   },
-  "ECLI:NL:RVS:2025:3096": {
+  "ECLI:NL:RVS:2023:2590": {
    "gem": [],
-   "datum": "2025-07-09"
+   "datum": "2023-07-05"
   },
-  "ECLI:NL:RVS:2026:855": {
+  "ECLI:NL:RVS:2024:3420": {
    "gem": [],
-   "datum": "2026-02-16"
+   "datum": "2024-08-21"
   },
-  "ECLI:NL:RVS:2006:AY8514": {
+  "ECLI:NL:RVS:2026:4434": {
    "gem": [],
-   "datum": "2006-09-20"
+   "datum": "2026-07-29"
   },
-  "ECLI:NL:RVS:2006:AY8928": {
-   "gem": [],
-   "datum": "2006-09-27"
+  "ECLI:NL:RVS:2006:AZ2249": {
+   "gem": [
+    "Deurne"
+   ],
+   "titel": "Bij besluit van 14 maart 2006 heeft verweerder aan [vergunninghouder] een vergunning als bedoeld in artikel 8.4, eerste lid, van de Wet milieubeheer verleend voor een nertsenhouderij, gelegen op het …",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
+   "datum": "2006-11-15"
   },
-  "ECLI:NL:RVS:2006:AZ5176": {
+  "ECLI:NL:RVS:2006:AU9815": {
    "gem": [],
-   "datum": "2006-12-27"
+   "datum": "2006-01-18"
+  },
+  "ECLI:NL:RVS:2006:AW4013": {
+   "gem": [],
+   "datum": "2006-04-26"
   },
   "ECLI:NL:RVS:2006:AY9851": {
    "gem": [],
@@ -18855,65 +18888,25 @@
    "gem": [],
    "datum": "2005-02-09"
   },
-  "ECLI:NL:RVS:2005:AS3179": {
+  "ECLI:NL:RVS:2005:AU2970": {
    "gem": [],
-   "datum": "2005-01-19"
+   "datum": "2005-09-21"
   },
-  "ECLI:NL:RVS:2005:AU7190": {
+  "ECLI:NL:RVS:2005:AS3899": {
    "gem": [],
-   "datum": "2005-11-30"
+   "datum": "2005-01-26"
   },
-  "ECLI:NL:RVS:2005:AU5830": {
+  "ECLI:NL:RVS:2005:AU0767": {
    "gem": [],
-   "datum": "2005-11-01"
-  },
-  "ECLI:NL:RVS:2005:AU7960": {
-   "gem": [],
-   "datum": "2005-12-14"
-  },
-  "ECLI:NL:RVS:2007:BB0364": {
-   "gem": [],
-   "datum": "2007-07-25"
+   "datum": "2005-08-10"
   },
   "ECLI:NL:RVS:2007:BA4148": {
    "gem": [],
    "datum": "2007-05-02"
   },
-  "ECLI:NL:RVS:2007:BA0065": {
+  "ECLI:NL:RVS:2021:888": {
    "gem": [],
-   "datum": "2007-03-07"
-  },
-  "ECLI:NL:RVS:2007:BB9494": {
-   "gem": [],
-   "datum": "2007-12-05"
-  },
-  "ECLI:NL:RVS:2009:BH3954": {
-   "gem": [],
-   "datum": "2009-02-25"
-  },
-  "ECLI:NL:RVS:2026:3798": {
-   "gem": [],
-   "datum": "2026-07-01"
-  },
-  "ECLI:NL:RVS:2026:6452": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6453": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6299": {
-   "gem": [],
-   "datum": "2026-10-29"
-  },
-  "ECLI:NL:RVS:2026:6489": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:3406": {
-   "gem": [],
-   "datum": "2026-06-24"
+   "datum": "2021-04-28"
   }
  }
 }
