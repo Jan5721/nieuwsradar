@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "31-12-2026 05:34",
+ "bijgewerkt": "31-12-2026 05:53",
  "items": {
   "https://ditishelmond.nl/winkeldief-steelt-koffie-en-entrecote-en-vlucht-via-station-brouwhuis/": {
    "titel": "Winkeldief steelt koffie en entrecote en vlucht via station Brouwhuis",
@@ -5481,23 +5481,6 @@
    "prio": true,
    "tijd": "29-12 21:19"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291226210941a2helmondrit156091": {
-   "titel": "A2 Helmond Rit: 156091",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291226210941a2helmondrit156091",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-29T21:09:41+01:00",
-   "eerst_gezien": "2026-12-29T20:10:05.460515+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-12 21:09"
-  },
   "https://112brabant.nl/2026/12/30/auto-belandt-op-zijn-zij-door-vermoedelijke-aquaplaning/": {
    "titel": "Auto belandt op zijn zij door vermoedelijke aquaplaning",
    "link": "https://112brabant.nl/2026/12/30/auto-belandt-op-zijn-zij-door-vermoedelijke-aquaplaning/",
@@ -5565,6 +5548,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#291226210941a2helmondrit156091": {
+   "titel": "A2 Helmond Rit: 156091",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291226210941a2helmondrit156091",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-29T21:09:41+01:00",
+   "eerst_gezien": "2026-12-29T20:10:05.460515+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "29-12 21:09"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#291226204441a1deurnerit156085": {
    "titel": "A1 Deurne Rit: 156085",
@@ -14468,7 +14468,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 42,
+   "aantal": 41,
    "fout": ""
   },
   "112Brabant": {
@@ -18252,13 +18252,21 @@
    "gem": [],
    "datum": "2023-02-15"
   },
-  "ECLI:NL:RVS:2026:4434": {
+  "ECLI:NL:RVS:2023:1367": {
    "gem": [],
-   "datum": "2026-07-29"
+   "datum": "2023-04-05"
   },
-  "ECLI:NL:RVS:2026:855": {
+  "ECLI:NL:RVS:2025:764": {
    "gem": [],
-   "datum": "2026-02-16"
+   "datum": "2025-02-26"
+  },
+  "ECLI:NL:RVS:2025:3096": {
+   "gem": [],
+   "datum": "2025-07-09"
+  },
+  "ECLI:NL:RVS:2010:BO8251": {
+   "gem": [],
+   "datum": "2010-12-22"
   },
   "ECLI:NL:RVS:2006:AV2229": {
    "gem": [],
@@ -18272,6 +18280,10 @@
    "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
    "datum": "2006-11-15"
   },
+  "ECLI:NL:RVS:2006:AU9815": {
+   "gem": [],
+   "datum": "2006-01-18"
+  },
   "ECLI:NL:RVS:2006:AZ4270": {
    "gem": [],
    "datum": "2006-12-13"
@@ -18279,10 +18291,6 @@
   "ECLI:NL:RVS:2006:AZ5176": {
    "gem": [],
    "datum": "2006-12-27"
-  },
-  "ECLI:NL:RVS:2006:AY8939": {
-   "gem": [],
-   "datum": "2006-09-27"
   }
  }
 }
