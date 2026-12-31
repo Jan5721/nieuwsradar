@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "31-12-2026 21:13",
+ "bijgewerkt": "31-12-2026 21:32",
  "items": {
   "https://ditishelmond.nl/burgemeester-sjoerd-potters-wijst-veiligheidsrisicogebied-aan-rond-vinkenlaan-in-helmond-noord/": {
    "titel": "Burgemeester Sjoerd Potters wijst veiligheidsrisicogebied aan rond Vinkenlaan in Helmond-Noord",
@@ -5190,7 +5190,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "31-12 20:54"
@@ -5207,7 +5207,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "31-12 20:52"
@@ -8000,23 +8000,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "30-12 01:30"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291226211956a1helmondrit156097": {
-   "titel": "A1 Helmond Rit: 156097",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291226211956a1helmondrit156097",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-29T21:19:56+01:00",
-   "eerst_gezien": "2026-12-29T20:29:40.899866+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "29-12 21:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109050804/de-helmondse-pfas-kaart-232-plekken-waar-pfas-kan-zitten-al-lijkt-het-risico-uiterst-klein.html": {
    "titel": "De Helmondse pfas-kaart: 232 plekken waar pfas kán zitten, al lijkt het risico uiterst klein",
@@ -18650,37 +18633,17 @@
    "gem": [],
    "datum": "2022-04-14"
   },
-  "ECLI:NL:RVS:2022:1440": {
-   "gem": [],
-   "datum": "2022-05-18"
-  },
-  "ECLI:NL:RVS:2023:579": {
-   "gem": [],
-   "datum": "2023-02-15"
-  },
   "ECLI:NL:RVS:2023:1367": {
    "gem": [],
    "datum": "2023-04-05"
   },
-  "ECLI:NL:RVS:2024:3420": {
+  "ECLI:NL:RVS:2025:764": {
    "gem": [],
-   "datum": "2024-08-21"
+   "datum": "2025-02-26"
   },
-  "ECLI:NL:RVS:2026:4434": {
+  "ECLI:NL:RVS:2023:981": {
    "gem": [],
-   "datum": "2026-07-29"
-  },
-  "ECLI:NL:RVS:2026:855": {
-   "gem": [],
-   "datum": "2026-02-16"
-  },
-  "ECLI:NL:RVS:2006:AY8514": {
-   "gem": [],
-   "datum": "2006-09-20"
-  },
-  "ECLI:NL:RVS:2006:AZ2778": {
-   "gem": [],
-   "datum": "2006-11-22"
+   "datum": "2023-03-13"
   },
   "ECLI:NL:RVS:2006:AZ2249": {
    "gem": [
@@ -18689,6 +18652,82 @@
    "titel": "Bij besluit van 14 maart 2006 heeft verweerder aan [vergunninghouder] een vergunning als bedoeld in artikel 8.4, eerste lid, van de Wet milieubeheer verleend voor een nertsenhouderij, gelegen op het …",
    "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
    "datum": "2006-11-15"
+  },
+  "ECLI:NL:RVS:2006:AY8928": {
+   "gem": [],
+   "datum": "2006-09-27"
+  },
+  "ECLI:NL:RVS:2006:AZ0352": {
+   "gem": [],
+   "datum": "2006-10-18"
+  },
+  "ECLI:NL:RVS:2005:AU0427": {
+   "gem": [],
+   "datum": "2005-08-03"
+  },
+  "ECLI:NL:RVS:2005:AU3369": {
+   "gem": [],
+   "datum": "2005-09-28"
+  },
+  "ECLI:NL:RVS:2005:AT7992": {
+   "gem": [],
+   "datum": "2005-06-22"
+  },
+  "ECLI:NL:RVS:2005:AU7564": {
+   "gem": [],
+   "datum": "2005-12-07"
+  },
+  "ECLI:NL:RVS:2007:BC1391": {
+   "gem": [],
+   "datum": "2007-12-21"
+  },
+  "ECLI:NL:RVS:2007:BA1122": {
+   "gem": [],
+   "datum": "2007-03-21"
+  },
+  "ECLI:NL:RVS:2008:BC7643": {
+   "gem": [],
+   "datum": "2008-03-26"
+  },
+  "ECLI:NL:RVS:2009:BJ6636": {
+   "gem": [],
+   "datum": "2009-09-02"
+  },
+  "ECLI:NL:RVS:2021:1118": {
+   "gem": [],
+   "datum": "2021-05-26"
+  },
+  "ECLI:NL:RVS:2026:3798": {
+   "gem": [],
+   "datum": "2026-07-01"
+  },
+  "ECLI:NL:RVS:2026:2570": {
+   "gem": [],
+   "datum": "2026-05-06"
+  },
+  "ECLI:NL:RVS:2026:6363": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6418": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6494": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:4280": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:6500": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:6096": {
+   "gem": [],
+   "datum": "2026-10-14"
   }
  }
 }
