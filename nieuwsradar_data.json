@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "31-12-2026 14:48",
+ "bijgewerkt": "31-12-2026 15:07",
  "items": {
   "https://ditishelmond.nl/fotos-helmonds-college-bezoekt-wijken-tijdens-heel-helmond-uit-zijn-oliebol/": {
    "titel": "[FOTO’s] Helmonds college bezoekt wijken tijdens ‘Heel Helmond uit zijn (olie)bol’",
@@ -441,7 +441,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "31-12 12:43"
@@ -858,6 +858,26 @@
    "prio": false,
    "tijd": "27-12 14:56"
   },
+  "https://siris.nl/nieuws/artikel/dansschool-hellendoorn-opent-dansvloer-voor-iedere-dansliefhebber-op-tweede-dag-van-het-nieuwe-jaar": {
+   "titel": "Dansschool Hellendoorn opent dansvloer voor iedere dansliefhebber op tweede dag van het nieuwe jaar",
+   "link": "https://siris.nl/nieuws/artikel/dansschool-hellendoorn-opent-dansvloer-voor-iedere-dansliefhebber-op-tweede-dag-van-het-nieuwe-jaar",
+   "tekst": "",
+   "datum": "2026-12-31T14:02:00+00:00",
+   "eerst_gezien": "2026-12-31T14:03:44.561171+00:00",
+   "bron": "Siris",
+   "gemeenten": [
+    "Asten",
+    "Someren"
+   ],
+   "soort": "omroep Siris",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "datum_bron": true,
+   "datum_pogingen": 1,
+   "tijd": "31-12 15:02"
+  },
   "https://siris.nl/nieuws/artikel/jeu-de-boulesclub-dn-end-sluit-jaar-groots-af": {
    "titel": "Jeu de Boulesclub D'n End sluit jaar groots af",
    "link": "https://siris.nl/nieuws/artikel/jeu-de-boulesclub-dn-end-sluit-jaar-groots-af",
@@ -871,7 +891,7 @@
    ],
    "soort": "omroep Siris",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "datum_bron": true,
@@ -1311,26 +1331,6 @@
    "datum_pogingen": 1,
    "tijd": "27-12 21:00"
   },
-  "https://siris.nl/nieuws/artikel/wandelaars-kunnen-in-nationaal-park-de-peel-nog-verschillende-keren-terecht-om-het-jaar-actief-af-te-sluiten": {
-   "titel": "Wandelaars kunnen in Nationaal Park de Peel nog verschillende keren terecht om het jaar actief af te sluiten",
-   "link": "https://siris.nl/nieuws/artikel/wandelaars-kunnen-in-nationaal-park-de-peel-nog-verschillende-keren-terecht-om-het-jaar-actief-af-te-sluiten",
-   "tekst": "",
-   "datum": "2026-12-25T17:00:00+00:00",
-   "eerst_gezien": "2026-12-25T17:11:20.838542+00:00",
-   "bron": "Siris",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "omroep Siris",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "datum_bron": true,
-   "datum_pogingen": 1,
-   "tijd": "25-12 18:00"
-  },
   "https://siris.nl/nieuws/artikel/kv-odc-sluit-jaar-af-met-oliebollenactie": {
    "titel": "KV ODC sluit jaar af met oliebollenactie",
    "link": "https://siris.nl/nieuws/artikel/kv-odc-sluit-jaar-af-met-oliebollenactie",
@@ -1606,23 +1606,6 @@
    "prio": false,
    "tijd": "24-12 15:49"
   },
-  "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65325/de-pottenbakkers-steunen-basisschool-de-zeilberg-met-olieboll": {
-   "titel": "De Pottenbakkers steunen Basisschool De Zeilberg met oliebollenactie",
-   "link": "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65325/de-pottenbakkers-steunen-basisschool-de-zeilberg-met-olieboll",
-   "tekst": "ZEILBERG - Carnavalsstichting De Pottenbakkers doneert voor iedere verkochte oliebol 20 cent aan Basisschool De Zeilberg. De opbrengst van de jaarlijkse oliebollenactie krijgt daarmee dit jaar een extra bestemming. De school werd op 20 november getroffen door een grote brand, …",
-   "datum": "2026-12-24T15:00:00+01:00",
-   "eerst_gezien": "2026-12-24T14:09:12.774007+00:00",
-   "bron": "Weekblad voor Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "lokale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-12 15:00"
-  },
   "https://www.peelbelangonline.nl/nieuws/sport/65507/jaspercross-in-de-polderse-bossen": {
    "titel": "Jaspercross in de Polderse bossen",
    "link": "https://www.peelbelangonline.nl/nieuws/sport/65507/jaspercross-in-de-polderse-bossen",
@@ -1657,6 +1640,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "25-12 15:38"
+  },
+  "https://www.ed.nl/helmond/van-3000-vuurwerkpakketten-naar-31-verbod-pakt-desastreus-uit-voor-jan-el-blanco-de-wit~a413c9d2/": {
+   "titel": "Van 3000 vuurwerkpakketten naar 31: verbod pakt desastreus uit voor Jan ‘El Blanco’ de Wit",
+   "link": "https://www.ed.nl/helmond/van-3000-vuurwerkpakketten-naar-31-verbod-pakt-desastreus-uit-voor-jan-el-blanco-de-wit~a413c9d2/",
+   "tekst": "Waar veel mensen donderdagnacht tijdens de jaarwisseling plezier maken, geldt dat niet voor de Helmondse vuurwerkhandelaar Jan (‘El Blanco’) de Wit. Hij heeft slapeloze nachten door het vuurwerkverbod. „Ik sta straks met buikpijn buiten.”",
+   "datum": "2026-12-31T14:00:24+00:00",
+   "eerst_gezien": "2026-12-31T14:03:44.561171+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "31-12 15:00"
   },
   "https://www.ed.nl/helmond/politieverslaggever-max-steenberghe-wilde-naar-huis-maar-toen-ging-zijn-pieper-voor-de-grootste-brand-in-zijn-loopbaan~a2927e6e/": {
    "titel": "Politieverslaggever Max Steenberghe wilde naar huis, maar toen ging zijn pieper voor de grootste brand in zijn loopbaan",
@@ -3256,6 +3256,23 @@
    "prio": false,
    "tijd": "24-12 17:25"
   },
+  "https://www.helmond.nl/1/nieuws/2026/december/mogelijk-datalek-bij-leverancier-van-sollicitatiesysteem": {
+   "titel": "Mogelijk datalek bij leverancier van sollicitatiesysteem",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/mogelijk-datalek-bij-leverancier-van-sollicitatiesysteem",
+   "tekst": "Gemeente Helmond heeft van leverancier Ubeeo bericht ontvangen over een digitale aanval op het online recruitmentplatform. Dit platform gebruiken wij voor sollicitaties en jobalerts (e-mails over nieuwe vacatures). Ook andere gemeenten en organisaties maken gebruik van dit …",
+   "datum": "2026-12-31T14:03:44.561171+00:00",
+   "eerst_gezien": "2026-12-31T14:03:44.561171+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "31-12 15:03"
+  },
   "https://www.helmond.nl/1/nieuws/2026/december/burgemeester-wijst-veiligheidsrisicogebied-aan-in-helmond-noord": {
    "titel": "Burgemeester wijst veiligheidsrisicogebied aan in Helmond Noord",
    "link": "https://www.helmond.nl/1/nieuws/2026/december/burgemeester-wijst-veiligheidsrisicogebied-aan-in-helmond-noord",
@@ -3557,7 +3574,7 @@
    ],
    "soort": "bekendmaking",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "31-12 01:00"
@@ -4513,6 +4530,71 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/109053789/zeven-brabantse-bedrijven-failliet-maaltijdmaker-gaat-voor-het-tweede-jaar-op-rij-bankroet.html": {
+   "titel": "Zeven Brabantse bedrijven failliet, maaltijdmaker gaat voor het tweede jaar op rij bankroet",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109053789/zeven-brabantse-bedrijven-failliet-maaltijdmaker-gaat-voor-het-tweede-jaar-op-rij-bankroet.html",
+   "tekst": "",
+   "datum": "2026-12-31T14:01:05+00:00",
+   "eerst_gezien": "2026-12-31T14:03:44.561171+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "31-12 15:01"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109053788/van-3000-vuurwerkpakketten-naar-31-verbod-pakt-desastreus-uit-voor-jan-el-blanco-de-wit.html": {
+   "titel": "Van 3000 vuurwerkpakketten naar 31: verbod pakt desastreus uit voor Jan `El Blanco` de Wit",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109053788/van-3000-vuurwerkpakketten-naar-31-verbod-pakt-desastreus-uit-voor-jan-el-blanco-de-wit.html",
+   "tekst": "",
+   "datum": "2026-12-31T14:01:05+00:00",
+   "eerst_gezien": "2026-12-31T14:03:44.561171+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109053776/burgemeester-wijst-veiligheidsrisicogebied-aan-in-helmond-noord.html": {
+   "titel": "Burgemeester wijst veiligheidsrisicogebied aan in Helmond Noord",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109053776/burgemeester-wijst-veiligheidsrisicogebied-aan-in-helmond-noord.html",
+   "tekst": "Vanaf 31 december 12.30 uur tot 1 januari 01.30 uur heeft de burgemeester van Helmond een veiligheidsrisicogebied aangewezen in en rondom...",
+   "datum": "2026-12-31T13:58:09+00:00",
+   "eerst_gezien": "2026-12-31T14:03:44.561171+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109053743/zeven-brabantse-bedrijven-failliet-maaltijdmaker-gaat-voor-het-tweede-jaar-op-rij-bankroet.html": {
+   "titel": "Zeven Brabantse bedrijven failliet, maaltijdmaker gaat voor het tweede jaar op rij bankroet",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109053743/zeven-brabantse-bedrijven-failliet-maaltijdmaker-gaat-voor-het-tweede-jaar-op-rij-bankroet.html",
+   "tekst": "",
+   "datum": "2026-12-31T13:55:05+00:00",
+   "eerst_gezien": "2026-12-31T14:03:44.561171+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/109053582/live-oud-en-nieuw-ernstig-vuurwerkongeluk-in-drenthe-kans-op-onweer-vanavond-drukte-bij-oliebollenkramen.html": {
    "titel": "LIVE OUD EN NIEUW | Ernstig vuurwerkongeluk in Drenthe • Kans op onweer vanavond • Drukte bij oliebollenkramen",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109053582/live-oud-en-nieuw-ernstig-vuurwerkongeluk-in-drenthe-kans-op-onweer-vanavond-drukte-bij-oliebollenkramen.html",
@@ -4699,72 +4781,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "31-12 11:13"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109052132/landal-heeft-bospark-t-wolfsven-in-mierlo-verkocht.html": {
-   "titel": "Landal heeft Bospark `t Wolfsven in Mierlo verkocht",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109052132/landal-heeft-bospark-t-wolfsven-in-mierlo-verkocht.html",
-   "tekst": "",
-   "datum": "2026-12-31T09:49:07+00:00",
-   "eerst_gezien": "2026-12-31T10:14:12.734856+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "31-12 10:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109052130/politieverslaggever-max-steenberghe-wilde-naar-huis-maar-toen-ging-zijn-pieper-voor-de-grootste-brand-in-zijn-loopbaan.html": {
-   "titel": "Politieverslaggever Max Steenberghe wilde naar huis, maar toen ging zijn pieper voor de grootste brand in zijn loopbaan",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109052130/politieverslaggever-max-steenberghe-wilde-naar-huis-maar-toen-ging-zijn-pieper-voor-de-grootste-brand-in-zijn-loopbaan.html",
-   "tekst": "",
-   "datum": "2026-12-31T09:49:07+00:00",
-   "eerst_gezien": "2026-12-31T10:14:12.734856+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109052035/landal-heeft-bospark-t-wolfsven-in-mierlo-verkocht.html": {
-   "titel": "Landal heeft Bospark `t Wolfsven in Mierlo verkocht",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109052035/landal-heeft-bospark-t-wolfsven-in-mierlo-verkocht.html",
-   "tekst": "",
-   "datum": "2026-12-31T09:31:03+00:00",
-   "eerst_gezien": "2026-12-31T09:35:44.842551+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109052012/live-oud-en-nieuw-voor-het-eerst-oudjaar-zonder-vuurwerk-al-knijpen-veel-gemeenten-oogje-dicht-eerste-oliebollen-in-het-vet.html": {
-   "titel": "LIVE OUD EN NIEUW | Voor het eerst oudjaar zonder vuurwerk, al knijpen veel gemeenten oogje dicht • Eerste oliebollen in het vet",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109052012/live-oud-en-nieuw-voor-het-eerst-oudjaar-zonder-vuurwerk-al-knijpen-veel-gemeenten-oogje-dicht-eerste-oliebollen-in-het-vet.html",
-   "tekst": "",
-   "datum": "2026-12-31T09:25:12+00:00",
-   "eerst_gezien": "2026-12-31T09:35:44.842551+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "31-12 10:25"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109043999/inwoners-uit-de-peelregio-stemmen-opvallend-vaak-op-het-dorp-voor-de-top-2000.html": {
    "titel": "Inwoners uit de Peelregio stemmen opvallend vaak op ‘Het Dorp’ voor de Top 2000",
@@ -5905,6 +5921,92 @@
    "prio": false,
    "tijd": "23-12 01:00"
   },
+  "https://siris.nl/nieuws/artikel/wandelaars-kunnen-in-nationaal-park-de-peel-nog-verschillende-keren-terecht-om-het-jaar-actief-af-te-sluiten": {
+   "titel": "Wandelaars kunnen in Nationaal Park de Peel nog verschillende keren terecht om het jaar actief af te sluiten",
+   "link": "https://siris.nl/nieuws/artikel/wandelaars-kunnen-in-nationaal-park-de-peel-nog-verschillende-keren-terecht-om-het-jaar-actief-af-te-sluiten",
+   "tekst": "",
+   "datum": "2026-12-25T17:00:00+00:00",
+   "eerst_gezien": "2026-12-25T17:11:20.838542+00:00",
+   "bron": "Siris",
+   "gemeenten": [
+    "Asten",
+    "Someren"
+   ],
+   "soort": "omroep Siris",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "datum_bron": true,
+   "datum_pogingen": 1,
+   "tijd": "25-12 18:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109052132/landal-heeft-bospark-t-wolfsven-in-mierlo-verkocht.html": {
+   "titel": "Landal heeft Bospark `t Wolfsven in Mierlo verkocht",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109052132/landal-heeft-bospark-t-wolfsven-in-mierlo-verkocht.html",
+   "tekst": "",
+   "datum": "2026-12-31T09:49:07+00:00",
+   "eerst_gezien": "2026-12-31T10:14:12.734856+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "31-12 10:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109052130/politieverslaggever-max-steenberghe-wilde-naar-huis-maar-toen-ging-zijn-pieper-voor-de-grootste-brand-in-zijn-loopbaan.html": {
+   "titel": "Politieverslaggever Max Steenberghe wilde naar huis, maar toen ging zijn pieper voor de grootste brand in zijn loopbaan",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109052130/politieverslaggever-max-steenberghe-wilde-naar-huis-maar-toen-ging-zijn-pieper-voor-de-grootste-brand-in-zijn-loopbaan.html",
+   "tekst": "",
+   "datum": "2026-12-31T09:49:07+00:00",
+   "eerst_gezien": "2026-12-31T10:14:12.734856+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109052035/landal-heeft-bospark-t-wolfsven-in-mierlo-verkocht.html": {
+   "titel": "Landal heeft Bospark `t Wolfsven in Mierlo verkocht",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109052035/landal-heeft-bospark-t-wolfsven-in-mierlo-verkocht.html",
+   "tekst": "",
+   "datum": "2026-12-31T09:31:03+00:00",
+   "eerst_gezien": "2026-12-31T09:35:44.842551+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109052012/live-oud-en-nieuw-voor-het-eerst-oudjaar-zonder-vuurwerk-al-knijpen-veel-gemeenten-oogje-dicht-eerste-oliebollen-in-het-vet.html": {
+   "titel": "LIVE OUD EN NIEUW | Voor het eerst oudjaar zonder vuurwerk, al knijpen veel gemeenten oogje dicht • Eerste oliebollen in het vet",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109052012/live-oud-en-nieuw-voor-het-eerst-oudjaar-zonder-vuurwerk-al-knijpen-veel-gemeenten-oogje-dicht-eerste-oliebollen-in-het-vet.html",
+   "tekst": "",
+   "datum": "2026-12-31T09:25:12+00:00",
+   "eerst_gezien": "2026-12-31T09:35:44.842551+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "31-12 10:25"
+  },
   "https://dmgdeurne.nl/djs-van-dmg-zorgen-voor-vuurwerk-op-de-radio-met-twaalf-uur-durende-marathonuitzending/": {
    "titel": "Dj’s van DMG zorgen voor ‘vuurwerk’ op de radio met twaalf uur durende marathonuitzending",
    "link": "https://dmgdeurne.nl/djs-van-dmg-zorgen-voor-vuurwerk-op-de-radio-met-twaalf-uur-durende-marathonuitzending/",
@@ -6458,23 +6560,6 @@
    "prio": false,
    "tijd": "29-12 15:01"
   },
-  "https://www.omroepbrabant.nl/nieuws/6039577/deurne-houdt-nieuwjaarsmoment-bij-het-ijsfestijn": {
-   "titel": "Deurne houdt nieuwjaarsmoment bij het IJsfestijn",
-   "link": "https://www.omroepbrabant.nl/nieuws/6039577/deurne-houdt-nieuwjaarsmoment-bij-het-ijsfestijn",
-   "tekst": "17 december 2026 De gemeente Deurne houdt op vrijdag 1 januari een nieuwjaarsmoment in het horecapaviljoen van het IJsfestijn. Het vervangt de traditionele nieuwjaarsreceptie.",
-   "datum": "2026-12-24T13:50:03.986287+00:00",
-   "eerst_gezien": "2026-12-24T13:50:03.986287+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-12 14:50"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/109048341/15-jaar-na-verwoestende-brand-het-speelhuis-het-was-een-inferno-binnen.html": {
    "titel": "15 jaar na verwoestende brand Het Speelhuis: ´Het was een inferno binnen´",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109048341/15-jaar-na-verwoestende-brand-het-speelhuis-het-was-een-inferno-binnen.html",
@@ -6659,23 +6744,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "28-12 09:35"
-  },
-  "https://www.omroepbrabant.nl/nieuws/6039578/onderhoud-aan-twee-monumenten-op-markt-in-deurne-begint-in-januari": {
-   "titel": "Onderhoud aan twee monumenten op Markt in Deurne begint in januari",
-   "link": "https://www.omroepbrabant.nl/nieuws/6039578/onderhoud-aan-twee-monumenten-op-markt-in-deurne-begint-in-januari",
-   "tekst": "17 december 2026 De gemeente Deurne begint naar verwachting op 4 januari 2027 met groot onderhoud aan twee monumentale gebouwen op de Markt. Het gaat om het historische raadhuis van het Huis voor de samenleving en het voormalige …",
-   "datum": "2026-12-24T13:50:03.986287+00:00",
-   "eerst_gezien": "2026-12-24T13:50:03.986287+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-12 14:50"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109024504/kerstmagie-bij-crescendos-charlie-and-the-chocolate-factory.html": {
    "titel": "Kerstmagie bij Crescendo`s Charlie and the Chocolate Factory",
@@ -14827,23 +14895,6 @@
    "prio": false,
    "tijd": "24-12 15:19"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/109004694/jan-snel-spreekt-in-helmond-over-spinoza-bij-kunstlokaal42.html": {
-   "titel": "Jan Snel spreekt in Helmond over Spinoza bij Kunstlokaal42",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109004694/jan-snel-spreekt-in-helmond-over-spinoza-bij-kunstlokaal42.html",
-   "tekst": "",
-   "datum": "2026-12-24T13:49:09+00:00",
-   "eerst_gezien": "2026-12-24T13:50:03.986287+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "24-12 14:49"
-  },
   "https://www.ed.nl/helmond/kippenvel-in-de-arena-applaus-in-ahoy-en-nu-in-the-voice-kids-deze-oekraiense-tiener-is-niet-te-stoppen~a9dded18/": {
    "titel": "Kippenvel in de Arena, applaus in Ahoy en nu in ‘The Voice Kids’: deze Oekraïense tiener is niet te stoppen",
    "link": "https://www.ed.nl/helmond/kippenvel-in-de-arena-applaus-in-ahoy-en-nu-in-the-voice-kids-deze-oekraiense-tiener-is-niet-te-stoppen~a9dded18/",
@@ -14897,7 +14948,7 @@
   },
   "Weekblad voor Deurne": {
    "ok": true,
-   "aantal": 16,
+   "aantal": 15,
    "fout": ""
   },
   "Peelbelang": {
@@ -14907,7 +14958,7 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 13,
    "fout": ""
   },
   "ED Deurne": {
@@ -14952,7 +15003,7 @@
   },
   "Gemeente Helmond": {
    "ok": true,
-   "aantal": 2,
+   "aantal": 3,
    "fout": ""
   },
   "Gemeente Deurne": {
@@ -18760,14 +18811,6 @@
    "gem": [],
    "datum": "2026-07-17"
   },
-  "ECLI:NL:RVS:2026:5232": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:7541": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
   "ECLI:NL:RVS:2021:953": {
    "gem": [],
    "datum": "2021-05-04"
@@ -18776,41 +18819,101 @@
    "gem": [],
    "datum": "2021-07-07"
   },
-  "ECLI:NL:RVS:2026:4744": {
-   "gem": [],
-   "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2020:738": {
-   "gem": [],
-   "datum": "2020-03-11"
-  },
   "ECLI:NL:RVS:2022:1109": {
    "gem": [],
    "datum": "2022-04-14"
-  },
-  "ECLI:NL:RVS:2022:1440": {
-   "gem": [],
-   "datum": "2022-05-18"
   },
   "ECLI:NL:RVS:2023:579": {
    "gem": [],
    "datum": "2023-02-15"
   },
-  "ECLI:NL:RVS:2023:1367": {
+  "ECLI:NL:RVS:2025:3096": {
    "gem": [],
-   "datum": "2023-04-05"
+   "datum": "2025-07-09"
   },
-  "ECLI:NL:RVS:2023:2590": {
+  "ECLI:NL:RVS:2026:855": {
    "gem": [],
-   "datum": "2023-07-05"
+   "datum": "2026-02-16"
   },
-  "ECLI:NL:RVS:2024:3420": {
+  "ECLI:NL:RVS:2006:AY8514": {
    "gem": [],
-   "datum": "2024-08-21"
+   "datum": "2006-09-20"
   },
-  "ECLI:NL:RVS:2025:764": {
+  "ECLI:NL:RVS:2006:AY8928": {
    "gem": [],
-   "datum": "2025-02-26"
+   "datum": "2006-09-27"
+  },
+  "ECLI:NL:RVS:2006:AZ5176": {
+   "gem": [],
+   "datum": "2006-12-27"
+  },
+  "ECLI:NL:RVS:2006:AY9851": {
+   "gem": [],
+   "datum": "2006-10-11"
+  },
+  "ECLI:NL:RVS:2005:AS5518": {
+   "gem": [],
+   "datum": "2005-02-09"
+  },
+  "ECLI:NL:RVS:2005:AS3179": {
+   "gem": [],
+   "datum": "2005-01-19"
+  },
+  "ECLI:NL:RVS:2005:AU7190": {
+   "gem": [],
+   "datum": "2005-11-30"
+  },
+  "ECLI:NL:RVS:2005:AU5830": {
+   "gem": [],
+   "datum": "2005-11-01"
+  },
+  "ECLI:NL:RVS:2005:AU7960": {
+   "gem": [],
+   "datum": "2005-12-14"
+  },
+  "ECLI:NL:RVS:2007:BB0364": {
+   "gem": [],
+   "datum": "2007-07-25"
+  },
+  "ECLI:NL:RVS:2007:BA4148": {
+   "gem": [],
+   "datum": "2007-05-02"
+  },
+  "ECLI:NL:RVS:2007:BA0065": {
+   "gem": [],
+   "datum": "2007-03-07"
+  },
+  "ECLI:NL:RVS:2007:BB9494": {
+   "gem": [],
+   "datum": "2007-12-05"
+  },
+  "ECLI:NL:RVS:2009:BH3954": {
+   "gem": [],
+   "datum": "2009-02-25"
+  },
+  "ECLI:NL:RVS:2026:3798": {
+   "gem": [],
+   "datum": "2026-07-01"
+  },
+  "ECLI:NL:RVS:2026:6452": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6453": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6299": {
+   "gem": [],
+   "datum": "2026-10-29"
+  },
+  "ECLI:NL:RVS:2026:6489": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:3406": {
+   "gem": [],
+   "datum": "2026-06-24"
   }
  }
 }
