@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "31-12-2026 22:32",
+ "bijgewerkt": "31-12-2026 22:51",
  "items": {
   "https://ditishelmond.nl/burgemeester-sjoerd-potters-wijst-veiligheidsrisicogebied-aan-rond-vinkenlaan-in-helmond-noord/": {
    "titel": "Burgemeester Sjoerd Potters wijst veiligheidsrisicogebied aan rond Vinkenlaan in Helmond-Noord",
@@ -5161,6 +5161,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226223835a2helmondrit156985": {
+   "titel": "A2 Helmond Rit: 156985",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226223835a2helmondrit156985",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-31T22:38:35+01:00",
+   "eerst_gezien": "2026-12-31T21:47:53.616833+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "31-12 22:38"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#311226205427a2deurnerit156967": {
    "titel": "A2 Deurne Rit: 156967",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226205427a2deurnerit156967",
@@ -5552,23 +5569,6 @@
    "prio": false,
    "tijd": "31-12 08:56"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226084255a2helmondrit156680": {
-   "titel": "A2 Helmond Rit: 156680",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226084255a2helmondrit156680",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-31T08:42:55+01:00",
-   "eerst_gezien": "2026-12-31T07:43:02.795958+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "31-12 08:42"
-  },
   "https://112brabant.nl/2026/12/31/ondergrondse-afvalcontainer-vermoedelijk-in-brand-geraakt-door-vuurwerk/": {
    "titel": "Ondergrondse afvalcontainer vermoedelijk in brand geraakt door vuurwerk",
    "link": "https://112brabant.nl/2026/12/31/ondergrondse-afvalcontainer-vermoedelijk-in-brand-geraakt-door-vuurwerk/",
@@ -5619,6 +5619,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226084255a2helmondrit156680": {
+   "titel": "A2 Helmond Rit: 156680",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226084255a2helmondrit156680",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
+   "datum": "2026-12-31T08:42:55+01:00",
+   "eerst_gezien": "2026-12-31T07:43:02.795958+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "31-12 08:42"
   },
   "https://www.ed.nl/deurne/ook-een-grote-brand-hield-de-betonfamilie-niet-tegen-maar-nu-is-het-echt-klaar-in-neerkant~a1f78f60/": {
    "titel": "Ook een grote brand hield de betonfamilie niet tegen, maar nu is het echt klaar in Neerkant",
@@ -18622,6 +18639,18 @@
    "gem": [],
    "datum": "2026-07-17"
   },
+  "ECLI:NL:RVS:2026:5232": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
+  "ECLI:NL:RVS:2026:7541": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2021:953": {
+   "gem": [],
+   "datum": "2021-05-04"
+  },
   "ECLI:NL:RVS:2021:1468": {
    "gem": [],
    "datum": "2021-07-07"
@@ -18630,97 +18659,53 @@
    "gem": [],
    "datum": "2026-08-12"
   },
+  "ECLI:NL:RVS:2020:738": {
+   "gem": [],
+   "datum": "2020-03-11"
+  },
+  "ECLI:NL:RVS:2022:1109": {
+   "gem": [],
+   "datum": "2022-04-14"
+  },
+  "ECLI:NL:RVS:2022:1440": {
+   "gem": [],
+   "datum": "2022-05-18"
+  },
+  "ECLI:NL:RVS:2023:579": {
+   "gem": [],
+   "datum": "2023-02-15"
+  },
+  "ECLI:NL:RVS:2023:1367": {
+   "gem": [],
+   "datum": "2023-04-05"
+  },
+  "ECLI:NL:RVS:2023:2590": {
+   "gem": [],
+   "datum": "2023-07-05"
+  },
   "ECLI:NL:RVS:2024:3420": {
    "gem": [],
    "datum": "2024-08-21"
   },
-  "ECLI:NL:RVS:2026:4434": {
+  "ECLI:NL:RVS:2025:764": {
    "gem": [],
-   "datum": "2026-07-29"
+   "datum": "2025-02-26"
   },
-  "ECLI:NL:RVS:2026:855": {
+  "ECLI:NL:RVS:2025:3096": {
    "gem": [],
-   "datum": "2026-02-16"
+   "datum": "2025-07-09"
   },
-  "ECLI:NL:RVS:2006:AV2229": {
+  "ECLI:NL:RVS:2023:981": {
    "gem": [],
-   "datum": "2006-02-22"
+   "datum": "2023-03-13"
   },
-  "ECLI:NL:RVS:2006:AY8939": {
-   "gem": [],
-   "datum": "2006-09-27"
-  },
-  "ECLI:NL:RVS:2006:AZ2242": {
-   "gem": [],
-   "datum": "2006-11-07"
-  },
-  "ECLI:NL:RVS:2006:AV3846": {
+  "ECLI:NL:RVS:2006:AZ2249": {
    "gem": [
-    "Asten"
+    "Deurne"
    ],
-   "titel": "Bij besluit van 20 december 2004 heeft verweerder aan appellanten een last onder dwangsom opgelegd wegens het in werking hebben van een veehouderij op het perceel [locatie] te [plaats], gemeente …",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AV3846",
-   "datum": "2006-03-08"
-  },
-  "ECLI:NL:RVS:2005:AT7993": {
-   "gem": [],
-   "datum": "2005-06-22"
-  },
-  "ECLI:NL:RVS:2005:AU0767": {
-   "gem": [],
-   "datum": "2005-08-10"
-  },
-  "ECLI:NL:RVS:2007:BC1391": {
-   "gem": [],
-   "datum": "2007-12-21"
-  },
-  "ECLI:NL:RVS:2007:BB9960": {
-   "gem": [],
-   "datum": "2007-12-12"
-  },
-  "ECLI:NL:RVS:2003:AF4973": {
-   "gem": [],
-   "datum": "2003-02-26"
-  },
-  "ECLI:NL:RVS:2009:BI4545": {
-   "gem": [],
-   "datum": "2009-05-20"
-  },
-  "ECLI:NL:RVS:2026:6322": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:3270": {
-   "gem": [],
-   "datum": "2026-06-02"
-  },
-  "ECLI:NL:RVS:2026:193": {
-   "gem": [],
-   "datum": "2026-01-14"
-  },
-  "ECLI:NL:RVS:2026:6490": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2026:1949": {
-   "gem": [],
-   "datum": "2026-04-08"
-  },
-  "ECLI:NL:RVS:2026:6079": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:5857": {
-   "gem": [],
-   "datum": "2026-10-07"
-  },
-  "ECLI:NL:RVS:2026:6065": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:6096": {
-   "gem": [],
-   "datum": "2026-10-14"
+   "titel": "Bij besluit van 14 maart 2006 heeft verweerder aan [vergunninghouder] een vergunning als bedoeld in artikel 8.4, eerste lid, van de Wet milieubeheer verleend voor een nertsenhouderij, gelegen op het …",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
+   "datum": "2006-11-15"
   }
  }
 }
