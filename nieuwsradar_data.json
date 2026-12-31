@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "31-12-2026 20:55",
+ "bijgewerkt": "31-12-2026 21:13",
  "items": {
   "https://ditishelmond.nl/burgemeester-sjoerd-potters-wijst-veiligheidsrisicogebied-aan-rond-vinkenlaan-in-helmond-noord/": {
    "titel": "Burgemeester Sjoerd Potters wijst veiligheidsrisicogebied aan rond Vinkenlaan in Helmond-Noord",
@@ -4475,7 +4475,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "31-12 20:49"
@@ -5178,6 +5178,40 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226205427a2deurnerit156967": {
+   "titel": "A2 Deurne Rit: 156967",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226205427a2deurnerit156967",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-31T20:54:27+01:00",
+   "eerst_gezien": "2026-12-31T20:10:42.095559+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "31-12 20:54"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226205223a2somerenrit156966": {
+   "titel": "A2 Someren Rit: 156966",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226205223a2somerenrit156966",
+   "tekst": "Ambulance 22-124 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-31T20:52:23+01:00",
+   "eerst_gezien": "2026-12-31T20:10:42.095559+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "31-12 20:52"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#311226204540a1helmondrit156964": {
    "titel": "A1 Helmond Rit: 156964",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226204540a1helmondrit156964",
@@ -5190,7 +5224,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "31-12 20:45"
@@ -5207,7 +5241,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "31-12 20:40"
@@ -5224,7 +5258,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "31-12 20:38"
@@ -5552,40 +5586,6 @@
    "prio": false,
    "tijd": "31-12 08:42"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226073236a2helmondrit156643": {
-   "titel": "A2 Helmond Rit: 156643",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226073236a2helmondrit156643",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-132)",
-   "datum": "2026-12-31T07:32:36+01:00",
-   "eerst_gezien": "2026-12-31T06:45:09.664988+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "31-12 07:32"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226073019a1helmondrit156641": {
-   "titel": "A1 Helmond Rit: 156641",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226073019a1helmondrit156641",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-31T07:30:19+01:00",
-   "eerst_gezien": "2026-12-31T06:45:09.664988+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": true,
-   "tijd": "31-12 07:30"
-  },
   "https://112brabant.nl/2026/12/31/ondergrondse-afvalcontainer-vermoedelijk-in-brand-geraakt-door-vuurwerk/": {
    "titel": "Ondergrondse afvalcontainer vermoedelijk in brand geraakt door vuurwerk",
    "link": "https://112brabant.nl/2026/12/31/ondergrondse-afvalcontainer-vermoedelijk-in-brand-geraakt-door-vuurwerk/",
@@ -5602,23 +5602,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "31-12 15:41"
-  },
-  "https://112brabant.nl/2026/12/30/auto-belandt-op-zijn-zij-door-vermoedelijke-aquaplaning/": {
-   "titel": "Auto belandt op zijn zij door vermoedelijke aquaplaning",
-   "link": "https://112brabant.nl/2026/12/30/auto-belandt-op-zijn-zij-door-vermoedelijke-aquaplaning/",
-   "tekst": "HELMOND – Een automobilist is op de Wolfsputtersbaan in Helmond vermoedelijk door aquaplaning met de auto op zijn zij beland. Aquaplaning ontstaat wanneer een auto over een laag water rijdt en de banden het contact met het wegdek verliezen, waardoor de bestuurder de controle …",
-   "datum": "2026-12-30T20:53:02+00:00",
-   "eerst_gezien": "2026-12-30T20:54:36.616219+00:00",
-   "bron": "112Brabant",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112-nieuws",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-12 21:53"
   },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655": {
    "titel": "Bij besluit van 10 augustus 2020 heeft het college van gedeputeerde staten van Noord-Brabant een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante], van 26 november …",
@@ -5653,6 +5636,57 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226073236a2helmondrit156643": {
+   "titel": "A2 Helmond Rit: 156643",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226073236a2helmondrit156643",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-132)",
+   "datum": "2026-12-31T07:32:36+01:00",
+   "eerst_gezien": "2026-12-31T06:45:09.664988+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "31-12 07:32"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226073019a1helmondrit156641": {
+   "titel": "A1 Helmond Rit: 156641",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226073019a1helmondrit156641",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-31T07:30:19+01:00",
+   "eerst_gezien": "2026-12-31T06:45:09.664988+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "31-12 07:30"
+  },
+  "https://112brabant.nl/2026/12/30/auto-belandt-op-zijn-zij-door-vermoedelijke-aquaplaning/": {
+   "titel": "Auto belandt op zijn zij door vermoedelijke aquaplaning",
+   "link": "https://112brabant.nl/2026/12/30/auto-belandt-op-zijn-zij-door-vermoedelijke-aquaplaning/",
+   "tekst": "HELMOND – Een automobilist is op de Wolfsputtersbaan in Helmond vermoedelijk door aquaplaning met de auto op zijn zij beland. Aquaplaning ontstaat wanneer een auto over een laag water rijdt en de banden het contact met het wegdek verliezen, waardoor de bestuurder de controle …",
+   "datum": "2026-12-30T20:53:02+00:00",
+   "eerst_gezien": "2026-12-30T20:54:36.616219+00:00",
+   "bron": "112Brabant",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112-nieuws",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-12 21:53"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109055488/live-oud-en-nieuw-regen-zet-streep-door-deel-van-show-in-tilburg-minder-geknal-in-helmond.html": {
    "titel": "LIVE OUD EN NIEUW | Regen zet streep door deel van show in Tilburg • Minder geknal in Helmond",
@@ -8015,23 +8049,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#291226210941a2helmondrit156091": {
-   "titel": "A2 Helmond Rit: 156091",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#291226210941a2helmondrit156091",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-29T21:09:41+01:00",
-   "eerst_gezien": "2026-12-29T20:10:05.460515+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "29-12 21:09"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109047360/auto-belandt-op-zijkant-in-helmond-vermoedelijk-door-aquaplaning.html": {
    "titel": "Auto belandt op zijkant in Helmond, vermoedelijk door aquaplaning",
@@ -14862,7 +14879,7 @@
   },
   "112Brabant": {
    "ok": true,
-   "aantal": 2,
+   "aantal": 1,
    "fout": ""
   },
   "Raad van State": {
@@ -18625,6 +18642,14 @@
    "gem": [],
    "datum": "2026-08-12"
   },
+  "ECLI:NL:RVS:2020:738": {
+   "gem": [],
+   "datum": "2020-03-11"
+  },
+  "ECLI:NL:RVS:2022:1109": {
+   "gem": [],
+   "datum": "2022-04-14"
+  },
   "ECLI:NL:RVS:2022:1440": {
    "gem": [],
    "datum": "2022-05-18"
@@ -18637,45 +18662,33 @@
    "gem": [],
    "datum": "2023-04-05"
   },
-  "ECLI:NL:RVS:2023:2590": {
-   "gem": [],
-   "datum": "2023-07-05"
-  },
   "ECLI:NL:RVS:2024:3420": {
    "gem": [],
    "datum": "2024-08-21"
   },
-  "ECLI:NL:RVS:2025:764": {
+  "ECLI:NL:RVS:2026:4434": {
    "gem": [],
-   "datum": "2025-02-26"
+   "datum": "2026-07-29"
   },
   "ECLI:NL:RVS:2026:855": {
    "gem": [],
    "datum": "2026-02-16"
   },
+  "ECLI:NL:RVS:2006:AY8514": {
+   "gem": [],
+   "datum": "2006-09-20"
+  },
   "ECLI:NL:RVS:2006:AZ2778": {
    "gem": [],
    "datum": "2006-11-22"
   },
-  "ECLI:NL:RVS:2006:AV2229": {
-   "gem": [],
-   "datum": "2006-02-22"
-  },
-  "ECLI:NL:RVS:2006:AW4013": {
-   "gem": [],
-   "datum": "2006-04-26"
-  },
-  "ECLI:NL:RVS:2006:AY8928": {
-   "gem": [],
-   "datum": "2006-09-27"
-  },
-  "ECLI:NL:RVS:2006:AZ4270": {
-   "gem": [],
-   "datum": "2006-12-13"
-  },
-  "ECLI:NL:RVS:2006:AY9851": {
-   "gem": [],
-   "datum": "2006-10-11"
+  "ECLI:NL:RVS:2006:AZ2249": {
+   "gem": [
+    "Deurne"
+   ],
+   "titel": "Bij besluit van 14 maart 2006 heeft verweerder aan [vergunninghouder] een vergunning als bedoeld in artikel 8.4, eerste lid, van de Wet milieubeheer verleend voor een nertsenhouderij, gelegen op het …",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
+   "datum": "2006-11-15"
   }
  }
 }
