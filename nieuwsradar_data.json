@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-01-2027 02:18",
+ "bijgewerkt": "01-01-2027 02:37",
  "items": {
   "https://ditishelmond.nl/twee-autos-in-brand-op-parkeerterreinen-op-sportpark-de-braak/": {
    "titel": "Twee auto’s in brand op parkeerterreinen op Sportpark De Braak",
@@ -18,19 +18,19 @@
    "prio": false,
    "tijd": "01-01 00:17"
   },
-  "https://ditishelmond.nl/burgemeester-sjoerd-potters-wijst-veiligheidsrisicogebied-aan-rond-vinkenlaan-in-helmond-noord/": {
-   "titel": "Burgemeester Sjoerd Potters wijst veiligheidsrisicogebied aan rond Vinkenlaan in Helmond-Noord",
-   "link": "https://ditishelmond.nl/burgemeester-sjoerd-potters-wijst-veiligheidsrisicogebied-aan-rond-vinkenlaan-in-helmond-noord/",
+  "https://ditishelmond.nl/burgemeester-sjoerd-potters-wijst-veiligheidsrisicogebied-aan-rond-vinkelaan-in-helmond-noord/": {
+   "titel": "Burgemeester Sjoerd Potters wijst veiligheidsrisicogebied aan rond Vinkelaan in Helmond-Noord",
+   "link": "https://ditishelmond.nl/burgemeester-sjoerd-potters-wijst-veiligheidsrisicogebied-aan-rond-vinkelaan-in-helmond-noord/",
    "tekst": "De Helmondse burgemeester Sjoerd Potters wees op donderdagmiddag een veiligheidsrisicogebied […]",
    "datum": "2026-12-31T16:52:15+00:00",
-   "eerst_gezien": "2026-12-31T16:59:18.540774+00:00",
+   "eerst_gezien": "2027-01-01T01:33:39.397767+00:00",
    "bron": "DitisHelmond",
    "gemeenten": [
     "Helmond"
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": false,
+   "nieuw": true,
    "dagen": 7,
    "prio": false,
    "tijd": "31-12 17:52"
@@ -5174,6 +5174,74 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#010127022230a2vlierdenrit70": {
+   "titel": "A2 Vlierden Rit: 70",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127022230a2vlierdenrit70",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2027-01-01T02:22:30+01:00",
+   "eerst_gezien": "2027-01-01T01:33:39.397767+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-01 02:22"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#010127022150a1astenrit69": {
+   "titel": "A1 Asten Rit: 69",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127022150a1astenrit69",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2027-01-01T02:21:50+01:00",
+   "eerst_gezien": "2027-01-01T01:33:39.397767+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "01-01 02:21"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#010127021743a2vlierdenrit68": {
+   "titel": "A2 Vlierden Rit: 68",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127021743a2vlierdenrit68",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2027-01-01T02:17:43+01:00",
+   "eerst_gezien": "2027-01-01T01:33:39.397767+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-01 02:17"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#010127021503p1bob06brwegvervoerautogoudvinkstraathelmond2232": {
+   "titel": "P 1 BOB-06 BR wegvervoer (Auto) Goudvinkstraat Helmond 223231",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127021503p1bob06brwegvervoerautogoudvinkstraathelmond2232",
+   "tekst": "Centrum monitorcode Brandweer Helmond BrabantZuidOost",
+   "datum": "2027-01-01T02:15:03+01:00",
+   "eerst_gezien": "2027-01-01T01:33:39.397767+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 brandweer",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "01-01 02:15"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#010127020133a2liesselrit63": {
    "titel": "A2 Liessel Rit: 63",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127020133a2liesselrit63",
@@ -5186,7 +5254,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "01-01 02:01"
@@ -5616,40 +5684,6 @@
    "prio": false,
    "tijd": "31-12 14:02"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226131408a2somerenrit156816": {
-   "titel": "A2 Someren Rit: 156816",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226131408a2somerenrit156816",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-31T13:14:08+01:00",
-   "eerst_gezien": "2026-12-31T12:29:09.031282+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "31-12 13:14"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226125506a2helmondrit156805": {
-   "titel": "A2 Helmond Rit: 156805",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226125506a2helmondrit156805",
-   "tekst": "Ambulance 22-101 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-31T12:55:06+01:00",
-   "eerst_gezien": "2026-12-31T12:29:09.031282+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "31-12 12:55"
-  },
   "https://112brabant.nl/2026/12/31/ondergrondse-afvalcontainer-vermoedelijk-in-brand-geraakt-door-vuurwerk/": {
    "titel": "Ondergrondse afvalcontainer vermoedelijk in brand geraakt door vuurwerk",
    "link": "https://112brabant.nl/2026/12/31/ondergrondse-afvalcontainer-vermoedelijk-in-brand-geraakt-door-vuurwerk/",
@@ -5700,6 +5734,57 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://ditishelmond.nl/burgemeester-sjoerd-potters-wijst-veiligheidsrisicogebied-aan-rond-vinkenlaan-in-helmond-noord/": {
+   "titel": "Burgemeester Sjoerd Potters wijst veiligheidsrisicogebied aan rond Vinkenlaan in Helmond-Noord",
+   "link": "https://ditishelmond.nl/burgemeester-sjoerd-potters-wijst-veiligheidsrisicogebied-aan-rond-vinkenlaan-in-helmond-noord/",
+   "tekst": "De Helmondse burgemeester Sjoerd Potters wees op donderdagmiddag een veiligheidsrisicogebied […]",
+   "datum": "2026-12-31T16:52:15+00:00",
+   "eerst_gezien": "2026-12-31T16:59:18.540774+00:00",
+   "bron": "DitisHelmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "omroep DitisHelmond",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "31-12 17:52"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226131408a2somerenrit156816": {
+   "titel": "A2 Someren Rit: 156816",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226131408a2somerenrit156816",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-31T13:14:08+01:00",
+   "eerst_gezien": "2026-12-31T12:29:09.031282+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "31-12 13:14"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226125506a2helmondrit156805": {
+   "titel": "A2 Helmond Rit: 156805",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226125506a2helmondrit156805",
+   "tekst": "Ambulance 22-101 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-31T12:55:06+01:00",
+   "eerst_gezien": "2026-12-31T12:29:09.031282+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "31-12 12:55"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#311226115301a1astenrit156772": {
    "titel": "A1 Asten Rit: 156772",
@@ -15158,7 +15243,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 30,
    "fout": ""
   },
   "112Brabant": {
@@ -18886,22 +18971,6 @@
    "gem": [],
    "datum": "2020-03-11"
   },
-  "ECLI:NL:RVS:2022:1109": {
-   "gem": [],
-   "datum": "2022-04-14"
-  },
-  "ECLI:NL:RVS:2022:1440": {
-   "gem": [],
-   "datum": "2022-05-18"
-  },
-  "ECLI:NL:RVS:2023:579": {
-   "gem": [],
-   "datum": "2023-02-15"
-  },
-  "ECLI:NL:RVS:2023:1367": {
-   "gem": [],
-   "datum": "2023-04-05"
-  },
   "ECLI:NL:RVS:2023:2590": {
    "gem": [],
    "datum": "2023-07-05"
@@ -18910,37 +18979,45 @@
    "gem": [],
    "datum": "2024-08-21"
   },
-  "ECLI:NL:RVS:2025:764": {
+  "ECLI:NL:RVS:2026:4434": {
    "gem": [],
-   "datum": "2025-02-26"
+   "datum": "2026-07-29"
   },
-  "ECLI:NL:RVS:2006:AY8514": {
+  "ECLI:NL:RVS:2026:855": {
    "gem": [],
-   "datum": "2006-09-20"
+   "datum": "2026-02-16"
   },
-  "ECLI:NL:RVS:2006:AZ2778": {
+  "ECLI:NL:RVS:2010:BO8251": {
    "gem": [],
-   "datum": "2006-11-22"
+   "datum": "2010-12-22"
   },
-  "ECLI:NL:RVS:2006:AV2229": {
+  "ECLI:NL:RVS:2006:AW4013": {
    "gem": [],
-   "datum": "2006-02-22"
+   "datum": "2006-04-26"
   },
-  "ECLI:NL:RVS:2006:AX9042": {
+  "ECLI:NL:RVS:2006:AZ4270": {
    "gem": [],
-   "datum": "2006-06-21"
+   "datum": "2006-12-13"
+  },
+  "ECLI:NL:RVS:2006:AY8939": {
+   "gem": [],
+   "datum": "2006-09-27"
+  },
+  "ECLI:NL:RVS:2006:AV3846": {
+   "gem": [
+    "Asten"
+   ],
+   "titel": "Bij besluit van 20 december 2004 heeft verweerder aan appellanten een last onder dwangsom opgelegd wegens het in werking hebben van een veehouderij op het perceel [locatie] te [plaats], gemeente …",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AV3846",
+   "datum": "2006-03-08"
+  },
+  "ECLI:NL:RVS:2006:AZ0352": {
+   "gem": [],
+   "datum": "2006-10-18"
   },
   "ECLI:NL:RVS:2005:AU7970": {
    "gem": [],
    "datum": "2005-12-14"
-  },
-  "ECLI:NL:RVS:2007:BA4148": {
-   "gem": [],
-   "datum": "2007-05-02"
-  },
-  "ECLI:NL:RVS:2002:AF2122": {
-   "gem": [],
-   "datum": "2002-12-18"
   }
  }
 }
