@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-01-2027 01:40",
+ "bijgewerkt": "01-01-2027 01:58",
  "items": {
   "https://ditishelmond.nl/twee-autos-in-brand-op-parkeerterreinen-op-sportpark-de-braak/": {
    "titel": "Twee auto’s in brand op parkeerterreinen op Sportpark De Braak",
@@ -5174,6 +5174,57 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#010127014942a2helmondrit59": {
+   "titel": "A2 Helmond Rit: 59",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127014942a2helmondrit59",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2027-01-01T01:49:42+01:00",
+   "eerst_gezien": "2027-01-01T00:55:40.915907+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-01 01:49"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#010127014604a1helmondrit56": {
+   "titel": "A1 Helmond Rit: 56",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127014604a1helmondrit56",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2027-01-01T01:46:04+01:00",
+   "eerst_gezien": "2027-01-01T00:55:40.915907+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "01-01 01:46"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#010127014323a1helmondrit55": {
+   "titel": "A1 Helmond Rit: 55",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127014323a1helmondrit55",
+   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-131)",
+   "datum": "2027-01-01T01:43:23+01:00",
+   "eerst_gezien": "2027-01-01T00:55:40.915907+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "01-01 01:43"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#010127012615a2helmondrit49": {
    "titel": "A2 Helmond Rit: 49",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127012615a2helmondrit49",
@@ -5186,7 +5237,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "01-01 01:26"
@@ -15141,7 +15192,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 24,
+   "aantal": 27,
    "fout": ""
   },
   "112Brabant": {
@@ -18885,37 +18936,21 @@
    "gem": [],
    "datum": "2023-04-05"
   },
-  "ECLI:NL:RVS:2023:2590": {
-   "gem": [],
-   "datum": "2023-07-05"
-  },
-  "ECLI:NL:RVS:2024:3420": {
-   "gem": [],
-   "datum": "2024-08-21"
-  },
   "ECLI:NL:RVS:2025:764": {
    "gem": [],
    "datum": "2025-02-26"
+  },
+  "ECLI:NL:RVS:2025:3096": {
+   "gem": [],
+   "datum": "2025-07-09"
   },
   "ECLI:NL:RVS:2026:4434": {
    "gem": [],
    "datum": "2026-07-29"
   },
-  "ECLI:NL:RVS:2026:855": {
+  "ECLI:NL:RVS:2023:981": {
    "gem": [],
-   "datum": "2026-02-16"
-  },
-  "ECLI:NL:RVS:2006:AV2229": {
-   "gem": [],
-   "datum": "2006-02-22"
-  },
-  "ECLI:NL:RVS:2006:AU9815": {
-   "gem": [],
-   "datum": "2006-01-18"
-  },
-  "ECLI:NL:RVS:2006:AW4013": {
-   "gem": [],
-   "datum": "2006-04-26"
+   "datum": "2023-03-13"
   }
  }
 }
