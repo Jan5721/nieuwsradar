@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "02-01-2027 00:11",
+ "bijgewerkt": "02-01-2027 00:30",
  "items": {
   "https://ditishelmond.nl/twaalf-faillissementen-in-helmond-in-2026-il-borgo-de-grootste/": {
    "titel": "Twaalf faillissementen in Helmond in 2026, Il Borgo de grootste",
@@ -4033,7 +4033,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -19402,25 +19402,29 @@
    "gem": [],
    "datum": "2021-05-04"
   },
+  "ECLI:NL:RVS:2021:1468": {
+   "gem": [],
+   "datum": "2021-07-07"
+  },
   "ECLI:NL:RVS:2026:4744": {
    "gem": [],
    "datum": "2026-08-12"
-  },
-  "ECLI:NL:RVS:2020:738": {
-   "gem": [],
-   "datum": "2020-03-11"
   },
   "ECLI:NL:RVS:2022:1109": {
    "gem": [],
    "datum": "2022-04-14"
   },
-  "ECLI:NL:RVS:2022:1440": {
+  "ECLI:NL:RVS:2023:579": {
    "gem": [],
-   "datum": "2022-05-18"
+   "datum": "2023-02-15"
   },
   "ECLI:NL:RVS:2023:1367": {
    "gem": [],
    "datum": "2023-04-05"
+  },
+  "ECLI:NL:RVS:2024:3420": {
+   "gem": [],
+   "datum": "2024-08-21"
   },
   "ECLI:NL:RVS:2025:764": {
    "gem": [],
@@ -19434,109 +19438,9 @@
    "gem": [],
    "datum": "2006-09-20"
   },
-  "ECLI:NL:RVS:2006:AZ2778": {
-   "gem": [],
-   "datum": "2006-11-22"
-  },
-  "ECLI:NL:RVS:2006:AZ2249": {
-   "gem": [
-    "Deurne"
-   ],
-   "titel": "Bij besluit van 14 maart 2006 heeft verweerder aan [vergunninghouder] een vergunning als bedoeld in artikel 8.4, eerste lid, van de Wet milieubeheer verleend voor een nertsenhouderij, gelegen op het …",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
-   "datum": "2006-11-15"
-  },
   "ECLI:NL:RVS:2006:AX9042": {
    "gem": [],
    "datum": "2006-06-21"
-  },
-  "ECLI:NL:RVS:2006:AY8939": {
-   "gem": [],
-   "datum": "2006-09-27"
-  },
-  "ECLI:NL:RVS:2006:AV3846": {
-   "gem": [
-    "Asten"
-   ],
-   "titel": "Bij besluit van 20 december 2004 heeft verweerder aan appellanten een last onder dwangsom opgelegd wegens het in werking hebben van een veehouderij op het perceel [locatie] te [plaats], gemeente …",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AV3846",
-   "datum": "2006-03-08"
-  },
-  "ECLI:NL:RVS:2005:AS5518": {
-   "gem": [],
-   "datum": "2005-02-09"
-  },
-  "ECLI:NL:RVS:2005:AU7970": {
-   "gem": [],
-   "datum": "2005-12-14"
-  },
-  "ECLI:NL:RVS:2005:AT7992": {
-   "gem": [],
-   "datum": "2005-06-22"
-  },
-  "ECLI:NL:RVS:2005:AU7564": {
-   "gem": [],
-   "datum": "2005-12-07"
-  },
-  "ECLI:NL:RVS:2005:AU0389": {
-   "gem": [],
-   "datum": "2005-08-03"
-  },
-  "ECLI:NL:RVS:2007:BC1391": {
-   "gem": [],
-   "datum": "2007-12-21"
-  },
-  "ECLI:NL:RVS:2007:AZ6376": {
-   "gem": [],
-   "datum": "2007-01-17"
-  },
-  "ECLI:NL:RVS:2007:BB4279": {
-   "gem": [],
-   "datum": "2007-09-26"
-  },
-  "ECLI:NL:RVS:2008:BG8267": {
-   "gem": [],
-   "datum": "2008-12-24"
-  },
-  "ECLI:NL:RVS:2009:BI4545": {
-   "gem": [],
-   "datum": "2009-05-20"
-  },
-  "ECLI:NL:RVS:2026:1077": {
-   "gem": [],
-   "datum": "2026-02-25"
-  },
-  "ECLI:NL:RVS:2026:6278": {
-   "gem": [],
-   "datum": "2026-10-28"
-  },
-  "ECLI:NL:RVS:2026:6393": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:5216": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2025:508": {
-   "gem": [],
-   "datum": "2025-02-12"
-  },
-  "ECLI:NL:RVS:2026:6714": {
-   "gem": [],
-   "datum": "2026-11-16"
-  },
-  "ECLI:NL:RVS:2026:5788": {
-   "gem": [],
-   "datum": "2026-09-30"
-  },
-  "ECLI:NL:RVS:2026:6074": {
-   "gem": [],
-   "datum": "2026-10-14"
-  },
-  "ECLI:NL:RVS:2026:2879": {
-   "gem": [],
-   "datum": "2026-05-22"
   }
  }
 }
