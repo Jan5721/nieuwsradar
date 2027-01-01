@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-01-2027 17:03",
+ "bijgewerkt": "01-01-2027 17:22",
  "items": {
   "https://ditishelmond.nl/twaalf-faillissementen-in-helmond-in-2026-il-borgo-de-grootste/": {
    "titel": "Twaalf faillissementen in Helmond in 2026, Il Borgo de grootste",
@@ -1519,6 +1519,23 @@
    "prio": false,
    "tijd": "28-12 11:39"
   },
+  "https://www.ed.nl/helmond/burgemeester-potters-tevreden-over-jaarwisseling-die-even-grimmig-werd-ze-waren-echt-op-de-confrontatie-uit~a965d245/": {
+   "titel": "Burgemeester Potters tevreden over jaarwisseling, die even grimmig werd: ‘Ze waren echt op de confrontatie uit’",
+   "link": "https://www.ed.nl/helmond/burgemeester-potters-tevreden-over-jaarwisseling-die-even-grimmig-werd-ze-waren-echt-op-de-confrontatie-uit~a965d245/",
+   "tekst": "Alles wijst erop dat een flinke groep zich op de Helmondse Vinkelaan opmaakt om de strijd aan te gaan met de politie. Maar als de Helmondse burgemeester Sjoerd Potters op Nieuwjaarsdag de balans opmaakt, is die toch ‘heel positief’. Dankzij stevig - preventief - ingrijpen.",
+   "datum": "2027-01-01T16:00:59+00:00",
+   "eerst_gezien": "2027-01-01T16:18:48.752794+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-01 17:00"
+  },
   "https://www.ed.nl/eindhoven/partytenten-vuurkorven-en-hier-en-daar-wat-geknal-zo-verliep-de-jaarwisseling-in-eindhoven-en-helmond~a401b8c1/": {
    "titel": "Partytenten, vuurkorven en hier en daar wat geknal: zo verliep de jaarwisseling in Eindhoven en Helmond",
    "link": "https://www.ed.nl/eindhoven/partytenten-vuurkorven-en-hier-en-daar-wat-geknal-zo-verliep-de-jaarwisseling-in-eindhoven-en-helmond~a401b8c1/",
@@ -1638,23 +1655,6 @@
    "prio": false,
    "tijd": "31-12 10:39"
   },
-  "https://www.ed.nl/helmond/he-jammer-van-deze-helmondse-zaken-namen-we-in-2026-afscheid~a0b54904/": {
-   "titel": "Hè, jammer: van deze Helmondse zaken namen we in 2026 afscheid",
-   "link": "https://www.ed.nl/helmond/he-jammer-van-deze-helmondse-zaken-namen-we-in-2026-afscheid~a0b54904/",
-   "tekst": "Een Italiaans broodje eten in het Huis met de Luts, creatieve cadeautjes scoren bij Juuds Hal van Creatie of een paar kekke sneakers kopen bij NXT LVL Store: het kan niet meer. In 2026 namen we afscheid van een aantal vertrouwde adressen in Helmond.",
-   "datum": "2026-12-31T09:01:01+00:00",
-   "eerst_gezien": "2026-12-31T09:17:03.620638+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "31-12 10:01"
-  },
   "https://www.ed.nl/deurne/milieustraat-en-gemeentehuis-deurne-sluiten-eerder-met-oudjaar~ac2a69e8/": {
    "titel": "Milieustraat en gemeentehuis Deurne sluiten eerder met Oudjaar",
    "link": "https://www.ed.nl/deurne/milieustraat-en-gemeentehuis-deurne-sluiten-eerder-met-oudjaar~ac2a69e8/",
@@ -1671,6 +1671,23 @@
    "dagen": 7,
    "prio": false,
    "tijd": "31-12 11:27"
+  },
+  "https://www.ed.nl/helmond/he-jammer-van-deze-helmondse-zaken-namen-we-in-2026-afscheid~a0b54904/": {
+   "titel": "Hè, jammer: van deze Helmondse zaken namen we in 2026 afscheid",
+   "link": "https://www.ed.nl/helmond/he-jammer-van-deze-helmondse-zaken-namen-we-in-2026-afscheid~a0b54904/",
+   "tekst": "Een Italiaans broodje eten in het Huis met de Luts, creatieve cadeautjes scoren bij Juuds Hal van Creatie of een paar kekke sneakers kopen bij NXT LVL Store: het kan niet meer. In 2026 namen we afscheid van een aantal vertrouwde adressen in Helmond.",
+   "datum": "2026-12-31T09:01:01+00:00",
+   "eerst_gezien": "2026-12-31T09:17:03.620638+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "31-12 10:01"
   },
   "https://www.ed.nl/eindhoven/al-32-jaar-bleef-de-verkrachting-onopgelost-tot-een-dna-match-de-recherche-bij-een-helmonder-57-brengt~a7a2a890/": {
    "titel": "Al 32 jaar bleef de verkrachting onopgelost, tot een dna-match de recherche bij een Helmonder (57) brengt",
@@ -1752,7 +1769,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-01 16:45"
@@ -4119,6 +4136,56 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/109063003/burgemeester-potters-tevreden-over-jaarwisseling-die-even-grimmig-werd-ze-waren-echt-op-de-confrontatie-uit.html": {
+   "titel": "Burgemeester Potters tevreden over jaarwisseling, die even grimmig werd: `Ze waren echt op de confrontatie uit`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109063003/burgemeester-potters-tevreden-over-jaarwisseling-die-even-grimmig-werd-ze-waren-echt-op-de-confrontatie-uit.html",
+   "tekst": "",
+   "datum": "2027-01-01T16:13:26+00:00",
+   "eerst_gezien": "2027-01-01T16:18:48.752794+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109063002/na-de-kerstvakantie-moet-het-beter-zijn-nog-altijd-klachten-over-leerlingenvervoer-in-veldhoven.html": {
+   "titel": "Na de kerstvakantie moet het beter zijn: nog altijd klachten over leerlingenvervoer in Veldhoven",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109063002/na-de-kerstvakantie-moet-het-beter-zijn-nog-altijd-klachten-over-leerlingenvervoer-in-veldhoven.html",
+   "tekst": "",
+   "datum": "2027-01-01T16:13:25+00:00",
+   "eerst_gezien": "2027-01-01T16:18:48.752794+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-01 17:13"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109062957/man-47-uit-helmond-omgekomen-bij-ongeval-op-a15-vijf-mannen-aangehouden.html": {
+   "titel": "Man (47) uit Helmond omgekomen bij ongeval op A15, vijf mannen aangehouden",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109062957/man-47-uit-helmond-omgekomen-bij-ongeval-op-a15-vijf-mannen-aangehouden.html",
+   "tekst": "",
+   "datum": "2027-01-01T16:04:18+00:00",
+   "eerst_gezien": "2027-01-01T16:18:48.752794+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-01 17:04"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/109062881/lezers-schrijven-hoogste-tijd-om-een-menswaardig-alternatief-te-vinden-voor-versterven.html": {
    "titel": "Lezers schrijven: `Hoogste tijd om een menswaardig alternatief te vinden voor versterven`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109062881/lezers-schrijven-hoogste-tijd-om-een-menswaardig-alternatief-te-vinden-voor-versterven.html",
@@ -4131,7 +4198,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-01 16:49"
@@ -4148,7 +4215,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-01 16:49"
@@ -4165,7 +4232,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4317,22 +4384,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "01-01 14:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109062152/vele-handen-maken-een-groot-lichtkunstwerk-tijdens-festival-in-cacaofabriek.html": {
-   "titel": "Vele handen maken één groot lichtkunstwerk tijdens festival in Cacaofabriek",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109062152/vele-handen-maken-een-groot-lichtkunstwerk-tijdens-festival-in-cacaofabriek.html",
-   "tekst": "",
-   "datum": "2027-01-01T13:19:03+00:00",
-   "eerst_gezien": "2027-01-01T13:25:30.616085+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109043999/inwoners-uit-de-peelregio-stemmen-opvallend-vaak-op-het-dorp-voor-de-top-2000.html": {
    "titel": "Inwoners uit de Peelregio stemmen opvallend vaak op ‘Het Dorp’ voor de Top 2000",
@@ -5390,23 +5441,6 @@
    "prio": true,
    "tijd": "01-01 01:43"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#010127012615a2helmondrit49": {
-   "titel": "A2 Helmond Rit: 49",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127012615a2helmondrit49",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2027-01-01T01:26:15+01:00",
-   "eerst_gezien": "2027-01-01T00:37:10.989843+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "01-01 01:26"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655": {
    "titel": "Bij besluit van 10 augustus 2020 heeft het college van gedeputeerde staten van Noord-Brabant een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante], van 26 november …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655",
@@ -5440,6 +5474,39 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109062152/vele-handen-maken-een-groot-lichtkunstwerk-tijdens-festival-in-cacaofabriek.html": {
+   "titel": "Vele handen maken één groot lichtkunstwerk tijdens festival in Cacaofabriek",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109062152/vele-handen-maken-een-groot-lichtkunstwerk-tijdens-festival-in-cacaofabriek.html",
+   "tekst": "",
+   "datum": "2027-01-01T13:19:03+00:00",
+   "eerst_gezien": "2027-01-01T13:25:30.616085+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#010127012615a2helmondrit49": {
+   "titel": "A2 Helmond Rit: 49",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127012615a2helmondrit49",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2027-01-01T01:26:15+01:00",
+   "eerst_gezien": "2027-01-01T00:37:10.989843+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-01 01:26"
   },
   "https://www.omroepbrabant.nl/nieuws/6041732/brandweer-druk-met-buitenbrandjes-op-oudjaarsdag": {
    "titel": "Brandweer druk met buitenbrandjes op oudjaarsdag",
@@ -14848,23 +14915,6 @@
    "prio": false,
    "tijd": "25-12 19:19"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/109012148/vanavond-carpaccio-op-het-menu-check-even-goed-welke-want-sligro-roept-product-terug.html": {
-   "titel": "Vanavond carpaccio op het menu' Check even goed welke, want Sligro roept product terug",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109012148/vanavond-carpaccio-op-het-menu-check-even-goed-welke-want-sligro-roept-product-terug.html",
-   "tekst": "",
-   "datum": "2026-12-25T16:01:05+00:00",
-   "eerst_gezien": "2026-12-25T16:14:41.868225+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-12 17:01"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/109012831/niet-de-grill-maar-de-waterslang-draait-overuren-bij-restaurant-in-helmond-dat-dicht-moet-blijven-met-kerst.html": {
    "titel": "Niet de grill, maar de waterslang draait overuren bij restaurant in Helmond dat dicht moet blijven met kerst",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109012831/niet-de-grill-maar-de-waterslang-draait-overuren-bij-restaurant-in-helmond-dat-dicht-moet-blijven-met-kerst.html",
@@ -14949,7 +14999,7 @@
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 4,
+   "aantal": 5,
    "fout": ""
   },
   "ED Asten": {
@@ -15029,7 +15079,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 13,
+   "aantal": 15,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -15049,7 +15099,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 34,
+   "aantal": 33,
    "fout": ""
   },
   "112Brabant": {
@@ -18761,6 +18811,10 @@
    "gem": [],
    "datum": "2026-07-17"
   },
+  "ECLI:NL:RVS:2026:5232": {
+   "gem": [],
+   "datum": "2026-09-09"
+  },
   "ECLI:NL:RVS:2026:7541": {
    "gem": [],
    "datum": "2026-11-04"
@@ -18773,21 +18827,29 @@
    "gem": [],
    "datum": "2021-07-07"
   },
+  "ECLI:NL:RVS:2026:4744": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
   "ECLI:NL:RVS:2020:738": {
    "gem": [],
    "datum": "2020-03-11"
+  },
+  "ECLI:NL:RVS:2022:1109": {
+   "gem": [],
+   "datum": "2022-04-14"
   },
   "ECLI:NL:RVS:2023:1367": {
    "gem": [],
    "datum": "2023-04-05"
   },
-  "ECLI:NL:RVS:2023:2590": {
-   "gem": [],
-   "datum": "2023-07-05"
-  },
   "ECLI:NL:RVS:2024:3420": {
    "gem": [],
    "datum": "2024-08-21"
+  },
+  "ECLI:NL:RVS:2025:764": {
+   "gem": [],
+   "datum": "2025-02-26"
   },
   "ECLI:NL:RVS:2025:3096": {
    "gem": [],
@@ -18797,89 +18859,17 @@
    "gem": [],
    "datum": "2026-07-29"
   },
+  "ECLI:NL:RVS:2023:981": {
+   "gem": [],
+   "datum": "2023-03-13"
+  },
+  "ECLI:NL:RVS:2010:BO8251": {
+   "gem": [],
+   "datum": "2010-12-22"
+  },
   "ECLI:NL:RVS:2006:AY8514": {
    "gem": [],
    "datum": "2006-09-20"
-  },
-  "ECLI:NL:RVS:2006:AZ2778": {
-   "gem": [],
-   "datum": "2006-11-22"
-  },
-  "ECLI:NL:RVS:2006:AZ2249": {
-   "gem": [
-    "Deurne"
-   ],
-   "titel": "Bij besluit van 14 maart 2006 heeft verweerder aan [vergunninghouder] een vergunning als bedoeld in artikel 8.4, eerste lid, van de Wet milieubeheer verleend voor een nertsenhouderij, gelegen op het …",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
-   "datum": "2006-11-15"
-  },
-  "ECLI:NL:RVS:2006:AX9042": {
-   "gem": [],
-   "datum": "2006-06-21"
-  },
-  "ECLI:NL:RVS:2006:AY9851": {
-   "gem": [],
-   "datum": "2006-10-11"
-  },
-  "ECLI:NL:RVS:2006:AV3846": {
-   "gem": [
-    "Asten"
-   ],
-   "titel": "Bij besluit van 20 december 2004 heeft verweerder aan appellanten een last onder dwangsom opgelegd wegens het in werking hebben van een veehouderij op het perceel [locatie] te [plaats], gemeente …",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AV3846",
-   "datum": "2006-03-08"
-  },
-  "ECLI:NL:RVS:2005:AT9715": {
-   "gem": [],
-   "datum": "2005-07-20"
-  },
-  "ECLI:NL:RVS:2005:AU7970": {
-   "gem": [],
-   "datum": "2005-12-14"
-  },
-  "ECLI:NL:RVS:2005:AU3369": {
-   "gem": [],
-   "datum": "2005-09-28"
-  },
-  "ECLI:NL:RVS:2005:AU7960": {
-   "gem": [],
-   "datum": "2005-12-14"
-  },
-  "ECLI:NL:RVS:2005:AT3270": {
-   "gem": [],
-   "datum": "2005-04-06"
-  },
-  "ECLI:NL:RVS:2005:AT2798": {
-   "gem": [],
-   "datum": "2005-03-30"
-  },
-  "ECLI:NL:RVS:2007:BA4148": {
-   "gem": [],
-   "datum": "2007-05-02"
-  },
-  "ECLI:NL:RVS:2007:BA0065": {
-   "gem": [],
-   "datum": "2007-03-07"
-  },
-  "ECLI:NL:RVS:2009:BI4545": {
-   "gem": [],
-   "datum": "2009-05-20"
-  },
-  "ECLI:NL:RVS:2026:3055": {
-   "gem": [],
-   "datum": "2026-05-27"
-  },
-  "ECLI:NL:RVS:2026:6626": {
-   "gem": [],
-   "datum": "2026-11-12"
-  },
-  "ECLI:NL:RVS:2026:6627": {
-   "gem": [],
-   "datum": "2026-11-12"
-  },
-  "ECLI:NL:RVS:2026:6607": {
-   "gem": [],
-   "datum": "2026-11-13"
   }
  }
 }
