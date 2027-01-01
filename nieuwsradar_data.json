@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-01-2027 05:11",
+ "bijgewerkt": "01-01-2027 05:30",
  "items": {
   "https://ditishelmond.nl/weer-geparkeerde-autos-in-vlammen-op-nu-in-de-havikstraat/": {
    "titel": "Weer geparkeerde auto’s in vlammen op, nu in de Havikstraat",
@@ -5769,23 +5769,6 @@
    "prio": false,
    "tijd": "31-12 15:36"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226152027a2deurnerit156877": {
-   "titel": "A2 Deurne Rit: 156877",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226152027a2deurnerit156877",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-31T15:20:27+01:00",
-   "eerst_gezien": "2026-12-31T14:22:44.517326+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "31-12 15:20"
-  },
   "https://112brabant.nl/2026/12/31/ondergrondse-afvalcontainer-vermoedelijk-in-brand-geraakt-door-vuurwerk/": {
    "titel": "Ondergrondse afvalcontainer vermoedelijk in brand geraakt door vuurwerk",
    "link": "https://112brabant.nl/2026/12/31/ondergrondse-afvalcontainer-vermoedelijk-in-brand-geraakt-door-vuurwerk/",
@@ -5836,6 +5819,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226152027a2deurnerit156877": {
+   "titel": "A2 Deurne Rit: 156877",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226152027a2deurnerit156877",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2026-12-31T15:20:27+01:00",
+   "eerst_gezien": "2026-12-31T14:22:44.517326+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "31-12 15:20"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#311226151719a1helmondrit156875": {
    "titel": "A1 Helmond Rit: 156875",
@@ -15277,7 +15277,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 36,
+   "aantal": 35,
    "fout": ""
   },
   "112Brabant": {
@@ -19009,33 +19009,9 @@
    "gem": [],
    "datum": "2022-04-14"
   },
-  "ECLI:NL:RVS:2022:1440": {
-   "gem": [],
-   "datum": "2022-05-18"
-  },
-  "ECLI:NL:RVS:2023:579": {
-   "gem": [],
-   "datum": "2023-02-15"
-  },
-  "ECLI:NL:RVS:2023:1367": {
-   "gem": [],
-   "datum": "2023-04-05"
-  },
   "ECLI:NL:RVS:2023:2590": {
    "gem": [],
    "datum": "2023-07-05"
-  },
-  "ECLI:NL:RVS:2024:3420": {
-   "gem": [],
-   "datum": "2024-08-21"
-  },
-  "ECLI:NL:RVS:2025:764": {
-   "gem": [],
-   "datum": "2025-02-26"
-  },
-  "ECLI:NL:RVS:2026:4434": {
-   "gem": [],
-   "datum": "2026-07-29"
   },
   "ECLI:NL:RVS:2006:AZ2249": {
    "gem": [
@@ -19045,9 +19021,41 @@
    "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
    "datum": "2006-11-15"
   },
-  "ECLI:NL:RVS:2006:AU9815": {
+  "ECLI:NL:RVS:2006:AW4013": {
    "gem": [],
-   "datum": "2006-01-18"
+   "datum": "2006-04-26"
+  },
+  "ECLI:NL:RVS:2006:AY8939": {
+   "gem": [],
+   "datum": "2006-09-27"
+  },
+  "ECLI:NL:RVS:2005:AU0765": {
+   "gem": [],
+   "datum": "2005-08-10"
+  },
+  "ECLI:NL:RVS:2005:AT5667": {
+   "gem": [],
+   "datum": "2005-05-18"
+  },
+  "ECLI:NL:RVS:2007:BB4279": {
+   "gem": [],
+   "datum": "2007-09-26"
+  },
+  "ECLI:NL:RVS:2008:BG8267": {
+   "gem": [],
+   "datum": "2008-12-24"
+  },
+  "ECLI:NL:RVS:2026:2570": {
+   "gem": [],
+   "datum": "2026-05-06"
+  },
+  "ECLI:NL:RVS:2026:6501": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:5804": {
+   "gem": [],
+   "datum": "2026-09-30"
   }
  }
 }
