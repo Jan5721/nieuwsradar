@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-01-2027 07:06",
+ "bijgewerkt": "01-01-2027 07:26",
  "items": {
   "https://ditishelmond.nl/weer-geparkeerde-autos-in-vlammen-op-nu-in-de-havikstraat/": {
    "titel": "Weer geparkeerde auto’s in vlammen op, nu in de Havikstraat",
@@ -4429,12 +4429,12 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/109060063/ed-lezers-vinden-vonnissen-bossche-rechtbank-vaak-te-slap.html": {
-   "titel": "ED-lezers vinden vonnissen Bossche rechtbank vaak `te slap`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109060063/ed-lezers-vinden-vonnissen-bossche-rechtbank-vaak-te-slap.html",
+  "https://drimble.nl/regio/noord-brabant/helmond/109060128/live-oud-en-nieuw-meerdere-nachtelijke-voertuigbranden-in-brabant-opruimen-vuurwerkresten-en-wrakken-gestart.html": {
+   "titel": "LIVE OUD EN NIEUW | Meerdere nachtelijke voertuigbranden in Brabant • Opruimen vuurwerkresten en wrakken gestart",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109060128/live-oud-en-nieuw-meerdere-nachtelijke-voertuigbranden-in-brabant-opruimen-vuurwerkresten-en-wrakken-gestart.html",
    "tekst": "",
-   "datum": "2027-01-01T06:01:06+00:00",
-   "eerst_gezien": "2027-01-01T06:03:36.377618+00:00",
+   "datum": "2027-01-01T06:19:24+00:00",
+   "eerst_gezien": "2027-01-01T06:22:11.539872+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -4444,7 +4444,24 @@
    "nieuw": true,
    "dagen": 7,
    "prio": false,
-   "tijd": "01-01 07:01"
+   "tijd": "01-01 07:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109060117/ed-lezers-vinden-vonnissen-bossche-rechtbank-vaak-te-slap.html": {
+   "titel": "ED-lezers vinden vonnissen Bossche rechtbank vaak `te slap`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109060117/ed-lezers-vinden-vonnissen-bossche-rechtbank-vaak-te-slap.html",
+   "tekst": "",
+   "datum": "2027-01-01T06:13:25+00:00",
+   "eerst_gezien": "2027-01-01T06:22:11.539872+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-01 07:13"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109060033/live-oud-en-nieuw-veel-vuurwerk-afgestoken-in-brabant-meerdere-nachtelijke-autobranden.html": {
    "titel": "LIVE OUD EN NIEUW | Veel vuurwerk afgestoken in Brabant • Meerdere nachtelijke autobranden",
@@ -5203,7 +5220,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "01-01 06:45"
@@ -5802,6 +5819,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109060063/ed-lezers-vinden-vonnissen-bossche-rechtbank-vaak-te-slap.html": {
+   "titel": "ED-lezers vinden vonnissen Bossche rechtbank vaak `te slap`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109060063/ed-lezers-vinden-vonnissen-bossche-rechtbank-vaak-te-slap.html",
+   "tekst": "",
+   "datum": "2027-01-01T06:01:06+00:00",
+   "eerst_gezien": "2027-01-01T06:03:36.377618+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-01 07:01"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109055325/live-oud-en-nieuw-storing-op-site-staatsloterij-vanwege-drukte-me-staat-klaar-in-helmond.html": {
    "titel": "LIVE OUD EN NIEUW | Storing op site Staatsloterij vanwege drukte • ME staat klaar in Helmond",
@@ -15291,7 +15325,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 15,
+   "aantal": 16,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -19023,99 +19057,119 @@
    "gem": [],
    "datum": "2026-11-04"
   },
-  "ECLI:NL:RVS:2023:579": {
+  "ECLI:NL:RVS:2021:953": {
    "gem": [],
-   "datum": "2023-02-15"
+   "datum": "2021-05-04"
   },
-  "ECLI:NL:RVS:2025:3096": {
+  "ECLI:NL:RVS:2021:1468": {
    "gem": [],
-   "datum": "2025-07-09"
+   "datum": "2021-07-07"
+  },
+  "ECLI:NL:RVS:2026:4744": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2020:738": {
+   "gem": [],
+   "datum": "2020-03-11"
+  },
+  "ECLI:NL:RVS:2022:1109": {
+   "gem": [],
+   "datum": "2022-04-14"
+  },
+  "ECLI:NL:RVS:2022:1440": {
+   "gem": [],
+   "datum": "2022-05-18"
+  },
+  "ECLI:NL:RVS:2023:1367": {
+   "gem": [],
+   "datum": "2023-04-05"
+  },
+  "ECLI:NL:RVS:2023:2590": {
+   "gem": [],
+   "datum": "2023-07-05"
+  },
+  "ECLI:NL:RVS:2024:3420": {
+   "gem": [],
+   "datum": "2024-08-21"
+  },
+  "ECLI:NL:RVS:2025:764": {
+   "gem": [],
+   "datum": "2025-02-26"
   },
   "ECLI:NL:RVS:2026:4434": {
    "gem": [],
    "datum": "2026-07-29"
   },
-  "ECLI:NL:RVS:2010:BO8251": {
+  "ECLI:NL:RVS:2026:855": {
    "gem": [],
-   "datum": "2010-12-22"
+   "datum": "2026-02-16"
   },
-  "ECLI:NL:RVS:2006:AY8928": {
+  "ECLI:NL:RVS:2006:AY8514": {
+   "gem": [],
+   "datum": "2006-09-20"
+  },
+  "ECLI:NL:RVS:2006:AZ2778": {
+   "gem": [],
+   "datum": "2006-11-22"
+  },
+  "ECLI:NL:RVS:2006:AZ2249": {
+   "gem": [
+    "Deurne"
+   ],
+   "titel": "Bij besluit van 14 maart 2006 heeft verweerder aan [vergunninghouder] een vergunning als bedoeld in artikel 8.4, eerste lid, van de Wet milieubeheer verleend voor een nertsenhouderij, gelegen op het …",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
+   "datum": "2006-11-15"
+  },
+  "ECLI:NL:RVS:2006:AU9815": {
+   "gem": [],
+   "datum": "2006-01-18"
+  },
+  "ECLI:NL:RVS:2006:AZ4270": {
+   "gem": [],
+   "datum": "2006-12-13"
+  },
+  "ECLI:NL:RVS:2006:AY8939": {
    "gem": [],
    "datum": "2006-09-27"
   },
-  "ECLI:NL:RVS:2006:AY9851": {
+  "ECLI:NL:RVS:2006:AZ0352": {
    "gem": [],
-   "datum": "2006-10-11"
-  },
-  "ECLI:NL:RVS:2006:AV3846": {
-   "gem": [
-    "Asten"
-   ],
-   "titel": "Bij besluit van 20 december 2004 heeft verweerder aan appellanten een last onder dwangsom opgelegd wegens het in werking hebben van een veehouderij op het perceel [locatie] te [plaats], gemeente …",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AV3846",
-   "datum": "2006-03-08"
-  },
-  "ECLI:NL:RVS:2006:AZ0816": {
-   "gem": [],
-   "datum": "2006-10-25"
+   "datum": "2006-10-18"
   },
   "ECLI:NL:RVS:2005:AT9715": {
    "gem": [],
    "datum": "2005-07-20"
   },
-  "ECLI:NL:RVS:2005:AU0765": {
+  "ECLI:NL:RVS:2005:AT7993": {
    "gem": [],
-   "datum": "2005-08-10"
+   "datum": "2005-06-22"
   },
-  "ECLI:NL:RVS:2005:AT3242": {
+  "ECLI:NL:RVS:2005:AT5667": {
    "gem": [],
-   "datum": "2005-04-06"
+   "datum": "2005-05-18"
   },
-  "ECLI:NL:RVS:2005:AT3270": {
+  "ECLI:NL:RVS:2007:BA4148": {
    "gem": [],
-   "datum": "2005-04-06"
+   "datum": "2007-05-02"
   },
-  "ECLI:NL:RVS:2007:AZ6376": {
+  "ECLI:NL:RVS:2008:BF2145": {
    "gem": [],
-   "datum": "2007-01-17"
-  },
-  "ECLI:NL:RVS:2007:BB9494": {
-   "gem": [],
-   "datum": "2007-12-05"
-  },
-  "ECLI:NL:RVS:2003:AF4973": {
-   "gem": [],
-   "datum": "2003-02-26"
+   "datum": "2008-09-24"
   },
   "ECLI:NL:RVS:2026:6357": {
    "gem": [],
    "datum": "2026-10-28"
   },
-  "ECLI:NL:RVS:2026:602": {
+  "ECLI:NL:RVS:2026:3055": {
    "gem": [],
-   "datum": "2026-02-04"
+   "datum": "2026-05-27"
   },
-  "ECLI:NL:RVS:2026:193": {
+  "ECLI:NL:RVS:2026:3270": {
    "gem": [],
-   "datum": "2026-01-14"
+   "datum": "2026-06-02"
   },
-  "ECLI:NL:RVS:2026:6364": {
-   "gem": [],
-   "datum": "2026-10-30"
-  },
-  "ECLI:NL:RVS:2026:6396": {
-   "gem": [],
-   "datum": "2026-11-02"
-  },
-  "ECLI:NL:RVS:2026:4995": {
-   "gem": [],
-   "datum": "2026-08-26"
-  },
-  "ECLI:NL:RVS:2026:6575": {
-   "gem": [],
-   "datum": "2026-11-11"
-  },
-  "ECLI:NL:RVS:2026:6630": {
+  "ECLI:NL:RVS:2026:6680": {
    "gem": [],
    "datum": "2026-11-13"
   }
