@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-01-2027 00:43",
+ "bijgewerkt": "01-01-2027 01:02",
  "items": {
   "https://ditishelmond.nl/twee-autos-in-brand-op-parkeerterreinen-op-sportpark-de-braak/": {
    "titel": "Twee auto’s in brand op parkeerterreinen op Sportpark De Braak",
@@ -4429,6 +4429,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/109058805/live-oud-en-nieuw-brabant-viert-jaarwisseling-dinosaurus-op-rotonde-boxtel-in-brand-feest-in-tilburg-en-eindhoven.html": {
+   "titel": "LIVE OUD EN NIEUW | Brabant viert jaarwisseling • Dinosaurus op rotonde Boxtel in brand • Feest in Tilburg en Eindhoven",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109058805/live-oud-en-nieuw-brabant-viert-jaarwisseling-dinosaurus-op-rotonde-boxtel-in-brand-feest-in-tilburg-en-eindhoven.html",
+   "tekst": "",
+   "datum": "2026-12-31T23:43:01+00:00",
+   "eerst_gezien": "2026-12-31T23:59:13.694020+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-01 00:43"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/109058525/live-oud-en-nieuw-brabant-viert-jaarwisseling-feest-in-tilburg-en-eindhoven-me-in-actie-in-breda.html": {
    "titel": "LIVE OUD EN NIEUW | Brabant viert jaarwisseling • Feest in Tilburg en Eindhoven • ME in actie in Breda",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109058525/live-oud-en-nieuw-brabant-viert-jaarwisseling-feest-in-tilburg-en-eindhoven-me-in-actie-in-breda.html",
@@ -5157,6 +5174,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#010127005327a1somerenrit41": {
+   "titel": "A1 Someren Rit: 41",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127005327a1somerenrit41",
+   "tekst": "Ambulance 22-110 (RAV Brabant-Zuidoost)",
+   "datum": "2027-01-01T00:53:27+01:00",
+   "eerst_gezien": "2026-12-31T23:59:13.694020+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Someren"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": true,
+   "tijd": "01-01 00:53"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#010127003945a1helmondrit29": {
    "titel": "A1 Helmond Rit: 29",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127003945a1helmondrit29",
@@ -5169,7 +5203,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "01-01 00:39"
@@ -5186,7 +5220,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "01-01 00:29"
@@ -15087,7 +15121,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 13,
+   "aantal": 14,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -15107,7 +15141,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 24,
+   "aantal": 25,
    "fout": ""
   },
   "112Brabant": {
@@ -18899,29 +18933,33 @@
    "gem": [],
    "datum": "2023-07-05"
   },
-  "ECLI:NL:RVS:2024:3420": {
-   "gem": [],
-   "datum": "2024-08-21"
-  },
-  "ECLI:NL:RVS:2025:764": {
-   "gem": [],
-   "datum": "2025-02-26"
-  },
-  "ECLI:NL:RVS:2026:4434": {
-   "gem": [],
-   "datum": "2026-07-29"
-  },
   "ECLI:NL:RVS:2023:981": {
    "gem": [],
    "datum": "2023-03-13"
   },
-  "ECLI:NL:RVS:2006:AY8514": {
+  "ECLI:NL:RVS:2026:855": {
    "gem": [],
-   "datum": "2006-09-20"
+   "datum": "2026-02-16"
   },
   "ECLI:NL:RVS:2006:AZ2778": {
    "gem": [],
    "datum": "2006-11-22"
+  },
+  "ECLI:NL:RVS:2006:AV2229": {
+   "gem": [],
+   "datum": "2006-02-22"
+  },
+  "ECLI:NL:RVS:2006:AZ2249": {
+   "gem": [
+    "Deurne"
+   ],
+   "titel": "Bij besluit van 14 maart 2006 heeft verweerder aan [vergunninghouder] een vergunning als bedoeld in artikel 8.4, eerste lid, van de Wet milieubeheer verleend voor een nertsenhouderij, gelegen op het …",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
+   "datum": "2006-11-15"
+  },
+  "ECLI:NL:RVS:2006:AW4013": {
+   "gem": [],
+   "datum": "2006-04-26"
   }
  }
 }
