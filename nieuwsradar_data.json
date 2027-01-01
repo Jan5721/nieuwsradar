@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-01-2027 11:56",
+ "bijgewerkt": "01-01-2027 12:16",
  "items": {
   "https://ditishelmond.nl/alleenstaande-met-modaal-inkomen-komt-ruim-235-000-euro-tekort-voor-gemiddeld-huis-in-helmond/": {
    "titel": "Alleenstaande met modaal inkomen komt ruim 235.000 euro tekort voor gemiddeld huis in Helmond",
@@ -441,7 +441,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-01 11:59"
@@ -1759,23 +1759,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "30-12 19:30"
-  },
-  "https://www.ed.nl/helmond/woningcorporaties-bouwen-voor-het-veertiende-jaar-op-rij-meer-sociale-huurwoningen-in-helmond-dan-ze-er-slopen~a7888e7b3/": {
-   "titel": "Woningcorporaties bouwen voor het veertiende jaar op rij meer sociale huurwoningen in Helmond dan ze er slopen",
-   "link": "https://www.ed.nl/helmond/woningcorporaties-bouwen-voor-het-veertiende-jaar-op-rij-meer-sociale-huurwoningen-in-helmond-dan-ze-er-slopen~a7888e7b3/",
-   "tekst": "Woningcorporaties hebben vorig jaar in Helmond meer sociale huurwoningen gebouwd dan gesloopt, blijkt uit cijfers van het ministerie van Binnenlandse Zaken over 2025. Dat is voor het veertiende jaar op rij.",
-   "datum": "2026-12-30T16:30:00+00:00",
-   "eerst_gezien": "2026-12-30T16:46:15.303041+00:00",
-   "bron": "ED Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "30-12 17:30"
   },
   "https://www.ed.nl/deurne/milieustraat-en-gemeentehuis-deurne-sluiten-eerder-met-oudjaar~ac2a69e8/": {
    "titel": "Milieustraat en gemeentehuis Deurne sluiten eerder met Oudjaar",
@@ -4292,6 +4275,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/109061452/zuidoost-brabant-beleeft-rustige-nieuwjaarsnacht-zonder-afgerukte-vingers-woningbranden-of-rellen.html": {
+   "titel": "Zuidoost-Brabant beleeft rustige nieuwjaarsnacht, zonder afgerukte vingers, woningbranden of rellen",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109061452/zuidoost-brabant-beleeft-rustige-nieuwjaarsnacht-zonder-afgerukte-vingers-woningbranden-of-rellen.html",
+   "tekst": "",
+   "datum": "2027-01-01T11:01:06+00:00",
+   "eerst_gezien": "2027-01-01T11:12:14.972499+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-01 12:01"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/109061396/baby-kerem-werd-al-op-29-december-verwacht-maar-wachtte-lang-genoeg-om-eerste-nieuwjaarsbaby-te-worden.html": {
    "titel": "Baby Kerem werd al op 29 december verwacht, maar `wachtte` lang genoeg om eerste nieuwjaarsbaby te worden",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109061396/baby-kerem-werd-al-op-29-december-verwacht-maar-wachtte-lang-genoeg-om-eerste-nieuwjaarsbaby-te-worden.html",
@@ -4304,7 +4304,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-01 11:49"
@@ -4321,7 +4321,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4337,7 +4337,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4353,7 +4353,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-01 11:49"
@@ -5064,7 +5064,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "01-01 11:36"
@@ -5731,6 +5731,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.ed.nl/helmond/woningcorporaties-bouwen-voor-het-veertiende-jaar-op-rij-meer-sociale-huurwoningen-in-helmond-dan-ze-er-slopen~a7888e7b3/": {
+   "titel": "Woningcorporaties bouwen voor het veertiende jaar op rij meer sociale huurwoningen in Helmond dan ze er slopen",
+   "link": "https://www.ed.nl/helmond/woningcorporaties-bouwen-voor-het-veertiende-jaar-op-rij-meer-sociale-huurwoningen-in-helmond-dan-ze-er-slopen~a7888e7b3/",
+   "tekst": "Woningcorporaties hebben vorig jaar in Helmond meer sociale huurwoningen gebouwd dan gesloopt, blijkt uit cijfers van het ministerie van Binnenlandse Zaken over 2025. Dat is voor het veertiende jaar op rij.",
+   "datum": "2026-12-30T16:30:00+00:00",
+   "eerst_gezien": "2026-12-30T16:46:15.303041+00:00",
+   "bron": "ED Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "30-12 17:30"
   },
   "https://dmgdeurne.nl/wilma-van-berkel-ontvangt-vetlirre-medallie-bij-de-pottenbakkers-in-zeilberg-mooie-blijk-van-waardering/": {
    "titel": "Wilma van Berkel ontvangt Vetlirre Medallie bij De Pottenbakkers in Zeilberg: ‘Mooie blijk van waardering’",
@@ -10124,23 +10141,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://ditishelmond.nl/gemeente-helmond-opent-haar-deuren-voor-inwoners-tijdens-nieuwjaarsreceptie/": {
-   "titel": "Gemeente Helmond opent haar deuren voor inwoners tijdens nieuwjaarsreceptie",
-   "link": "https://ditishelmond.nl/gemeente-helmond-opent-haar-deuren-voor-inwoners-tijdens-nieuwjaarsreceptie/",
-   "tekst": "De gemeente houdt op maandag 4 januari een nieuwjaarsreceptie waarbij […]",
-   "datum": "2026-12-25T11:00:55+00:00",
-   "eerst_gezien": "2026-12-25T11:36:55.970221+00:00",
-   "bron": "DitisHelmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "omroep DitisHelmond",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-12 12:00"
-  },
   "https://www.omroepbrabant.nl/nieuws/6041092/deurne-wil-agrarische-grond-verpachten-aan-drie-partijen": {
    "titel": "Deurne wil agrarische grond verpachten aan drie partijen deurne",
    "link": "https://www.omroepbrabant.nl/nieuws/6041092/deurne-wil-agrarische-grond-verpachten-aan-drie-partijen",
@@ -11602,23 +11602,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "27-12 10:00"
-  },
-  "https://dmgdeurne.nl/flinke-koersstijging-voor-deurnese-ebusco-na-succesvolle-test-met-elektrische-bussen-in-los-angeles/": {
-   "titel": "Flinke koersstijging voor Deurnese Ebusco na succesvolle test met elektrische bussen in Los Angeles",
-   "link": "https://dmgdeurne.nl/flinke-koersstijging-voor-deurnese-ebusco-na-succesvolle-test-met-elektrische-bussen-in-los-angeles/",
-   "tekst": "De aandelen van bussenbouwer Ebusco uit Deurne zijn de afgelopen dagen flink in waarde gestegen na positieve berichten over een uitgebreide test met elektrische bussen in Los Angeles. Het Amerikaanse vervoersbedrijf LA Metro is bijzonder te spreken over de prestaties van de …",
-   "datum": "2026-12-25T11:11:22+00:00",
-   "eerst_gezien": "2026-12-25T11:18:05.781587+00:00",
-   "bron": "DMG Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "omroep DMG",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-12 12:11"
   },
   "https://www.omroepbrabant.nl/nieuws/6041229/oss-en-helmond-kunnen-geen-uitkeringen-uitbetalen-door-incident-bng-bank": {
    "titel": "Oss en Helmond kunnen geen uitkeringen uitbetalen door incident BNG Bank",
@@ -15107,7 +15090,7 @@
   },
   "ED Helmond": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 11,
    "fout": ""
   },
   "ED Deurne": {
@@ -15192,7 +15175,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 16,
+   "aantal": 17,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -18948,13 +18931,13 @@
    "gem": [],
    "datum": "2020-03-11"
   },
-  "ECLI:NL:RVS:2022:1109": {
-   "gem": [],
-   "datum": "2022-04-14"
-  },
   "ECLI:NL:RVS:2022:1440": {
    "gem": [],
    "datum": "2022-05-18"
+  },
+  "ECLI:NL:RVS:2023:579": {
+   "gem": [],
+   "datum": "2023-02-15"
   },
   "ECLI:NL:RVS:2023:1367": {
    "gem": [],
@@ -18967,10 +18950,6 @@
   "ECLI:NL:RVS:2024:3420": {
    "gem": [],
    "datum": "2024-08-21"
-  },
-  "ECLI:NL:RVS:2025:764": {
-   "gem": [],
-   "datum": "2025-02-26"
   }
  }
 }
