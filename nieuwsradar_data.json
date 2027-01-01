@@ -1,6 +1,23 @@
 {
- "bijgewerkt": "01-01-2027 03:17",
+ "bijgewerkt": "01-01-2027 03:36",
  "items": {
+  "https://ditishelmond.nl/weer-geparkeerde-autos-in-vlammen-op-nu-in-de-havikstraat/": {
+   "titel": "Weer geparkeerde auto’s in vlammen op, nu in de Havikstraat",
+   "link": "https://ditishelmond.nl/weer-geparkeerde-autos-in-vlammen-op-nu-in-de-havikstraat/",
+   "tekst": "De hulpdiensten werden in de nacht van donderdag op vrijdag […]",
+   "datum": "2027-01-01T02:29:59+00:00",
+   "eerst_gezien": "2027-01-01T02:33:12.965207+00:00",
+   "bron": "DitisHelmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "omroep DitisHelmond",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-01 03:29"
+  },
   "https://ditishelmond.nl/twee-autos-in-brand-op-parkeerterreinen-op-sportpark-de-braak/": {
    "titel": "Twee auto’s in brand op parkeerterreinen op Sportpark De Braak",
    "link": "https://ditishelmond.nl/twee-autos-in-brand-op-parkeerterreinen-op-sportpark-de-braak/",
@@ -411,23 +428,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "28-12 08:30"
-  },
-  "https://ditishelmond.nl/politieachtervolging-eindigt-met-auto-tegen-boom-in-de-stiphoutse-bossen/": {
-   "titel": "Politieachtervolging eindigt met auto tegen boom in de Stiphoutse bossen",
-   "link": "https://ditishelmond.nl/politieachtervolging-eindigt-met-auto-tegen-boom-in-de-stiphoutse-bossen/",
-   "tekst": "Een automobilist negeerde zondagavond een stopteken van de politie en […]",
-   "datum": "2026-12-27T21:37:31+00:00",
-   "eerst_gezien": "2026-12-27T21:49:52.554990+00:00",
-   "bron": "DitisHelmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "omroep DitisHelmond",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "27-12 22:37"
   },
   "https://dmgdeurne.nl/djs-van-dmg-zorgen-voor-vuurwerk-op-de-radio-met-twaalf-uur-durende-marathonuitzending-1/": {
    "titel": "Dj’s van DMG zorgen voor ‘vuurwerk’ op de radio met twaalf uur durende marathonuitzending",
@@ -1994,7 +1994,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-01 03:13"
@@ -5174,6 +5174,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#010127032506a2astenrit102": {
+   "titel": "A2 Asten Rit: 102",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127032506a2astenrit102",
+   "tekst": "Ambulance 22-112 (RAV Brabant-Zuidoost)",
+   "datum": "2027-01-01T03:25:06+01:00",
+   "eerst_gezien": "2027-01-01T02:33:12.965207+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-01 03:25"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#010127023457p2bob06brwegvervoerautohavikstraathelmond223271": {
    "titel": "P 2 BOB-06 BR wegvervoer (Auto) Havikstraat Helmond 223271",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127023457p2bob06brwegvervoerautohavikstraathelmond223271",
@@ -5734,6 +5751,23 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://ditishelmond.nl/politieachtervolging-eindigt-met-auto-tegen-boom-in-de-stiphoutse-bossen/": {
+   "titel": "Politieachtervolging eindigt met auto tegen boom in de Stiphoutse bossen",
+   "link": "https://ditishelmond.nl/politieachtervolging-eindigt-met-auto-tegen-boom-in-de-stiphoutse-bossen/",
+   "tekst": "Een automobilist negeerde zondagavond een stopteken van de politie en […]",
+   "datum": "2026-12-27T21:37:31+00:00",
+   "eerst_gezien": "2026-12-27T21:49:52.554990+00:00",
+   "bron": "DitisHelmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "omroep DitisHelmond",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "27-12 22:37"
   },
   "https://www.omroepbrabant.nl/nieuws/6040237/motorrijder-vlucht-voor-handhavers-en-blijkt-flink-onder-invloed": {
    "titel": "Motorrijder vlucht voor handhavers en blijkt flink onder invloed",
@@ -15091,23 +15125,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109009632/recordaantal-elzenpollen-in-de-lucht-in-leiden-en-helmond.html": {
-   "titel": "Recordaantal elzenpollen in de lucht in Leiden en Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109009632/recordaantal-elzenpollen-in-de-lucht-in-leiden-en-helmond.html",
-   "tekst": "In Leiden en Helmond zijn de afgelopen week recordaantallen elzenpollen in de lucht aangetroffen. Dat schrijft de website voor natuurnieuws...",
-   "datum": "2026-12-25T02:18:01+00:00",
-   "eerst_gezien": "2026-12-25T02:25:59.071962+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-12 03:18"
   }
  },
  "bronnen": {
@@ -15243,7 +15260,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 30,
+   "aantal": 31,
    "fout": ""
   },
   "112Brabant": {
@@ -18951,6 +18968,10 @@
    "gem": [],
    "datum": "2026-09-09"
   },
+  "ECLI:NL:RVS:2026:7541": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
   "ECLI:NL:RVS:2021:953": {
    "gem": [],
    "datum": "2021-05-04"
@@ -18958,6 +18979,34 @@
   "ECLI:NL:RVS:2021:1468": {
    "gem": [],
    "datum": "2021-07-07"
+  },
+  "ECLI:NL:RVS:2026:4744": {
+   "gem": [],
+   "datum": "2026-08-12"
+  },
+  "ECLI:NL:RVS:2020:738": {
+   "gem": [],
+   "datum": "2020-03-11"
+  },
+  "ECLI:NL:RVS:2022:1109": {
+   "gem": [],
+   "datum": "2022-04-14"
+  },
+  "ECLI:NL:RVS:2022:1440": {
+   "gem": [],
+   "datum": "2022-05-18"
+  },
+  "ECLI:NL:RVS:2023:579": {
+   "gem": [],
+   "datum": "2023-02-15"
+  },
+  "ECLI:NL:RVS:2023:1367": {
+   "gem": [],
+   "datum": "2023-04-05"
+  },
+  "ECLI:NL:RVS:2023:2590": {
+   "gem": [],
+   "datum": "2023-07-05"
   },
   "ECLI:NL:RVS:2024:3420": {
    "gem": [],
@@ -18967,29 +19016,21 @@
    "gem": [],
    "datum": "2025-02-26"
   },
+  "ECLI:NL:RVS:2026:4434": {
+   "gem": [],
+   "datum": "2026-07-29"
+  },
   "ECLI:NL:RVS:2023:981": {
    "gem": [],
    "datum": "2023-03-13"
   },
-  "ECLI:NL:RVS:2006:AX9042": {
+  "ECLI:NL:RVS:2026:855": {
    "gem": [],
-   "datum": "2006-06-21"
+   "datum": "2026-02-16"
   },
-  "ECLI:NL:RVS:2006:AZ4270": {
+  "ECLI:NL:RVS:2010:BO8251": {
    "gem": [],
-   "datum": "2006-12-13"
-  },
-  "ECLI:NL:RVS:2005:AS3899": {
-   "gem": [],
-   "datum": "2005-01-26"
-  },
-  "ECLI:NL:RVS:2025:4529": {
-   "gem": [],
-   "datum": "2025-09-24"
-  },
-  "ECLI:NL:RVS:2026:1781": {
-   "gem": [],
-   "datum": "2026-03-26"
+   "datum": "2010-12-22"
   }
  }
 }
