@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-01-2027 14:10",
+ "bijgewerkt": "01-01-2027 14:28",
  "items": {
   "https://ditishelmond.nl/twaalf-faillissementen-in-helmond-in-2026-il-borgo-de-grootste/": {
    "titel": "Twaalf faillissementen in Helmond in 2026, Il Borgo de grootste",
@@ -432,7 +432,7 @@
   "https://dmgdeurne.nl/dit-werd-in-2026-het-vaakst-opgezocht-in-google-over-deurne-dmg-deurne-en-weer-deurne/": {
    "titel": "Dit werd in 2026 het vaakst opgezocht in Google over Deurne: ‘DMG Deurne’ en ‘Weer Deurne’",
    "link": "https://dmgdeurne.nl/dit-werd-in-2026-het-vaakst-opgezocht-in-google-over-deurne-dmg-deurne-en-weer-deurne/",
-   "tekst": "Nu 2026 voorbij is, blikken we terug op wat inwoners van gemeente Deurne het afgelopen jaar het vaakst opzochten in Google. Uit een onderzoek van Digital PR-bureau Tijd voor Publiciteit blijkt dat er met de zoekmachine in 2026 veruit het meest werd gezocht op: ‘DMG Deurne’. …",
+   "tekst": "Nu 2026 voorbij is, blikken we terug op wat mensen in Nederland het afgelopen jaar het vaakst opzochten in Google over Deurne. Uit een onderzoek van Digital PR-bureau Tijd voor Publiciteit blijkt dat er met de zoekmachine in 2026 veruit het meest werd gezocht op: ‘DMG Deurne’. …",
    "datum": "2027-01-01T13:10:32+00:00",
    "eerst_gezien": "2027-01-01T13:07:05.451747+00:00",
    "bron": "DMG Deurne",
@@ -441,7 +441,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-01 14:10"
@@ -1585,7 +1585,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-01 14:00"
@@ -4224,12 +4224,12 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/109062095/vele-handen-maken-een-groot-lichtkunstwerk-tijdens-festival-in-cacaofabriek.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/109062152/vele-handen-maken-een-groot-lichtkunstwerk-tijdens-festival-in-cacaofabriek.html": {
    "titel": "Vele handen maken één groot lichtkunstwerk tijdens festival in Cacaofabriek",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109062095/vele-handen-maken-een-groot-lichtkunstwerk-tijdens-festival-in-cacaofabriek.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109062152/vele-handen-maken-een-groot-lichtkunstwerk-tijdens-festival-in-cacaofabriek.html",
    "tekst": "",
-   "datum": "2027-01-01T13:04:21+00:00",
-   "eerst_gezien": "2027-01-01T13:07:05.451747+00:00",
+   "datum": "2027-01-01T13:19:03+00:00",
+   "eerst_gezien": "2027-01-01T13:25:30.616085+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -4488,22 +4488,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "01-01 11:49"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109061265/helmond-staat-nu-ook-in-den-haag-op-de-kaart-sommigen-dachten-dat-het-in-limburg-lag.html": {
-   "titel": "Helmond staat nu ook in Den Haag op de kaart: `Sommigen dachten dat het in Limburg lag`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109061265/helmond-staat-nu-ook-in-den-haag-op-de-kaart-sommigen-dachten-dat-het-in-limburg-lag.html",
-   "tekst": "",
-   "datum": "2027-01-01T10:34:03+00:00",
-   "eerst_gezien": "2027-01-01T10:34:37.878309+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109043999/inwoners-uit-de-peelregio-stemmen-opvallend-vaak-op-het-dorp-voor-de-top-2000.html": {
    "titel": "Inwoners uit de Peelregio stemmen opvallend vaak op ‘Het Dorp’ voor de Top 2000",
@@ -4999,6 +4983,23 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#010127142348a2helmondrit349": {
+   "titel": "A2 Helmond Rit: 349",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127142348a2helmondrit349",
+   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
+   "datum": "2027-01-01T14:23:48+01:00",
+   "eerst_gezien": "2027-01-01T13:25:30.616085+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-01 14:23"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#010127124045a2helmondrit305": {
    "titel": "A2 Helmond Rit: 305",
@@ -5594,6 +5595,38 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109062095/vele-handen-maken-een-groot-lichtkunstwerk-tijdens-festival-in-cacaofabriek.html": {
+   "titel": "Vele handen maken één groot lichtkunstwerk tijdens festival in Cacaofabriek",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109062095/vele-handen-maken-een-groot-lichtkunstwerk-tijdens-festival-in-cacaofabriek.html",
+   "tekst": "",
+   "datum": "2027-01-01T13:04:21+00:00",
+   "eerst_gezien": "2027-01-01T13:07:05.451747+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109061265/helmond-staat-nu-ook-in-den-haag-op-de-kaart-sommigen-dachten-dat-het-in-limburg-lag.html": {
+   "titel": "Helmond staat nu ook in Den Haag op de kaart: `Sommigen dachten dat het in Limburg lag`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109061265/helmond-staat-nu-ook-in-den-haag-op-de-kaart-sommigen-dachten-dat-het-in-limburg-lag.html",
+   "tekst": "",
+   "datum": "2027-01-01T10:34:03+00:00",
+   "eerst_gezien": "2027-01-01T10:34:37.878309+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
   },
   "https://dmgdeurne.nl/winterse-strijd-bij-pubquiz-van-level-62-groeit-nog-steeds-inmiddels-stevig-geworteld-in-het-liesselse-verenigingsleven/": {
    "titel": "Winterse strijd bij Pubquiz van Level 62 groeit nog steeds: ‘Inmiddels stevig geworteld in het Liesselse verenigingsleven’",
@@ -8644,23 +8677,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "30-12 14:31"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#301226142034a2helmondrit156375": {
-   "titel": "A2 Helmond Rit: 156375",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#301226142034a2helmondrit156375",
-   "tekst": "Ambulance 22-129 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-30T14:20:34+01:00",
-   "eerst_gezien": "2026-12-30T13:32:13.522791+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "30-12 14:20"
   },
   "https://www.ed.nl/helmond/minister-rianne-letschert-50-trots-op-politiek-succes-maar-thuis-knelt-het-soms-mijn-familie-is-me-dierbaar~ad69f596/": {
    "titel": "Minister Rianne Letschert (50) trots op politiek succes, maar thuis knelt het soms: ‘Mijn familie is me dierbaar’",
@@ -14846,22 +14862,6 @@
    "prio": false,
    "tijd": "25-12 19:19"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/109011595/oud-en-nieuwfeest-bij-jongerencentrum-komokus-afgelast-na-pinautomaat-in-wc-pot.html": {
-   "titel": "Oud-en-nieuwfeest bij jongerencentrum KomOkUs afgelast na pinautomaat in wc-pot",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109011595/oud-en-nieuwfeest-bij-jongerencentrum-komokus-afgelast-na-pinautomaat-in-wc-pot.html",
-   "tekst": "",
-   "datum": "2026-12-25T13:13:25+00:00",
-   "eerst_gezien": "2026-12-25T13:15:16.521385+00:00",
-   "bron": "Drimble Someren",
-   "gemeenten": [
-    "Someren"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/109012148/vanavond-carpaccio-op-het-menu-check-even-goed-welke-want-sligro-roept-product-terug.html": {
    "titel": "Vanavond carpaccio op het menu' Check even goed welke, want Sligro roept product terug",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109012148/vanavond-carpaccio-op-het-menu-check-even-goed-welke-want-sligro-roept-product-terug.html",
@@ -14977,22 +14977,6 @@
    "prio": false,
    "tijd": "25-12 20:27"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/109011616/oud-en-nieuwfeest-bij-jongerencentrum-komokus-afgelast-na-pinautomaat-in-wc-pot.html": {
-   "titel": "Oud-en-nieuwfeest bij jongerencentrum KomOkUs afgelast na pinautomaat in wc-pot",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109011616/oud-en-nieuwfeest-bij-jongerencentrum-komokus-afgelast-na-pinautomaat-in-wc-pot.html",
-   "tekst": "",
-   "datum": "2026-12-25T13:19:03+00:00",
-   "eerst_gezien": "2026-12-25T13:34:20.736844+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
   "https://www.ed.nl/helmond/restaurant-in-helmond-kan-met-kerst-niet-open-door-waterschade-ontzettend-vervelend~ae2c0ab5f/": {
    "titel": "Restaurant in Helmond kan met kerst niet open door waterschade: ‘Ontzettend vervelend’",
    "link": "https://www.ed.nl/helmond/restaurant-in-helmond-kan-met-kerst-niet-open-door-waterschade-ontzettend-vervelend~ae2c0ab5f/",
@@ -15009,23 +14993,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "25-12 20:27"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109011594/zena-en-lucas-twee-kindekes-op-aard-gekomen-in-het-elkerliek-ziekenhuis.html": {
-   "titel": "Zena en Lucas, twee kindekes op aard gekomen in het Elkerliek ziekenhuis",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109011594/zena-en-lucas-twee-kindekes-op-aard-gekomen-in-het-elkerliek-ziekenhuis.html",
-   "tekst": "",
-   "datum": "2026-12-25T13:13:24+00:00",
-   "eerst_gezien": "2026-12-25T13:15:16.521385+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-12 14:13"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109012129/vanavond-carpaccio-op-het-menu-check-even-goed-welke-want-sligro-roept-product-terug.html": {
    "titel": "Vanavond carpaccio op het menu' Check even goed welke, want Sligro roept product terug",
@@ -15174,7 +15141,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 17,
+   "aantal": 16,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -15194,7 +15161,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 33,
+   "aantal": 34,
    "fout": ""
   },
   "112Brabant": {
@@ -18926,13 +18893,25 @@
    "gem": [],
    "datum": "2026-08-12"
   },
+  "ECLI:NL:RVS:2020:738": {
+   "gem": [],
+   "datum": "2020-03-11"
+  },
   "ECLI:NL:RVS:2022:1109": {
    "gem": [],
    "datum": "2022-04-14"
   },
-  "ECLI:NL:RVS:2023:2590": {
+  "ECLI:NL:RVS:2022:1440": {
    "gem": [],
-   "datum": "2023-07-05"
+   "datum": "2022-05-18"
+  },
+  "ECLI:NL:RVS:2023:579": {
+   "gem": [],
+   "datum": "2023-02-15"
+  },
+  "ECLI:NL:RVS:2023:1367": {
+   "gem": [],
+   "datum": "2023-04-05"
   },
   "ECLI:NL:RVS:2024:3420": {
    "gem": [],
@@ -18941,26 +18920,6 @@
   "ECLI:NL:RVS:2025:764": {
    "gem": [],
    "datum": "2025-02-26"
-  },
-  "ECLI:NL:RVS:2025:3096": {
-   "gem": [],
-   "datum": "2025-07-09"
-  },
-  "ECLI:NL:RVS:2023:981": {
-   "gem": [],
-   "datum": "2023-03-13"
-  },
-  "ECLI:NL:RVS:2006:AZ2778": {
-   "gem": [],
-   "datum": "2006-11-22"
-  },
-  "ECLI:NL:RVS:2006:AZ2249": {
-   "gem": [
-    "Deurne"
-   ],
-   "titel": "Bij besluit van 14 maart 2006 heeft verweerder aan [vergunninghouder] een vergunning als bedoeld in artikel 8.4, eerste lid, van de Wet milieubeheer verleend voor een nertsenhouderij, gelegen op het …",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
-   "datum": "2006-11-15"
   }
  }
 }
