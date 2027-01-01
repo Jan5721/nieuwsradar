@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-01-2027 02:37",
+ "bijgewerkt": "01-01-2027 02:57",
  "items": {
   "https://ditishelmond.nl/twee-autos-in-brand-op-parkeerterreinen-op-sportpark-de-braak/": {
    "titel": "Twee auto’s in brand op parkeerterreinen op Sportpark De Braak",
@@ -30,7 +30,7 @@
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "31-12 17:52"
@@ -5174,6 +5174,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#010127023457p2bob06brwegvervoerautohavikstraathelmond223271": {
+   "titel": "P 2 BOB-06 BR wegvervoer (Auto) Havikstraat Helmond 223271",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127023457p2bob06brwegvervoerautohavikstraathelmond223271",
+   "tekst": "Centrum monitorcode Brandweer Helmond BrabantZuidOost",
+   "datum": "2027-01-01T02:34:57+01:00",
+   "eerst_gezien": "2027-01-01T01:53:08.062178+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 brandweer",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-01 02:34"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#010127022230a2vlierdenrit70": {
    "titel": "A2 Vlierden Rit: 70",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127022230a2vlierdenrit70",
@@ -5186,7 +5203,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "01-01 02:22"
@@ -5203,7 +5220,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "01-01 02:21"
@@ -5220,7 +5237,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "01-01 02:17"
@@ -5237,7 +5254,7 @@
    ],
    "soort": "112 brandweer",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "01-01 02:15"
@@ -15091,23 +15108,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "25-12 03:05"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109009566/recordaantal-elzenpollen-in-de-lucht-in-leiden-en-helmond.html": {
-   "titel": "Recordaantal elzenpollen in de lucht in Leiden en Helmond",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109009566/recordaantal-elzenpollen-in-de-lucht-in-leiden-en-helmond.html",
-   "tekst": "In Leiden en Helmond zijn de afgelopen week recordaantallen elzenpollen in de lucht aangetroffen. Dat schrijft de website voor natuurnieuws...",
-   "datum": "2026-12-25T01:40:02+00:00",
-   "eerst_gezien": "2026-12-25T01:45:38.273171+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "25-12 02:40"
   }
  },
  "bronnen": {
@@ -15243,7 +15243,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 30,
+   "aantal": 31,
    "fout": ""
   },
   "112Brabant": {
@@ -18963,13 +18963,13 @@
    "gem": [],
    "datum": "2021-07-07"
   },
-  "ECLI:NL:RVS:2026:4744": {
+  "ECLI:NL:RVS:2023:579": {
    "gem": [],
-   "datum": "2026-08-12"
+   "datum": "2023-02-15"
   },
-  "ECLI:NL:RVS:2020:738": {
+  "ECLI:NL:RVS:2023:1367": {
    "gem": [],
-   "datum": "2020-03-11"
+   "datum": "2023-04-05"
   },
   "ECLI:NL:RVS:2023:2590": {
    "gem": [],
@@ -18979,10 +18979,6 @@
    "gem": [],
    "datum": "2024-08-21"
   },
-  "ECLI:NL:RVS:2026:4434": {
-   "gem": [],
-   "datum": "2026-07-29"
-  },
   "ECLI:NL:RVS:2026:855": {
    "gem": [],
    "datum": "2026-02-16"
@@ -18991,9 +18987,25 @@
    "gem": [],
    "datum": "2010-12-22"
   },
+  "ECLI:NL:RVS:2006:AZ2778": {
+   "gem": [],
+   "datum": "2006-11-22"
+  },
+  "ECLI:NL:RVS:2006:AZ2249": {
+   "gem": [
+    "Deurne"
+   ],
+   "titel": "Bij besluit van 14 maart 2006 heeft verweerder aan [vergunninghouder] een vergunning als bedoeld in artikel 8.4, eerste lid, van de Wet milieubeheer verleend voor een nertsenhouderij, gelegen op het …",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
+   "datum": "2006-11-15"
+  },
   "ECLI:NL:RVS:2006:AW4013": {
    "gem": [],
    "datum": "2006-04-26"
+  },
+  "ECLI:NL:RVS:2006:AX9042": {
+   "gem": [],
+   "datum": "2006-06-21"
   },
   "ECLI:NL:RVS:2006:AZ4270": {
    "gem": [],
@@ -19003,21 +19015,61 @@
    "gem": [],
    "datum": "2006-09-27"
   },
-  "ECLI:NL:RVS:2006:AV3846": {
-   "gem": [
-    "Asten"
-   ],
-   "titel": "Bij besluit van 20 december 2004 heeft verweerder aan appellanten een last onder dwangsom opgelegd wegens het in werking hebben van een veehouderij op het perceel [locatie] te [plaats], gemeente …",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AV3846",
-   "datum": "2006-03-08"
-  },
-  "ECLI:NL:RVS:2006:AZ0352": {
+  "ECLI:NL:RVS:2006:AZ0816": {
    "gem": [],
-   "datum": "2006-10-18"
+   "datum": "2006-10-25"
+  },
+  "ECLI:NL:RVS:2005:AT9715": {
+   "gem": [],
+   "datum": "2005-07-20"
   },
   "ECLI:NL:RVS:2005:AU7970": {
    "gem": [],
    "datum": "2005-12-14"
+  },
+  "ECLI:NL:RVS:2005:AU0765": {
+   "gem": [],
+   "datum": "2005-08-10"
+  },
+  "ECLI:NL:RVS:2005:AT3270": {
+   "gem": [],
+   "datum": "2005-04-06"
+  },
+  "ECLI:NL:RVS:2007:BB9960": {
+   "gem": [],
+   "datum": "2007-12-12"
+  },
+  "ECLI:NL:RVS:2003:AF4973": {
+   "gem": [],
+   "datum": "2003-02-26"
+  },
+  "ECLI:NL:RVS:2021:1118": {
+   "gem": [],
+   "datum": "2021-05-26"
+  },
+  "ECLI:NL:RVS:2026:4265": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:6418": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:4252": {
+   "gem": [],
+   "datum": "2026-07-22"
+  },
+  "ECLI:NL:RVS:2026:6568": {
+   "gem": [],
+   "datum": "2026-11-11"
+  },
+  "ECLI:NL:RVS:2026:6607": {
+   "gem": [],
+   "datum": "2026-11-13"
+  },
+  "ECLI:NL:RVS:2026:6630": {
+   "gem": [],
+   "datum": "2026-11-13"
   }
  }
 }
