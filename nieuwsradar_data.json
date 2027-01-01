@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "01-01-2027 16:24",
+ "bijgewerkt": "01-01-2027 16:43",
  "items": {
   "https://ditishelmond.nl/twaalf-faillissementen-in-helmond-in-2026-il-borgo-de-grootste/": {
    "titel": "Twaalf faillissementen in Helmond in 2026, Il Borgo de grootste",
@@ -1330,26 +1330,6 @@
    "datum_bron": true,
    "datum_pogingen": 1,
    "tijd": "27-12 21:46"
-  },
-  "https://siris.nl/nieuws/artikel/kv-odc-sluit-jaar-af-met-oliebollenactie": {
-   "titel": "KV ODC sluit jaar af met oliebollenactie",
-   "link": "https://siris.nl/nieuws/artikel/kv-odc-sluit-jaar-af-met-oliebollenactie",
-   "tekst": "25/12",
-   "datum": "2026-12-25T15:30:00+00:00",
-   "eerst_gezien": "2026-12-25T15:33:24.521545+00:00",
-   "bron": "Siris",
-   "gemeenten": [
-    "Asten",
-    "Someren"
-   ],
-   "soort": "omroep Siris",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "datum_bron": true,
-   "datum_pogingen": 1,
-   "tijd": "25-12 16:30"
   },
   "https://www.weekbladvoordeurne.nl/nieuws/algemeen/65475/alzheimer-cafe-over-zinvolle-daginvulling-bij-dementie": {
    "titel": "Alzheimer Café over zinvolle daginvulling bij dementie",
@@ -4151,7 +4131,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4167,7 +4147,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "01-01 16:19"
@@ -4184,7 +4164,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4200,7 +4180,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4216,7 +4196,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4832,6 +4812,23 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#010127163959a2deurnerit392": {
+   "titel": "A2 Deurne Rit: 392",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127163959a2deurnerit392",
+   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
+   "datum": "2027-01-01T16:39:59+01:00",
+   "eerst_gezien": "2027-01-01T15:40:26.342760+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-01 16:39"
   },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#010127150908a2astenrit365": {
    "titel": "A2 Asten Rit: 365",
@@ -14882,7 +14879,7 @@
   },
   "Siris": {
    "ok": true,
-   "aantal": 25,
+   "aantal": 24,
    "fout": ""
   },
   "Weekblad voor Deurne": {
@@ -15002,7 +14999,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 33,
+   "aantal": 34,
    "fout": ""
   },
   "112Brabant": {
@@ -18746,13 +18743,25 @@
    "gem": [],
    "datum": "2022-05-18"
   },
+  "ECLI:NL:RVS:2023:579": {
+   "gem": [],
+   "datum": "2023-02-15"
+  },
   "ECLI:NL:RVS:2023:1367": {
    "gem": [],
    "datum": "2023-04-05"
   },
+  "ECLI:NL:RVS:2023:2590": {
+   "gem": [],
+   "datum": "2023-07-05"
+  },
   "ECLI:NL:RVS:2024:3420": {
    "gem": [],
    "datum": "2024-08-21"
+  },
+  "ECLI:NL:RVS:2025:764": {
+   "gem": [],
+   "datum": "2025-02-26"
   },
   "ECLI:NL:RVS:2025:3096": {
    "gem": [],
@@ -18766,9 +18775,197 @@
    "gem": [],
    "datum": "2023-03-13"
   },
+  "ECLI:NL:RVS:2026:855": {
+   "gem": [],
+   "datum": "2026-02-16"
+  },
+  "ECLI:NL:RVS:2010:BO8251": {
+   "gem": [],
+   "datum": "2010-12-22"
+  },
   "ECLI:NL:RVS:2006:AY8514": {
    "gem": [],
    "datum": "2006-09-20"
+  },
+  "ECLI:NL:RVS:2006:AZ2778": {
+   "gem": [],
+   "datum": "2006-11-22"
+  },
+  "ECLI:NL:RVS:2006:AV2229": {
+   "gem": [],
+   "datum": "2006-02-22"
+  },
+  "ECLI:NL:RVS:2006:AZ2249": {
+   "gem": [
+    "Deurne"
+   ],
+   "titel": "Bij besluit van 14 maart 2006 heeft verweerder aan [vergunninghouder] een vergunning als bedoeld in artikel 8.4, eerste lid, van de Wet milieubeheer verleend voor een nertsenhouderij, gelegen op het …",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
+   "datum": "2006-11-15"
+  },
+  "ECLI:NL:RVS:2006:AU9815": {
+   "gem": [],
+   "datum": "2006-01-18"
+  },
+  "ECLI:NL:RVS:2006:AW4013": {
+   "gem": [],
+   "datum": "2006-04-26"
+  },
+  "ECLI:NL:RVS:2006:AX9042": {
+   "gem": [],
+   "datum": "2006-06-21"
+  },
+  "ECLI:NL:RVS:2006:AY8928": {
+   "gem": [],
+   "datum": "2006-09-27"
+  },
+  "ECLI:NL:RVS:2006:AZ4270": {
+   "gem": [],
+   "datum": "2006-12-13"
+  },
+  "ECLI:NL:RVS:2006:AZ5176": {
+   "gem": [],
+   "datum": "2006-12-27"
+  },
+  "ECLI:NL:RVS:2006:AY9851": {
+   "gem": [],
+   "datum": "2006-10-11"
+  },
+  "ECLI:NL:RVS:2006:AY8939": {
+   "gem": [],
+   "datum": "2006-09-27"
+  },
+  "ECLI:NL:RVS:2006:AZ2242": {
+   "gem": [],
+   "datum": "2006-11-07"
+  },
+  "ECLI:NL:RVS:2006:AV3846": {
+   "gem": [
+    "Asten"
+   ],
+   "titel": "Bij besluit van 20 december 2004 heeft verweerder aan appellanten een last onder dwangsom opgelegd wegens het in werking hebben van een veehouderij op het perceel [locatie] te [plaats], gemeente …",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AV3846",
+   "datum": "2006-03-08"
+  },
+  "ECLI:NL:RVS:2006:AZ0352": {
+   "gem": [],
+   "datum": "2006-10-18"
+  },
+  "ECLI:NL:RVS:2006:AZ0816": {
+   "gem": [],
+   "datum": "2006-10-25"
+  },
+  "ECLI:NL:RVS:2005:AT9715": {
+   "gem": [],
+   "datum": "2005-07-20"
+  },
+  "ECLI:NL:RVS:2005:AS5518": {
+   "gem": [],
+   "datum": "2005-02-09"
+  },
+  "ECLI:NL:RVS:2005:AU2970": {
+   "gem": [],
+   "datum": "2005-09-21"
+  },
+  "ECLI:NL:RVS:2005:AU7970": {
+   "gem": [],
+   "datum": "2005-12-14"
+  },
+  "ECLI:NL:RVS:2005:AU1790": {
+   "gem": [],
+   "datum": "2005-08-31"
+  },
+  "ECLI:NL:RVS:2005:AU5861": {
+   "gem": [],
+   "datum": "2005-11-09"
+  },
+  "ECLI:NL:RVS:2005:AU0427": {
+   "gem": [],
+   "datum": "2005-08-03"
+  },
+  "ECLI:NL:RVS:2005:AU0765": {
+   "gem": [],
+   "datum": "2005-08-10"
+  },
+  "ECLI:NL:RVS:2005:AU3369": {
+   "gem": [],
+   "datum": "2005-09-28"
+  },
+  "ECLI:NL:RVS:2005:AT7992": {
+   "gem": [],
+   "datum": "2005-06-22"
+  },
+  "ECLI:NL:RVS:2005:AT7993": {
+   "gem": [],
+   "datum": "2005-06-22"
+  },
+  "ECLI:NL:RVS:2005:AS3179": {
+   "gem": [],
+   "datum": "2005-01-19"
+  },
+  "ECLI:NL:RVS:2005:AS3899": {
+   "gem": [],
+   "datum": "2005-01-26"
+  },
+  "ECLI:NL:RVS:2005:AU7564": {
+   "gem": [],
+   "datum": "2005-12-07"
+  },
+  "ECLI:NL:RVS:2005:AU7190": {
+   "gem": [],
+   "datum": "2005-11-30"
+  },
+  "ECLI:NL:RVS:2005:AT5667": {
+   "gem": [],
+   "datum": "2005-05-18"
+  },
+  "ECLI:NL:RVS:2005:AT3242": {
+   "gem": [],
+   "datum": "2005-04-06"
+  },
+  "ECLI:NL:RVS:2005:AU7960": {
+   "gem": [],
+   "datum": "2005-12-14"
+  },
+  "ECLI:NL:RVS:2005:AT3270": {
+   "gem": [],
+   "datum": "2005-04-06"
+  },
+  "ECLI:NL:RVS:2004:AR7982": {
+   "gem": [],
+   "datum": "2004-12-22"
+  },
+  "ECLI:NL:RVS:2007:BB2943": {
+   "gem": [],
+   "datum": "2007-09-05"
+  },
+  "ECLI:NL:RVS:2007:AZ5862": {
+   "gem": [],
+   "datum": "2007-01-10"
+  },
+  "ECLI:NL:RVS:2007:AZ6376": {
+   "gem": [],
+   "datum": "2007-01-17"
+  },
+  "ECLI:NL:RVS:2007:BA1122": {
+   "gem": [],
+   "datum": "2007-03-21"
+  },
+  "ECLI:NL:RVS:2007:BB9960": {
+   "gem": [],
+   "datum": "2007-12-12"
+  },
+  "ECLI:NL:RVS:2007:BB4279": {
+   "gem": [],
+   "datum": "2007-09-26"
+  },
+  "ECLI:NL:RVS:2007:BB6339": {
+   "gem": [],
+   "datum": "2007-10-24"
+  },
+  "ECLI:NL:RVS:2008:BC3039": {
+   "gem": [],
+   "datum": "2008-01-30"
   }
  }
 }
