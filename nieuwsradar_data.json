@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "02-01-2027 10:35",
+ "bijgewerkt": "02-01-2027 10:55",
  "items": {
   "https://ditishelmond.nl/minder-rattenmeldingen-in-helmond-maar-bestrijding-blijft-uitdaging/": {
    "titel": "Minder rattenmeldingen in Helmond, maar bestrijding blijft uitdaging",
@@ -13,7 +13,7 @@
    ],
    "soort": "omroep DitisHelmond",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-01 10:00"
@@ -441,7 +441,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-01 10:38"
@@ -2354,23 +2354,6 @@
    "prio": false,
    "tijd": "28-12 16:11"
   },
-  "https://www.omroepbrabant.nl/nieuws/6039867/museum-techniek-met-n-ziel-breidt-uit-in-deurne": {
-   "titel": "Museum Techniek met ’n Ziel breidt uit in Deurne",
-   "link": "https://www.omroepbrabant.nl/nieuws/6039867/museum-techniek-met-n-ziel-breidt-uit-in-deurne",
-   "tekst": "19 december 2026 Museum Techniek met ’n Ziel in Deurne heeft de tweede fase van een verbetertraject gestart. Het museum krijgt een aanbouw met onder meer een educatieruimte, extra tentoonstellingsruimte en een toegankelijk toilet.",
-   "datum": "2026-12-28T09:32:28.876130+00:00",
-   "eerst_gezien": "2026-12-28T09:32:28.876130+00:00",
-   "bron": "Omroep Brabant lokaal Deurne",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "regionale omroep",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "28-12 10:32"
-  },
   "https://www.omroepbrabant.nl/nieuws/6040710/ivn-wil-bomenroute-in-asten-en-someren-opzetten": {
    "titel": "IVN wil bomenroute in Asten en Someren opzetten",
    "link": "https://www.omroepbrabant.nl/nieuws/6040710/ivn-wil-bomenroute-in-asten-en-someren-opzetten",
@@ -4020,12 +4003,12 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/109067523/waarom-eindhoven-airport-straks-nog-steeds-met-hekken-naar-het-vliegtuig-werkt-voorlopig-nog-niet-anders.html": {
+  "https://drimble.nl/regio/noord-brabant/helmond/109067636/waarom-eindhoven-airport-straks-nog-steeds-met-hekken-naar-het-vliegtuig-werkt-voorlopig-nog-niet-anders.html": {
    "titel": "Waarom Eindhoven Airport straks nog steeds met hekken naar het vliegtuig werkt: `Voorlopig nog niet anders`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109067523/waarom-eindhoven-airport-straks-nog-steeds-met-hekken-naar-het-vliegtuig-werkt-voorlopig-nog-niet-anders.html",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109067636/waarom-eindhoven-airport-straks-nog-steeds-met-hekken-naar-het-vliegtuig-werkt-voorlopig-nog-niet-anders.html",
    "tekst": "",
-   "datum": "2027-01-02T09:19:03+00:00",
-   "eerst_gezien": "2027-01-02T09:32:16.635474+00:00",
+   "datum": "2027-01-02T09:49:08+00:00",
+   "eerst_gezien": "2027-01-02T09:51:02.566077+00:00",
    "bron": "Drimble Helmond",
    "gemeenten": [
     "Helmond"
@@ -4035,7 +4018,7 @@
    "nieuw": true,
    "dagen": 7,
    "prio": false,
-   "tijd": "02-01 10:19"
+   "tijd": "02-01 10:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109067521/op-deze-dag-zie-je-tot-wel-100-vallende-sterren-per-uur-boven-helmond.html": {
    "titel": "Op deze dag zie je tot wel 100 vallende sterren per uur boven Helmond",
@@ -4049,7 +4032,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4065,7 +4048,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-01 10:19"
@@ -4082,7 +4065,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4098,7 +4081,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4200,23 +4183,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "02-01 07:37"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109066828/ik-hoorde-van-alles-kraken-in-mijn-knie-foute-boel-psv-aanvoerder-jerdy-schouten-29-blikt-terug-op-loodzware-maanden.html": {
-   "titel": "`Ik hoorde van alles kraken in mijn knie, foute boel`: PSV-aanvoerder Jerdy Schouten (29) blikt terug op loodzware maanden",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109066828/ik-hoorde-van-alles-kraken-in-mijn-knie-foute-boel-psv-aanvoerder-jerdy-schouten-29-blikt-terug-op-loodzware-maanden.html",
-   "tekst": "",
-   "datum": "2027-01-02T06:19:03+00:00",
-   "eerst_gezien": "2027-01-02T06:35:39.086537+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-01 07:19"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109065368/deurne-zet-een-stap-richting-cluster-van-grote-winkels-maar-willen-de-bewoners-weg.html": {
    "titel": "Deurne zet een stap richting cluster van grote winkels, maar willen de bewoners weg'",
@@ -4758,7 +4724,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "02-01 10:28"
@@ -4775,7 +4741,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "02-01 10:22"
@@ -5205,40 +5171,6 @@
    "prio": false,
    "tijd": "01-01 11:36"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#010127110638a2astenrit265": {
-   "titel": "A2 Asten Rit: 265",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127110638a2astenrit265",
-   "tekst": "Ambulance 22-120 (RAV Brabant-Zuidoost)",
-   "datum": "2027-01-01T11:06:38+01:00",
-   "eerst_gezien": "2027-01-01T10:15:42.165441+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "01-01 11:06"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#010127110234a2astenrit262": {
-   "titel": "A2 Asten Rit: 262",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127110234a2astenrit262",
-   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
-   "datum": "2027-01-01T11:02:34+01:00",
-   "eerst_gezien": "2027-01-01T10:15:42.165441+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "01-01 11:02"
-  },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655": {
    "titel": "Bij besluit van 10 augustus 2020 heeft het college van gedeputeerde staten van Noord-Brabant een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante], van 26 november …",
    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655",
@@ -5272,6 +5204,91 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.omroepbrabant.nl/nieuws/6039867/museum-techniek-met-n-ziel-breidt-uit-in-deurne": {
+   "titel": "Museum Techniek met ’n Ziel breidt uit in Deurne",
+   "link": "https://www.omroepbrabant.nl/nieuws/6039867/museum-techniek-met-n-ziel-breidt-uit-in-deurne",
+   "tekst": "19 december 2026 Museum Techniek met ’n Ziel in Deurne heeft de tweede fase van een verbetertraject gestart. Het museum krijgt een aanbouw met onder meer een educatieruimte, extra tentoonstellingsruimte en een toegankelijk toilet.",
+   "datum": "2026-12-28T09:32:28.876130+00:00",
+   "eerst_gezien": "2026-12-28T09:32:28.876130+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "28-12 10:32"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109067523/waarom-eindhoven-airport-straks-nog-steeds-met-hekken-naar-het-vliegtuig-werkt-voorlopig-nog-niet-anders.html": {
+   "titel": "Waarom Eindhoven Airport straks nog steeds met hekken naar het vliegtuig werkt: `Voorlopig nog niet anders`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109067523/waarom-eindhoven-airport-straks-nog-steeds-met-hekken-naar-het-vliegtuig-werkt-voorlopig-nog-niet-anders.html",
+   "tekst": "",
+   "datum": "2027-01-02T09:19:03+00:00",
+   "eerst_gezien": "2027-01-02T09:32:16.635474+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-01 10:19"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109066828/ik-hoorde-van-alles-kraken-in-mijn-knie-foute-boel-psv-aanvoerder-jerdy-schouten-29-blikt-terug-op-loodzware-maanden.html": {
+   "titel": "`Ik hoorde van alles kraken in mijn knie, foute boel`: PSV-aanvoerder Jerdy Schouten (29) blikt terug op loodzware maanden",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109066828/ik-hoorde-van-alles-kraken-in-mijn-knie-foute-boel-psv-aanvoerder-jerdy-schouten-29-blikt-terug-op-loodzware-maanden.html",
+   "tekst": "",
+   "datum": "2027-01-02T06:19:03+00:00",
+   "eerst_gezien": "2027-01-02T06:35:39.086537+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-01 07:19"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#010127110638a2astenrit265": {
+   "titel": "A2 Asten Rit: 265",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127110638a2astenrit265",
+   "tekst": "Ambulance 22-120 (RAV Brabant-Zuidoost)",
+   "datum": "2027-01-01T11:06:38+01:00",
+   "eerst_gezien": "2027-01-01T10:15:42.165441+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-01 11:06"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#010127110234a2astenrit262": {
+   "titel": "A2 Asten Rit: 262",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127110234a2astenrit262",
+   "tekst": "Ambulance 22-128 (RAV Brabant-Zuidoost)",
+   "datum": "2027-01-01T11:02:34+01:00",
+   "eerst_gezien": "2027-01-01T10:15:42.165441+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "01-01 11:02"
   },
   "https://ditishelmond.nl/helmonder-sidney-bereikt-honderdduizenden-kijkers-met-zijn-tiktok-videos/": {
    "titel": "Helmonder Sidney bereikt honderdduizenden kijkers met zijn TikTok-video’s",
@@ -15651,7 +15668,7 @@
   },
   "Omroep Brabant lokaal Deurne": {
    "ok": true,
-   "aantal": 14,
+   "aantal": 13,
    "fout": ""
   },
   "Omroep Brabant lokaal Asten": {
@@ -15706,7 +15723,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 11,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -15726,7 +15743,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 29,
+   "aantal": 27,
    "fout": ""
   },
   "112Brabant": {
@@ -19150,9 +19167,17 @@
    "gem": [],
    "datum": "2026-09-09"
   },
+  "ECLI:NL:RVS:2026:7541": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
   "ECLI:NL:RVS:2021:953": {
    "gem": [],
    "datum": "2021-05-04"
+  },
+  "ECLI:NL:RVS:2021:1468": {
+   "gem": [],
+   "datum": "2021-07-07"
   },
   "ECLI:NL:RVS:2026:4744": {
    "gem": [],
@@ -19170,10 +19195,6 @@
    "gem": [],
    "datum": "2022-05-18"
   },
-  "ECLI:NL:RVS:2023:1367": {
-   "gem": [],
-   "datum": "2023-04-05"
-  },
   "ECLI:NL:RVS:2023:2590": {
    "gem": [],
    "datum": "2023-07-05"
@@ -19181,6 +19202,90 @@
   "ECLI:NL:RVS:2025:764": {
    "gem": [],
    "datum": "2025-02-26"
+  },
+  "ECLI:NL:RVS:2025:3096": {
+   "gem": [],
+   "datum": "2025-07-09"
+  },
+  "ECLI:NL:RVS:2026:4434": {
+   "gem": [],
+   "datum": "2026-07-29"
+  },
+  "ECLI:NL:RVS:2006:AY8514": {
+   "gem": [],
+   "datum": "2006-09-20"
+  },
+  "ECLI:NL:RVS:2006:AZ2249": {
+   "gem": [
+    "Deurne"
+   ],
+   "titel": "Bij besluit van 14 maart 2006 heeft verweerder aan [vergunninghouder] een vergunning als bedoeld in artikel 8.4, eerste lid, van de Wet milieubeheer verleend voor een nertsenhouderij, gelegen op het …",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
+   "datum": "2006-11-15"
+  },
+  "ECLI:NL:RVS:2006:AW4013": {
+   "gem": [],
+   "datum": "2006-04-26"
+  },
+  "ECLI:NL:RVS:2006:AZ5176": {
+   "gem": [],
+   "datum": "2006-12-27"
+  },
+  "ECLI:NL:RVS:2006:AY9851": {
+   "gem": [],
+   "datum": "2006-10-11"
+  },
+  "ECLI:NL:RVS:2005:AU1790": {
+   "gem": [],
+   "datum": "2005-08-31"
+  },
+  "ECLI:NL:RVS:2005:AU7970": {
+   "gem": [],
+   "datum": "2005-12-14"
+  },
+  "ECLI:NL:RVS:2005:AU7190": {
+   "gem": [],
+   "datum": "2005-11-30"
+  },
+  "ECLI:NL:RVS:2005:AT5667": {
+   "gem": [],
+   "datum": "2005-05-18"
+  },
+  "ECLI:NL:RVS:2005:AT8435": {
+   "gem": [],
+   "datum": "2005-06-29"
+  },
+  "ECLI:NL:RVS:2007:BB6339": {
+   "gem": [],
+   "datum": "2007-10-24"
+  },
+  "ECLI:NL:RVS:2007:BB9494": {
+   "gem": [],
+   "datum": "2007-12-05"
+  },
+  "ECLI:NL:RVS:2017:464": {
+   "gem": [],
+   "datum": "2017-02-22"
+  },
+  "ECLI:NL:RVS:2026:2910": {
+   "gem": [],
+   "datum": "2026-05-20"
+  },
+  "ECLI:NL:RVS:2026:6307": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6363": {
+   "gem": [],
+   "datum": "2026-10-30"
+  },
+  "ECLI:NL:RVS:2026:6483": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:6076": {
+   "gem": [],
+   "datum": "2026-10-14"
   }
  }
 }
