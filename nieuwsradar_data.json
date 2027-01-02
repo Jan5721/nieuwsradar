@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "02-01-2027 12:51",
+ "bijgewerkt": "02-01-2027 13:10",
  "items": {
   "https://ditishelmond.nl/minder-rattenmeldingen-in-helmond-maar-bestrijding-blijft-uitdaging/": {
    "titel": "Minder rattenmeldingen in Helmond, maar bestrijding blijft uitdaging",
@@ -458,7 +458,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-01 12:09"
@@ -1625,23 +1625,6 @@
    "prio": false,
    "tijd": "01-01 14:00"
   },
-  "https://www.ed.nl/helmond/helmond-staat-nu-ook-in-den-haag-op-de-kaart-sommigen-dachten-dat-het-in-limburg-lag~aae41749/": {
-   "titel": "Helmond staat nu ook in Den Haag op de kaart: ‘Sommigen dachten dat het in Limburg lag’",
-   "link": "https://www.ed.nl/helmond/helmond-staat-nu-ook-in-den-haag-op-de-kaart-sommigen-dachten-dat-het-in-limburg-lag~aae41749/",
-   "tekst": "Twee jaar na zijn aantreden voelt Sjoerd Potters (52) zich thuis in Helmond. Hij ziet de stad groeien en merkt dat Helmond anders wordt bekeken. Het ambt heeft ook een keerzijde: een doodsbedreiging, een overvolle agenda en zorgen om zijn schoonmoeder.",
-   "datum": "2027-01-01T10:30:16+00:00",
-   "eerst_gezien": "2027-01-01T10:34:37.878309+00:00",
-   "bron": "ED Deurne",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "regionale pers",
-   "betaald": true,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "01-01 11:30"
-  },
   "https://www.omroepbrabant.nl/nieuws/6041847/man-47-uit-helmond-omgekomen-bij-ongeluk-op-de-a15-vijf-aanhoudingen": {
    "titel": "Man (47) uit Helmond omgekomen bij ongeluk op de A15, vijf aanhoudingen",
    "link": "https://www.omroepbrabant.nl/nieuws/6041847/man-47-uit-helmond-omgekomen-bij-ongeluk-op-de-a15-vijf-aanhoudingen",
@@ -2503,7 +2486,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-01 12:48"
@@ -2520,7 +2503,7 @@
    ],
    "soort": "regionale omroep",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-01 12:48"
@@ -4003,6 +3986,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/109068209/nog-geen-kevin-de-bruyne-maar-deze-namen-gaan-al-wel-mee-op-trainingskamp-met-psv.html": {
+   "titel": "Nog geen Kevin de Bruyne, maar deze namen gaan al wel mee op trainingskamp met PSV",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109068209/nog-geen-kevin-de-bruyne-maar-deze-namen-gaan-al-wel-mee-op-trainingskamp-met-psv.html",
+   "tekst": "",
+   "datum": "2027-01-02T12:01:05+00:00",
+   "eerst_gezien": "2027-01-02T12:07:22.367569+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-01 13:01"
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/109067883/waarom-wordt-eindhoven-airport-vijf-maanden-overhoop-gehaald-maar-blijft-die-vervloekte-kooi-van-hekken.html": {
    "titel": "Waarom wordt Eindhoven Airport vijf maanden overhoop gehaald, maar blijft die vervloekte `kooi van hekken`'",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109067883/waarom-wordt-eindhoven-airport-vijf-maanden-overhoop-gehaald-maar-blijft-die-vervloekte-kooi-van-hekken.html",
@@ -4216,23 +4216,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109067094/roel-hellemons-over-de-sluiting-van-eindhoven-airport-we-pakken-bijna-alles-tegelijk-aan.html": {
-   "titel": "Roel Hellemons over de sluiting van Eindhoven Airport: `We pakken bijna alles tegelijk aan`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109067094/roel-hellemons-over-de-sluiting-van-eindhoven-airport-we-pakken-bijna-alles-tegelijk-aan.html",
-   "tekst": "",
-   "datum": "2027-01-02T07:43:26+00:00",
-   "eerst_gezien": "2027-01-02T07:55:20.431956+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-01 08:43"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109065368/deurne-zet-een-stap-richting-cluster-van-grote-winkels-maar-willen-de-bewoners-weg.html": {
    "titel": "Deurne zet een stap richting cluster van grote winkels, maar willen de bewoners weg'",
@@ -4762,6 +4745,40 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#020127130353a2helmondrit711": {
+   "titel": "A2 Helmond Rit: 711",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#020127130353a2helmondrit711",
+   "tekst": "MKA Brabant-Zuidoost (Rapid Responder 22-340)",
+   "datum": "2027-01-02T13:03:53+01:00",
+   "eerst_gezien": "2027-01-02T12:07:22.367569+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "02-01 13:03"
+  },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#020127125017a2helmondrit699": {
+   "titel": "A2 Helmond Rit: 699",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#020127125017a2helmondrit699",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2027-01-02T12:50:17+01:00",
+   "eerst_gezien": "2027-01-02T12:07:22.367569+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "02-01 12:50"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#020127124121a2deurnerit693": {
    "titel": "A2 Deurne Rit: 693",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#020127124121a2deurnerit693",
@@ -4774,7 +4791,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "02-01 12:41"
@@ -5356,6 +5373,40 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.ed.nl/helmond/helmond-staat-nu-ook-in-den-haag-op-de-kaart-sommigen-dachten-dat-het-in-limburg-lag~aae41749/": {
+   "titel": "Helmond staat nu ook in Den Haag op de kaart: ‘Sommigen dachten dat het in Limburg lag’",
+   "link": "https://www.ed.nl/helmond/helmond-staat-nu-ook-in-den-haag-op-de-kaart-sommigen-dachten-dat-het-in-limburg-lag~aae41749/",
+   "tekst": "Twee jaar na zijn aantreden voelt Sjoerd Potters (52) zich thuis in Helmond. Hij ziet de stad groeien en merkt dat Helmond anders wordt bekeken. Het ambt heeft ook een keerzijde: een doodsbedreiging, een overvolle agenda en zorgen om zijn schoonmoeder.",
+   "datum": "2027-01-01T10:30:16+00:00",
+   "eerst_gezien": "2027-01-01T10:34:37.878309+00:00",
+   "bron": "ED Deurne",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "regionale pers",
+   "betaald": true,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "01-01 11:30"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109067094/roel-hellemons-over-de-sluiting-van-eindhoven-airport-we-pakken-bijna-alles-tegelijk-aan.html": {
+   "titel": "Roel Hellemons over de sluiting van Eindhoven Airport: `We pakken bijna alles tegelijk aan`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109067094/roel-hellemons-over-de-sluiting-van-eindhoven-airport-we-pakken-bijna-alles-tegelijk-aan.html",
+   "tekst": "",
+   "datum": "2027-01-02T07:43:26+00:00",
+   "eerst_gezien": "2027-01-02T07:55:20.431956+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-01 08:43"
   },
   "https://dmgdeurne.nl/jeugd-ontdekt-dierenwereld-bij-de-ossenbeemd-in-deurne-met-microscoop-die-twintig-keer-vergroot/": {
    "titel": "Jeugd ontdekt dierenwereld bij De Ossenbeemd in Deurne met microscoop die twintig keer vergroot",
@@ -9323,23 +9374,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "31-12 13:14"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226125506a2helmondrit156805": {
-   "titel": "A2 Helmond Rit: 156805",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226125506a2helmondrit156805",
-   "tekst": "Ambulance 22-101 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-31T12:55:06+01:00",
-   "eerst_gezien": "2026-12-31T12:29:09.031282+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "31-12 12:55"
   },
   "https://ditishelmond.nl/geen-treinverkeer-tussen-helmond-en-eindhoven-door-aanrijding-2/": {
    "titel": "Geen treinverkeer tussen Helmond en Eindhoven door aanrijding",
@@ -15812,7 +15846,7 @@
   },
   "ED Deurne": {
    "ok": true,
-   "aantal": 1,
+   "aantal": 0,
    "fout": ""
   },
   "ED Asten": {
@@ -15912,7 +15946,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 33,
+   "aantal": 35,
    "fout": ""
   },
   "112Brabant": {
@@ -19348,33 +19382,29 @@
    "gem": [],
    "datum": "2021-07-07"
   },
+  "ECLI:NL:RVS:2020:738": {
+   "gem": [],
+   "datum": "2020-03-11"
+  },
   "ECLI:NL:RVS:2022:1109": {
    "gem": [],
    "datum": "2022-04-14"
   },
-  "ECLI:NL:RVS:2024:3420": {
+  "ECLI:NL:RVS:2023:579": {
    "gem": [],
-   "datum": "2024-08-21"
+   "datum": "2023-02-15"
   },
-  "ECLI:NL:RVS:2025:3096": {
+  "ECLI:NL:RVS:2006:AY8514": {
    "gem": [],
-   "datum": "2025-07-09"
+   "datum": "2006-09-20"
   },
-  "ECLI:NL:RVS:2026:855": {
+  "ECLI:NL:RVS:2006:AZ2778": {
    "gem": [],
-   "datum": "2026-02-16"
+   "datum": "2006-11-22"
   },
   "ECLI:NL:RVS:2006:AV2229": {
    "gem": [],
    "datum": "2006-02-22"
-  },
-  "ECLI:NL:RVS:2006:AZ2249": {
-   "gem": [
-    "Deurne"
-   ],
-   "titel": "Bij besluit van 14 maart 2006 heeft verweerder aan [vergunninghouder] een vergunning als bedoeld in artikel 8.4, eerste lid, van de Wet milieubeheer verleend voor een nertsenhouderij, gelegen op het …",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
-   "datum": "2006-11-15"
   }
  }
 }
