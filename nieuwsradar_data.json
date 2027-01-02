@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "02-01-2027 11:34",
+ "bijgewerkt": "02-01-2027 11:52",
  "items": {
   "https://ditishelmond.nl/minder-rattenmeldingen-in-helmond-maar-bestrijding-blijft-uitdaging/": {
    "titel": "Minder rattenmeldingen in Helmond, maar bestrijding blijft uitdaging",
@@ -441,7 +441,7 @@
    ],
    "soort": "omroep DMG",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-01 11:30"
@@ -2252,6 +2252,23 @@
    "prio": false,
    "tijd": "31-12 09:58"
   },
+  "https://www.omroepbrabant.nl/nieuws/6040979/aandeel-ebusco-schiet-omhoog-na-geslaagde-bustest-in-los-angeles": {
+   "titel": "Aandeel Ebusco schiet omhoog na geslaagde bustest in Los Angeles",
+   "link": "https://www.omroepbrabant.nl/nieuws/6040979/aandeel-ebusco-schiet-omhoog-na-geslaagde-bustest-in-los-angeles",
+   "tekst": "26 december 2026 Het aandeel van bussenbouwer Ebusco uit Deurne is in ruim een week bijna verdubbeld in waarde. Beleggers lijken enthousiast door een test in Los Angeles, waar een elektrische bus van Ebusco goed presteerde. Dat is een …",
+   "datum": "2027-01-02T10:49:33.448420+00:00",
+   "eerst_gezien": "2027-01-02T10:49:33.448420+00:00",
+   "bron": "Omroep Brabant lokaal Deurne",
+   "gemeenten": [
+    "Deurne"
+   ],
+   "soort": "regionale omroep",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-01 11:49"
+  },
   "https://www.omroepbrabant.nl/nieuws/6040785/om-vindt-drie-jaar-cel-voor-doden-van-schoonvader-veel-te-laag": {
    "titel": "OM vindt drie jaar cel voor doden van schoonvader veel te laag",
    "link": "https://www.omroepbrabant.nl/nieuws/6040785/om-vindt-drie-jaar-cel-voor-doden-van-schoonvader-veel-te-laag",
@@ -2711,57 +2728,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "28-12 11:33"
-  },
-  "https://www.helmond.nl/1/nieuws/2026/december/mogelijk-datalek-bij-leverancier-van-sollicitatiesysteem": {
-   "titel": "Mogelijk datalek bij leverancier van sollicitatiesysteem",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/mogelijk-datalek-bij-leverancier-van-sollicitatiesysteem",
-   "tekst": "Gemeente Helmond heeft van leverancier Ubeeo bericht ontvangen over een digitale aanval op het online recruitmentplatform. Dit platform gebruiken wij voor sollicitaties en jobalerts (e-mails over nieuwe vacatures). Ook andere gemeenten en organisaties maken gebruik van dit …",
-   "datum": "2026-12-31T15:00:53+00:00",
-   "eerst_gezien": "2026-12-31T14:03:44.561171+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "31-12 16:00"
-  },
-  "https://www.helmond.nl/1/nieuws/2026/december/burgemeester-wijst-veiligheidsrisicogebied-aan-in-helmond-noord": {
-   "titel": "Burgemeester wijst veiligheidsrisicogebied aan in Helmond Noord",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/burgemeester-wijst-veiligheidsrisicogebied-aan-in-helmond-noord",
-   "tekst": "Vanaf 31 december 12.30 uur tot 1 januari 01.30 uur heeft de burgemeester van Helmond een veiligheidsrisicogebied aangewezen in en rondom de Vinkelaan in Helmond-Noord.",
-   "datum": "2026-12-31T13:51:26+00:00",
-   "eerst_gezien": "2026-12-31T13:07:04.658552+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "31-12 14:51"
-  },
-  "https://www.helmond.nl/1/nieuws/2026/december/uitbetaling-vertraagd-door-storing-bij-bng": {
-   "titel": "Uitbetaling vertraagd door storing bij BNG",
-   "link": "https://www.helmond.nl/1/nieuws/2026/december/uitbetaling-vertraagd-door-storing-bij-bng",
-   "tekst": "Vandaag is er een storing bij de Bank Nederlandse Gemeenten. Met hulp van de Rabobank is het gelukt om de meest dringende betalingen te doen.",
-   "datum": "2026-12-29T09:49:32+00:00",
-   "eerst_gezien": "2026-12-29T09:46:03.503392+00:00",
-   "bron": "Gemeente Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "gemeente",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "29-12 10:49"
   },
   "https://www.deurne.nl/nieuws/inzameling-kerstbomen": {
    "titel": "Inzameling kerstbomen 2027",
@@ -3986,6 +3952,73 @@
    "dagen": 7,
    "prio": false
   },
+  "https://drimble.nl/regio/noord-brabant/helmond/109067883/waarom-wordt-eindhoven-airport-vijf-maanden-overhoop-gehaald-maar-blijft-die-vervloekte-kooi-van-hekken.html": {
+   "titel": "Waarom wordt Eindhoven Airport vijf maanden overhoop gehaald, maar blijft die vervloekte `kooi van hekken`'",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109067883/waarom-wordt-eindhoven-airport-vijf-maanden-overhoop-gehaald-maar-blijft-die-vervloekte-kooi-van-hekken.html",
+   "tekst": "",
+   "datum": "2027-01-02T10:49:09+00:00",
+   "eerst_gezien": "2027-01-02T10:49:33.448420+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-01 11:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109067881/het-speelhuisdrama-liet-vitto-niet-los-nu-gaat-hij-zelf-op-branden-af.html": {
+   "titel": "Het Speelhuisdrama liet Vitto niet los: nu gaat hij zelf op branden af",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109067881/het-speelhuisdrama-liet-vitto-niet-los-nu-gaat-hij-zelf-op-branden-af.html",
+   "tekst": "",
+   "datum": "2027-01-02T10:49:08+00:00",
+   "eerst_gezien": "2027-01-02T10:49:33.448420+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-01 11:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109067797/het-nieuwe-philips-stadion-staat-symbool-voor-de-hele-ontwikkeling-van-eindhoven.html": {
+   "titel": "Het nieuwe Philips Stadion staat symbool voor de hele ontwikkeling van Eindhoven",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109067797/het-nieuwe-philips-stadion-staat-symbool-voor-de-hele-ontwikkeling-van-eindhoven.html",
+   "tekst": "",
+   "datum": "2027-01-02T10:31:03+00:00",
+   "eerst_gezien": "2027-01-02T10:49:33.448420+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-01 11:31"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109067796/het-speelhuisdrama-liet-vitto-niet-los-nu-gaat-hij-zelf-op-branden-af.html": {
+   "titel": "Het Speelhuisdrama liet Vitto niet los: nu gaat hij zelf op branden af",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109067796/het-speelhuisdrama-liet-vitto-niet-los-nu-gaat-hij-zelf-op-branden-af.html",
+   "tekst": "",
+   "datum": "2027-01-02T10:31:03+00:00",
+   "eerst_gezien": "2027-01-02T10:49:33.448420+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 7,
+   "prio": false
+  },
   "https://drimble.nl/regio/noord-brabant/helmond/109067743/waarom-wordt-eindhoven-airport-vijf-maanden-overhoop-gehaald-maar-blijft-die-vervloekte-kooi-van-hekken.html": {
    "titel": "Waarom wordt Eindhoven Airport vijf maanden overhoop gehaald, maar blijft die vervloekte `kooi van hekken`'",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109067743/waarom-wordt-eindhoven-airport-vijf-maanden-overhoop-gehaald-maar-blijft-die-vervloekte-kooi-van-hekken.html",
@@ -3998,10 +4031,9 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
-   "prio": false,
-   "tijd": "02-01 11:19"
+   "prio": false
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109067741/diny-laat-na-veertien-jaar-een-bruisend-wijkcentrum-achter.html": {
    "titel": "Diny laat na veertien jaar een bruisend wijkcentrum achter",
@@ -4015,7 +4047,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-01 11:19"
@@ -4150,39 +4182,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "02-01 08:43"
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109067033/jonge-huisartsen-rick-en-joost-beginnen-samen-een-praktijk-wij-kunnen-de-groei-mee-opvangen.html": {
-   "titel": "Jonge huisartsen Rick en Joost beginnen samen een praktijk: `Wij kunnen de groei mee opvangen`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109067033/jonge-huisartsen-rick-en-joost-beginnen-samen-een-praktijk-wij-kunnen-de-groei-mee-opvangen.html",
-   "tekst": "",
-   "datum": "2027-01-02T07:19:02+00:00",
-   "eerst_gezien": "2027-01-02T07:33:26.638328+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109066937/eindhoven-airport-directeur-over-groei-mist-en-nieuwe-ambities-we-willen-tot-de-beste-regionale-luchthavens-van-europa.html": {
-   "titel": "Eindhoven Airport-directeur over groei, mist en nieuwe ambities: `We willen tot de beste regionale luchthavens van Europa...",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109066937/eindhoven-airport-directeur-over-groei-mist-en-nieuwe-ambities-we-willen-tot-de-beste-regionale-luchthavens-van-europa.html",
-   "tekst": "",
-   "datum": "2027-01-02T06:49:07+00:00",
-   "eerst_gezien": "2027-01-02T06:55:13.000216+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "02-01 07:49"
   },
   "https://drimble.nl/regio/noord-brabant/helmond/109065368/deurne-zet-een-stap-richting-cluster-van-grote-winkels-maar-willen-de-bewoners-weg.html": {
    "titel": "Deurne zet een stap richting cluster van grote winkels, maar willen de bewoners weg'",
@@ -4712,6 +4711,23 @@
    "dagen": 7,
    "prio": false
   },
+  "https://www.p2000monitor.eu/Brabantzuidoost.html#020127114514a2helmondrit672": {
+   "titel": "A2 Helmond Rit: 672",
+   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#020127114514a2helmondrit672",
+   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
+   "datum": "2027-01-02T11:45:14+01:00",
+   "eerst_gezien": "2027-01-02T10:49:33.448420+00:00",
+   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "112 ambulance",
+   "betaald": false,
+   "nieuw": true,
+   "dagen": 2,
+   "prio": false,
+   "tijd": "02-01 11:45"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#020127113044a1helmondrit661": {
    "titel": "A1 Helmond Rit: 661",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#020127113044a1helmondrit661",
@@ -4724,7 +4740,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": true,
    "tijd": "02-01 11:30"
@@ -4741,7 +4757,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "02-01 11:26"
@@ -5221,6 +5237,90 @@
    "dagen": 30,
    "prio": false,
    "tijd": "23-12 01:00"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/mogelijk-datalek-bij-leverancier-van-sollicitatiesysteem": {
+   "titel": "Mogelijk datalek bij leverancier van sollicitatiesysteem",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/mogelijk-datalek-bij-leverancier-van-sollicitatiesysteem",
+   "tekst": "Gemeente Helmond heeft van leverancier Ubeeo bericht ontvangen over een digitale aanval op het online recruitmentplatform. Dit platform gebruiken wij voor sollicitaties en jobalerts (e-mails over nieuwe vacatures). Ook andere gemeenten en organisaties maken gebruik van dit …",
+   "datum": "2026-12-31T15:00:53+00:00",
+   "eerst_gezien": "2026-12-31T14:03:44.561171+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "31-12 16:00"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/burgemeester-wijst-veiligheidsrisicogebied-aan-in-helmond-noord": {
+   "titel": "Burgemeester wijst veiligheidsrisicogebied aan in Helmond Noord",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/burgemeester-wijst-veiligheidsrisicogebied-aan-in-helmond-noord",
+   "tekst": "Vanaf 31 december 12.30 uur tot 1 januari 01.30 uur heeft de burgemeester van Helmond een veiligheidsrisicogebied aangewezen in en rondom de Vinkelaan in Helmond-Noord.",
+   "datum": "2026-12-31T13:51:26+00:00",
+   "eerst_gezien": "2026-12-31T13:07:04.658552+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "31-12 14:51"
+  },
+  "https://www.helmond.nl/1/nieuws/2026/december/uitbetaling-vertraagd-door-storing-bij-bng": {
+   "titel": "Uitbetaling vertraagd door storing bij BNG",
+   "link": "https://www.helmond.nl/1/nieuws/2026/december/uitbetaling-vertraagd-door-storing-bij-bng",
+   "tekst": "Vandaag is er een storing bij de Bank Nederlandse Gemeenten. Met hulp van de Rabobank is het gelukt om de meest dringende betalingen te doen.",
+   "datum": "2026-12-29T09:49:32+00:00",
+   "eerst_gezien": "2026-12-29T09:46:03.503392+00:00",
+   "bron": "Gemeente Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "gemeente",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "29-12 10:49"
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109067033/jonge-huisartsen-rick-en-joost-beginnen-samen-een-praktijk-wij-kunnen-de-groei-mee-opvangen.html": {
+   "titel": "Jonge huisartsen Rick en Joost beginnen samen een praktijk: `Wij kunnen de groei mee opvangen`",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109067033/jonge-huisartsen-rick-en-joost-beginnen-samen-een-praktijk-wij-kunnen-de-groei-mee-opvangen.html",
+   "tekst": "",
+   "datum": "2027-01-02T07:19:02+00:00",
+   "eerst_gezien": "2027-01-02T07:33:26.638328+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false
+  },
+  "https://drimble.nl/regio/noord-brabant/helmond/109066937/eindhoven-airport-directeur-over-groei-mist-en-nieuwe-ambities-we-willen-tot-de-beste-regionale-luchthavens-van-europa.html": {
+   "titel": "Eindhoven Airport-directeur over groei, mist en nieuwe ambities: `We willen tot de beste regionale luchthavens van Europa...",
+   "link": "https://drimble.nl/regio/noord-brabant/helmond/109066937/eindhoven-airport-directeur-over-groei-mist-en-nieuwe-ambities-we-willen-tot-de-beste-regionale-luchthavens-van-europa.html",
+   "tekst": "",
+   "datum": "2027-01-02T06:49:07+00:00",
+   "eerst_gezien": "2027-01-02T06:55:13.000216+00:00",
+   "bron": "Drimble Helmond",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "verzamelsite",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 7,
+   "prio": false,
+   "tijd": "02-01 07:49"
   },
   "https://dmgdeurne.nl/deurnese-karin-kan-haar-ogen-niet-geloven-iemand-zet-28-jaar-oude-ranja-in-haar-armoedekast/": {
    "titel": "Deurnese Karin kan haar ogen niet geloven: iemand zet 28 jaar oude ranja in haar armoedekast",
@@ -9138,23 +9238,6 @@
    "dagen": 2,
    "prio": true,
    "tijd": "31-12 11:53"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226114242a2liesselrit156769": {
-   "titel": "A2 Liessel Rit: 156769",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226114242a2liesselrit156769",
-   "tekst": "MKA Brabant-Zuidoost (Ambulance 22-130)",
-   "datum": "2026-12-31T11:42:42+01:00",
-   "eerst_gezien": "2026-12-31T10:52:36.824384+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Deurne"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "31-12 11:42"
   },
   "https://ditishelmond.nl/geen-treinverkeer-tussen-helmond-en-eindhoven-door-aanrijding-2/": {
    "titel": "Geen treinverkeer tussen Helmond en Eindhoven door aanrijding",
@@ -15559,23 +15642,6 @@
    "prio": false,
    "tijd": "26-12 13:19"
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/109016329/patienten-raken-ontroerd-door-anna-ziekenhuis-je-bent-hier-geen-nummer-maar-een-mens.html": {
-   "titel": "Patiënten raken ontroerd door Anna Ziekenhuis: `Je bent hier geen nummer, maar een mens`",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109016329/patienten-raken-ontroerd-door-anna-ziekenhuis-je-bent-hier-geen-nummer-maar-een-mens.html",
-   "tekst": "",
-   "datum": "2026-12-26T10:49:08+00:00",
-   "eerst_gezien": "2026-12-26T11:24:00.097629+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "26-12 11:49"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/109017896/in-de-levende-kerststal-in-zeelst-mag-kindje-jezus-best-een-meisje-zijn-ze-zegt-geen-boe-of-bah-ideaal-voor-in-de-kerststal.html": {
    "titel": "In de levende kerststal in Zeelst mag kindje Jezus best een meisje zijn: `Ze zegt geen boe of bah, ideaal voor in de kerststal`",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109017896/in-de-levende-kerststal-in-zeelst-mag-kindje-jezus-best-een-meisje-zijn-ze-zegt-geen-boe-of-bah-ideaal-voor-in-de-kerststal.html",
@@ -15686,7 +15752,7 @@
   },
   "Omroep Brabant lokaal Deurne": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 13,
    "fout": ""
   },
   "Omroep Brabant lokaal Asten": {
@@ -15700,9 +15766,9 @@
    "fout": ""
   },
   "Gemeente Helmond": {
-   "ok": true,
-   "aantal": 3,
-   "fout": ""
+   "ok": false,
+   "aantal": 0,
+   "fout": "ParseError: no element found: line 2, column 0"
   },
   "Gemeente Deurne": {
    "ok": true,
@@ -15741,7 +15807,7 @@
   },
   "Drimble Helmond": {
    "ok": true,
-   "aantal": 12,
+   "aantal": 14,
    "fout": ""
   },
   "Drimble Deurne": {
@@ -15761,7 +15827,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 28,
+   "aantal": 29,
    "fout": ""
   },
   "112Brabant": {
@@ -19169,29 +19235,9 @@
    "gem": [],
    "datum": "2026-11-18"
   },
-  "ECLI:NL:RVS:2026:6750": {
-   "gem": [],
-   "datum": "2026-11-18"
-  },
-  "ECLI:NL:RVS:2026:5603": {
-   "gem": [],
-   "datum": "2026-09-29"
-  },
   "ECLI:NL:RVS:2026:4168": {
    "gem": [],
    "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:5232": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:7541": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2021:953": {
-   "gem": [],
-   "datum": "2021-05-04"
   },
   "ECLI:NL:RVS:2021:1468": {
    "gem": [],
@@ -19201,17 +19247,45 @@
    "gem": [],
    "datum": "2026-08-12"
   },
-  "ECLI:NL:RVS:2020:738": {
+  "ECLI:NL:RVS:2022:1440": {
    "gem": [],
-   "datum": "2020-03-11"
-  },
-  "ECLI:NL:RVS:2022:1109": {
-   "gem": [],
-   "datum": "2022-04-14"
+   "datum": "2022-05-18"
   },
   "ECLI:NL:RVS:2023:579": {
    "gem": [],
    "datum": "2023-02-15"
+  },
+  "ECLI:NL:RVS:2024:3420": {
+   "gem": [],
+   "datum": "2024-08-21"
+  },
+  "ECLI:NL:RVS:2023:981": {
+   "gem": [],
+   "datum": "2023-03-13"
+  },
+  "ECLI:NL:RVS:2026:855": {
+   "gem": [],
+   "datum": "2026-02-16"
+  },
+  "ECLI:NL:RVS:2006:AZ2778": {
+   "gem": [],
+   "datum": "2006-11-22"
+  },
+  "ECLI:NL:RVS:2006:AZ2249": {
+   "gem": [
+    "Deurne"
+   ],
+   "titel": "Bij besluit van 14 maart 2006 heeft verweerder aan [vergunninghouder] een vergunning als bedoeld in artikel 8.4, eerste lid, van de Wet milieubeheer verleend voor een nertsenhouderij, gelegen op het …",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2006:AZ2249",
+   "datum": "2006-11-15"
+  },
+  "ECLI:NL:RVS:2006:AU9815": {
+   "gem": [],
+   "datum": "2006-01-18"
+  },
+  "ECLI:NL:RVS:2006:AW4013": {
+   "gem": [],
+   "datum": "2006-04-26"
   }
  }
 }
