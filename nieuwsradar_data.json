@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "02-01-2027 08:59",
+ "bijgewerkt": "02-01-2027 09:18",
  "items": {
   "https://ditishelmond.nl/man-47-uit-helmond-omgekomen-bij-ongeluk-op-de-a15-vijf-aanhoudingen/": {
    "titel": "Man (47) uit Helmond omgekomen bij ongeluk op de A15, vijf aanhoudingen",
@@ -1518,7 +1518,7 @@
    ],
    "soort": "regionale pers",
    "betaald": true,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-01 08:00"
@@ -4032,7 +4032,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false
   },
@@ -4048,7 +4048,7 @@
    ],
    "soort": "verzamelsite",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 7,
    "prio": false,
    "tijd": "02-01 08:43"
@@ -4776,7 +4776,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "02-01 08:34"
@@ -4793,7 +4793,7 @@
    ],
    "soort": "112 ambulance",
    "betaald": false,
-   "nieuw": true,
+   "nieuw": false,
    "dagen": 2,
    "prio": false,
    "tijd": "02-01 08:25"
@@ -5223,6 +5223,40 @@
    "prio": false,
    "tijd": "01-01 10:54"
   },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655": {
+   "titel": "Bij besluit van 10 augustus 2020 heeft het college van gedeputeerde staten van Noord-Brabant een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante], van 26 november …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:7655",
+   "datum": "2026-12-23T00:00:00+00:00",
+   "eerst_gezien": "2026-12-23T10:00:28.345025+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Helmond"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "23-12 01:00"
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7677": {
+   "titel": "Bij besluit van 31 oktober 2023 heeft de raad van de gemeente Asten het bestemmingsplan \"Asten, Prins Bernhardstraat 1, 2022\" vastgesteld. Het bestemmingsplan voorziet in de bouw van een …",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7677",
+   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:7677",
+   "datum": "2026-12-23T00:00:00+00:00",
+   "eerst_gezien": "2026-12-23T10:00:28.345025+00:00",
+   "bron": "Raad van State",
+   "gemeenten": [
+    "Asten"
+   ],
+   "soort": "Raad van State",
+   "betaald": false,
+   "nieuw": false,
+   "dagen": 30,
+   "prio": false,
+   "tijd": "23-12 01:00"
+  },
   "https://www.p2000monitor.eu/Brabantzuidoost.html#010127093224a2helmondrit227": {
    "titel": "A2 Helmond Rit: 227",
    "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#010127093224a2helmondrit227",
@@ -5273,40 +5307,6 @@
    "dagen": 2,
    "prio": false,
    "tijd": "01-01 09:04"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655": {
-   "titel": "Bij besluit van 10 augustus 2020 heeft het college van gedeputeerde staten van Noord-Brabant een aanvraag van [appellante] om een tegemoetkoming in planschade afgewezen. [appellante], van 26 november …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7655",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:7655",
-   "datum": "2026-12-23T00:00:00+00:00",
-   "eerst_gezien": "2026-12-23T10:00:28.345025+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "23-12 01:00"
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7677": {
-   "titel": "Bij besluit van 31 oktober 2023 heeft de raad van de gemeente Asten het bestemmingsplan \"Asten, Prins Bernhardstraat 1, 2022\" vastgesteld. Het bestemmingsplan voorziet in de bouw van een …",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RVS:2026:7677",
-   "tekst": "Bestuursrecht · ECLI:NL:RVS:2026:7677",
-   "datum": "2026-12-23T00:00:00+00:00",
-   "eerst_gezien": "2026-12-23T10:00:28.345025+00:00",
-   "bron": "Raad van State",
-   "gemeenten": [
-    "Asten"
-   ],
-   "soort": "Raad van State",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 30,
-   "prio": false,
-   "tijd": "23-12 01:00"
   },
   "https://www.ed.nl/helmond/jonge-huisartsen-rick-en-joost-beginnen-samen-een-praktijk-wij-kunnen-de-groei-mee-opvangen~aedcd157/": {
    "titel": "Jonge huisartsen Rick en Joost beginnen samen een praktijk: ‘Wij kunnen de groei mee opvangen’",
@@ -9022,23 +9022,6 @@
    "prio": true,
    "tijd": "31-12 09:20"
   },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226090959a2helmondrit156691": {
-   "titel": "A2 Helmond Rit: 156691",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226090959a2helmondrit156691",
-   "tekst": "Ambulance 22-126 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-31T09:09:59+01:00",
-   "eerst_gezien": "2026-12-31T08:39:56.478060+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "31-12 09:09"
-  },
   "https://drimble.nl/regio/noord-brabant/helmond/109054842/live-oud-en-nieuw-ernstig-vuurwerkongeluk-in-drenthe-wijk-in-helmond-is-risicogebied-etten-leur-schiet-carbid.html": {
    "titel": "LIVE OUD EN NIEUW | Ernstig vuurwerkongeluk in Drenthe • Wijk in Helmond is risicogebied • Etten-Leur schiet carbid",
    "link": "https://drimble.nl/regio/noord-brabant/helmond/109054842/live-oud-en-nieuw-ernstig-vuurwerkongeluk-in-drenthe-wijk-in-helmond-is-risicogebied-etten-leur-schiet-carbid.html",
@@ -9055,23 +9038,6 @@
    "dagen": 7,
    "prio": false,
    "tijd": "31-12 17:49"
-  },
-  "https://www.p2000monitor.eu/Brabantzuidoost.html#311226085625a2helmondrit156685": {
-   "titel": "A2 Helmond Rit: 156685",
-   "link": "https://www.p2000monitor.eu/Brabantzuidoost.html#311226085625a2helmondrit156685",
-   "tekst": "Ambulance 22-123 (RAV Brabant-Zuidoost)",
-   "datum": "2026-12-31T08:56:25+01:00",
-   "eerst_gezien": "2026-12-31T08:01:17.162992+00:00",
-   "bron": "P2000 Brabant-Zuidoost (p2000monitor.eu)",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "112 ambulance",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 2,
-   "prio": false,
-   "tijd": "31-12 08:56"
   },
   "https://www.ed.nl/deurne/ook-een-grote-brand-hield-de-betonfamilie-niet-tegen-maar-nu-is-het-echt-klaar-in-neerkant~a1f78f60/": {
    "titel": "Ook een grote brand hield de betonfamilie niet tegen, maar nu is het echt klaar in Neerkant",
@@ -15510,23 +15476,6 @@
    "dagen": 7,
    "prio": false
   },
-  "https://drimble.nl/regio/noord-brabant/helmond/109015667/stoep-vol-bakfiets-weg-deze-tu-delft-student-komt-met-een-verrassend-simpele-oplossing.html": {
-   "titel": "Stoep vol, bakfiets weg' Deze TU Delft-student komt met een verrassend simpele oplossing",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109015667/stoep-vol-bakfiets-weg-deze-tu-delft-student-komt-met-een-verrassend-simpele-oplossing.html",
-   "tekst": "",
-   "datum": "2026-12-26T08:13:25+00:00",
-   "eerst_gezien": "2026-12-26T08:30:07.442467+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "26-12 09:13"
-  },
   "https://www.omroepbrabant.nl/nieuws/6040992/robin-moet-al-zijn-kerstgasten-afbellen-na-waterlek-hoop-op-nieuwe-kans": {
    "titel": "Robin moet al zijn kerstgasten afbellen na waterlek: ‘Hoop op nieuwe kans’",
    "link": "https://www.omroepbrabant.nl/nieuws/6040992/robin-moet-al-zijn-kerstgasten-afbellen-na-waterlek-hoop-op-nieuwe-kans",
@@ -15576,23 +15525,6 @@
    "nieuw": false,
    "dagen": 7,
    "prio": false
-  },
-  "https://drimble.nl/regio/noord-brabant/helmond/109015626/stoep-vol-bakfiets-weg-deze-tu-delft-student-komt-met-een-verrassend-simpele-oplossing.html": {
-   "titel": "Stoep vol, bakfiets weg' Deze TU Delft-student komt met een verrassend simpele oplossing",
-   "link": "https://drimble.nl/regio/noord-brabant/helmond/109015626/stoep-vol-bakfiets-weg-deze-tu-delft-student-komt-met-een-verrassend-simpele-oplossing.html",
-   "tekst": "",
-   "datum": "2026-12-26T08:01:07+00:00",
-   "eerst_gezien": "2026-12-26T08:10:21.683853+00:00",
-   "bron": "Drimble Helmond",
-   "gemeenten": [
-    "Helmond"
-   ],
-   "soort": "verzamelsite",
-   "betaald": false,
-   "nieuw": false,
-   "dagen": 7,
-   "prio": false,
-   "tijd": "26-12 09:01"
   }
  },
  "bronnen": {
@@ -15728,7 +15660,7 @@
   },
   "P2000 Brabant-Zuidoost (p2000monitor.eu)": {
    "ok": true,
-   "aantal": 30,
+   "aantal": 27,
    "fout": ""
   },
   "112Brabant": {
@@ -19140,45 +19072,77 @@
    "gem": [],
    "datum": "2026-11-18"
   },
-  "ECLI:NL:RVS:2026:5603": {
-   "gem": [],
-   "datum": "2026-09-29"
-  },
   "ECLI:NL:RVS:2026:4168": {
    "gem": [],
    "datum": "2026-07-17"
-  },
-  "ECLI:NL:RVS:2026:5232": {
-   "gem": [],
-   "datum": "2026-09-09"
-  },
-  "ECLI:NL:RVS:2026:7541": {
-   "gem": [],
-   "datum": "2026-11-04"
-  },
-  "ECLI:NL:RVS:2021:953": {
-   "gem": [],
-   "datum": "2021-05-04"
-  },
-  "ECLI:NL:RVS:2021:1468": {
-   "gem": [],
-   "datum": "2021-07-07"
-  },
-  "ECLI:NL:RVS:2026:4744": {
-   "gem": [],
-   "datum": "2026-08-12"
   },
   "ECLI:NL:RVS:2020:738": {
    "gem": [],
    "datum": "2020-03-11"
   },
-  "ECLI:NL:RVS:2022:1440": {
+  "ECLI:NL:RVS:2023:579": {
    "gem": [],
-   "datum": "2022-05-18"
+   "datum": "2023-02-15"
   },
-  "ECLI:NL:RVS:2023:1367": {
+  "ECLI:NL:RVS:2023:2590": {
    "gem": [],
-   "datum": "2023-04-05"
+   "datum": "2023-07-05"
+  },
+  "ECLI:NL:RVS:2010:BO8251": {
+   "gem": [],
+   "datum": "2010-12-22"
+  },
+  "ECLI:NL:RVS:2006:AW4013": {
+   "gem": [],
+   "datum": "2006-04-26"
+  },
+  "ECLI:NL:RVS:2006:AZ5176": {
+   "gem": [],
+   "datum": "2006-12-27"
+  },
+  "ECLI:NL:RVS:2005:AS5518": {
+   "gem": [],
+   "datum": "2005-02-09"
+  },
+  "ECLI:NL:RVS:2005:AU2970": {
+   "gem": [],
+   "datum": "2005-09-21"
+  },
+  "ECLI:NL:RVS:2005:AU5861": {
+   "gem": [],
+   "datum": "2005-11-09"
+  },
+  "ECLI:NL:RVS:2005:AU0767": {
+   "gem": [],
+   "datum": "2005-08-10"
+  },
+  "ECLI:NL:RVS:2007:BA7615": {
+   "gem": [],
+   "datum": "2007-06-20"
+  },
+  "ECLI:NL:RVS:2007:BA1675": {
+   "gem": [],
+   "datum": "2007-03-28"
+  },
+  "ECLI:NL:RVS:2008:BC5790": {
+   "gem": [],
+   "datum": "2008-03-05"
+  },
+  "ECLI:NL:RVS:2026:6322": {
+   "gem": [],
+   "datum": "2026-10-28"
+  },
+  "ECLI:NL:RVS:2026:6499": {
+   "gem": [],
+   "datum": "2026-11-04"
+  },
+  "ECLI:NL:RVS:2026:6627": {
+   "gem": [],
+   "datum": "2026-11-12"
+  },
+  "ECLI:NL:RVS:2026:5494": {
+   "gem": [],
+   "datum": "2026-09-16"
   }
  }
 }
